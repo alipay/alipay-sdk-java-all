@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.logistics.freightflow.fundtraderecon.apply response.
  * 
  * @author auto create
- * @since 1.0, 2025-07-02 19:17:31
+ * @since 1.0, 2026-10-29 10:20:10
  */
 public class AlipayCommerceLogisticsFreightflowFundtradereconApplyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2673717613913571241L;
+	private static final long serialVersionUID = 1371637818622356194L;
 
 	/** 
 	 * 同入参

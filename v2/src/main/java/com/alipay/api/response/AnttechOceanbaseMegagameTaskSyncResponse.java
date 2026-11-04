@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AnttechOceanbaseMegagameTaskSyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7411211466634421854L;
+	private static final long serialVersionUID = 4648931396198667368L;
 
 	
 

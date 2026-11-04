@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class DtBankVoucherInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 5596527811267562612L;
+	private static final long serialVersionUID = 2746197583573672555L;
 
 	/**
 	 * 发放限制信息

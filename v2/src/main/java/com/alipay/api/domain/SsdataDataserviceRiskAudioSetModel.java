@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class SsdataDataserviceRiskAudioSetModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1134341432527465349L;
+	private static final long serialVersionUID = 5493614788619133745L;
 
 	/**
 	 * 关键词创建人，也即使用者

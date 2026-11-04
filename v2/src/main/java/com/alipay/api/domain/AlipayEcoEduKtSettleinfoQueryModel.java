@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEcoEduKtSettleinfoQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8178224246541487413L;
+	private static final long serialVersionUID = 5515767948451787181L;
 
 	/**
 	 * 结算日期：格式为yyyy-MM-dd

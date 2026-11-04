@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOverseasTravelIntlBizareaSyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8512237163391934293L;
+	private static final long serialVersionUID = 6579896558431243455L;
 
 	/** 
 	 * 结果

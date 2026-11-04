@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 汇款信息验证
  *
  * @author auto create
- * @since 1.0, 2022-11-14 17:32:02
+ * @since 1.0, 2026-11-02 11:32:58
  */
 public class AlipayOverseasTransferCertifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2618846861246187266L;
+	private static final long serialVersionUID = 3226351622314118924L;
 
 	/**
 	 * 收端用户信息
@@ -74,7 +74,7 @@ public class AlipayOverseasTransferCertifyModel extends AlipayObject {
 	private Money transferFromAmount;
 
 	/**
-	 * HK
+	 * 汇款地区二位码HK
 	 */
 	@ApiField("transfer_from_region")
 	private String transferFromRegion;

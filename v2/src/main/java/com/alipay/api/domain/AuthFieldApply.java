@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AuthFieldApply extends AlipayObject {
 
-	private static final long serialVersionUID = 8633274323655224655L;
+	private static final long serialVersionUID = 4867981116284585895L;
 
 	/**
 	 * 接口英文名称，通过alipay.open.app.api.query接口查询获得。

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayMsaasMediarecogAivisionstoredAiretailriskQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1193819796268131366L;
+	private static final long serialVersionUID = 3439283949446748188L;
 
 	/**
 	 * isv pid值

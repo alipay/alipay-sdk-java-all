@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class MybankCreditLoanapplyElmCreditloanadmitQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3734427775129436734L;
+	private static final long serialVersionUID = 2482356947549975481L;
 
 	/** 
 	 * 可贷额度标签

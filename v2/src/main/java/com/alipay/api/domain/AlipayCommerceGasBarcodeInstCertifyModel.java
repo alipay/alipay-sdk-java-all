@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceGasBarcodeInstCertifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1876953561952674827L;
+	private static final long serialVersionUID = 5547378482147275888L;
 
 	/**
 	 * 机构的会员编号

@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayInsSceneInshealthcareprodRecordUploadModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1247491386288233278L;
+	private static final long serialVersionUID = 2361922249924168867L;
 
 	/**
 	 * 小区号(16 进制字符串)

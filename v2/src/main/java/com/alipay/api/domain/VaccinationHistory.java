@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class VaccinationHistory extends AlipayObject {
 
-	private static final long serialVersionUID = 4141816836377576817L;
+	private static final long serialVersionUID = 6157966592325862719L;
 
 	/**
 	 * 疫苗名称

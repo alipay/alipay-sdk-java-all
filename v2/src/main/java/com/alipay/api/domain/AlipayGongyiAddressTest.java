@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayGongyiAddressTest extends AlipayObject {
 
-	private static final long serialVersionUID = 1766929274784331216L;
+	private static final long serialVersionUID = 4338297869423665398L;
 
 	/**
 	 * 航海走

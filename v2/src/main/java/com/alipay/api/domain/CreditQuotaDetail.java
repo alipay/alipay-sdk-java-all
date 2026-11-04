@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CreditQuotaDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 4696672796427542741L;
+	private static final long serialVersionUID = 3144691877161512199L;
 
 	/**
 	 * 授信期限

@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class GroupPurchaseBusinessTime extends AlipayObject {
 
-	private static final long serialVersionUID = 3151684623619731414L;
+	private static final long serialVersionUID = 8218994587284581684L;
 
 	/**
 	 * 经营日期

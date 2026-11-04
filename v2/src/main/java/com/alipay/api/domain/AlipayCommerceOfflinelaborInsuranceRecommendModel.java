@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 安心登记卡企业投保推荐
  *
  * @author auto create
- * @since 1.0, 2026-07-24 14:17:50
+ * @since 1.0, 2026-10-29 10:20:11
  */
 public class AlipayCommerceOfflinelaborInsuranceRecommendModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8536711368999113127L;
+	private static final long serialVersionUID = 8885256766588676973L;
 
 	/**
 	 * 企业的社会统一信用代码，18位

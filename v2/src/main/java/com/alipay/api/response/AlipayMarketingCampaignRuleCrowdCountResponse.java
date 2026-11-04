@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayMarketingCampaignRuleCrowdCountResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7246381187945351292L;
+	private static final long serialVersionUID = 7356946425972282331L;
 
 	/** 
 	 * 统计规则或标签所圈定的人群数目

@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 国家医保局线上业务身份核验信息授权查询接口
  *
  * @author auto create
- * @since 1.0, 2024-11-05 10:52:18
+ * @since 1.0, 2026-11-02 15:04:34
  */
 public class AlipayCommerceMedicalAuthinfoAuthQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6793586455348575692L;
+	private static final long serialVersionUID = 7478217766914485884L;
 
 	/**
 	 * 支付宝用户Id

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOpenMiniDataPoiSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8854951414635174594L;
+	private static final long serialVersionUID = 4362559749446446958L;
 
 	/**
 	 * poi回流数据

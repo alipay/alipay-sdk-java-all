@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 答题环节详情
  *
  * @author auto create
- * @since 1.0, 2026-09-08 19:12:52
+ * @since 1.0, 2026-11-02 22:02:59
  */
 public class QuestionDetails extends AlipayObject {
 
-	private static final long serialVersionUID = 4227512584344752357L;
+	private static final long serialVersionUID = 1284355138921661299L;
 
 	/**
 	 * AI 点评

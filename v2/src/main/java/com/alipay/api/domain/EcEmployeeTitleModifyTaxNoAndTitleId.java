@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class EcEmployeeTitleModifyTaxNoAndTitleId extends AlipayObject {
 
-	private static final long serialVersionUID = 8496556179442246798L;
+	private static final long serialVersionUID = 5478724952812856752L;
 
 	/**
 	 * 税号

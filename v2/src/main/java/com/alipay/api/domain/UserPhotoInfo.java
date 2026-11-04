@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class UserPhotoInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4625483649765797994L;
+	private static final long serialVersionUID = 4837546147245942314L;
 
 	/**
 	 * 照片文件地址

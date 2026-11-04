@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SettleInfoListDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 3211674815442966124L;
+	private static final long serialVersionUID = 3344941346889287438L;
 
 	/**
 	 * 分账失败原因

@@ -9,11 +9,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.medical.authinfo.auth.query response.
  * 
  * @author auto create
- * @since 1.0, 2024-11-05 10:52:20
+ * @since 1.0, 2026-11-02 15:04:34
  */
 public class AlipayCommerceMedicalAuthinfoAuthQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7445628984824524153L;
+	private static final long serialVersionUID = 4753286791674889389L;
 
 	/** 
 	 * 国家医保局线上业务身份核验授权信息

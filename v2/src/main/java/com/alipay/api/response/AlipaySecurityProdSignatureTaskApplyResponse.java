@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipaySecurityProdSignatureTaskApplyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1534681189497217757L;
+	private static final long serialVersionUID = 6174342471247664885L;
 
 	/** 
 	 * 签约订单id，关联了若干个签约任务id。

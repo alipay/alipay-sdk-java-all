@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class ZmepTaxViolationDataInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 2519236521812414445L;
+	private static final long serialVersionUID = 5334629595341473666L;
 
 	/**
 	 * 命中数据结果

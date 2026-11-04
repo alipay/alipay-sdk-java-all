@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceLogisticsFreightdiverGoodsSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6417452723367741653L;
+	private static final long serialVersionUID = 7537652592528276538L;
 
 	/**
 	 * 用于标记支付宝用户在应用下的唯一标识

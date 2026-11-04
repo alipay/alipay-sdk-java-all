@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MerchantEntryOrgInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 8462966757835374628L;
+	private static final long serialVersionUID = 6361814341558547767L;
 
 	/**
 	 * 企业有效期是否为长期有效

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayFundJointaccountTokenGenerateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1815645427417621198L;
+	private static final long serialVersionUID = 5651252116733196866L;
 
 	/** 
 	 * 转换存储后的token值

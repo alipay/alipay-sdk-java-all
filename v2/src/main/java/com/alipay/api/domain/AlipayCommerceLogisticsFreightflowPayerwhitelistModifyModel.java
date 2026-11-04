@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 运企付_入金通知付方白名单更新
  *
  * @author auto create
- * @since 1.0, 2026-01-06 11:42:42
+ * @since 1.0, 2026-10-29 10:20:11
  */
 public class AlipayCommerceLogisticsFreightflowPayerwhitelistModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1362379538727451596L;
+	private static final long serialVersionUID = 5417884639751864785L;
 
 	/**
 	 * null

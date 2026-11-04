@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenSpMerchantInconsistentApproveResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4129259121518823846L;
+	private static final long serialVersionUID = 3842763955188462584L;
 
 	/** 
 	 * 申请单据编号

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class MybankPaymentTradeSubaccountBalanceQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4422572469212162789L;
+	private static final long serialVersionUID = 8726495878794749463L;
 
 	/** 
 	 * 可用余额，单位元

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PromotePageStatistic extends AlipayObject {
 
-	private static final long serialVersionUID = 1871225716171375558L;
+	private static final long serialVersionUID = 8779415852418698723L;
 
 	/**
 	 * 留资量

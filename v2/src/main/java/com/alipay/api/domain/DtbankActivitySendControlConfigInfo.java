@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class DtbankActivitySendControlConfigInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7661486265891974544L;
+	private static final long serialVersionUID = 3632443818521117193L;
 
 	/**
 	 * API发放限制的APPID列表

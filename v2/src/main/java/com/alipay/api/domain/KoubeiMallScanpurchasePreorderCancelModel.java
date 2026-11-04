@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class KoubeiMallScanpurchasePreorderCancelModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2828122999363793141L;
+	private static final long serialVersionUID = 6135579957568557211L;
 
 	/**
 	 * 预订单编号

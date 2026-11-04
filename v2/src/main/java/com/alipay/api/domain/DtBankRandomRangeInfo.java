@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DtBankRandomRangeInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 3275454541992619927L;
+	private static final long serialVersionUID = 6754764697595391822L;
 
 	/**
 	 * 随机区间上限，单位分

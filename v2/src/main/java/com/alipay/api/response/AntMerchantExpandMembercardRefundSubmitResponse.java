@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AntMerchantExpandMembercardRefundSubmitResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7563425714292818137L;
+	private static final long serialVersionUID = 3157898327128439889L;
 
 	/** 
 	 * 退款金额（单位：元）

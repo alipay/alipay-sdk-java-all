@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class DatadigitalFincloudGeneralsaasDigitalcredentialVpQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1467817882255786559L;
+	private static final long serialVersionUID = 5535251535335552863L;
 
 	/** 
 	 * 加密后的VP数据。

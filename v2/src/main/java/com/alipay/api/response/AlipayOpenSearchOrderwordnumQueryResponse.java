@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenSearchOrderwordnumQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7291272158118316587L;
+	private static final long serialVersionUID = 5461513112565618427L;
 
 	/** 
 	 * 可配置关键词数量

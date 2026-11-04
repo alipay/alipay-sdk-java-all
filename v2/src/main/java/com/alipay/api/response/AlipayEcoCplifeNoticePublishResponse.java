@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayEcoCplifeNoticePublishResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7784917821974937656L;
+	private static final long serialVersionUID = 4672389144114325897L;
 
 	/** 
 	 * 支付宝平台统一生产的通知公告唯一ID标示.

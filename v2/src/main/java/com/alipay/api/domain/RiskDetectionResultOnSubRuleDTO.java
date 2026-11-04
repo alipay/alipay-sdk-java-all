@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RiskDetectionResultOnSubRuleDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 3399937346938991631L;
+	private static final long serialVersionUID = 5392533157565236171L;
 
 	/**
 	 * 检测结果说明

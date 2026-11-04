@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ProductSize extends AlipayObject {
 
-	private static final long serialVersionUID = 4886561491833137199L;
+	private static final long serialVersionUID = 6482542963299481969L;
 
 	/**
 	 * 商品深度

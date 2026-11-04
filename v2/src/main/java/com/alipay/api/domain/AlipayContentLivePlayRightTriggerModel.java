@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayContentLivePlayRightTriggerModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4492954875313315237L;
+	private static final long serialVersionUID = 7536424573165911971L;
 
 	/**
 	 * 支付宝直播间id

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AnttechAiCvTfjsModelversionBatchqueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3329611393234142419L;
+	private static final long serialVersionUID = 7172485477189316821L;
 
 	/**
 	 * tfjs端模型code，多个code之间用英文逗号分隔

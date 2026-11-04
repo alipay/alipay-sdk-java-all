@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayFundJointaccountFundplanDeleteModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3774721854886212698L;
+	private static final long serialVersionUID = 5826143214983671582L;
 
 	/**
 	 * 合花群ID<br>

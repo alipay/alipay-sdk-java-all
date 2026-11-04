@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class LotteryPresent extends AlipayObject {
 
-	private static final long serialVersionUID = 4394735353563795581L;
+	private static final long serialVersionUID = 1575394867222998331L;
 
 	/**
 	 * 用户的支付宝用户ID

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AreaInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7727158291225646451L;
+	private static final long serialVersionUID = 1869934239595429213L;
 
 	/**
 	 * 城市

@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 租赁行业风险咨询
  *
  * @author auto create
- * @since 1.0, 2026-10-26 09:37:55
+ * @since 1.0, 2026-10-31 22:43:29
  */
 public class AlipayCommerceRentRiskConsultModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1834832793765538394L;
+	private static final long serialVersionUID = 4351179365262418982L;
 
 	/**
 	 * 支付宝openid

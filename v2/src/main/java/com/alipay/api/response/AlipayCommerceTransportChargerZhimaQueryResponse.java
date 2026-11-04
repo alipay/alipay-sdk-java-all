@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceTransportChargerZhimaQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5861751174435465122L;
+	private static final long serialVersionUID = 8129978159413689283L;
 
 	/** 
 	 * 开通/授权状态，VALID: 有效，INVALID: 无效

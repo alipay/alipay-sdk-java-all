@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 查询职业培训课程详情V2
  *
  * @author auto create
- * @since 1.0, 2026-08-27 09:47:11
+ * @since 1.0, 2026-11-01 15:12:58
  */
 public class AlipayEbppIndustryCareertrainingNewcourseQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3625164686217494873L;
+	private static final long serialVersionUID = 5454156534863646988L;
 
 	/**
 	 * 课程ID

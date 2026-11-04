@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ZolozAuthenticationCustomerFacemanageDeleteModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6745771169915894643L;
+	private static final long serialVersionUID = 8143562889418438731L;
 
 	/**
 	 * 地域编码

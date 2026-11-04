@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ExtraInfoVO extends AlipayObject {
 
-	private static final long serialVersionUID = 7141557711652593538L;
+	private static final long serialVersionUID = 8468472552762471439L;
 
 	/**
 	 * 是否是taomaomao好友关系

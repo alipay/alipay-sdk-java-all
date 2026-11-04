@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 订单交易信息
  *
  * @author auto create
- * @since 1.0, 2026-10-20 11:42:02
+ * @since 1.0, 2026-10-30 14:38:37
  */
 public class IndustryInvoiceTradeInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 5144863655911378271L;
+	private static final long serialVersionUID = 6758983882761286386L;
 
 	/**
 	 * 交易渠道

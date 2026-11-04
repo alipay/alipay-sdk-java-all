@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayTradeSettleEfundUnfreezeModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8195956681243161323L;
+	private static final long serialVersionUID = 4892775192391175944L;
 
 	/**
 	 * 解冻金额，单位元

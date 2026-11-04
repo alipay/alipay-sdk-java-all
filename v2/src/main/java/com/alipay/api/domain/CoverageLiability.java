@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CoverageLiability extends AlipayObject {
 
-	private static final long serialVersionUID = 2883872114722831661L;
+	private static final long serialVersionUID = 2465919754348388377L;
 
 	/**
 	 * 赔付次数

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOverseasRemitWithdrawNotifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3526289675551326615L;
+	private static final long serialVersionUID = 2397362824124325556L;
 
 	/** 
 	 * JSON map

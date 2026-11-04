@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.social.base.lifecreation.shortplay.modify response.
  * 
  * @author auto create
- * @since 1.0, 2026-10-21 11:18:00
+ * @since 1.0, 2026-10-29 16:57:58
  */
 public class AlipaySocialBaseLifecreationShortplayModifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1596341948649997149L;
+	private static final long serialVersionUID = 1398513458912211497L;
 
 	/** 
 	 * 短剧唯一标识（剧库ID）

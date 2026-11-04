@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RecycleInspectProductVO extends AlipayObject {
 
-	private static final long serialVersionUID = 7371578125947984182L;
+	private static final long serialVersionUID = 7523311662721869141L;
 
 	/**
 	 * 3c行业质检扩展属性

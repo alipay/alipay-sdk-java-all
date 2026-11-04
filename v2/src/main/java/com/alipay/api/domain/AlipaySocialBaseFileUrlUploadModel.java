@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipaySocialBaseFileUrlUploadModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4264247651186668617L;
+	private static final long serialVersionUID = 4516852279669656455L;
 
 	/**
 	 * 带后缀文件名

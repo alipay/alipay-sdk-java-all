@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DeliveryTrack extends AlipayObject {
 
-	private static final long serialVersionUID = 2687111928812546329L;
+	private static final long serialVersionUID = 7219464179583314599L;
 
 	/**
 	 * 预计送达时间段

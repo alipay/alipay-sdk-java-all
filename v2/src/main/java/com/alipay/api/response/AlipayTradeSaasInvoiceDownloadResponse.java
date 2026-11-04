@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayTradeSaasInvoiceDownloadResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2225715512515192114L;
+	private static final long serialVersionUID = 5279934783625591398L;
 
 	/** 
 	 * 代理短期下载地址，默认 300 秒有效；不得持久化或长期复用

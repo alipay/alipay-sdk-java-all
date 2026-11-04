@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommercePropertyNfctagDownloadModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2756478833572355533L;
+	private static final long serialVersionUID = 3531775669759327487L;
 
 	/**
 	 * 业务类型

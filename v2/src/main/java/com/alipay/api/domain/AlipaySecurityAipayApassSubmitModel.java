@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipaySecurityAipayApassSubmitModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6548611642148925345L;
+	private static final long serialVersionUID = 1512914637449489655L;
 
 	/**
 	 * JWT，payload 的 `extensions` 含 appName / appSign / resourceId / deviceId / clawType

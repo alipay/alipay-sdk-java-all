@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class TransferFromAmount extends AlipayObject {
 
-	private static final long serialVersionUID = 2138237565978914498L;
+	private static final long serialVersionUID = 1635792871517511727L;
 
 	/**
 	 * 3-letter currency code, refer to ISO 4217 Standard currency alphabetic code

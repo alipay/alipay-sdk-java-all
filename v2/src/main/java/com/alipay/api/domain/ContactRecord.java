@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ContactRecord extends AlipayObject {
 
-	private static final long serialVersionUID = 2672453253343189897L;
+	private static final long serialVersionUID = 3255681874676448312L;
 
 	/**
 	 * 通话时长(未接通时为0)，单位秒

@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 安心登记卡保单列表查询
  *
  * @author auto create
- * @since 1.0, 2026-07-28 15:42:50
+ * @since 1.0, 2026-10-29 10:20:11
  */
 public class AlipayCommerceOfflinelaborInsuranceQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2683229162686486218L;
+	private static final long serialVersionUID = 3216817634736244369L;
 
 	/**
 	 * 支付宝账号，与channel_user_source

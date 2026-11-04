@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CardSubAccountResult extends AlipayObject {
 
-	private static final long serialVersionUID = 4699653387632577713L;
+	private static final long serialVersionUID = 7343977336399765849L;
 
 	/**
 	 * 账户类型

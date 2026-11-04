@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RoboWelcomeLightInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7445167316698826335L;
+	private static final long serialVersionUID = 2318976986769839677L;
 
 	/**
 	 * 是否有迎宾灯能力，0无，1有

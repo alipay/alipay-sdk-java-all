@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayBossFncAntbudgetBbaremainamountQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1465763768239113329L;
+	private static final long serialVersionUID = 8464955169274341315L;
 
 	/** 
 	 * BBA可用、剩余金额

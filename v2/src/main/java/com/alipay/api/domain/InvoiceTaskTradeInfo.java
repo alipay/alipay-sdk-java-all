@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class InvoiceTaskTradeInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 3276928247385557614L;
+	private static final long serialVersionUID = 6543616192834597622L;
 
 	/**
 	 * 应回票金额，以元为单位

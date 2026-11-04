@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class WesternMedicationInformation extends AlipayObject {
 
-	private static final long serialVersionUID = 3391151348269678295L;
+	private static final long serialVersionUID = 6751464297624157495L;
 
 	/**
 	 * 药品用量  eg：每次0.5g（2粒），每日3次

@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayOpenOperationPartnerSettleSignModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8133265115243179717L;
+	private static final long serialVersionUID = 6364216547929488495L;
 
 	/**
 	 * 详细地址

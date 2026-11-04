@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOpenSpNordercateringVouchersQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4645835799713993816L;
+	private static final long serialVersionUID = 2549486935487488677L;
 
 	/**
 	 * 设备app token

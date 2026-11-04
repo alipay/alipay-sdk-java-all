@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceOperationIsvQrcodeBindResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1431892935339717529L;
+	private static final long serialVersionUID = 3856396167681518313L;
 
 	
 

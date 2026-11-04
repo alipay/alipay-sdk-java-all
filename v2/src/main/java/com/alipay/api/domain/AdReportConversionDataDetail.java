@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AdReportConversionDataDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 3129442565133582134L;
+	private static final long serialVersionUID = 1349621964849191644L;
 
 	/**
 	 * 转化事件结果

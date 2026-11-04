@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AirticketPriceQueryInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 2326293847752157146L;
+	private static final long serialVersionUID = 6592267272878674818L;
 
 	/**
 	 * 到达城市三字码

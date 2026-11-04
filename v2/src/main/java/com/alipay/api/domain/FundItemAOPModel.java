@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class FundItemAOPModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5552968959232965751L;
+	private static final long serialVersionUID = 3346421249857968697L;
 
 	/**
 	 * 财务外部单据号

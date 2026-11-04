@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayMarketingImageDeleteModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5512183443419417567L;
+	private static final long serialVersionUID = 1194564566625416475L;
 
 	/**
 	 * 需要操作删除的图片索引id列表。

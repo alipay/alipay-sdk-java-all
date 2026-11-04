@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class CfbudmacBizActionConsumedAmountsDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 8281416799973762721L;
+	private static final long serialVersionUID = 5219257374668758755L;
 
 	/**
 	 * 业务预算申请占用金额集合

@@ -11,11 +11,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.ebpp.industry.careertraining.newcourse.batchquery response.
  * 
  * @author auto create
- * @since 1.0, 2026-08-27 09:47:49
+ * @since 1.0, 2026-11-01 15:12:58
  */
 public class AlipayEbppIndustryCareertrainingNewcourseBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1575745411239114632L;
+	private static final long serialVersionUID = 8287221769386761651L;
 
 	/** 
 	 * null

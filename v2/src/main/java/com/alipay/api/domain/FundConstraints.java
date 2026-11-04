@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class FundConstraints extends AlipayObject {
 
-	private static final long serialVersionUID = 5441643584898824497L;
+	private static final long serialVersionUID = 8316363872213349632L;
 
 	/**
 	 * 企业在企业码平台开通的出资账户标识

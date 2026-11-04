@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOfflineProviderDvcattrLocateQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3296798523246541689L;
+	private static final long serialVersionUID = 1415122982685526476L;
 
 	/** 
 	 * 设备辅助室内定位数据列表

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: xinghe.lendassist.carfin.finagreement.notify request
  * 
  * @author auto create
- * @since 1.0, 2026-10-28 17:22:59
+ * @since 1.0, 2026-10-30 16:12:57
  */
 public class XingheLendassistCarfinFinagreementNotifyRequest implements AlipayRequest<XingheLendassistCarfinFinagreementNotifyResponse> {
 

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SmartAddressInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 5349499746423986844L;
+	private static final long serialVersionUID = 2771273453678612325L;
 
 	/**
 	 * 行政区代码-区，使用蚂蚁标准行政区划代码，可参考

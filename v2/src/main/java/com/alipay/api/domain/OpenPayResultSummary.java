@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class OpenPayResultSummary extends AlipayObject {
 
-	private static final long serialVersionUID = 2849688847837761396L;
+	private static final long serialVersionUID = 8197482315231579443L;
 
 	/**
 	 * 实付金额，客户端播报金额，单位元

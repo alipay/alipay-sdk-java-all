@@ -11,11 +11,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.offlinelabor.insurance.recommend response.
  * 
  * @author auto create
- * @since 1.0, 2026-07-24 14:17:50
+ * @since 1.0, 2026-10-29 10:20:11
  */
 public class AlipayCommerceOfflinelaborInsuranceRecommendResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8141349162817461959L;
+	private static final long serialVersionUID = 1614753418393845375L;
 
 	/** 
 	 * null

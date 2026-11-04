@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 两轮电动车充电桩数据同步接口
  *
  * @author auto create
- * @since 1.0, 2026-07-21 16:11:06
+ * @since 1.0, 2026-10-30 14:21:24
  */
 public class AlipayCommerceTransportEbikeChargestationSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6264244759484769942L;
+	private static final long serialVersionUID = 5594182895177416257L;
 
 	/**
 	 * 充电桩设备详细地址

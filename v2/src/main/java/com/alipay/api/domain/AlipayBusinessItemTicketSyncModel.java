@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayBusinessItemTicketSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8367129132677126213L;
+	private static final long serialVersionUID = 7188739252874157627L;
 
 	/**
 	 * 扩展信息

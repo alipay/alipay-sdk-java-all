@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class TreeInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1445971524485491958L;
+	private static final long serialVersionUID = 8452855688929555695L;
 
 	/**
 	 * 类目树ID

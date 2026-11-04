@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CertificateReverseResult extends AlipayObject {
 
-	private static final long serialVersionUID = 3647592843376764536L;
+	private static final long serialVersionUID = 6828248375686351451L;
 
 	/**
 	 * 凭证id

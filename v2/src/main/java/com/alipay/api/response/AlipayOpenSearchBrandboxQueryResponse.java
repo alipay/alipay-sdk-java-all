@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenSearchBrandboxQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2148493132314697976L;
+	private static final long serialVersionUID = 1839576585226674462L;
 
 	/** 
 	 * 品牌box详情

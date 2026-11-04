@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class NearbyCrowdDensity extends AlipayObject {
 
-	private static final long serialVersionUID = 1221944511922244693L;
+	private static final long serialVersionUID = 2689455559781562468L;
 
 	/**
 	 * 人群密度，示例值：高、中、低

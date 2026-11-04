@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipaySecurityProdNfcdkCarSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6283395682868286322L;
+	private static final long serialVersionUID = 2132865233614781533L;
 
 	/**
 	 * 车辆状态数据

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AnttechNftBlessGoodwillSubmitResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3154641399448197979L;
+	private static final long serialVersionUID = 7111899154585728734L;
 
 	/** 
 	 * 善念值实际发放个数

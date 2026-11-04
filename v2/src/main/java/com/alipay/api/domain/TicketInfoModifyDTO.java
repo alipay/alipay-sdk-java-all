@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class TicketInfoModifyDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 4544447342724489882L;
+	private static final long serialVersionUID = 8244356616192524451L;
 
 	/**
 	 * 需要更新的场次结束时间

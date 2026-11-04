@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ApprovalTravelerDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 1463393633615797459L;
+	private static final long serialVersionUID = 4527814173427373227L;
 
 	/**
 	 * 员工id

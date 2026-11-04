@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayIserviceCognitiveKgopenQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1797417865543531156L;
+	private static final long serialVersionUID = 8521732228186137985L;
 
 	/**
 	 * 所属在线服务的编码

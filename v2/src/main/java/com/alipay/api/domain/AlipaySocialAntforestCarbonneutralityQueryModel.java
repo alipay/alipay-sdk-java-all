@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipaySocialAntforestCarbonneutralityQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8198766853723444875L;
+	private static final long serialVersionUID = 4489328882421522671L;
 
 	/**
 	 * 蚂蚁统一会员ID，执行该查询操作的支付宝用户

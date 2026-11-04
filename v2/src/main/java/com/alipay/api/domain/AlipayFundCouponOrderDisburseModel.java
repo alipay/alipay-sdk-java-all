@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayFundCouponOrderDisburseModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3631289488663157572L;
+	private static final long serialVersionUID = 1154813486463757271L;
 
 	/**
 	 * 需要支付的金额，单位为：元（人民币），精确到小数点后两位

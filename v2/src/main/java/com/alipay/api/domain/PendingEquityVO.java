@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PendingEquityVO extends AlipayObject {
 
-	private static final long serialVersionUID = 8415574745585686746L;
+	private static final long serialVersionUID = 5476128169683275286L;
 
 	/**
 	 * 预算类型

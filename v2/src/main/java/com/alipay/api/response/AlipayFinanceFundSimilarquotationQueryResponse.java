@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayFinanceFundSimilarquotationQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3627298531868261462L;
+	private static final long serialVersionUID = 8186665989414341969L;
 
 	/** 
 	 * 近半年的参与同类收益率排名的基金数量

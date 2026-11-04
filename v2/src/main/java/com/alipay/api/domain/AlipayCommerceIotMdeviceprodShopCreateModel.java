@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceIotMdeviceprodShopCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5578658687767862789L;
+	private static final long serialVersionUID = 6413179875531581411L;
 
 	/**
 	 * 西湖区文三路国际大厦

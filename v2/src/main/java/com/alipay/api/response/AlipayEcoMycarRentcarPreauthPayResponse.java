@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayEcoMycarRentcarPreauthPayResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3791597779271636643L;
+	private static final long serialVersionUID = 7739795469351891246L;
 
 	/** 
 	 * 支付宝交易号

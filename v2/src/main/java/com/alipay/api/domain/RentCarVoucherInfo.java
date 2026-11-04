@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RentCarVoucherInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 5349244338662381811L;
+	private static final long serialVersionUID = 1879455892878235556L;
 
 	/**
 	 * 租车券的金额，单位分

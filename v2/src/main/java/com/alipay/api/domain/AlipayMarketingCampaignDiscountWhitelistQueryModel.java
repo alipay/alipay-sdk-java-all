@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayMarketingCampaignDiscountWhitelistQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1349195473196724634L;
+	private static final long serialVersionUID = 6848542749859172694L;
 
 	/**
 	 * 活动od

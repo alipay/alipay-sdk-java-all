@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEcoMycarFuellingShopCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6447588399324947434L;
+	private static final long serialVersionUID = 1552641665686853891L;
 
 	/**
 	 * 门店地址

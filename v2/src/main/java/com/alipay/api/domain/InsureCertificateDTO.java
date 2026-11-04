@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class InsureCertificateDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 2865782885425318345L;
+	private static final long serialVersionUID = 4322229753592558166L;
 
 	/**
 	 * 预下单id

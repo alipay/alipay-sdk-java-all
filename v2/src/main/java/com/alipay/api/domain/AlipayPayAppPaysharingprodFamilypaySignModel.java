@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayPayAppPaysharingprodFamilypaySignModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6192138332792191591L;
+	private static final long serialVersionUID = 5846948892724118111L;
 
 	/**
 	 * 外部业务号

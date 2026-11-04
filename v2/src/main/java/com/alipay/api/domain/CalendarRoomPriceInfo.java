@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CalendarRoomPriceInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1694178124158981396L;
+	private static final long serialVersionUID = 5669738931692925542L;
 
 	/**
 	 * 入住酒店日期

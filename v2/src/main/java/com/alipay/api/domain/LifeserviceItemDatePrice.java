@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class LifeserviceItemDatePrice extends AlipayObject {
 
-	private static final long serialVersionUID = 4867249513576964298L;
+	private static final long serialVersionUID = 1362799468367898686L;
 
 	/**
 	 * 结束日期。格式：yyyy-MM-dd

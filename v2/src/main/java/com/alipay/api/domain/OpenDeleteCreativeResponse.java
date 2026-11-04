@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class OpenDeleteCreativeResponse extends AlipayObject {
 
-	private static final long serialVersionUID = 6873165942921521235L;
+	private static final long serialVersionUID = 2453364859564492572L;
 
 	/**
 	 * 创意删除失败详情列表

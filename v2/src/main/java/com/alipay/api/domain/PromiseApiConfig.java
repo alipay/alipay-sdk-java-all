@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PromiseApiConfig extends AlipayObject {
 
-	private static final long serialVersionUID = 5432287968628164763L;
+	private static final long serialVersionUID = 8557179518826719749L;
 
 	/**
 	 * 合约履约周期，以天为单位。

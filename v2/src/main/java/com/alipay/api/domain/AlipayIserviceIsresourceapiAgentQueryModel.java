@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayIserviceIsresourceapiAgentQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1394695934121188437L;
+	private static final long serialVersionUID = 7527653929476216159L;
 
 	/**
 	 * 用于查询小二的手机号

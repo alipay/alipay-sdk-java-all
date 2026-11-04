@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AdvanceOrder extends AlipayObject {
 
-	private static final long serialVersionUID = 3272564881217816831L;
+	private static final long serialVersionUID = 7818479613875642495L;
 
 	/**
 	 * 预订单编号

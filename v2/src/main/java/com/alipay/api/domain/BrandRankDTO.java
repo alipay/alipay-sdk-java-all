@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BrandRankDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 1383798343662818559L;
+	private static final long serialVersionUID = 5511268611356371819L;
 
 	/**
 	 * 品牌名称

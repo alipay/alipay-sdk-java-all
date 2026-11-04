@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CreativePageListRes extends AlipayObject {
 
-	private static final long serialVersionUID = 2385941523287856385L;
+	private static final long serialVersionUID = 6859418982514712924L;
 
 	/**
 	 * 创意id

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AccessReturnQrcode extends AlipayObject {
 
-	private static final long serialVersionUID = 2252238546779883229L;
+	private static final long serialVersionUID = 4857575761784665645L;
 
 	/**
 	 * 采购单ID

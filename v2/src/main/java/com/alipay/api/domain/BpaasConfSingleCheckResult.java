@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BpaasConfSingleCheckResult extends AlipayObject {
 
-	private static final long serialVersionUID = 8234374347449797736L;
+	private static final long serialVersionUID = 5865818523499932921L;
 
 	/**
 	 * 单项检测失败的原因

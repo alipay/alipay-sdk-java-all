@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AnttechBlockchainFinanceTruspleLoanapplySubmitResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4621156513193348361L;
+	private static final long serialVersionUID = 2738183843937572641L;
 
 	/** 
 	 * Trusple借据号

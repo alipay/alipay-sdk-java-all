@@ -10,17 +10,29 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 气象中长期预测服务
  *
  * @author auto create
- * @since 1.0, 2026-10-15 15:35:54
+ * @since 1.0, 2026-10-31 20:16:42
  */
 public class DatadigitalAnttechWeatherLongrangeQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6737918312849167387L;
+	private static final long serialVersionUID = 5481993374969562662L;
 
 	/**
 	 * 蚂蚁数科气象服务产品码，找蚂蚁数科运营同学获取
 	 */
 	@ApiField("agreement_code")
 	private String agreementCode;
+
+	/**
+	 * 查询地区的城市名称，支持全称或简称。
+	 */
+	@ApiField("city")
+	private String city;
+
+	/**
+	 * 查询地区的区县名称，支持全称或简称。
+	 */
+	@ApiField("district")
+	private String district;
 
 	/**
 	 * 预测天数，限制 16-45。
@@ -39,6 +51,12 @@ public class DatadigitalAnttechWeatherLongrangeQueryModel extends AlipayObject {
 	 */
 	@ApiField("longitude")
 	private String longitude;
+
+	/**
+	 * 查询地区的省份名称，支持全称或简称。
+	 */
+	@ApiField("province")
+	private String province;
 
 	/**
 	 * 请求 ID
@@ -85,6 +103,20 @@ temperature_min_2_m：2米最低气温（°C）。
 		this.agreementCode = agreementCode;
 	}
 
+	public String getCity() {
+		return this.city;
+	}
+	public void setCity(String city) {
+		this.city = city;
+	}
+
+	public String getDistrict() {
+		return this.district;
+	}
+	public void setDistrict(String district) {
+		this.district = district;
+	}
+
 	public Long getForecastDays() {
 		return this.forecastDays;
 	}
@@ -104,6 +136,13 @@ temperature_min_2_m：2米最低气温（°C）。
 	}
 	public void setLongitude(String longitude) {
 		this.longitude = longitude;
+	}
+
+	public String getProvince() {
+		return this.province;
+	}
+	public void setProvince(String province) {
+		this.province = province;
 	}
 
 	public String getRequestId() {

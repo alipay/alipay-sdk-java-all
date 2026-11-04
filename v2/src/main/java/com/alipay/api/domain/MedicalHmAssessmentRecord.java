@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MedicalHmAssessmentRecord extends AlipayObject {
 
-	private static final long serialVersionUID = 5237775249835488214L;
+	private static final long serialVersionUID = 5723788962764612945L;
 
 	/**
 	 * 答案列表Json

@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayDigitalmgmtEmbenefitCoursetreeQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4624452322289637386L;
+	private static final long serialVersionUID = 8794622681524498257L;
 
 	/** 
 	 * null

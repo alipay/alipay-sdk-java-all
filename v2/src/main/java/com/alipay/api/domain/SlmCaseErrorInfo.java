@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SlmCaseErrorInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 5212196716422874263L;
+	private static final long serialVersionUID = 1452565849932669148L;
 
 	/**
 	 * 错误描述

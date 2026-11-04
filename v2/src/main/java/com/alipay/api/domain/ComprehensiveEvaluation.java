@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 综合评估
  *
  * @author auto create
- * @since 1.0, 2026-09-08 19:12:52
+ * @since 1.0, 2026-11-02 22:02:59
  */
 public class ComprehensiveEvaluation extends AlipayObject {
 
-	private static final long serialVersionUID = 2664318189196815516L;
+	private static final long serialVersionUID = 2481352925699538831L;
 
 	/**
 	 * null

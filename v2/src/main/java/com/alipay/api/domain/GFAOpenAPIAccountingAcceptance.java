@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class GFAOpenAPIAccountingAcceptance extends AlipayObject {
 
-	private static final long serialVersionUID = 3795286767678346448L;
+	private static final long serialVersionUID = 8741632779659611847L;
 
 	/**
 	 * 金额Map

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class NetFlowDeviceOfferInfoResponse extends AlipayObject {
 
-	private static final long serialVersionUID = 1728956978457179568L;
+	private static final long serialVersionUID = 1821651458988826945L;
 
 	/**
 	 * 物联网卡卡状态

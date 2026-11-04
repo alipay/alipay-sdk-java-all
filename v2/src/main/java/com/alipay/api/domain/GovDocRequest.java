@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class GovDocRequest extends AlipayObject {
 
-	private static final long serialVersionUID = 4785664723692188231L;
+	private static final long serialVersionUID = 7658749874181626558L;
 
 	/**
 	 * 请求

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayIserviceCsfuAgentstatusCheckResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3469479742996578847L;
+	private static final long serialVersionUID = 8651545298766746357L;
 
 	/** 
 	 * true：坐席空闲

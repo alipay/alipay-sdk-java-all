@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CreditPayAssetBaseVO extends AlipayObject {
 
-	private static final long serialVersionUID = 2551385674629272966L;
+	private static final long serialVersionUID = 7854237458262861186L;
 
 	/**
 	 * 可用额度，部分场景可能会被过滤不透出

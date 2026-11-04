@@ -11,7 +11,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: datadigital.anttech.weather.alert.query request
  * 
  * @author auto create
- * @since 1.0, 2026-10-28 09:55:29
+ * @since 1.0, 2026-10-31 20:17:58
  */
 public class DatadigitalAnttechWeatherAlertQueryRequest implements AlipayRequest<DatadigitalAnttechWeatherAlertQueryResponse> {
 

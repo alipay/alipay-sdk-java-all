@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MutipleCurrencyDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 8216251585748455688L;
+	private static final long serialVersionUID = 1562923251491132646L;
 
 	/**
 	 * 扩展字段

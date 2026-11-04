@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOfflineNbinteractSceneUnbindResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2594187473662153298L;
+	private static final long serialVersionUID = 7568255422725787948L;
 
 	
 

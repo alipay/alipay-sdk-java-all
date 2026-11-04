@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class OpenPrizeCategoryDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 6826477944963441685L;
+	private static final long serialVersionUID = 1617763546497866417L;
 
 	/**
 	 * 剩余可领取次数

@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class KoubeiTradeBencftestRefuseResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5826283867932739259L;
+	private static final long serialVersionUID = 1525559873921659373L;
 
 	
 

@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 订阅创建
  *
  * @author auto create
- * @since 1.0, 2026-10-21 16:13:39
+ * @since 1.0, 2026-10-30 17:17:59
  */
 public class AlipayTradeSubscriptionCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3122636317891699823L;
+	private static final long serialVersionUID = 3741375297158374277L;
 
 	/**
 	 * CHECK_OUT_PAGE代表聚合收银模式，默认可不传
@@ -45,6 +45,12 @@ public class AlipayTradeSubscriptionCreateModel extends AlipayObject {
 	 */
 	@ApiField("extend_params")
 	private String extendParams;
+
+	/**
+	 * 【仅对部分商户开放】首周期天数
+	 */
+	@ApiField("first_period_days")
+	private Long firstPeriodDays;
 
 	/**
 	 * 宽限期天数：试用期天数设置为非负整数
@@ -135,6 +141,13 @@ YYYY-MM-DD
 	}
 	public void setExtendParams(String extendParams) {
 		this.extendParams = extendParams;
+	}
+
+	public Long getFirstPeriodDays() {
+		return this.firstPeriodDays;
+	}
+	public void setFirstPeriodDays(Long firstPeriodDays) {
+		this.firstPeriodDays = firstPeriodDays;
 	}
 
 	public Long getGracePeriodDays() {

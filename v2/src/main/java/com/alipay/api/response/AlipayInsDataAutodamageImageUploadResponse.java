@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayInsDataAutodamageImageUploadResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1591789645247117626L;
+	private static final long serialVersionUID = 4176699549181889255L;
 
 	/** 
 	 * 图像文件在oss存储上的路径

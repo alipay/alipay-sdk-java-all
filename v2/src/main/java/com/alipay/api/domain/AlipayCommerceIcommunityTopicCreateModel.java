@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayCommerceIcommunityTopicCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7527838333561769673L;
+	private static final long serialVersionUID = 6832741683985477254L;
 
 	/**
 	 * 当前话题创建外部请求的唯一标识

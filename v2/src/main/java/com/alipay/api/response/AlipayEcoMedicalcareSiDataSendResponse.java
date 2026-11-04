@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayEcoMedicalcareSiDataSendResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6619484489895252551L;
+	private static final long serialVersionUID = 3337688757311379113L;
 
 	
 

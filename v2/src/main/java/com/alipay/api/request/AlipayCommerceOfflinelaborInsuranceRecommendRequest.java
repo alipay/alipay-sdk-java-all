@@ -11,7 +11,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.commerce.offlinelabor.insurance.recommend request
  * 
  * @author auto create
- * @since 1.0, 2026-07-24 14:17:50
+ * @since 1.0, 2026-10-29 10:20:11
  */
 public class AlipayCommerceOfflinelaborInsuranceRecommendRequest implements AlipayRequest<AlipayCommerceOfflinelaborInsuranceRecommendResponse> {
 

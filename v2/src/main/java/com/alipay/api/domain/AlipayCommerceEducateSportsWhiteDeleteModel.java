@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceEducateSportsWhiteDeleteModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2663115486544164588L;
+	private static final long serialVersionUID = 2672818395769751512L;
 
 	/**
 	 * 学工号

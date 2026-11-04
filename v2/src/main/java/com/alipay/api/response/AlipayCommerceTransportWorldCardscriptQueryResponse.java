@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceTransportWorldCardscriptQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5131435824998673329L;
+	private static final long serialVersionUID = 3471696568356643419L;
 
 	/** 
 	 * 查询脚本的时间

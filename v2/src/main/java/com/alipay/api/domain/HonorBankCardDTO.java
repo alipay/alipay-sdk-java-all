@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class HonorBankCardDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 7889266788631966285L;
+	private static final long serialVersionUID = 1421653691862259882L;
 
 	/**
 	 * 支付宝绑卡唯一id

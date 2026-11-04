@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class FaceMerchantInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7654719477983684167L;
+	private static final long serialVersionUID = 8729249788259738359L;
 
 	/**
 	 * 区域编码

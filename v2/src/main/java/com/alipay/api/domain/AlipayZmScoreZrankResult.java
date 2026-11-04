@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayZmScoreZrankResult extends AlipayObject {
 
-	private static final long serialVersionUID = 6662744969239563873L;
+	private static final long serialVersionUID = 7565994881197752421L;
 
 	/**
 	 * 芝麻分分段 Z0-Z7

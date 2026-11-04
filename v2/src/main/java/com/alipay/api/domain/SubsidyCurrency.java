@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SubsidyCurrency extends AlipayObject {
 
-	private static final long serialVersionUID = 6437215917644524629L;
+	private static final long serialVersionUID = 5355229693154846751L;
 
 	/**
 	 * 该货币的ISO 4217货币代码。

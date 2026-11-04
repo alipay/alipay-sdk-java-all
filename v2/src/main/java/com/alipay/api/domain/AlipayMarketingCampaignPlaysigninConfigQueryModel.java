@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayMarketingCampaignPlaysigninConfigQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2775491599326886875L;
+	private static final long serialVersionUID = 7128871576719393511L;
 
 	/**
 	 * openid

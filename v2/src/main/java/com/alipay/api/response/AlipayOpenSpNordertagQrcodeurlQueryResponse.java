@@ -9,11 +9,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.open.sp.nordertag.qrcodeurl.query response.
  * 
  * @author auto create
- * @since 1.0, 2026-10-28 15:00:44
+ * @since 1.0, 2026-10-29 17:02:58
  */
 public class AlipayOpenSpNordertagQrcodeurlQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4686135356678581871L;
+	private static final long serialVersionUID = 6247922533979618913L;
 
 	/** 
 	 * 物料信息返回值

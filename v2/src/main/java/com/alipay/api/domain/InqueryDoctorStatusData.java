@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class InqueryDoctorStatusData extends AlipayObject {
 
-	private static final long serialVersionUID = 3239172131337333846L;
+	private static final long serialVersionUID = 1583725759411642233L;
 
 	/**
 	 * 平均接诊时长（单位：分钟）

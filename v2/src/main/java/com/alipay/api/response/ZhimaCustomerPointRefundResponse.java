@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class ZhimaCustomerPointRefundResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5485654333924954974L;
+	private static final long serialVersionUID = 6137227175466298922L;
 
 	/** 
 	 * 芝麻粒是否返还完成

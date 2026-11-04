@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AmpeSceneResponse extends AlipayObject {
 
-	private static final long serialVersionUID = 8155563591666123825L;
+	private static final long serialVersionUID = 1554987241984955728L;
 
 	/**
 	 * 场景id

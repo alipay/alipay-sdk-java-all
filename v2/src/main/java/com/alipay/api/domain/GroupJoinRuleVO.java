@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class GroupJoinRuleVO extends AlipayObject {
 
-	private static final long serialVersionUID = 3716258687724474782L;
+	private static final long serialVersionUID = 3736563154639255556L;
 
 	/**
 	 * 入群规则id

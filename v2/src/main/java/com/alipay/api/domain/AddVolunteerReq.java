@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AddVolunteerReq extends AlipayObject {
 
-	private static final long serialVersionUID = 4665457472428361348L;
+	private static final long serialVersionUID = 6646768481115752215L;
 
 	/**
 	 * 生态合作伙伴

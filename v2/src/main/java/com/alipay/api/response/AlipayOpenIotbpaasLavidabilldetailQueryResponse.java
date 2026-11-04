@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenIotbpaasLavidabilldetailQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6451725391856329229L;
+	private static final long serialVersionUID = 7274763827787664317L;
 
 	/** 
 	 * 交易号

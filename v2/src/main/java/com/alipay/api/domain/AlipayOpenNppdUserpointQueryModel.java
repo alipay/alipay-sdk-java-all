@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOpenNppdUserpointQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6833659492567138428L;
+	private static final long serialVersionUID = 1617222711983138313L;
 
 	/**
 	 * 企业分配给阿里云的Code

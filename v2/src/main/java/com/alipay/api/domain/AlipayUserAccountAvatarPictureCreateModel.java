@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayUserAccountAvatarPictureCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5648595543548832388L;
+	private static final long serialVersionUID = 8827533492231971471L;
 
 	/**
 	 * json扩展信息

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceMedicalBidataBlockinfoQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4345627771854332421L;
+	private static final long serialVersionUID = 2728811578892928168L;
 
 	/** 
 	 * 驾驶舱上不同区域的返回数据.

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ResetZeroDstCampPrizeModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2385427632566197543L;
+	private static final long serialVersionUID = 6155993616323384383L;
 
 	/**
 	 * 折扣预算ID

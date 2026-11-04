@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ApprovalTripDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 7364693922911329148L;
+	private static final long serialVersionUID = 5149895129591659831L;
 
 	/**
 	 * 行程对应到达日期

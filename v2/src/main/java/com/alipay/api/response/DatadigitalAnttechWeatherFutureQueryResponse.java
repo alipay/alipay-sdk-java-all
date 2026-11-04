@@ -11,11 +11,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: datadigital.anttech.weather.future.query response.
  * 
  * @author auto create
- * @since 1.0, 2026-10-28 09:56:06
+ * @since 1.0, 2026-10-31 20:17:58
  */
 public class DatadigitalAnttechWeatherFutureQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1676567427829613241L;
+	private static final long serialVersionUID = 2429186666239175562L;
 
 	/** 
 	 * 消耗的token数量。

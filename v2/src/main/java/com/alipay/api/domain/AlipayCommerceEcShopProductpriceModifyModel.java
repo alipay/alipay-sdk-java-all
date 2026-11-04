@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayCommerceEcShopProductpriceModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1227298562835933312L;
+	private static final long serialVersionUID = 6685532478536173143L;
 
 	/**
 	 * 商家企业 ID，用于商家自调用时进行企业鉴权

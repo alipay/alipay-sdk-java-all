@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayContentLiveLiveroomStopResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5496628227567954625L;
+	private static final long serialVersionUID = 7419283447718364239L;
 
 	
 

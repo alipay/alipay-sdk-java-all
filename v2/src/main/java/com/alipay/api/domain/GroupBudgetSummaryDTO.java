@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class GroupBudgetSummaryDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 2583397595313188685L;
+	private static final long serialVersionUID = 7864678983316574975L;
 
 	/**
 	 * 预算受益部门编码

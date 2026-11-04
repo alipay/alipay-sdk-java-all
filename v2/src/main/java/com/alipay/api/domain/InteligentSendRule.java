@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class InteligentSendRule extends AlipayObject {
 
-	private static final long serialVersionUID = 8131469777671782585L;
+	private static final long serialVersionUID = 7512392122921864654L;
 
 	/**
 	 * 是否允许重复发奖：

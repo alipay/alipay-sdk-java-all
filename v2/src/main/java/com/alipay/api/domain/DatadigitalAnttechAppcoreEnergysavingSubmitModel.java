@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DatadigitalAnttechAppcoreEnergysavingSubmitModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5752118876261998696L;
+	private static final long serialVersionUID = 8829539922548983811L;
 
 	/**
 	 * 申请时间

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MMemberLevel extends AlipayObject {
 
-	private static final long serialVersionUID = 3446794264555113941L;
+	private static final long serialVersionUID = 2721115838311458989L;
 
 	/**
 	 * 会员等级code码

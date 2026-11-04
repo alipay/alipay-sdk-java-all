@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipaySocialAntforestCarbonmonthQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6731199878459666953L;
+	private static final long serialVersionUID = 8167677252142225518L;
 
 	/**
 	 * 接口文档提供的绿色场景类型

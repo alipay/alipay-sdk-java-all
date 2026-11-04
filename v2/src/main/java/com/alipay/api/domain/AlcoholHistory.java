@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlcoholHistory extends AlipayObject {
 
-	private static final long serialVersionUID = 2571562259377492541L;
+	private static final long serialVersionUID = 2642184139527333819L;
 
 	/**
 	 * 是否戒酒（Y/N）

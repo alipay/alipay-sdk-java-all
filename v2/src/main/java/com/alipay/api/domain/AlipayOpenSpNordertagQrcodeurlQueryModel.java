@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 碰一下线圈查询碰一下页面跳转链接
  *
  * @author auto create
- * @since 1.0, 2026-03-13 23:28:02
+ * @since 1.0, 2026-10-29 15:00:22
  */
 public class AlipayOpenSpNordertagQrcodeurlQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8292618131513879812L;
+	private static final long serialVersionUID = 4264439219734266721L;
 
 	/**
 	 * 物料编号

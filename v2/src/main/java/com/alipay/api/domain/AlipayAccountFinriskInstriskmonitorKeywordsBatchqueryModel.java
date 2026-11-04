@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayAccountFinriskInstriskmonitorKeywordsBatchqueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1791521976361179489L;
+	private static final long serialVersionUID = 2654165888397574845L;
 
 	/**
 	 * 查询机构关键词

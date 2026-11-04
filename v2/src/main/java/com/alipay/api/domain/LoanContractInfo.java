@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class LoanContractInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 2267651363673452492L;
+	private static final long serialVersionUID = 6219674272357431288L;
 
 	/**
 	 * 合同编码

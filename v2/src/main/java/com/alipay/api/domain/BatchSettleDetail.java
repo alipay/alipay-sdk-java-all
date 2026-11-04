@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BatchSettleDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 3367479864424986165L;
+	private static final long serialVersionUID = 4264891252645919924L;
 
 	/**
 	 * 结算金额，单位为元

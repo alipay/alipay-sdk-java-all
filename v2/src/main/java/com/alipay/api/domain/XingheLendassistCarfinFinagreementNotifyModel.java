@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 协议状态通知
  *
  * @author auto create
- * @since 1.0, 2026-10-28 17:21:42
+ * @since 1.0, 2026-10-30 16:08:27
  */
 public class XingheLendassistCarfinFinagreementNotifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4475743161313942239L;
+	private static final long serialVersionUID = 8445635626565318377L;
 
 	/**
 	 * 协议列表

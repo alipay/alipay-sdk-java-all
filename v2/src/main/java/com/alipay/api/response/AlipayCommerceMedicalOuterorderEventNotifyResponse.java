@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceMedicalOuterorderEventNotifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7458751411589416848L;
+	private static final long serialVersionUID = 4628499186639958918L;
 
 	
 

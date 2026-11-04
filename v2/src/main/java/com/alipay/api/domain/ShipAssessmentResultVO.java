@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 发货评估结果
  *
  * @author auto create
- * @since 1.0, 2026-10-26 09:37:55
+ * @since 1.0, 2026-10-31 22:43:29
  */
 public class ShipAssessmentResultVO extends AlipayObject {
 
-	private static final long serialVersionUID = 2266963877223591131L;
+	private static final long serialVersionUID = 6756349994318279548L;
 
 	/**
 	 * 错误原因，当发货评估结果为null时返回

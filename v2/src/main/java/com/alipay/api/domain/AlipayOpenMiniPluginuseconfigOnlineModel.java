@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOpenMiniPluginuseconfigOnlineModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1283425293762592169L;
+	private static final long serialVersionUID = 4227239867943541599L;
 
 	/**
 	 * 小程序客户端类型，默认为支付宝端。常见支持如下客户端：

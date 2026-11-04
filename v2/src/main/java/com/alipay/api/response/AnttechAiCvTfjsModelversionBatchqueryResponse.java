@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AnttechAiCvTfjsModelversionBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1895525669314243914L;
+	private static final long serialVersionUID = 7618544358515779812L;
 
 	/** 
 	 * jsonString，不涉及商户敏感信息

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayMerchantMultiendserviceprodQrcodeMatchResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3819865428983613637L;
+	private static final long serialVersionUID = 6713638435554482223L;
 
 	/** 
 	 * 是否支持支付宝缴费

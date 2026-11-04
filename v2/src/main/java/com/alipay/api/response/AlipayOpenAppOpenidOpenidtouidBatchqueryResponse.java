@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenAppOpenidOpenidtouidBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6565312742569129624L;
+	private static final long serialVersionUID = 4551341381585266545L;
 
 	/** 
 	 * 不合法的openid列表

@@ -10,7 +10,7 @@ import com.alipay.api.AlipayObject;
  */
 public class AlipayCommerceMerchantcardAgreementtemplateQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8319865833397951175L;
+	private static final long serialVersionUID = 4483994421886787454L;
 
 	
 

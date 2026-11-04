@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CarbonCopies extends AlipayObject {
 
-	private static final long serialVersionUID = 8621633547471733212L;
+	private static final long serialVersionUID = 7451754998421933928L;
 
 	/**
 	 * 签署邮件抄送邮箱

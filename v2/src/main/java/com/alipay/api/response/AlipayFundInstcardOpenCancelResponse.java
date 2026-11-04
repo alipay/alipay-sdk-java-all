@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayFundInstcardOpenCancelResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1754194224714223142L;
+	private static final long serialVersionUID = 4251315231163794548L;
 
 	/** 
 	 * 是否销户成功

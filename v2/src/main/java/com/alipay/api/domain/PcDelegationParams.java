@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class PcDelegationParams extends AlipayObject {
 
-	private static final long serialVersionUID = 3545723156784488711L;
+	private static final long serialVersionUID = 3367972246765762762L;
 
 	/**
 	 * 对AI付代买委托意图做描述

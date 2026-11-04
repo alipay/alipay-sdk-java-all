@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class KbAdvertContentCodec extends AlipayObject {
 
-	private static final long serialVersionUID = 3379724935542267999L;
+	private static final long serialVersionUID = 6491992513448462155L;
 
 	/**
 	 * 二维码广告内容

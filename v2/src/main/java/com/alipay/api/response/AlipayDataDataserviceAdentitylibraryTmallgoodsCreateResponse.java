@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.data.dataservice.adentitylibrary.tmallgoods.create response.
  * 
  * @author auto create
- * @since 1.0, 2026-09-25 11:02:51
+ * @since 1.0, 2026-10-29 09:22:59
  */
 public class AlipayDataDataserviceAdentitylibraryTmallgoodsCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1754791823883497212L;
+	private static final long serialVersionUID = 6469897793966559368L;
 
 	/** 
 	 * 商品 ID

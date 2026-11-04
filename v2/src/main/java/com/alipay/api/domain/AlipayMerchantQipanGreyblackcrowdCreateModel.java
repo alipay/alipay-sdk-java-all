@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayMerchantQipanGreyblackcrowdCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6833822721849947949L;
+	private static final long serialVersionUID = 3329344356773983823L;
 
 	/**
 	 * 支付宝人群描述

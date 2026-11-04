@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class MyxiaojinFinanceBudgetConsumedamountBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8718524278837917556L;
+	private static final long serialVersionUID = 2287353728151435748L;
 
 	/** 
 	 * 根据BizUkIds查询出的占用情况

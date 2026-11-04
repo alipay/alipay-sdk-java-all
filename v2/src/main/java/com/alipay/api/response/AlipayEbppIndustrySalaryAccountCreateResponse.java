@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayEbppIndustrySalaryAccountCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2511129998856768111L;
+	private static final long serialVersionUID = 5516544231458615996L;
 
 	/** 
 	 * 子户卡号

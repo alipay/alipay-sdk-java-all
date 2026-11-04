@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RechargeDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 4895184452961865486L;
+	private static final long serialVersionUID = 4786854813793332935L;
 
 	/**
 	 * 真实资金，单位元

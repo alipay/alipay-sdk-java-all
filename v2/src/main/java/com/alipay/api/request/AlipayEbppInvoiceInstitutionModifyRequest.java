@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.ebpp.invoice.institution.modify request
  * 
  * @author auto create
- * @since 1.0, 2026-09-08 19:22:54
+ * @since 1.0, 2026-10-30 10:03:01
  */
 public class AlipayEbppInvoiceInstitutionModifyRequest implements AlipayRequest<AlipayEbppInvoiceInstitutionModifyResponse> {
 

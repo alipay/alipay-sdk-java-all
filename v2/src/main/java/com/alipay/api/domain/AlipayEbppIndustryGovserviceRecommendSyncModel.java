@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayEbppIndustryGovserviceRecommendSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3762229484349385221L;
+	private static final long serialVersionUID = 8566455789694854856L;
 
 	/**
 	 * 信息透出渠道，如alipay、wechat、app等等

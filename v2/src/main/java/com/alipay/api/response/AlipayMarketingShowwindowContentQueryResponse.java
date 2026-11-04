@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayMarketingShowwindowContentQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7359785459347886375L;
+	private static final long serialVersionUID = 7469985478971225522L;
 
 	/** 
 	 * 每个设备的节目投放状态

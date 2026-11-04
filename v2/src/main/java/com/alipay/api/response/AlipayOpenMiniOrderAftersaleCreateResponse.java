@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.open.mini.order.aftersale.create response.
  * 
  * @author auto create
- * @since 1.0, 2026-10-22 16:13:00
+ * @since 1.0, 2026-11-02 19:27:59
  */
 public class AlipayOpenMiniOrderAftersaleCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5579355893613276631L;
+	private static final long serialVersionUID = 5784829631141315759L;
 
 	/** 
 	 * 平台售后id

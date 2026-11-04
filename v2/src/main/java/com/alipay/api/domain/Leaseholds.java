@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class Leaseholds extends AlipayObject {
 
-	private static final long serialVersionUID = 5673744735944892378L;
+	private static final long serialVersionUID = 4667895614215865262L;
 
 	/**
 	 * 日租单价，按元/台/天填写

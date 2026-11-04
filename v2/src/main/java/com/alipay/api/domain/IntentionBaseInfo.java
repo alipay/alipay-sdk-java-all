@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class IntentionBaseInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 5727378965459482232L;
+	private static final long serialVersionUID = 7875134758592895757L;
 
 	/**
 	 * 意图信息中的动作

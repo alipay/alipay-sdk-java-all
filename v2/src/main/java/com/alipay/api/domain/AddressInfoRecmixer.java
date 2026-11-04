@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AddressInfoRecmixer extends AlipayObject {
 
-	private static final long serialVersionUID = 7469613135516596249L;
+	private static final long serialVersionUID = 6814578375727468324L;
 
 	/**
 	 * 城市code

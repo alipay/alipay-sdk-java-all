@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayTradeCrowdConsultResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8295378416259127822L;
+	private static final long serialVersionUID = 1445319986888227824L;
 
 	/** 
 	 * 淘宝的活动id列表

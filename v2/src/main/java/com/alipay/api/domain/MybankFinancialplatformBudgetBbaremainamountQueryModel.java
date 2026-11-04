@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MybankFinancialplatformBudgetBbaremainamountQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1893123952983672243L;
+	private static final long serialVersionUID = 4133954548488236472L;
 
 	/**
 	 * 业务预算申请Code

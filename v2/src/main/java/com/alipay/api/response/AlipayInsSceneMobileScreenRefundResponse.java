@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayInsSceneMobileScreenRefundResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3852225346285492755L;
+	private static final long serialVersionUID = 8431416952555685144L;
 
 	/** 
 	 * 退保保单号

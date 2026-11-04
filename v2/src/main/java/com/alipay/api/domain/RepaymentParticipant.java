@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RepaymentParticipant extends AlipayObject {
 
-	private static final long serialVersionUID = 2365317151545373461L;
+	private static final long serialVersionUID = 1148279319445144875L;
 
 	/**
 	 * 零工卡专用金还款到卡银行卡扩展参数

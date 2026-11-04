@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ShareCodeCreateExtendParam extends AlipayObject {
 
-	private static final long serialVersionUID = 6234388949332251865L;
+	private static final long serialVersionUID = 5757586198199826974L;
 
 	/**
 	 * 交易号

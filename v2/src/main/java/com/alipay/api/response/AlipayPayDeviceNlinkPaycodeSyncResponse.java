@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayPayDeviceNlinkPaycodeSyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7278646614976278171L;
+	private static final long serialVersionUID = 5246563731228152669L;
 
 	
 

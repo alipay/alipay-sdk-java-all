@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 风控基础信息
  *
  * @author auto create
- * @since 1.0, 2026-10-26 09:37:55
+ * @since 1.0, 2026-10-31 22:43:29
  */
 public class RiskBasicInfoVO extends AlipayObject {
 
-	private static final long serialVersionUID = 4755537643255639611L;
+	private static final long serialVersionUID = 3497615229657486362L;
 
 	/**
 	 * 风控策略

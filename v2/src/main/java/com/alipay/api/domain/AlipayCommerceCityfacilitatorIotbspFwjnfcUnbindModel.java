@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceCityfacilitatorIotbspFwjnfcUnbindModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1371826972649139271L;
+	private static final long serialVersionUID = 6897361123282436357L;
 
 	/**
 	 * 用于标记支付宝用户在应用下的唯一标识

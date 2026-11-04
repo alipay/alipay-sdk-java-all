@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RtaInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1476942563339476196L;
+	private static final long serialVersionUID = 3398927977478183888L;
 
 	/**
 	 * 广告投放账户id

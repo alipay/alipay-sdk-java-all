@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class WorkspaceAk extends AlipayObject {
 
-	private static final long serialVersionUID = 2536934896329634547L;
+	private static final long serialVersionUID = 8112773729549461549L;
 
 	/**
 	 * ak

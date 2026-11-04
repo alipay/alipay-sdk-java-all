@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayFundMbpcardInvoicetasktradeBatchqueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4228751872973852898L;
+	private static final long serialVersionUID = 8864879329496848739L;
 
 	/**
 	 * 场景码

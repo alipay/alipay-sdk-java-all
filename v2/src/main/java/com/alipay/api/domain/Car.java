@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class Car extends AlipayObject {
 
-	private static final long serialVersionUID = 2659179466463838433L;
+	private static final long serialVersionUID = 6838377165865439499L;
 
 	/**
 	 * 发动机号

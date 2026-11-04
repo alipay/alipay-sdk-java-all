@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceEcCreditWithdrawSyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1759263496375737641L;
+	private static final long serialVersionUID = 8451198839545327623L;
 
 	/** 
 	 * 同步返回结果

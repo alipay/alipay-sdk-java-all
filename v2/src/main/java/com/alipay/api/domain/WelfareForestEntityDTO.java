@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class WelfareForestEntityDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 1795665275142613594L;
+	private static final long serialVersionUID = 5588646382668331465L;
 
 	/**
 	 * 公益林描述

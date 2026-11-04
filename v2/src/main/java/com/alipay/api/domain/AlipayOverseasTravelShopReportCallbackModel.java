@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOverseasTravelShopReportCallbackModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3148853283593518779L;
+	private static final long serialVersionUID = 5774782119724417445L;
 
 	/**
 	 * 数据版本

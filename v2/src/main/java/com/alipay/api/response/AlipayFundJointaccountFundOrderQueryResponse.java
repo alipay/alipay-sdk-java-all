@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayFundJointaccountFundOrderQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5213986217671967772L;
+	private static final long serialVersionUID = 2165299467171836242L;
 
 	/** 
 	 * 操作金额（单位为元，必须大于0且最多小数点后两位）

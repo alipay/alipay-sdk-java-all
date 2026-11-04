@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SalesforceCouponInstanceResponse extends AlipayObject {
 
-	private static final long serialVersionUID = 2417376157567478778L;
+	private static final long serialVersionUID = 5715652117628735843L;
 
 	/**
 	 * BOSS返回的可选扩展属性映射，可为空；不作为实例选择标识

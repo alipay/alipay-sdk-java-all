@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AntfortuneStockMiniappMetaCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3174159626492552822L;
+	private static final long serialVersionUID = 3313652945832298569L;
 
 	/** 
 	 * traceid

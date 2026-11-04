@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class OrgRoleQuery extends AlipayObject {
 
-	private static final long serialVersionUID = 2823491487135915778L;
+	private static final long serialVersionUID = 3122452148986441237L;
 
 	/**
 	 * 组织树节点code

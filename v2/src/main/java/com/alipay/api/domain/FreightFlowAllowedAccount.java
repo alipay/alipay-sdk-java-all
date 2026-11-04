@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * null
  *
  * @author auto create
- * @since 1.0, 2026-01-06 11:42:42
+ * @since 1.0, 2026-10-29 10:20:11
  */
 public class FreightFlowAllowedAccount extends AlipayObject {
 
-	private static final long serialVersionUID = 4322183717145751986L;
+	private static final long serialVersionUID = 5763968662242374542L;
 
 	/**
 	 * 入金通知场景下代表付款方的户名

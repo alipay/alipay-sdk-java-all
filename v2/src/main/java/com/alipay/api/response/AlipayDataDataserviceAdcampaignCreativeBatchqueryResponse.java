@@ -12,11 +12,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.data.dataservice.adcampaign.creative.batchquery response.
  * 
  * @author auto create
- * @since 1.0, 2026-10-20 19:41:32
+ * @since 1.0, 2026-11-02 19:57:08
  */
 public class AlipayDataDataserviceAdcampaignCreativeBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5345268524749926444L;
+	private static final long serialVersionUID = 6262394263288799758L;
 
 	/** 
 	 * 创意分页数据

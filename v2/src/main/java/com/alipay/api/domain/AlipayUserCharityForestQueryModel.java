@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayUserCharityForestQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5544536195728279281L;
+	private static final long serialVersionUID = 5698435269697917273L;
 
 	/**
 	 * 用户的支付宝账户ID

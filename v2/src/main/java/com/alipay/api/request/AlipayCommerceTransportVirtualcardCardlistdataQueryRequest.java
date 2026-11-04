@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.commerce.transport.virtualcard.cardlistdata.query request
  * 
  * @author auto create
- * @since 1.0, 2026-10-19 16:31:15
+ * @since 1.0, 2026-10-29 18:13:54
  */
 public class AlipayCommerceTransportVirtualcardCardlistdataQueryRequest implements AlipayRequest<AlipayCommerceTransportVirtualcardCardlistdataQueryResponse> {
 

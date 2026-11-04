@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AntfortuneMarketingBlackcarduserUserinfoQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3498754646913777551L;
+	private static final long serialVersionUID = 4572693999141159892L;
 
 	/** 
 	 * 检查结果是否通过：true/false

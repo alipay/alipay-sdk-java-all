@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class TradingStageDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 6116899146913566353L;
+	private static final long serialVersionUID = 4428741996178568472L;
 
 	/**
 	 * 开始时间

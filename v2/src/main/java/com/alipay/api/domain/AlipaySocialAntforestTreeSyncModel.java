@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipaySocialAntforestTreeSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2636977844683946546L;
+	private static final long serialVersionUID = 2475726879299294576L;
 
 	/**
 	 * 待同步的证书的来源账户id

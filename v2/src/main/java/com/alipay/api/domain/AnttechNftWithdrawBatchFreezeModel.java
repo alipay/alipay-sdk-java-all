@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AnttechNftWithdrawBatchFreezeModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1532331217765519444L;
+	private static final long serialVersionUID = 4565953337865849852L;
 
 	/**
 	 * 上游幂等单号

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PintuanUserInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7521595754821298634L;
+	private static final long serialVersionUID = 3827436565187852391L;
 
 	/**
 	 * 头像地址

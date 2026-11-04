@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipaySecurityProdHaiguanAuthCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5175744835355991832L;
+	private static final long serialVersionUID = 1379368644285252985L;
 
 	/**
 	 * 12

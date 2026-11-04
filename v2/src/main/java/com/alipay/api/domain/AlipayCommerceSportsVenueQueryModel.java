@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceSportsVenueQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3215382537117558344L;
+	private static final long serialVersionUID = 3562384947876539549L;
 
 	/**
 	 * 服务商场馆ID

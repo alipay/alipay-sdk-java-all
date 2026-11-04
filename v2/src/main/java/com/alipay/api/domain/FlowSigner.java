@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class FlowSigner extends AlipayObject {
 
-	private static final long serialVersionUID = 2782428462689867372L;
+	private static final long serialVersionUID = 3748414916842165437L;
 
 	/**
 	 * 创建流程时指定的企业唯一标识，仅签署主体为企业时返回

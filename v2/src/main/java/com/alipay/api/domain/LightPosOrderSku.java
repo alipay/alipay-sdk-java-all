@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class LightPosOrderSku extends AlipayObject {
 
-	private static final long serialVersionUID = 2343652237267411494L;
+	private static final long serialVersionUID = 7576779489671481548L;
 
 	/**
 	 * 单位元

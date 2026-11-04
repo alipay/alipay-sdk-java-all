@@ -8,11 +8,18 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.overseas.transfer.certify response.
  * 
  * @author auto create
- * @since 1.0, 2024-07-04 17:41:21
+ * @since 1.0, 2026-11-02 11:33:01
  */
 public class AlipayOverseasTransferCertifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8849898237251519113L;
+	private static final long serialVersionUID = 8774651886678864916L;
+
+	/** 
+	 * true代表有可用收款方式
+false代表无可用收款方式
+	 */
+	@ApiField("has_collection_method")
+	private String hasCollectionMethod;
 
 	/** 
 	 * 是否有默认卡
@@ -31,6 +38,13 @@ public class AlipayOverseasTransferCertifyResponse extends AlipayResponse {
 	 */
 	@ApiField("result_msg")
 	private String resultMsg;
+
+	public void setHasCollectionMethod(String hasCollectionMethod) {
+		this.hasCollectionMethod = hasCollectionMethod;
+	}
+	public String getHasCollectionMethod( ) {
+		return this.hasCollectionMethod;
+	}
 
 	public void setHasDefaultCard(String hasDefaultCard) {
 		this.hasDefaultCard = hasDefaultCard;

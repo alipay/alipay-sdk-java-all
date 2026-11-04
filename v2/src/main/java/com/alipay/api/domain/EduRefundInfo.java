@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class EduRefundInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7216749725438127762L;
+	private static final long serialVersionUID = 2366711415263896661L;
 
 	/**
 	 * 本次退款是否发生了资金变化。

@@ -7,11 +7,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: anttech.data.collect.blockchain.upload response.
  * 
  * @author auto create
- * @since 1.0, 2019-12-09 17:03:34
+ * @since 1.0, 2026-11-01 00:04:48
  */
 public class AnttechDataCollectBlockchainUploadResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5583332158327313397L;
+	private static final long serialVersionUID = 1483422938312321179L;
 
 	
 

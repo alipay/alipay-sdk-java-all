@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AntMerchantExpandAddresssearchQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3888721988275369631L;
+	private static final long serialVersionUID = 1144748395458649742L;
 
 	/** 
 	 * 经纬度,名称和地址以及省市区信息,是一个集合List

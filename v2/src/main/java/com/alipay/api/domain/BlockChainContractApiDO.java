@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BlockChainContractApiDO extends AlipayObject {
 
-	private static final long serialVersionUID = 1341568432421537843L;
+	private static final long serialVersionUID = 8254655445263226561L;
 
 	/**
 	 * 合约定义

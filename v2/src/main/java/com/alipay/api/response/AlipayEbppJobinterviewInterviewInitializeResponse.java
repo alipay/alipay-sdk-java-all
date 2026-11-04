@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.ebpp.jobinterview.interview.initialize response.
  * 
  * @author auto create
- * @since 1.0, 2026-08-25 10:22:54
+ * @since 1.0, 2026-11-02 22:02:59
  */
 public class AlipayEbppJobinterviewInterviewInitializeResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8558377373899699511L;
+	private static final long serialVersionUID = 3655334122148725977L;
 
 	/** 
 	 * 候选人本次面试唯一标识,后续接口均需透传
@@ -31,6 +31,12 @@ public class AlipayEbppJobinterviewInterviewInitializeResponse extends AlipayRes
 	 */
 	@ApiField("room_expire_time")
 	private String roomExpireTime;
+
+	/** 
+	 * 面试入口面试短链
+	 */
+	@ApiField("shorten_url")
+	private String shortenUrl;
 
 	/** 
 	 * 候选人当前面试状态,用于识别可执行的后续操作
@@ -57,6 +63,13 @@ public class AlipayEbppJobinterviewInterviewInitializeResponse extends AlipayRes
 	}
 	public String getRoomExpireTime( ) {
 		return this.roomExpireTime;
+	}
+
+	public void setShortenUrl(String shortenUrl) {
+		this.shortenUrl = shortenUrl;
+	}
+	public String getShortenUrl( ) {
+		return this.shortenUrl;
 	}
 
 	public void setStatus(String status) {

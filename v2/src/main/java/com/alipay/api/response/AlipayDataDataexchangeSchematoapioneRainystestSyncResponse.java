@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayDataDataexchangeSchematoapioneRainystestSyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2497597423297753959L;
+	private static final long serialVersionUID = 1839985866879563542L;
 
 	
 

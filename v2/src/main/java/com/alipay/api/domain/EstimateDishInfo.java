@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class EstimateDishInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 5372421831296214511L;
+	private static final long serialVersionUID = 4145411147143562126L;
 
 	/**
 	 * 口碑菜品id

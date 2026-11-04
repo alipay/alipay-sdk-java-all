@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayDataMdaTorchreplayuvQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4818581239595569578L;
+	private static final long serialVersionUID = 4391363639132526485L;
 
 	/** 
 	 * 今日用户量

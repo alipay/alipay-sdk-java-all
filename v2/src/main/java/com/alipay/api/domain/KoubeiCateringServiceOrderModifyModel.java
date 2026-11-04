@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class KoubeiCateringServiceOrderModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8138278451787541838L;
+	private static final long serialVersionUID = 3223775747799299336L;
 
 	/**
 	 * 订座信息。仅order_type=book有效

@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOverseasOpenPoboNotifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6332467865653661928L;
+	private static final long serialVersionUID = 3686465871472319376L;
 
 	/** 
 	 * 结果返回

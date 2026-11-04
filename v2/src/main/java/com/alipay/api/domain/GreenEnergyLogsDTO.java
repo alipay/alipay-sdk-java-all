@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class GreenEnergyLogsDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 3532428538654377269L;
+	private static final long serialVersionUID = 4716242317776869788L;
 
 	/**
 	 * 能量数量,单位g

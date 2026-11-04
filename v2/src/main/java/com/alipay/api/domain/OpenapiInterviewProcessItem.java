@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class OpenapiInterviewProcessItem extends AlipayObject {
 
-	private static final long serialVersionUID = 5135278137589725168L;
+	private static final long serialVersionUID = 2389279562631497112L;
 
 	/**
 	 * AI面试流程编码

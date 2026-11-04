@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * null
  *
  * @author auto create
- * @since 1.0, 2026-10-26 09:37:55
+ * @since 1.0, 2026-10-31 22:43:29
  */
 public class TailoredRiskModelsVO extends AlipayObject {
 
-	private static final long serialVersionUID = 7845789231329545533L;
+	private static final long serialVersionUID = 2154578189587921826L;
 
 	/**
 	 * 长租定制综合风险等级 (D1-D10)

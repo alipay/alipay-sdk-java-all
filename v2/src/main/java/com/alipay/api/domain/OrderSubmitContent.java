@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class OrderSubmitContent extends AlipayObject {
 
-	private static final long serialVersionUID = 8446433566167145438L;
+	private static final long serialVersionUID = 5318954417388129932L;
 
 	/**
 	 * 订单收货人姓名，外层字段method_name为上报订单时必选

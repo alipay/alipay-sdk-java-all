@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CanNoUseLimitDayInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 5878981395121883482L;
+	private static final long serialVersionUID = 3861932942978972451L;
 
 	/**
 	 * 限制结束日期（yyyy-MM-dd）

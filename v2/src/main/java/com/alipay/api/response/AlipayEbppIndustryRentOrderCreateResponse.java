@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayEbppIndustryRentOrderCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3253583767377251941L;
+	private static final long serialVersionUID = 7118465818844675511L;
 
 	/** 
 	 * 租房平台请求支付时的预创单编号

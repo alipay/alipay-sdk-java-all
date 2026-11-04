@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipaySecurityDataMedicalSuwenConsultModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4655241736554282718L;
+	private static final long serialVersionUID = 8384984942476823979L;
 
 	/**
 	 * 咨询数据类型，如doctor（医生）

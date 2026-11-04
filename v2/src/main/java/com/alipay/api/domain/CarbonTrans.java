@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class CarbonTrans extends AlipayObject {
 
-	private static final long serialVersionUID = 5692585745322996959L;
+	private static final long serialVersionUID = 7635232922467981368L;
 
 	/**
 	 * 当前查询出来的碳账户总能量值（日，月）

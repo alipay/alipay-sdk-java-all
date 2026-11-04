@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MallItemDtos extends AlipayObject {
 
-	private static final long serialVersionUID = 1227965958786338942L;
+	private static final long serialVersionUID = 8735335187375568858L;
 
 	/**
 	 * contract_code,用于合并购物车

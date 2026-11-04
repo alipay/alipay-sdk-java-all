@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 胜任力评估详情
  *
  * @author auto create
- * @since 1.0, 2026-09-08 19:12:52
+ * @since 1.0, 2026-11-02 22:02:59
  */
 public class CompetencyDetails extends AlipayObject {
 
-	private static final long serialVersionUID = 1622634932669392331L;
+	private static final long serialVersionUID = 1862537958622745859L;
 
 	/**
 	 * 考察维度名称

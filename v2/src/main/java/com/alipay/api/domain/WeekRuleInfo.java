@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class WeekRuleInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6715213265715945667L;
+	private static final long serialVersionUID = 8248415798445219531L;
 
 	/**
 	 * 时间段

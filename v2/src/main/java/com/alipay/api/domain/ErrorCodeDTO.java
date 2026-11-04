@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ErrorCodeDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 1346853634138545345L;
+	private static final long serialVersionUID = 1645797688112923114L;
 
 	/**
 	 * jsapi参数描述

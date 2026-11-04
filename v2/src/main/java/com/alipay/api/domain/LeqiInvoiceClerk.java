@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class LeqiInvoiceClerk extends AlipayObject {
 
-	private static final long serialVersionUID = 5661989527497953277L;
+	private static final long serialVersionUID = 8878443992846517641L;
 
 	/**
 	 * 开票员姓名

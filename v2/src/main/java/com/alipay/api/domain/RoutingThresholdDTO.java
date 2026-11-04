@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RoutingThresholdDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 1532625494154644174L;
+	private static final long serialVersionUID = 4234921141572585197L;
 
 	/**
 	 * 境外切境内阈值

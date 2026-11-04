@@ -18,7 +18,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayUserCertdocQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5163885596768486547L;
+	private static final long serialVersionUID = 8784212363939421597L;
 
 	/** 
 	 * 进行授权的用户本人的驾驶证信息

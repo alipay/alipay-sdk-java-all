@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenMiniMgpEventTriggerResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7144629972214936223L;
+	private static final long serialVersionUID = 1818859652252486597L;
 
 	
 

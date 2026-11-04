@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayBossProdAntlegalchainNdapressUrgeResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2613953358186452785L;
+	private static final long serialVersionUID = 5148385242675249967L;
 
 	/** 
 	 * 催签结果，true表示催签成功，异常表示催签失败

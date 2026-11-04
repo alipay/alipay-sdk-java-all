@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayIserviceCognitiveAswfDagQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5387237281934188582L;
+	private static final long serialVersionUID = 2292769166128661483L;
 
 	/**
 	 * 业务唯一标识，不可空

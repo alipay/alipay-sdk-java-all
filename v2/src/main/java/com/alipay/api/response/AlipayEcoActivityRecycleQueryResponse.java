@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayEcoActivityRecycleQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4439419712961993381L;
+	private static final long serialVersionUID = 1692534368325917895L;
 
 	/** 
 	 * 能量返回结果列表

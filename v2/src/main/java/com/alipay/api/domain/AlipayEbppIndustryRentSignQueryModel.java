@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEbppIndustryRentSignQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8238336626688594375L;
+	private static final long serialVersionUID = 7288792554396799329L;
 
 	/**
 	 * 用户证件号码

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class IsvSubMerchantOrderVO extends AlipayObject {
 
-	private static final long serialVersionUID = 7814532719885355753L;
+	private static final long serialVersionUID = 4817643448363492661L;
 
 	/**
 	 * 主申请单id

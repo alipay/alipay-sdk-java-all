@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayBossFncGfsettleprodPrepaymentCancelModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5676178932157639644L;
+	private static final long serialVersionUID = 8761727816723999996L;
 
 	/**
 	 * 预付逆向入参

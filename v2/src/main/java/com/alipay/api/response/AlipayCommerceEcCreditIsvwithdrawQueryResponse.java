@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceEcCreditIsvwithdrawQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6119172124946644822L;
+	private static final long serialVersionUID = 2187127176772752561L;
 
 	/** 
 	 * 银行审核失败原因，情况状态为APPROVE_FAIL时必填

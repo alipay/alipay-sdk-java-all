@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class EpBusinessIndicator extends AlipayObject {
 
-	private static final long serialVersionUID = 4437446295558398998L;
+	private static final long serialVersionUID = 3373371963961585752L;
 
 	/**
 	 * 指标码值

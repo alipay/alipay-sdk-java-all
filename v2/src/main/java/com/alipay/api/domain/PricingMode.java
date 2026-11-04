@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PricingMode extends AlipayObject {
 
-	private static final long serialVersionUID = 3316516365668653826L;
+	private static final long serialVersionUID = 2435718523862485477L;
 
 	/**
 	 * 计费模式

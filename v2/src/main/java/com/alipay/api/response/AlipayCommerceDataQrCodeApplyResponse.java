@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceDataQrCodeApplyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7413489681788932431L;
+	private static final long serialVersionUID = 5544192596119321448L;
 
 	/** 
 	 * 对应入参的biz_type

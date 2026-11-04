@@ -11,7 +11,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.ebpp.jobinterview.interview.initialize request
  * 
  * @author auto create
- * @since 1.0, 2026-08-25 10:22:54
+ * @since 1.0, 2026-11-02 22:02:59
  */
 public class AlipayEbppJobinterviewInterviewInitializeRequest implements AlipayRequest<AlipayEbppJobinterviewInterviewInitializeResponse> {
 

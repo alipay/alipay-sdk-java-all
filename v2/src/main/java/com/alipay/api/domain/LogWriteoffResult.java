@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class LogWriteoffResult extends AlipayObject {
 
-	private static final long serialVersionUID = 3596882449621392845L;
+	private static final long serialVersionUID = 3286965153652858898L;
 
 	/**
 	 * 冲销业务失败原因

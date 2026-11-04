@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommercePoiPowerbankUploadModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2817553477724659554L;
+	private static final long serialVersionUID = 1638779324642324464L;
 
 	/**
 	 * 地址描述

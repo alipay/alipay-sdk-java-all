@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RsData extends AlipayObject {
 
-	private static final long serialVersionUID = 2418748297918148399L;
+	private static final long serialVersionUID = 4452866429543867599L;
 
 	/**
 	 * Nimitz 数据表

@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayCommerceMerchantcardTemplatepriceSetModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3847414271579864195L;
+	private static final long serialVersionUID = 8583182127179468378L;
 
 	/**
 	 * 普通日历价配置，至少包含一条星期固定价或日期固定价。

@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class ApartmentContactInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 8322423442931634893L;
+	private static final long serialVersionUID = 1731696152676297459L;
 
 	/**
 	 * 联系人支付宝账号

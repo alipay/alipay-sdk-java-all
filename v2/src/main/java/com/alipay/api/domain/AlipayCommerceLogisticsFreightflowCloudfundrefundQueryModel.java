@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 运企付_收银台退款查询
  *
  * @author auto create
- * @since 1.0, 2026-02-03 14:32:43
+ * @since 1.0, 2026-10-29 10:20:10
  */
 public class AlipayCommerceLogisticsFreightflowCloudfundrefundQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3545923757772112354L;
+	private static final long serialVersionUID = 5138133271871929231L;
 
 	/**
 	 * 与运企付约定的物流公司编码

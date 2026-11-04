@@ -14,7 +14,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayUserMpointAuthbaseQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8571748897994334744L;
+	private static final long serialVersionUID = 6149749148288686856L;
 
 	/** 
 	 * 支付宝用户的蚂蚁会员积分余额

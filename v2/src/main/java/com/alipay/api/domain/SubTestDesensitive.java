@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class SubTestDesensitive extends AlipayObject {
 
-	private static final long serialVersionUID = 3397811768584518348L;
+	private static final long serialVersionUID = 6844752424458661912L;
 
 	/**
 	 * 邮箱

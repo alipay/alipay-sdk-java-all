@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 短剧备案材料信息。
  *
  * @author auto create
- * @since 1.0, 2026-10-21 11:15:59
+ * @since 1.0, 2026-10-29 16:50:14
  */
 public class ShortPlayRecordMaterial extends AlipayObject {
 
-	private static final long serialVersionUID = 7385758756458688782L;
+	private static final long serialVersionUID = 6623163726661912736L;
 
 	/**
 	 * 演员列表。
@@ -123,7 +123,7 @@ public class ShortPlayRecordMaterial extends AlipayObject {
 	private String shortPlayCategory;
 
 	/**
-	 * 短剧简介，最少 200 个字
+	 * 短剧简介，最少 120 个字
 	 */
 	@ApiField("summary")
 	private String summary;

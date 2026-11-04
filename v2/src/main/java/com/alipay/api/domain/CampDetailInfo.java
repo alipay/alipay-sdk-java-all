@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class CampDetailInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 2276388719868658126L;
+	private static final long serialVersionUID = 1191117722312556627L;
 
 	/**
 	 * 活动开始时间

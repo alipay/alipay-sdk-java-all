@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MerchantChargeInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6658613187925367485L;
+	private static final long serialVersionUID = 3516472243464728998L;
 
 	/**
 	 * certify_id

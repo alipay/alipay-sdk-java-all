@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayOpenAppReproCesCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1434972451556674817L;
+	private static final long serialVersionUID = 6776616797152626686L;
 
 	/**
 	 * 测试

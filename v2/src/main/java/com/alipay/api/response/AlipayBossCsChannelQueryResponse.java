@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayBossCsChannelQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4757725297653448365L;
+	private static final long serialVersionUID = 4148722435545722776L;
 
 	/** 
 	 * 平均通话时长

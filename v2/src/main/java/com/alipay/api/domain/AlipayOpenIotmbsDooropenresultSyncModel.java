@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOpenIotmbsDooropenresultSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5299266111434163842L;
+	private static final long serialVersionUID = 3311365382348788431L;
 
 	/**
 	 * 设备激活序号

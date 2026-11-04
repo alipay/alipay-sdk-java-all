@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceWithholdTaskQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5185698714724535997L;
+	private static final long serialVersionUID = 4379166676778382231L;
 
 	/** 
 	 * 用于标记支付宝用户在应用下的唯一标识

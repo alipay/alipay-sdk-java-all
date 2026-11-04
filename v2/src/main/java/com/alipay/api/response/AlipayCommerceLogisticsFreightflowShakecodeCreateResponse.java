@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.logistics.freightflow.shakecode.create response.
  * 
  * @author auto create
- * @since 1.0, 2026-05-11 17:07:45
+ * @since 1.0, 2026-10-29 10:20:11
  */
 public class AlipayCommerceLogisticsFreightflowShakecodeCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4848423841299647431L;
+	private static final long serialVersionUID = 4781796412557467225L;
 
 	/** 
 	 * 生成的吱口令完整文案

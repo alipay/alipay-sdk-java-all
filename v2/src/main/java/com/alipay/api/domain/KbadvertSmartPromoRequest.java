@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class KbadvertSmartPromoRequest extends AlipayObject {
 
-	private static final long serialVersionUID = 8553658689674742123L;
+	private static final long serialVersionUID = 1827676358678736823L;
 
 	/**
 	 * 智能营销分组ID

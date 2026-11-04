@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceLogisticsWalletAutodepositstatusGetModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8468534748689759391L;
+	private static final long serialVersionUID = 1725122952353581642L;
 
 	/**
 	 * 支付宝钱包产品码

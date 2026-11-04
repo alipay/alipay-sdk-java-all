@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class LandingChannelInfoVO extends AlipayObject {
 
-	private static final long serialVersionUID = 5125121533928318578L;
+	private static final long serialVersionUID = 6281463268693583568L;
 
 	/**
 	 * 订单已保存的场景标识，供约定业务识别具体业务场景；不擅自将其等同于交易渠道枚举。仅限特定合作场景使用，非约定接入方请勿误用。

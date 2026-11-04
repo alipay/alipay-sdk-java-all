@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.offlinelabor.insurance.sign response.
  * 
  * @author auto create
- * @since 1.0, 2026-07-28 15:42:50
+ * @since 1.0, 2026-10-29 10:20:11
  */
 public class AlipayCommerceOfflinelaborInsuranceSignResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4745179247598297291L;
+	private static final long serialVersionUID = 6455182248452827874L;
 
 	/** 
 	 * 企业支付宝签约页面链接

@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayOpenAppAraterWaitratealgorankQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4764414213384916138L;
+	private static final long serialVersionUID = 6248249121487945591L;
 
 	/**
 	 * 业务扩展参数

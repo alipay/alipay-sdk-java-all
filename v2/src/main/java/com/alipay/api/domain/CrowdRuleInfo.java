@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CrowdRuleInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 2522755678781693184L;
+	private static final long serialVersionUID = 3424767557629874871L;
 
 	/**
 	 * 规则描述

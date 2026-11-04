@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CreditBankCertificateExperience extends AlipayObject {
 
-	private static final long serialVersionUID = 4214219441857383515L;
+	private static final long serialVersionUID = 8322999845325858948L;
 
 	/**
 	 * 获得证书id

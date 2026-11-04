@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RebateGood extends AlipayObject {
 
-	private static final long serialVersionUID = 2397563731339895618L;
+	private static final long serialVersionUID = 1323558292366662831L;
 
 	/**
 	 * 商户侧商品id

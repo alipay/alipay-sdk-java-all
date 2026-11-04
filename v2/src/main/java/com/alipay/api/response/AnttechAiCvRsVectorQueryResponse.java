@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AnttechAiCvRsVectorQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5474922317459555278L;
+	private static final long serialVersionUID = 1663751175821726917L;
 
 	/** 
 	 * 碳汇地块信息

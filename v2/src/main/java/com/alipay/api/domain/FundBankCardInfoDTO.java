@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class FundBankCardInfoDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 5722415626355223995L;
+	private static final long serialVersionUID = 2143248553896215127L;
 
 	/**
 	 * 银行卡号

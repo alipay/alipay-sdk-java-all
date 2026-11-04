@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayIserviceCcmCrmYxblacklistSyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1161429813436141969L;
+	private static final long serialVersionUID = 5479849881981845993L;
 
 	
 

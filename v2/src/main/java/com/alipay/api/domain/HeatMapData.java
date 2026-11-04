@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class HeatMapData extends AlipayObject {
 
-	private static final long serialVersionUID = 5417678219657646436L;
+	private static final long serialVersionUID = 4216532231114857414L;
 
 	/**
 	 * 城市代码

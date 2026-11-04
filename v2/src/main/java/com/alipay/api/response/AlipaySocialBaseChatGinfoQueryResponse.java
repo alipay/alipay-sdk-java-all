@@ -16,7 +16,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipaySocialBaseChatGinfoQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4368265747625845977L;
+	private static final long serialVersionUID = 3649162656373427523L;
 
 	/** 
 	 * 群信息

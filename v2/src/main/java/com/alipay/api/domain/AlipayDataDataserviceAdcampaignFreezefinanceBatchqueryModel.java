@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayDataDataserviceAdcampaignFreezefinanceBatchqueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2653267594669855822L;
+	private static final long serialVersionUID = 1788458834178376426L;
 
 	/**
 	 * 二级营销目标

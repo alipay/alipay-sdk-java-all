@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEbppJobagentChatSendModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7574174542575323311L;
+	private static final long serialVersionUID = 4296364295736187151L;
 
 	/**
 	 * 用户输入内容

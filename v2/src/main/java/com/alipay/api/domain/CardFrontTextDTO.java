@@ -12,7 +12,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CardFrontTextDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 8486636576651963358L;
+	private static final long serialVersionUID = 6629465937571247565L;
 
 	/**
 	 * 文案标签

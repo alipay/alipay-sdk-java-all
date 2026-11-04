@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class KoubeiCateringBookShopbooknotableSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2463431272132165583L;
+	private static final long serialVersionUID = 3335536827962218225L;
 
 	/**
 	 * 第三方门店ID

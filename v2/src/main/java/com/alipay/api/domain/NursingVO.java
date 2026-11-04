@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class NursingVO extends AlipayObject {
 
-	private static final long serialVersionUID = 7511543344652585848L;
+	private static final long serialVersionUID = 3214873112379424429L;
 
 	/**
 	 * 履约单号

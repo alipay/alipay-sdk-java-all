@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CorpusSyncResult extends AlipayObject {
 
-	private static final long serialVersionUID = 7365171362671781979L;
+	private static final long serialVersionUID = 7117659826367111992L;
 
 	/**
 	 * 异常数量

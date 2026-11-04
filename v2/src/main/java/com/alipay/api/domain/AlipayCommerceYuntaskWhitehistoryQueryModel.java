@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceYuntaskWhitehistoryQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2119249982961826647L;
+	private static final long serialVersionUID = 1278847916369931542L;
 
 	/**
 	 * 第几页，分页使用

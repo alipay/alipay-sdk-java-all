@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class StuffStockInOrder extends AlipayObject {
 
-	private static final long serialVersionUID = 2718451454998498533L;
+	private static final long serialVersionUID = 1219812654466432225L;
 
 	/**
 	 * 口碑物料平台商品入库ERP号

@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayMarketingCardTemplateBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6738623388163273299L;
+	private static final long serialVersionUID = 8117592732773854235L;
 
 	/** 
 	 * 会员卡模板基本信息

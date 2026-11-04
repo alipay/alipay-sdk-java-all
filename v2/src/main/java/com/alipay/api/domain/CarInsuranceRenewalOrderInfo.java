@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CarInsuranceRenewalOrderInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1193935891185866923L;
+	private static final long serialVersionUID = 8352775556439449839L;
 
 	/**
 	 * 地级市的城市码

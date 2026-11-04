@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MerchantCardTemplatePriceDate extends AlipayObject {
 
-	private static final long serialVersionUID = 5589753143654687816L;
+	private static final long serialVersionUID = 3119317365297725334L;
 
 	/**
 	 * 日期价格规则结束日期，格式为yyyy-MM-dd，不能早于开始日期。

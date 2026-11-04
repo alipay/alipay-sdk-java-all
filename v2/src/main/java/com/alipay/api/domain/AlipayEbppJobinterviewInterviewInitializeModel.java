@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 邀请面试
  *
  * @author auto create
- * @since 1.0, 2026-08-25 10:22:54
+ * @since 1.0, 2026-11-02 22:02:59
  */
 public class AlipayEbppJobinterviewInterviewInitializeModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3252184621878547964L;
+	private static final long serialVersionUID = 7747432583361837295L;
 
 	/**
 	 * 渠道归因码,透传用于面试链接渠道统计。

@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class RcvApproverDto extends AlipayObject {
 
-	private static final long serialVersionUID = 6325764898639914676L;
+	private static final long serialVersionUID = 1531154267293678246L;
 
 	/**
 	 * 资产管理员

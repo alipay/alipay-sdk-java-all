@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DxVerifyResultItem extends AlipayObject {
 
-	private static final long serialVersionUID = 7182349257563438958L;
+	private static final long serialVersionUID = 6248635732729433242L;
 
 	/**
 	 * 错误码

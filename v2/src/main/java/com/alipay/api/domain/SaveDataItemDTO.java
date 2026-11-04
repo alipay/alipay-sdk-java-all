@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class SaveDataItemDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 2364377757496997112L;
+	private static final long serialVersionUID = 6716727468163752813L;
 
 	/**
 	 * 注册授权配置时分配的办事保险箱数据属性key

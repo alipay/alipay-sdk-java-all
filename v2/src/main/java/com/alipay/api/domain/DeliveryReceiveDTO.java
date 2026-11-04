@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DeliveryReceiveDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 2498648971237192814L;
+	private static final long serialVersionUID = 7234975382613747554L;
 
 	/**
 	 * 物流单id

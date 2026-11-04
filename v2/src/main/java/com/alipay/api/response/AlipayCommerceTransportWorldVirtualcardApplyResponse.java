@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceTransportWorldVirtualcardApplyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4578999117774552532L;
+	private static final long serialVersionUID = 7881646744385548587L;
 
 	/** 
 	 * 用户的卡号

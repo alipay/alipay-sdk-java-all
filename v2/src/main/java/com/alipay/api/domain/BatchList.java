@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BatchList extends AlipayObject {
 
-	private static final long serialVersionUID = 8565643852895982249L;
+	private static final long serialVersionUID = 2785213997869443331L;
 
 	/**
 	 * 送礼后效果动作描述，最长3个字

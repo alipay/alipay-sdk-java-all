@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayInsAutoCarownerUserdataSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8624311525279231343L;
+	private static final long serialVersionUID = 1547853568763125347L;
 
 	/**
 	 * 发动机号

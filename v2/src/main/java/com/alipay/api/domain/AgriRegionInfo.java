@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AgriRegionInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4644696378112351111L;
+	private static final long serialVersionUID = 6236471472127465764L;
 
 	/**
 	 * 坐标信息

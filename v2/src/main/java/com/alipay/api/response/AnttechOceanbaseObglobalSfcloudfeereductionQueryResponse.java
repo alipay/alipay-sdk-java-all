@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AnttechOceanbaseObglobalSfcloudfeereductionQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2469374445364581484L;
+	private static final long serialVersionUID = 3196748967335462649L;
 
 	/** 
 	 * 结果对象

@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class PaperSealExtOpenApiRequest extends AlipayObject {
 
-	private static final long serialVersionUID = 1136644927858428597L;
+	private static final long serialVersionUID = 6884277297379992986L;
 
 	/**
 	 * 纸质用印上下文

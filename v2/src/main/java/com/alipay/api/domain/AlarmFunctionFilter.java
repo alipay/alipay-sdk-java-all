@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlarmFunctionFilter extends AlipayObject {
 
-	private static final long serialVersionUID = 2376152478817521623L;
+	private static final long serialVersionUID = 5187584944585451811L;
 
 	/**
 	 * 过滤类型

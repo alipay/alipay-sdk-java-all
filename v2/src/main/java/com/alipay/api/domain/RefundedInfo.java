@@ -14,7 +14,7 @@ EVOA refund infos.
  */
 public class RefundedInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7716795243332763193L;
+	private static final long serialVersionUID = 6447616477542795372L;
 
 	/**
 	 * 用户申请订单号回传。 Unique Application No.

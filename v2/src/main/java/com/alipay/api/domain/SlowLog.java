@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SlowLog extends AlipayObject {
 
-	private static final long serialVersionUID = 8876468942218988652L;
+	private static final long serialVersionUID = 2224889867236435374L;
 
 	/**
 	 * 客户端IP

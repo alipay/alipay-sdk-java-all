@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayFundTransMergeDetailQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8651374227956212585L;
+	private static final long serialVersionUID = 5653526262888216853L;
 
 	/** 
 	 * 分渠道金额汇总

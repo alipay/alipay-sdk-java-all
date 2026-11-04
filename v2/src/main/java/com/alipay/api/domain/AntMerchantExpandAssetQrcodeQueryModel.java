@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AntMerchantExpandAssetQrcodeQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7126963477691154813L;
+	private static final long serialVersionUID = 6739132248416317594L;
 
 	/**
 	 * 二维码编码

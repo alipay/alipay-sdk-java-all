@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class VcpPromoTargetInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6166244229337165253L;
+	private static final long serialVersionUID = 7483985275544247786L;
 
 	/**
 	 * 营销目标

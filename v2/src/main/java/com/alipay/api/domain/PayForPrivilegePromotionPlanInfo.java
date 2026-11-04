@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class PayForPrivilegePromotionPlanInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6351892698884361371L;
+	private static final long serialVersionUID = 3122878977512642764L;
 
 	/**
 	 * 充享惠方案权益金部分，最小为0

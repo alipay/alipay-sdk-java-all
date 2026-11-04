@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayFinancialnetAuthEcsignSealSaveModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5778875854292143987L;
+	private static final long serialVersionUID = 7492278556991686881L;
 
 	/**
 	 * 企业社会统一信用代码，无需唯一，用户企业信息校验及授权，需要与企业名称对应。

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RubbishDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 1236752217664217251L;
+	private static final long serialVersionUID = 5843391968679349512L;
 
 	/**
 	 * 垃圾类别

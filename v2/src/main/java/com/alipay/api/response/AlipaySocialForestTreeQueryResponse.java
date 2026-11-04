@@ -16,7 +16,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipaySocialForestTreeQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5142743766441273963L;
+	private static final long serialVersionUID = 1725291542163649974L;
 
 	/** 
 	 * 森林开通状态：

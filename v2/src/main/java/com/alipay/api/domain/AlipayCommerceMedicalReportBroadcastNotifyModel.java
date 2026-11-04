@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceMedicalReportBroadcastNotifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8432239953925131791L;
+	private static final long serialVersionUID = 2595417112215417153L;
 
 	/**
 	 * 2088用户

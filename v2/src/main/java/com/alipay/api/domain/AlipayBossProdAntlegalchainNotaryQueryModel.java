@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayBossProdAntlegalchainNotaryQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5553413289985265861L;
+	private static final long serialVersionUID = 6181418944268853948L;
 
 	/**
 	 * 业务应用英文名

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayTerminalEdgecloudSwnetflowPoolusageSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5188925924812375672L;
+	private static final long serialVersionUID = 4277688837669585228L;
 
 	/**
 	 * 池套餐周期类型，例如年包，月包

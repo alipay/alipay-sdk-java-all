@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceEcBalanceAlertCheckResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6249317328949689172L;
+	private static final long serialVersionUID = 4798381882275856148L;
 
 	/** 
 	 * 余额是否充足（true: 充足, false: 不充足）

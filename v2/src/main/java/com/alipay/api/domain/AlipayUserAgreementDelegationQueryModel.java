@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 支付宝个人代买委托任务查询接口
  *
  * @author auto create
- * @since 1.0, 2026-10-19 15:42:55
+ * @since 1.0, 2026-11-02 16:12:59
  */
 public class AlipayUserAgreementDelegationQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4348822297189883918L;
+	private static final long serialVersionUID = 1179798988291115479L;
 
 	/**
 	 * AI付协议号
@@ -36,6 +36,12 @@ public class AlipayUserAgreementDelegationQueryModel extends AlipayObject {
 	 */
 	@ApiField("external_delegation_id")
 	private String externalDelegationId;
+
+	/**
+	 * 个人签约产品码，与“委托代买任务申请接口”的该值保持一致，商户可咨询技术支持。
+	 */
+	@ApiField("personal_product_code")
+	private String personalProductCode;
 
 	public String getAgreementNo() {
 		return this.agreementNo;
@@ -63,6 +69,13 @@ public class AlipayUserAgreementDelegationQueryModel extends AlipayObject {
 	}
 	public void setExternalDelegationId(String externalDelegationId) {
 		this.externalDelegationId = externalDelegationId;
+	}
+
+	public String getPersonalProductCode() {
+		return this.personalProductCode;
+	}
+	public void setPersonalProductCode(String personalProductCode) {
+		this.personalProductCode = personalProductCode;
 	}
 
 }

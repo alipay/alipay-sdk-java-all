@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayVoyagerFlightSupplierNotifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7757424189277881771L;
+	private static final long serialVersionUID = 6499942994333134152L;
 
 	/**
 	 * 通知事件类型。

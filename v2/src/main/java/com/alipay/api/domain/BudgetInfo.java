@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BudgetInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6394525295846865446L;
+	private static final long serialVersionUID = 5418444572975971828L;
 
 	/**
 	 * 预算数量

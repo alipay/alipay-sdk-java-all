@@ -11,7 +11,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.user.agreement.delegation.cancel request
  * 
  * @author auto create
- * @since 1.0, 2026-10-19 15:42:48
+ * @since 1.0, 2026-11-02 16:12:59
  */
 public class AlipayUserAgreementDelegationCancelRequest implements AlipayRequest<AlipayUserAgreementDelegationCancelResponse> {
 

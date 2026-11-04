@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.logistics.freightflow.cloudfundrefund.apply response.
  * 
  * @author auto create
- * @since 1.0, 2025-12-22 10:27:42
+ * @since 1.0, 2026-10-29 10:20:10
  */
 public class AlipayCommerceLogisticsFreightflowCloudfundrefundApplyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2631239762457265798L;
+	private static final long serialVersionUID = 8742731222624651381L;
 
 	/** 
 	 * 退款业务流水号

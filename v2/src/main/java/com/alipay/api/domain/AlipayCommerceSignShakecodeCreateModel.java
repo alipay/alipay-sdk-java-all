@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceSignShakecodeCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6522789788982421887L;
+	private static final long serialVersionUID = 8358139674915848263L;
 
 	/**
 	 * 吱口令跳转链接

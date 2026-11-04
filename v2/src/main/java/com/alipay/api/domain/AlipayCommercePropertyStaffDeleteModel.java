@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommercePropertyStaffDeleteModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7443469831898452288L;
+	private static final long serialVersionUID = 2453123693836995452L;
 
 	/**
 	 * 员工id

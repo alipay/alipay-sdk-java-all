@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class QueryCriteria extends AlipayObject {
 
-	private static final long serialVersionUID = 6389111338369387518L;
+	private static final long serialVersionUID = 7523512822965227193L;
 
 	/**
 	 * 输入结束时间时，开始时间不能为空

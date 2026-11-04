@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayPcreditHuabeiGoodsTagQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5697491572496446822L;
+	private static final long serialVersionUID = 2836114879471865356L;
 
 	/**
 	 * 识别标识码

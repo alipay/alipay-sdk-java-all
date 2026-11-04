@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayOpenMiniCategoryRequireQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6576193221553213127L;
+	private static final long serialVersionUID = 6349567762732536473L;
 
 	/**
 	 * 类目列表，不超过五个

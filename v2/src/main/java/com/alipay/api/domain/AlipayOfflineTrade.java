@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayOfflineTrade extends AlipayObject {
 
-	private static final long serialVersionUID = 6757164381118157166L;
+	private static final long serialVersionUID = 8758615195227934526L;
 
 	/**
 	 * 交易实际发生时间

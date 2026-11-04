@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BenefitInfoDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 5181612788989355953L;
+	private static final long serialVersionUID = 3431155996692778793L;
 
 	/**
 	 * PRE_FUND：实际核销或者商户赠送的金额

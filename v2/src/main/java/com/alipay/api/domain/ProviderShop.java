@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ProviderShop extends AlipayObject {
 
-	private static final long serialVersionUID = 3614778396691544482L;
+	private static final long serialVersionUID = 4764284613791757335L;
 
 	/**
 	 * 门店营业时间

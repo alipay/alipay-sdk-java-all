@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class InsHealthGiftBatchValidGiftResult extends AlipayObject {
 
-	private static final long serialVersionUID = 7834288591775683898L;
+	private static final long serialVersionUID = 4493481111827656696L;
 
 	/**
 	 * 赠险业务标志

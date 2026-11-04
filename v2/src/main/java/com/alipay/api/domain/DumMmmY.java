@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DumMmmY extends AlipayObject {
 
-	private static final long serialVersionUID = 2366541267848593386L;
+	private static final long serialVersionUID = 5568873159878381582L;
 
 	/**
 	 * 价格

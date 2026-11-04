@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class SubSceneCardModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3895696568996955277L;
+	private static final long serialVersionUID = 5714152554256734363L;
 
 	/**
 	 * 子场景卡列表

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DatadigitalFincloudGeneralsaasOnepassInitializeModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7735535527475686272L;
+	private static final long serialVersionUID = 7296533614556998954L;
 
 	/**
 	 * 客户业务单据号。

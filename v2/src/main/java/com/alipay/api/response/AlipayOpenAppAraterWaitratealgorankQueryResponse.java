@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenAppAraterWaitratealgorankQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5115415373625174294L;
+	private static final long serialVersionUID = 2149382269724287377L;
 
 	/** 
 	 * 待评价列表打分结果

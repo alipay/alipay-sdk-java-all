@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceRecycleCharityQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2525112632325735289L;
+	private static final long serialVersionUID = 2333649118172461458L;
 
 	/** 
 	 * 公益捐赠项目列表

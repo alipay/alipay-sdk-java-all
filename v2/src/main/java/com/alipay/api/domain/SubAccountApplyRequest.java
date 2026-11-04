@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SubAccountApplyRequest extends AlipayObject {
 
-	private static final long serialVersionUID = 8347171329852228335L;
+	private static final long serialVersionUID = 1667192274388172281L;
 
 	/**
 	 * 在哪个主体下进行子户申请，默认不填时为ZN7

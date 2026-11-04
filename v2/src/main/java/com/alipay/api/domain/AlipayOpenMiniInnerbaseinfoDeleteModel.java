@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOpenMiniInnerbaseinfoDeleteModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7234536475959321799L;
+	private static final long serialVersionUID = 8491259918748856261L;
 
 	/**
 	 * 租户code，alipay or taobao

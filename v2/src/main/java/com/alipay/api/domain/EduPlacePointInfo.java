@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class EduPlacePointInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6658647236191252187L;
+	private static final long serialVersionUID = 1727631387635128232L;
 
 	/**
 	 * 维度

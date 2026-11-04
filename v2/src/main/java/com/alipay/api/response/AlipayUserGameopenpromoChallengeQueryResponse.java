@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayUserGameopenpromoChallengeQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6547648146244563854L;
+	private static final long serialVersionUID = 5489914861742169983L;
 
 	/** 
 	 * 副本奖励列表, 用户所有能获得的奖励都在列表中

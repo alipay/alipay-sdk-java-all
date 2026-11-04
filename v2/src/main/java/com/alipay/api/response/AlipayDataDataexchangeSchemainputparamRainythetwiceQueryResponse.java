@@ -17,7 +17,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayDataDataexchangeSchemainputparamRainythetwiceQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3874965891899171688L;
+	private static final long serialVersionUID = 7678918114756333879L;
 
 	/** 
 	 * null

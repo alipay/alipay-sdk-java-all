@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipaySecurityDataAlibabaSecuritydataQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2149391656473412223L;
+	private static final long serialVersionUID = 3136936781456972287L;
 
 	/**
 	 * 业务方调用唯一标识，可以是traceID

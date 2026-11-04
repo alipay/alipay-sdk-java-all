@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MiniOrderAddressInfoDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 3556256182127679195L;
+	private static final long serialVersionUID = 8582113947573216617L;
 
 	/**
 	 * 详细地址信息

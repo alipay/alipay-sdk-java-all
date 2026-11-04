@@ -9,323 +9,327 @@ import com.alipay.api.internal.mapping.ApiField;
  * 气象参数
  *
  * @author auto create
- * @since 1.0, 2026-10-15 15:34:33
+ * @since 1.0, 2026-10-31 20:16:17
  */
 public class WeatherVariables extends AlipayObject {
 
-	private static final long serialVersionUID = 5269176378472656356L;
+	private static final long serialVersionUID = 4897356593269557856L;
 
 	/**
-	 * 体感温度	°C
+	 * 体感温度，单位：°C。
 	 */
 	@ApiField("apparent_temperature")
 	private String apparentTemperature;
 
 	/**
-	 * 总云量，单位%
+	 * 总云量，单位：%。
 	 */
 	@ApiField("cloud_cover")
 	private String cloudCover;
 
 	/**
-	 * 高云量，单位 %
+	 * 高云量，单位：%。
 	 */
 	@ApiField("cloud_cover_high")
 	private String cloudCoverHigh;
 
 	/**
-	 * 低云量，单位 %
+	 * 低云量，单位：%。
 	 */
 	@ApiField("cloud_cover_low")
 	private String cloudCoverLow;
 
 	/**
-	 * 中云量，单位 %
+	 * 中云量，单位：%。
 	 */
 	@ApiField("cloud_cover_mid")
 	private String cloudCoverMid;
 
 	/**
-	 * 地面两米处的露点温度，单位 摄氏度
+	 * 地面2米处露点温度，单位：°C。
 	 */
 	@ApiField("dew_point_2_m")
 	private String dewPoint2M;
 
 	/**
-	 * 地面两米处的露点温度，单位 摄氏度 当前字段已废弃(网关SDK字段映射不一致)
+	 * 地面2米处露点温度，单位：°C。 当前字段已废弃(网关SDK字段映射不一致)
 	 */
 	@ApiField("dew_point_2m")
 	@Deprecated
 	private String dewPoint2m;
 
 	/**
-	 * 散射辐照	，单位W/m^2
+	 * 散射辐照，单位：W/m^2。
 	 */
 	@ApiField("diffuse_radiation")
 	private String diffuseRadiation;
 
 	/**
-	 * 散射辐照瞬时值	W/m^2
+	 * 散射辐照瞬时值，单位：W/m^2。
 	 */
 	@ApiField("diffuse_radiation_instant")
 	private String diffuseRadiationInstant;
 
 	/**
-	 * 散射辐照平均值，单位W/m2，预测支持。
+	 * 散射辐照平均值，单位：W/m^2，预测支持。
 	 */
 	@ApiField("diffuse_radiation_mean")
 	private String diffuseRadiationMean;
 
 	/**
-	 * 直接法向量辐照,单位 W/m^2
+	 * 直接法向量辐照，单位：W/m^2。 当前字段已废弃(该字段已废弃，保留定义以兼容历史接口，新接入请勿使用。)
 	 */
 	@ApiField("direct_normal_irradiance")
+	@Deprecated
 	private String directNormalIrradiance;
 
 	/**
-	 * 直接法向量辐照瞬时值	W/m^2
+	 * 直接法向量辐照瞬时值，单位：W/m^2。 当前字段已废弃(该字段已废弃，保留定义以兼容历史接口，新接入请勿使用。)
 	 */
 	@ApiField("direct_normal_irradiance_instant")
+	@Deprecated
 	private String directNormalIrradianceInstant;
 
 	/**
-	 * 直接辐照, W/m^2
+	 * 直接辐照，单位：W/m^2。
 	 */
 	@ApiField("direct_radiation")
 	private String directRadiation;
 
 	/**
-	 * 直接辐照瞬时值	W/m^2
+	 * 直接辐照瞬时值，单位：W/m^2。
 	 */
 	@ApiField("direct_radiation_instant")
 	private String directRadiationInstant;
 
 	/**
-	 * 直接辐照平均值，单位W/m2，预测支持。
+	 * 直接辐照平均值，单位：W/m^2，预测支持。
 	 */
 	@ApiField("direct_radiation_mean")
 	private String directRadiationMean;
 
 	/**
-	 * 该条数据的预测批次时间
+	 * 该条数据的预测批次时间。
 	 */
 	@ApiField("forecast_batch_time")
 	private Date forecastBatchTime;
 
 	/**
-	 * 降水量（包含所有形式）	mm
+	 * 降水量（包含所有形式），单位：mm。
 	 */
 	@ApiField("precipitation")
 	private String precipitation;
 
 	/**
-	 * 降雨概率（未来一小时）（降雨量大于0.1mm）单位 %
+	 * 降雨概率（未来一小时）（降雨量大于0.1mm）单位：%。
 	 */
 	@ApiField("precipitation_probability")
 	private String precipitationProbability;
 
 	/**
-	 * 海平面大气压，单位hPa
+	 * 海平面大气压，单位：hPa。
 	 */
 	@ApiField("pressure_msl")
 	private String pressureMsl;
 
 	/**
-	 * 降雨量	mm
+	 * 降雨量，单位：mm。 当前字段已废弃(该字段已废弃，保留定义以兼容历史接口，新接入请勿使用。)
 	 */
 	@ApiField("rain")
+	@Deprecated
 	private String rain;
 
 	/**
-	 * 地面两米处的相对空气湿度，单位 %
+	 * 地面2米处相对空气湿度，单位：%。
 	 */
 	@ApiField("relative_humidity_2_m")
 	private String relativeHumidity2M;
 
 	/**
-	 * 地面两米处的相对空气湿度，单位 % 当前字段已废弃(网关SDK字段映射不一致)
+	 * 地面2米处相对空气湿度，单位：%。 当前字段已废弃(网关SDK字段映射不一致)
 	 */
 	@ApiField("relative_humidity_2m")
 	@Deprecated
 	private String relativeHumidity2m;
 
 	/**
-	 * 分钟级降水（临近预报），支持未来2小时降雨预报数据，单位：毫米。
+	 * 分钟级降水（临近预报），支持未来2小时降雨预报数据，单位：mm。
 	 */
 	@ApiField("short_term_rain")
 	private String shortTermRain;
 
 	/**
-	 * 短波辐照，单位 W/m^2
+	 * 短波辐照，单位：W/m^2。
 	 */
 	@ApiField("shortwave_radiation")
 	private String shortwaveRadiation;
 
 	/**
-	 * 短波辐照瞬时值	W/m^2
+	 * 短波辐照瞬时值，单位：W/m^2。
 	 */
 	@ApiField("shortwave_radiation_instant")
 	private String shortwaveRadiationInstant;
 
 	/**
-	 * 短波辐照平均值，单位W/m2，支持短期天气预测。
+	 * 短波辐照平均值，单位：W/m^2，支持短期天气预测。
 	 */
 	@ApiField("shortwave_radiation_mean")
 	private String shortwaveRadiationMean;
 
 	/**
-	 * 降雪量	cm
+	 * 降雪量，单位：cm。 当前字段已废弃(该字段已废弃，保留定义以兼容历史接口，新接入请勿使用。)
 	 */
 	@ApiField("snowfall")
+	@Deprecated
 	private String snowfall;
 
 	/**
-	 * 0-10cm土壤水分，单位m3/m3，历史实测支持。
+	 * 0至10厘米土壤水分，单位：m^3/m^3，历史实测支持。
 	 */
 	@ApiField("soil_moisture_0_to_10")
 	private String soilMoisture0To10;
 
 	/**
-	 * 0-5cm土壤水分，单位m3/m3，历史实测支持。
+	 * 0至5厘米土壤水分，单位：m^3/m^3，历史实测支持。
 	 */
 	@ApiField("soil_moisture_0_to_5")
 	private String soilMoisture0To5;
 
 	/**
-	 * 100-200cm土壤水分，单位m3/m3，历史实测支持。
+	 * 100至200厘米土壤水分，单位：m^3/m^3，历史实测支持。
 	 */
 	@ApiField("soil_moisture_100_to_200")
 	private String soilMoisture100To200;
 
 	/**
-	 * 10-40cm土壤水分，单位m3/m3，历史实测支持。
+	 * 10至40厘米土壤水分，单位：m^3/m^3，历史实测支持。
 	 */
 	@ApiField("soil_moisture_10_to_40")
 	private String soilMoisture10To40;
 
 	/**
-	 * 40-100cm土壤水分，单位m3/m3，历史实测支持。
+	 * 40至100厘米土壤水分，单位：m^3/m^3，历史实测支持。
 	 */
 	@ApiField("soil_moisture_40_to_100")
 	private String soilMoisture40To100;
 
 	/**
-	 * 10cm土壤温度，单位摄氏度，可为负数，历史实测支持。
+	 * 10厘米土壤温度，单位：°C，可为负数，历史实测支持。
 	 */
 	@ApiField("soil_temperature_10")
 	private String soilTemperature10;
 
 	/**
-	 * 100cm土壤温度，单位摄氏度，可为负数，历史实测支持。
+	 * 100厘米土壤温度，单位：°C，可为负数，历史实测支持。
 	 */
 	@ApiField("soil_temperature_100")
 	private String soilTemperature100;
 
 	/**
-	 * 200cm土壤温度，单位摄氏度，可为负数，历史实测支持。
+	 * 200厘米土壤温度，单位：°C，可为负数，历史实测支持。
 	 */
 	@ApiField("soil_temperature_200")
 	private String soilTemperature200;
 
 	/**
-	 * 40cm土壤温度，单位摄氏度，可为负数，历史实测支持。
+	 * 40厘米土壤温度，单位：°C，可为负数，历史实测支持。
 	 */
 	@ApiField("soil_temperature_40")
 	private String soilTemperature40;
 
 	/**
-	 * 5cm土壤温度，单位摄氏度，可为负数，历史实测支持。
+	 * 5厘米土壤温度，单位：°C，可为负数，历史实测支持。
 	 */
 	@ApiField("soil_temperature_5")
 	private String soilTemperature5;
 
 	/**
-	 * 地表大气压，单位hPa
+	 * 地表大气压，单位：hPa。
 	 */
 	@ApiField("surface_pressure")
 	private String surfacePressure;
 
 	/**
-	 * 地面两米处的空气温度, 单位 摄氏度
+	 * 地面2米处空气温度，单位：°C。
 	 */
 	@ApiField("temperature_2_m")
 	private String temperature2M;
 
 	/**
-	 * 地面两米处的空气温度, 单位 摄氏度 当前字段已废弃(网关SDK字段映射不一致)
+	 * 地面2米处空气温度，单位：°C。 当前字段已废弃(网关SDK字段映射不一致)
 	 */
 	@ApiField("temperature_2m")
 	@Deprecated
 	private String temperature2m;
 
 	/**
-	 * 地面100米处U风速分量，单位m/s，可为负数。预测支持。
+	 * 地面100米处U风速分量，单位：m/s，可为负数。预测支持。
 	 */
 	@ApiField("u_wind_100_m")
 	private String uWind100M;
 
 	/**
-	 * 地面10米处U风速分量，单位m/s，可为负数。预测和历史实测支持。
+	 * 地面10米处U风速分量，单位：m/s，可为负数。预测和历史实测支持。
 	 */
 	@ApiField("u_wind_10_m")
 	private String uWind10M;
 
 	/**
-	 * 地面120米处U风速分量，单位m/s，可为负数。预测支持。
+	 * 地面120米处U风速分量，单位：m/s，可为负数。预测支持。
 	 */
 	@ApiField("u_wind_120_m")
 	private String uWind120M;
 
 	/**
-	 * 地面180米处U风速分量，单位m/s，可为负数。预测支持。
+	 * 地面180米处U风速分量，单位：m/s，可为负数。预测支持。
 	 */
 	@ApiField("u_wind_180_m")
 	private String uWind180M;
 
 	/**
-	 * 地面80米处U风速分量，单位m/s，可为负数。预测支持。
+	 * 地面80米处U风速分量，单位：m/s，可为负数。预测支持。
 	 */
 	@ApiField("u_wind_80_m")
 	private String uWind80M;
 
 	/**
-	 * 地面100米处V风速分量，单位m/s，可为负数。预测支持。
+	 * 地面100米处V风速分量，单位：m/s，可为负数。预测支持。
 	 */
 	@ApiField("v_wind_100_m")
 	private String vWind100M;
 
 	/**
-	 * 地面10米处V风速分量，单位m/s，可为负数。预测和历史实测支持。
+	 * 地面10米处V风速分量，单位：m/s，可为负数。预测和历史实测支持。
 	 */
 	@ApiField("v_wind_10_m")
 	private String vWind10M;
 
 	/**
-	 * 地面120米处V风速分量，单位m/s，可为负数。预测支持。
+	 * 地面120米处V风速分量，单位：m/s，可为负数。预测支持。
 	 */
 	@ApiField("v_wind_120_m")
 	private String vWind120M;
 
 	/**
-	 * 地面180米处V风速分量，单位m/s，可为负数。预测支持。
+	 * 地面180米处V风速分量，单位：m/s，可为负数。预测支持。
 	 */
 	@ApiField("v_wind_180_m")
 	private String vWind180M;
 
 	/**
-	 * 地面80米处V风速分量，单位m/s，可为负数。预测支持。
+	 * 地面80米处V风速分量，单位：m/s，可为负数。预测支持。
 	 */
 	@ApiField("v_wind_80_m")
 	private String vWind80M;
 
 	/**
-	 * 气象变量的日期
+	 * 气象变量的日期。
 	 */
 	@ApiField("variable_date")
 	private Date variableDate;
 
 	/**
-	 * 天气代码
+	 * 天气代码。
 	 */
 	@ApiField("weather_code")
 	private String weatherCode;
@@ -337,108 +341,108 @@ public class WeatherVariables extends AlipayObject {
 	private String weatherTypeCode;
 
 	/**
-	 * 地面100米处风向，单位°，预测支持。
+	 * 地面100米处风向，单位：°，预测支持。
 	 */
 	@ApiField("wind_direction_100_m")
 	private String windDirection100M;
 
 	/**
-	 * 地面10米处风向，单位 °
+	 * 地面10米处风向，单位：°。
 	 */
 	@ApiField("wind_direction_10_m")
 	private String windDirection10M;
 
 	/**
-	 * 地面10米处风向，单位 ° 当前字段已废弃(网关SDK字段映射不一致)
+	 * 地面10米处风向，单位：°。 当前字段已废弃(网关SDK字段映射不一致)
 	 */
 	@ApiField("wind_direction_10m")
 	@Deprecated
 	private String windDirection10m;
 
 	/**
-	 * 地面 120 米处风向，单位	°
+	 * 地面120米处风向，单位：°。
 	 */
 	@ApiField("wind_direction_120_m")
 	private String windDirection120M;
 
 	/**
-	 * 地面 120 米处风向，单位	° 当前字段已废弃(网关SDK字段映射不一致)
+	 * 地面120米处风向，单位：°。 当前字段已废弃(网关SDK字段映射不一致)
 	 */
 	@ApiField("wind_direction_120m")
 	@Deprecated
 	private String windDirection120m;
 
 	/**
-	 * 地面 180 米处风向	°
+	 * 地面180米处风向，单位：°。
 	 */
 	@ApiField("wind_direction_180_m")
 	private String windDirection180M;
 
 	/**
-	 * 地面80米处风向，单位°
+	 * 地面80米处风向，单位：°。
 	 */
 	@ApiField("wind_direction_80_m")
 	private String windDirection80M;
 
 	/**
-	 * 地面80米处风向，单位° 当前字段已废弃(网关SDK字段映射不一致)
+	 * 地面80米处风向，单位：°。 当前字段已废弃(网关SDK字段映射不一致)
 	 */
 	@ApiField("wind_direction_80m")
 	@Deprecated
 	private String windDirection80m;
 
 	/**
-	 * 地面10米处阵风，单位m/s，预测支持。
+	 * 地面10米处阵风，单位：m/s，预测支持。
 	 */
 	@ApiField("wind_gusts_10_m")
 	private String windGusts10M;
 
 	/**
-	 * 地面100米处风速，单位m/s，预测支持。
+	 * 地面100米处风速，单位：m/s，预测支持。
 	 */
 	@ApiField("wind_speed_100_m")
 	private String windSpeed100M;
 
 	/**
-	 * 地面十米处风速，单位 m/s
+	 * 地面10米处风速，单位：m/s。
 	 */
 	@ApiField("wind_speed_10_m")
 	private String windSpeed10M;
 
 	/**
-	 * 地面十米处风速，单位 m/s 当前字段已废弃(网关SDK字段映射不一致)
+	 * 地面10米处风速，单位：m/s。 当前字段已废弃(网关SDK字段映射不一致)
 	 */
 	@ApiField("wind_speed_10m")
 	@Deprecated
 	private String windSpeed10m;
 
 	/**
-	 * 地面 120 米处风速，单位m/s
+	 * 地面120米处风速，单位：m/s。
 	 */
 	@ApiField("wind_speed_120_m")
 	private String windSpeed120M;
 
 	/**
-	 * 地面 120 米处风速，单位m/s 当前字段已废弃(网关SDK字段映射不一致)
+	 * 地面120米处风速，单位：m/s。 当前字段已废弃(网关SDK字段映射不一致)
 	 */
 	@ApiField("wind_speed_120m")
 	@Deprecated
 	private String windSpeed120m;
 
 	/**
-	 * 地面 180 米处风速	m/s
+	 * 地面180米处风速，单位：m/s。
 	 */
 	@ApiField("wind_speed_180_m")
 	private String windSpeed180M;
 
 	/**
-	 * 地面80米处风速，单位 m/s
+	 * 地面80米处风速，单位：m/s。
 	 */
 	@ApiField("wind_speed_80_m")
 	private String windSpeed80M;
 
 	/**
-	 * 地面80米处风速，单位 m/s 当前字段已废弃(网关SDK字段映射不一致)
+	 * 地面80米处风速，单位：m/s。 当前字段已废弃(网关SDK字段映射不一致)
 	 */
 	@ApiField("wind_speed_80m")
 	@Deprecated

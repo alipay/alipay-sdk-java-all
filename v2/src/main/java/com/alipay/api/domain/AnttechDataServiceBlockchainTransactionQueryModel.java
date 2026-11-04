@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AnttechDataServiceBlockchainTransactionQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2132833632834762225L;
+	private static final long serialVersionUID = 8737417513672462474L;
 
 	/**
 	 * 区块链ID

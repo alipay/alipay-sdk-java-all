@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOfflineProviderNsalesOrderCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3327588812885867455L;
+	private static final long serialVersionUID = 2661563214429588837L;
 
 	/** 
 	 * 绝对过期时间

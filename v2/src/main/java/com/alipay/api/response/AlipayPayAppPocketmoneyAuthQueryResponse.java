@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayPayAppPocketmoneyAuthQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1725526116856923194L;
+	private static final long serialVersionUID = 2683189694651424758L;
 
 	/** 
 	 * app信息

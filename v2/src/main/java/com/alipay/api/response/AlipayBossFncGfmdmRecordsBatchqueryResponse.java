@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayBossFncGfmdmRecordsBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1321262328584996628L;
+	private static final long serialVersionUID = 3198742294356381619L;
 
 	/** 
 	 * 列表类型，包含多条records

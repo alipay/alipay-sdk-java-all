@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class GroupMemberDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 5143755346166616166L;
+	private static final long serialVersionUID = 1496184613611557171L;
 
 	/**
 	 * 支付宝聊天群内昵称

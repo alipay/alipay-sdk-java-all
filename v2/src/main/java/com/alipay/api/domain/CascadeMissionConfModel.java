@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class CascadeMissionConfModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6662846193912194922L;
+	private static final long serialVersionUID = 2772439397571391716L;
 
 	/**
 	 * 分佣条款列表

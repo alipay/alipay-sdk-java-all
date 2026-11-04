@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOpenSearchAbilityBatchqueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4224284823433677686L;
+	private static final long serialVersionUID = 1726612295137763266L;
 
 	/**
 	 * 搜索运营列表的查询request

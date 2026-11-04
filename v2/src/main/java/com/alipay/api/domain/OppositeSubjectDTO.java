@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class OppositeSubjectDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 6582612299127493762L;
+	private static final long serialVersionUID = 5436791441893894234L;
 
 	/**
 	 * 对方信息备注

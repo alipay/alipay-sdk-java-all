@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AntPcinstpromoPcinstpromoChannelvoucherSendResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8418182431974223743L;
+	private static final long serialVersionUID = 5166163761471922752L;
 
 	/** 
 	 * 接收渠道红包的，脱敏后的支付宝登录号

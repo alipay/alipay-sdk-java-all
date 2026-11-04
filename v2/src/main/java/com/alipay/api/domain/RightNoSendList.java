@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RightNoSendList extends AlipayObject {
 
-	private static final long serialVersionUID = 4286947648196752582L;
+	private static final long serialVersionUID = 6583547369397644627L;
 
 	/**
 	 * 错误码

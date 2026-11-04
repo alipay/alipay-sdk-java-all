@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipaySecurityRiskAntifraudBatchqueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3239835556797891723L;
+	private static final long serialVersionUID = 5641828374691753277L;
 
 	/**
 	 * company_list+传入的一批待检查的企业名单+用户传入+还可以传入{"creditCode":"企业信用代码"}或者{"regNo":"企业工商注册号"}

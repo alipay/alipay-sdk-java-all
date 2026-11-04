@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class LoanApply extends AlipayObject {
 
-	private static final long serialVersionUID = 7489264917987759753L;
+	private static final long serialVersionUID = 3176195941381825466L;
 
 	/**
 	 * 申请时间

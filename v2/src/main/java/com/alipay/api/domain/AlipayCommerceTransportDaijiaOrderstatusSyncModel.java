@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceTransportDaijiaOrderstatusSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2357586617985889637L;
+	private static final long serialVersionUID = 8368748462764994549L;
 
 	/**
 	 * 订单产生费用

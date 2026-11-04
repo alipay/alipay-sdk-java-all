@@ -14,7 +14,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenSpInteopGrouppurchaseCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4145988345178441348L;
+	private static final long serialVersionUID = 1252587552892887191L;
 
 	/** 
 	 * 团购开通失败原因说明

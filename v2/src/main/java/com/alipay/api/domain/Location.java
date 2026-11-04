@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class Location extends AlipayObject {
 
-	private static final long serialVersionUID = 2455413927733668513L;
+	private static final long serialVersionUID = 5139372745487625144L;
 
 	/**
 	 * 朝向角度

@@ -14,7 +14,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayVoyagerMarketingBatchconsultResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7633326817912283626L;
+	private static final long serialVersionUID = 6646927953276791151L;
 
 	/** 
 	 * 最优的优惠列表

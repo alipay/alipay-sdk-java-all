@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class QueryCustomerByBdWorkNoRequest extends AlipayObject {
 
-	private static final long serialVersionUID = 3211577137445649337L;
+	private static final long serialVersionUID = 3736229393841659344L;
 
 	/**
 	 * bd工号

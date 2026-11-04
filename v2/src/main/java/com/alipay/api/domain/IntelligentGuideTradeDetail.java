@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class IntelligentGuideTradeDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 8594648962441523916L;
+	private static final long serialVersionUID = 2355156619562652172L;
 
 	/**
 	 * 非必填，商户会员的会员卡类型

@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceSportsFacepayskinReceiveModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5177467982216511578L;
+	private static final long serialVersionUID = 1641927915461799763L;
 
 	/**
 	 * 支付宝客户端版本号

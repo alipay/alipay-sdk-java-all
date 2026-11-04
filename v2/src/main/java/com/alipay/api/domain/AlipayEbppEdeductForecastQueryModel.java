@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEbppEdeductForecastQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4452828493678967291L;
+	private static final long serialVersionUID = 4337721355153698626L;
 
 	/**
 	 * 该扣款批次总金额

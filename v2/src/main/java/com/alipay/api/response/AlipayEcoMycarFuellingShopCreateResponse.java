@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayEcoMycarFuellingShopCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6632185668441518895L;
+	private static final long serialVersionUID = 6357271713941918336L;
 
 	/** 
 	 * 车主平台内部门店编号,系统唯一，ISV应保存好该标识

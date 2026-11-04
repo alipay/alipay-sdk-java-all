@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayCommerceMedicalServicepackageGrantbyphonenoCancelModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5479173335194376491L;
+	private static final long serialVersionUID = 3759387979349995371L;
 
 	/**
 	 * null

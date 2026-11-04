@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class ActivityPromotionDuration extends AlipayObject {
 
-	private static final long serialVersionUID = 2183451872646645127L;
+	private static final long serialVersionUID = 5628469691215662644L;
 
 	/**
 	 * 参数allowed_days表示允许的星期枚举集合，取值范围为星期至星期日，共7个明确的枚举值。

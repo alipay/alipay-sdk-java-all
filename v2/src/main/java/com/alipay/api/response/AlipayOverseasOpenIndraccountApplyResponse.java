@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOverseasOpenIndraccountApplyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8526191991988572472L;
+	private static final long serialVersionUID = 2745561617912176892L;
 
 	/** 
 	 * 账号id

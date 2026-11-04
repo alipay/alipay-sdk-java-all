@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SellRankWeekConfig extends AlipayObject {
 
-	private static final long serialVersionUID = 1873465543265458564L;
+	private static final long serialVersionUID = 8847398869949219424L;
 
 	/**
 	 * 周显示文本

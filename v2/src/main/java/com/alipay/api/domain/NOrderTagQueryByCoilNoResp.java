@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 根据编号查询线圈信息返回值
  *
  * @author auto create
- * @since 1.0, 2026-03-13 23:28:02
+ * @since 1.0, 2026-10-29 15:00:22
  */
 public class NOrderTagQueryByCoilNoResp extends AlipayObject {
 
-	private static final long serialVersionUID = 2534332946236616741L;
+	private static final long serialVersionUID = 6736515285115635194L;
 
 	/**
 	 * 线圈绑定状态
@@ -36,6 +36,12 @@ public class NOrderTagQueryByCoilNoResp extends AlipayObject {
 	 */
 	@ApiField("qr_code_url")
 	private String qrCodeUrl;
+
+	/**
+	 * 绑定链接
+	 */
+	@ApiField("route_url")
+	private String routeUrl;
 
 	public String getBindStatus() {
 		return this.bindStatus;
@@ -63,6 +69,13 @@ public class NOrderTagQueryByCoilNoResp extends AlipayObject {
 	}
 	public void setQrCodeUrl(String qrCodeUrl) {
 		this.qrCodeUrl = qrCodeUrl;
+	}
+
+	public String getRouteUrl() {
+		return this.routeUrl;
+	}
+	public void setRouteUrl(String routeUrl) {
+		this.routeUrl = routeUrl;
 	}
 
 }

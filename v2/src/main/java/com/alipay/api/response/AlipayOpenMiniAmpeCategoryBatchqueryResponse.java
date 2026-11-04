@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenMiniAmpeCategoryBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5591572447295191714L;
+	private static final long serialVersionUID = 1883579394277634311L;
 
 	/** 
 	 * 可选行业列表

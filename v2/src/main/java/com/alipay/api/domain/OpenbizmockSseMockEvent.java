@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class OpenbizmockSseMockEvent extends AlipayObject {
 
-	private static final long serialVersionUID = 4341573353565658798L;
+	private static final long serialVersionUID = 8368479194727472911L;
 
 	/**
 	 * sse注释

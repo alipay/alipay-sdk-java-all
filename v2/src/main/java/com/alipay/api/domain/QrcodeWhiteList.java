@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class QrcodeWhiteList extends AlipayObject {
 
-	private static final long serialVersionUID = 1336651631362689311L;
+	private static final long serialVersionUID = 1751596285849362582L;
 
 	/**
 	 * 小程序id或域名

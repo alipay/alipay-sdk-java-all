@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class TbapiQueryAmountBizContent extends AlipayObject {
 
-	private static final long serialVersionUID = 2689363686734959931L;
+	private static final long serialVersionUID = 8621783449791135663L;
 
 	/**
 	 * 查询指定额度产品组

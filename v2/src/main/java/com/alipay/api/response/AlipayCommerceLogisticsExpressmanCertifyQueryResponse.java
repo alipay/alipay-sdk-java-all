@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.logistics.expressman.certify.query response.
  * 
  * @author auto create
- * @since 1.0, 2026-10-08 14:22:54
+ * @since 1.0, 2026-10-29 10:20:09
  */
 public class AlipayCommerceLogisticsExpressmanCertifyQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1664842421373332279L;
+	private static final long serialVersionUID = 5441692434159892427L;
 
 	/** 
 	 * true 开通快递员之家

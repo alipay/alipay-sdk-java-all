@@ -12,11 +12,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: datadigital.anttech.weather.longrange.query response.
  * 
  * @author auto create
- * @since 1.0, 2026-10-28 09:55:53
+ * @since 1.0, 2026-10-31 20:17:58
  */
 public class DatadigitalAnttechWeatherLongrangeQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6258346592863715454L;
+	private static final long serialVersionUID = 8361148877533791353L;
 
 	/** 
 	 * 最新批次生成时间

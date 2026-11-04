@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceOperationCarservicesaastldcAuthenticationQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8323454171978567814L;
+	private static final long serialVersionUID = 8557812922336231954L;
 
 	/** 
 	 * 认证编号，需要在2个小时内发起认证，过期无效。

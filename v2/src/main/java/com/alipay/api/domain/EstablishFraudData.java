@@ -12,7 +12,7 @@ Fraud data provided by Apple as outlined in separate Fraud SIA document, if appl
  */
 public class EstablishFraudData extends AlipayObject {
 
-	private static final long serialVersionUID = 4574331395526596186L;
+	private static final long serialVersionUID = 2163171529394531765L;
 
 	/**
 	 * Wallet所在设备的设备id映射的uuid。

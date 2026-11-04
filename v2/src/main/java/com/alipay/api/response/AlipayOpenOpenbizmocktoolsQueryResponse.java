@@ -21,7 +21,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenOpenbizmocktoolsQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2362519998377791393L;
+	private static final long serialVersionUID = 8156535965215391117L;
 
 	/** 
 	 * 查询GroupID关系得到的结果

@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 货运企业支付母子户调拨
  *
  * @author auto create
- * @since 1.0, 2026-03-03 09:37:44
+ * @since 1.0, 2026-10-29 10:20:10
  */
 public class AlipayCommerceLogisticsFreightflowAllocateApplyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2444632849441799846L;
+	private static final long serialVersionUID = 5465956477467393556L;
 
 	/**
 	 * 调拨方向:

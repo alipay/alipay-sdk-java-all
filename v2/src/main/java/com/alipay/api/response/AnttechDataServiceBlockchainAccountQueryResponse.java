@@ -11,11 +11,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: anttech.data.service.blockchain.account.query response.
  * 
  * @author auto create
- * @since 1.0, 2023-08-20 17:16:16
+ * @since 1.0, 2026-11-01 00:07:59
  */
 public class AnttechDataServiceBlockchainAccountQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1816943862994713831L;
+	private static final long serialVersionUID = 7895516625116515652L;
 
 	/** 
 	 * 账户列表

@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayFundTaxbillSignQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3734771669884158523L;
+	private static final long serialVersionUID = 8857881823881315645L;
 
 	/** 
 	 * 场景码

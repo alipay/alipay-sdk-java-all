@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class YXTAttachmentDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 8156449732492198415L;
+	private static final long serialVersionUID = 3535832762996226772L;
 
 	/**
 	 * 附件id

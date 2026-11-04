@@ -11,7 +11,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.commerce.logistics.freightflow.fundtrade.create request
  * 
  * @author auto create
- * @since 1.0, 2025-12-15 10:37:42
+ * @since 1.0, 2026-10-29 10:20:10
  */
 public class AlipayCommerceLogisticsFreightflowFundtradeCreateRequest implements AlipayRequest<AlipayCommerceLogisticsFreightflowFundtradeCreateResponse> {
 

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceMedicalMedfollowupBadgeNotifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8637551351858144978L;
+	private static final long serialVersionUID = 1238478912991711615L;
 
 	/** 
 	 * 通知

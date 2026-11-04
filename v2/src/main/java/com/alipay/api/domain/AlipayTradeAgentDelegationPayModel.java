@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 智能体委托支付接口
  *
  * @author auto create
- * @since 1.0, 2026-09-14 14:44:39
+ * @since 1.0, 2026-11-02 17:35:34
  */
 public class AlipayTradeAgentDelegationPayModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7121247893418615769L;
+	private static final long serialVersionUID = 3384855452916893156L;
 
 	/**
 	 * 智能体id
@@ -37,6 +37,12 @@ public class AlipayTradeAgentDelegationPayModel extends AlipayObject {
 	 */
 	@ApiField("delegation_id")
 	private String delegationId;
+
+	/**
+	 * 用于传递商户下单的订单串，支持基于订单串进行预下单和支付推进
+	 */
+	@ApiField("order_str")
+	private String orderStr;
 
 	/**
 	 * 传阶段号out_relation_id的值。
@@ -78,6 +84,13 @@ public class AlipayTradeAgentDelegationPayModel extends AlipayObject {
 	}
 	public void setDelegationId(String delegationId) {
 		this.delegationId = delegationId;
+	}
+
+	public String getOrderStr() {
+		return this.orderStr;
+	}
+	public void setOrderStr(String orderStr) {
+		this.orderStr = orderStr;
 	}
 
 	public String getOutRequestNo() {

@@ -13,7 +13,7 @@ String instId; //如ICBC
  */
 public class AlipayUserCreditCard extends AlipayObject {
 
-	private static final long serialVersionUID = 6425772831318249277L;
+	private static final long serialVersionUID = 7653753862941219241L;
 
 	/**
 	 * 信用卡卡号，显示前6后2

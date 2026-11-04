@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class KoubeiTradeTicketUserticketcodeQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4753147873318924265L;
+	private static final long serialVersionUID = 5769325537295383791L;
 
 	/** 
 	 * 查询结果列表

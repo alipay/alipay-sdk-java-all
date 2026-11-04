@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayPcreditLoanBeikeaccountInterestfreeModifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1469765466384835955L;
+	private static final long serialVersionUID = 2672791797765581117L;
 
 	/** 
 	 * 呗壳额度返回结果

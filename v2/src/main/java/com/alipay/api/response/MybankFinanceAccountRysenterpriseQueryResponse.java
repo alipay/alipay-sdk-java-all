@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class MybankFinanceAccountRysenterpriseQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5344958395588348316L;
+	private static final long serialVersionUID = 7146574653748367628L;
 
 	/** 
 	 * 融易收账户Id

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class KoubeiMerchantInfoSimpleQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5497567672361435951L;
+	private static final long serialVersionUID = 4623211269775197492L;
 
 	/** 
 	 * 操作员登录账号前缀，例如cc123@alitest.com#001

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AnswerDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 3626127132529886893L;
+	private static final long serialVersionUID = 1236772356126672992L;
 
 	/**
 	 * 答题内容的默认值

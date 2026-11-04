@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class Dishes extends AlipayObject {
 
-	private static final long serialVersionUID = 2265566473832458374L;
+	private static final long serialVersionUID = 2265125623257667332L;
 
 	/**
 	 * 外部菜品ID

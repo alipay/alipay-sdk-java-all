@@ -13,7 +13,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: antfortune.stock.stockinstops.backflow.upload request
  * 
  * @author auto create
- * @since 1.0, 2024-08-16 11:17:07
+ * @since 1.0, 2026-10-30 11:22:58
  */
 public class AntfortuneStockStockinstopsBackflowUploadRequest implements AlipayUploadRequest<AntfortuneStockStockinstopsBackflowUploadResponse> {
 

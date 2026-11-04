@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.user.agreement.delegation.query response.
  * 
  * @author auto create
- * @since 1.0, 2026-10-19 15:42:55
+ * @since 1.0, 2026-11-02 16:12:59
  */
 public class AlipayUserAgreementDelegationQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4522851874895977581L;
+	private static final long serialVersionUID = 7454931262661218635L;
 
 	/** 
 	 * AI支付协议号

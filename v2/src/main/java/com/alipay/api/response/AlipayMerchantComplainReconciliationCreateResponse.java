@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayMerchantComplainReconciliationCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1463352315278898819L;
+	private static final long serialVersionUID = 2119559877284982772L;
 
 	/** 
 	 * 统一社会信用代码

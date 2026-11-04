@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RoyaltyDetailInfoDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 3427247129812178835L;
+	private static final long serialVersionUID = 2547242198139174944L;
 
 	/**
 	 * 分账的金额，单位为元

@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayTradeFastpayRefundQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1238219812376278145L;
+	private static final long serialVersionUID = 1275692775377271254L;
 
 	/**
 	 * 银行间联模式下有用，其它场景请不要使用；

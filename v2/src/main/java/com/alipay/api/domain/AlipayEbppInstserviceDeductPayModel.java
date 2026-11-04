@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEbppInstserviceDeductPayModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2323515932197576728L;
+	private static final long serialVersionUID = 5883816734366276594L;
 
 	/**
 	 * 支付宝代扣协议Id

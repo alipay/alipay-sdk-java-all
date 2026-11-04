@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AntMerchantMemberwalletReturnConsultResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2797289469571756392L;
+	private static final long serialVersionUID = 2878659427221669666L;
 
 	/** 
 	 * 实际可退卡余额（单位：元）

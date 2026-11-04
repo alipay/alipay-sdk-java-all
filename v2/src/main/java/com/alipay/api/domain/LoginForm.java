@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class LoginForm extends AlipayObject {
 
-	private static final long serialVersionUID = 5521249859827315794L;
+	private static final long serialVersionUID = 5529514699925838285L;
 
 	/**
 	 * 图片验证码

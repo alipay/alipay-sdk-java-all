@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ContentVo extends AlipayObject {
 
-	private static final long serialVersionUID = 3616216261539349952L;
+	private static final long serialVersionUID = 1418532222851873287L;
 
 	/**
 	 * 消息类型为卡片时必传，卡片内容

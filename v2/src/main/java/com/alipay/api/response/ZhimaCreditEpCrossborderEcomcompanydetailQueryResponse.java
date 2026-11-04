@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class ZhimaCreditEpCrossborderEcomcompanydetailQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3591299794964283728L;
+	private static final long serialVersionUID = 8819966762857514374L;
 
 	/** 
 	 * 结果集

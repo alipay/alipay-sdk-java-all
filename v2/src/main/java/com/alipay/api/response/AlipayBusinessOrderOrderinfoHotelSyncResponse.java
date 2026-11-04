@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayBusinessOrderOrderinfoHotelSyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5636937672396828366L;
+	private static final long serialVersionUID = 4194315929881843587L;
 
 	/** 
 	 * 支付宝酒店订单id

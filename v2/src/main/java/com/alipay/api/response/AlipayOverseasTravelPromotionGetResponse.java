@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOverseasTravelPromotionGetResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2339433262888844817L;
+	private static final long serialVersionUID = 8123226938575846375L;
 
 	/** 
 	 * 优惠信息列表

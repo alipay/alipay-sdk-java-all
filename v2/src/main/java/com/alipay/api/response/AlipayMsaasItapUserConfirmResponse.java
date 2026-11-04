@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayMsaasItapUserConfirmResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4224921677663816529L;
+	private static final long serialVersionUID = 4813829671194732616L;
 
 	/** 
 	 * Itap统一返回结果模型

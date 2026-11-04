@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceNxactivityQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6245184978987386937L;
+	private static final long serialVersionUID = 3547592962788517487L;
 
 	/** 
 	 * 活动状态

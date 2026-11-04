@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class GuessQuestion extends AlipayObject {
 
-	private static final long serialVersionUID = 1148558175963395664L;
+	private static final long serialVersionUID = 3275726963172153781L;
 
 	/**
 	 * 问题内容

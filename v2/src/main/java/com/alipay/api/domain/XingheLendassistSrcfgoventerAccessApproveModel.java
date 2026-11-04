@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class XingheLendassistSrcfgoventerAccessApproveModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5154115971141746255L;
+	private static final long serialVersionUID = 7123587345312972815L;
 
 	/**
 	 * 需审核的政企单位统一社会信用代码

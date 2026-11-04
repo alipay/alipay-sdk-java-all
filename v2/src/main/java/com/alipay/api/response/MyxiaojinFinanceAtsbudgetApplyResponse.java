@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class MyxiaojinFinanceAtsbudgetApplyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1683482668359591625L;
+	private static final long serialVersionUID = 5214251184467957199L;
 
 	/** 
 	 * 申请成功后的记录列表

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class IndustryQualificationInfoKt extends AlipayObject {
 
-	private static final long serialVersionUID = 3132257898232477721L;
+	private static final long serialVersionUID = 8574293373868485681L;
 
 	/**
 	 * 商户行业资质图片URL，格式jpg、jpeg、png

@@ -14,7 +14,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceHousingHouseSaleQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4277788394876832279L;
+	private static final long serialVersionUID = 1146793543112374697L;
 
 	/** 
 	 * 卫生间数量，单位：个

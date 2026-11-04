@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayMerchantWeikeSettleQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5724773599453894916L;
+	private static final long serialVersionUID = 8898912355516955792L;
 
 	/** 
 	 * 外部业务号

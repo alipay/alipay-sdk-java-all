@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class SymptomPartInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4491829225573571122L;
+	private static final long serialVersionUID = 8383186415284365992L;
 
 	/**
 	 * 症状标志图片

@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayInsDataDsbEstimateQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4226712856736638969L;
+	private static final long serialVersionUID = 6143595787164846526L;
 
 	/** 
 	 * 定损结果置信度，小数，取值范围为0到1

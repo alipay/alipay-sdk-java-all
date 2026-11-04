@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SeltInfoList extends AlipayObject {
 
-	private static final long serialVersionUID = 8211192692512472294L;
+	private static final long serialVersionUID = 3512541384168474434L;
 
 	/**
 	 * 商保码理赔金额

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEbppIndustryKmsPubkeyQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1217122888674282853L;
+	private static final long serialVersionUID = 2275923169918168513L;
 
 	/**
 	 * 业务类型

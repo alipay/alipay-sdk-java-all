@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOpenMiniDataVisittrendQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1285229813161561328L;
+	private static final long serialVersionUID = 3345377176317766618L;
 
 	/**
 	 * 查询小程序访问趋势数据的粒度，如HOUR-小时级

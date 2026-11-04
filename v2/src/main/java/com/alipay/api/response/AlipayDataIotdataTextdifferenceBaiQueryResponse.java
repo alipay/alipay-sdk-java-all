@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayDataIotdataTextdifferenceBaiQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2877739426758879361L;
+	private static final long serialVersionUID = 7161822955779469537L;
 
 	/** 
 	 * 差异化结果以json字符串呈现。

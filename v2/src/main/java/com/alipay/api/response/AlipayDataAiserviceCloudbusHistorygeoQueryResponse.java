@@ -14,7 +14,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayDataAiserviceCloudbusHistorygeoQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3435214243617699272L;
+	private static final long serialVersionUID = 5139813192137414142L;
 
 	/** 
 	 * 地图问题geo hash码

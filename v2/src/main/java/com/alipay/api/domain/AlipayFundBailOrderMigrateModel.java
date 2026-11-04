@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayFundBailOrderMigrateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3129392341281371816L;
+	private static final long serialVersionUID = 6211647637492185276L;
 
 	/**
 	 * 保证金协议号

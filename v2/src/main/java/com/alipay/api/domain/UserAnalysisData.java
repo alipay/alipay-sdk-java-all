@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class UserAnalysisData extends AlipayObject {
 
-	private static final long serialVersionUID = 2166916495611653628L;
+	private static final long serialVersionUID = 4213595531881346684L;
 
 	/**
 	 * 取消关注人数

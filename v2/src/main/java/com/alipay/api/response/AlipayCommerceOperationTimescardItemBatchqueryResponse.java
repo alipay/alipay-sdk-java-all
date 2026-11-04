@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceOperationTimescardItemBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8561814744572634645L;
+	private static final long serialVersionUID = 5147933515112959293L;
 
 	/** 
 	 * 商品数据列表

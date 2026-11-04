@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayUserAccountNegativecardSendResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3884291217931556752L;
+	private static final long serialVersionUID = 7467575911181271552L;
 
 	/** 
 	 * 结果码。SUCCESS：发送成功。

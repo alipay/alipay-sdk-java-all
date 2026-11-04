@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class LeadsImportItem extends AlipayObject {
 
-	private static final long serialVersionUID = 3755882427846754914L;
+	private static final long serialVersionUID = 7624894872567111762L;
 
 	/**
 	 * 司机主要营运出租业务的城市

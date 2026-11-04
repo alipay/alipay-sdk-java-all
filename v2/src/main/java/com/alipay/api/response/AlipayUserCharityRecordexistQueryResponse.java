@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayUserCharityRecordexistQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5245935592774884586L;
+	private static final long serialVersionUID = 5111166642712527418L;
 
 	/** 
 	 * 是否有过捐赠记录(有:true,否:false)

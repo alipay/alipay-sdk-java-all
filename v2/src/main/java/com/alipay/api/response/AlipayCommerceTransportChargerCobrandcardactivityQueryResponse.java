@@ -16,7 +16,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceTransportChargerCobrandcardactivityQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2871515112118185774L;
+	private static final long serialVersionUID = 8772759717447395859L;
 
 	/** 
 	 * 活动编号

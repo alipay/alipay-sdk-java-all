@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayBossFncGffundStandardvoucherBatchqueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8258416552626969376L;
+	private static final long serialVersionUID = 6761692729344754549L;
 
 	/**
 	 * 标准流水查询请求体

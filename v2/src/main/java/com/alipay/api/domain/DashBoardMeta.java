@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DashBoardMeta extends AlipayObject {
 
-	private static final long serialVersionUID = 6272882532866826942L;
+	private static final long serialVersionUID = 4891244238435384955L;
 
 	/**
 	 * 授权状态，值为true或者false

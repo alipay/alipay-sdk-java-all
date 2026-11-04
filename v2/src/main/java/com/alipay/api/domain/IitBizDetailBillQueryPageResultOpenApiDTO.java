@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class IitBizDetailBillQueryPageResultOpenApiDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 4551232399168857418L;
+	private static final long serialVersionUID = 5877956461527531432L;
 
 	/**
 	 * 计税是否完成

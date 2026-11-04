@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class ZhimaCustomerJobworthCourseCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4845799653775514126L;
+	private static final long serialVersionUID = 4111622435453618578L;
 
 	
 

@@ -11,7 +11,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.commerce.logistics.freightflow.cloudfundrefund.query request
  * 
  * @author auto create
- * @since 1.0, 2026-02-03 14:32:43
+ * @since 1.0, 2026-10-29 10:20:10
  */
 public class AlipayCommerceLogisticsFreightflowCloudfundrefundQueryRequest implements AlipayRequest<AlipayCommerceLogisticsFreightflowCloudfundrefundQueryResponse> {
 

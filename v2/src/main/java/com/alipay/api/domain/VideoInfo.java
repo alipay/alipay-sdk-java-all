@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class VideoInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4132395676644394661L;
+	private static final long serialVersionUID = 6229538816428971818L;
 
 	/**
 	 * 视频时长，单位为秒

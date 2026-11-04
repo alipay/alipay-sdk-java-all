@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayMsaasMediarecogMmtcaftscvTransactionInitializeModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6845437788325632619L;
+	private static final long serialVersionUID = 1282457185346687869L;
 
 	/**
 	 * 该参数用于明确指定货柜 air 是否开启识别。

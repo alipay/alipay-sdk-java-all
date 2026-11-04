@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class EcnyAddressInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 5586534374655593872L;
+	private static final long serialVersionUID = 5613548465864681758L;
 
 	/**
 	 * 详细地址

@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenAppItemCatespuQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4237643923988292687L;
+	private static final long serialVersionUID = 4244375714713337327L;
 
 	/** 
 	 * 分页查询的页码。默认从1开始

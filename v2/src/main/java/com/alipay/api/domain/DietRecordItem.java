@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class DietRecordItem extends AlipayObject {
 
-	private static final long serialVersionUID = 5218614297684223418L;
+	private static final long serialVersionUID = 3764135977523154827L;
 
 	/**
 	 * AI 热量估算 kcal

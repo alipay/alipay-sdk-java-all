@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class MybankCreditGuaranteeWriteoffPayModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4477956646927361428L;
+	private static final long serialVersionUID = 5395224125589938888L;
 
 	/**
 	 * 实际平账金额，单位分

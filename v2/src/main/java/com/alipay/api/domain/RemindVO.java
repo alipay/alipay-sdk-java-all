@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RemindVO extends AlipayObject {
 
-	private static final long serialVersionUID = 8455722898466355248L;
+	private static final long serialVersionUID = 7881454952268573955L;
 
 	/**
 	 * 提醒内容

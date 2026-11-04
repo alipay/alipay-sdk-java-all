@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ActivityDiscountInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 8142535484655714582L;
+	private static final long serialVersionUID = 4811171938232989649L;
 
 	/**
 	 * 活动预算信息

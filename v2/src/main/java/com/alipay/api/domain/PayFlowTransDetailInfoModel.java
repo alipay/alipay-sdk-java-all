@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PayFlowTransDetailInfoModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8247698388848941917L;
+	private static final long serialVersionUID = 6777833678321525371L;
 
 	/**
 	 * 支付宝交易金额（按月汇总，单位：元）

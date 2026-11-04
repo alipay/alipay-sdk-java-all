@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenSearchSubservicekeywordDeleteResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3242516219448897552L;
+	private static final long serialVersionUID = 2735115325679313127L;
 
 	
 

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ItemCodeUpdateByIdVO extends AlipayObject {
 
-	private static final long serialVersionUID = 2212447964984247546L;
+	private static final long serialVersionUID = 3222519695778891267L;
 
 	/**
 	 * 要修改的商品的id

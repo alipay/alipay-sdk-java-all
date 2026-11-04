@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CertAuditResult extends AlipayObject {
 
-	private static final long serialVersionUID = 5114156516454531163L;
+	private static final long serialVersionUID = 6164161994971424248L;
 
 	/**
 	 * 官方渠道信息比对结果返回码。

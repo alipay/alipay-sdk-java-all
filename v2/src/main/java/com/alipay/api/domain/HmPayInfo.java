@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class HmPayInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 5557864254312712386L;
+	private static final long serialVersionUID = 1729816589449883159L;
 
 	/**
 	 * 支付金额，单位：分

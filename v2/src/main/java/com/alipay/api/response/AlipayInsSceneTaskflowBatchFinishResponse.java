@@ -14,7 +14,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayInsSceneTaskflowBatchFinishResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5834974252931251213L;
+	private static final long serialVersionUID = 2894837533191669519L;
 
 	/** 
 	 * 任务流水列表

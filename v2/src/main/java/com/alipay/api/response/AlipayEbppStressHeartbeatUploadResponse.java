@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayEbppStressHeartbeatUploadResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7211532235328573934L;
+	private static final long serialVersionUID = 2897644768745619892L;
 
 	/** 
 	 * 下一个状态的状态码

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayUserAliyunbenefitOrderSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2738439812973865862L;
+	private static final long serialVersionUID = 5284869431539537179L;
 
 	/**
 	 * LinkedMall订单号

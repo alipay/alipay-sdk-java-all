@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayUserAccountOperatorLogonpasswordVerifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4546415942489614298L;
+	private static final long serialVersionUID = 1654722923535787232L;
 
 	/** 
 	 * PASSWORD_NOT_MATCH 密码不匹配

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOpenSpIsvBillSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8238651386225518122L;
+	private static final long serialVersionUID = 2491467558554225812L;
 
 	/**
 	 * 账单结束时间

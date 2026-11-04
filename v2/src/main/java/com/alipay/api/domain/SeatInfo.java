@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SeatInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 8841637121235816761L;
+	private static final long serialVersionUID = 4837633682315916941L;
 
 	/**
 	 * 座位等级

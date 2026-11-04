@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class PointsExchangeInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 3184269932721553115L;
+	private static final long serialVersionUID = 2197987564615741274L;
 
 	/**
 	 * 兑换内容的ID

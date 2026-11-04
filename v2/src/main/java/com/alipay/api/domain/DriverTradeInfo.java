@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DriverTradeInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4283634655542385539L;
+	private static final long serialVersionUID = 8859151549427262991L;
 
 	/**
 	 * 交易日期

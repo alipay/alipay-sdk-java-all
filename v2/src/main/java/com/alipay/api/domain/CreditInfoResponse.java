@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CreditInfoResponse extends AlipayObject {
 
-	private static final long serialVersionUID = 4289498147639196648L;
+	private static final long serialVersionUID = 3224634266132656559L;
 
 	/**
 	 * 芝麻信用下单页面地址

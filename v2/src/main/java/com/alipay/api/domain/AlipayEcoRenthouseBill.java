@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEcoRenthouseBill extends AlipayObject {
 
-	private static final long serialVersionUID = 3866635618482943766L;
+	private static final long serialVersionUID = 5195383337522159166L;
 
 	/**
 	 * 账单金额

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MemberCardUserTransactionDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 5512822585577938677L;
+	private static final long serialVersionUID = 5711371689848852917L;
 
 	/**
 	 * 储值总金额，单位元。

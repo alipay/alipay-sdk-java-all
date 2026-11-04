@@ -7,362 +7,366 @@ import com.alipay.api.internal.mapping.ApiField;
  * 气象参数查询标记
  *
  * @author auto create
- * @since 1.0, 2026-10-15 15:34:33
+ * @since 1.0, 2026-10-31 20:16:17
  */
 public class WeatherVariablesMark extends AlipayObject {
 
-	private static final long serialVersionUID = 1335865842371794739L;
+	private static final long serialVersionUID = 1528469765351823237L;
 
 	/**
-	 * 是否查询体感温度。true表示查询，false或未传表示不查询。支持短期天气预测。
+	 * 是否查询体感温度。true表示查询，false表示不查询，默认false。支持短期天气预测。
 	 */
 	@ApiField("apparent_temperature")
 	private Boolean apparentTemperature;
 
 	/**
-	 * 总云量的标记，true表示查询，默认false
+	 * 是否查询总云量。true表示查询，false表示不查询，默认false。
 	 */
 	@ApiField("cloud_cover")
 	private Boolean cloudCover;
 
 	/**
-	 * 高云量的标记，true表示查询，默认false
+	 * 是否查询高云量。true表示查询，false表示不查询，默认false。
 	 */
 	@ApiField("cloud_cover_high")
 	private Boolean cloudCoverHigh;
 
 	/**
-	 * 低云量的标记，true表示查询，默认false
+	 * 是否查询低云量。true表示查询，false表示不查询，默认false。
 	 */
 	@ApiField("cloud_cover_low")
 	private Boolean cloudCoverLow;
 
 	/**
-	 * 中云量的标记，true表示查询，默认false
+	 * 是否查询中云量。true表示查询，false表示不查询，默认false。
 	 */
 	@ApiField("cloud_cover_mid")
 	private Boolean cloudCoverMid;
 
 	/**
-	 * 地面两米处的露点温度的标记，true表示查询，默认false
+	 * 是否查询地面2米处露点温度。true表示查询，false表示不查询，默认false。
 	 */
 	@ApiField("dew_point_2m")
 	private Boolean dewPoint2m;
 
 	/**
-	 * 散射辐照的标记，true表示查询，默认false
+	 * 是否查询散射辐照。true表示查询，false表示不查询，默认false。
 	 */
 	@ApiField("diffuse_radiation")
 	private Boolean diffuseRadiation;
 
 	/**
-	 * 是否查询散射辐照瞬时值。true表示查询，false或未传表示不查询。支持短期天气预测。
+	 * 是否查询散射辐照瞬时值。true表示查询，false表示不查询，默认false。支持短期天气预测。
 	 */
 	@ApiField("diffuse_radiation_instant")
 	private Boolean diffuseRadiationInstant;
 
 	/**
-	 * 是否查询散射辐照平均值。true表示查询，false或未传表示不查询。支持短期天气预测。
+	 * 是否查询散射辐照平均值。true表示查询，false表示不查询，默认false。支持短期天气预测。
 	 */
 	@ApiField("diffuse_radiation_mean")
 	private Boolean diffuseRadiationMean;
 
 	/**
-	 * 直接法向量辐照的标记，true表示查询，默认false
+	 * 是否查询直接法向量辐照。true表示查询，false表示不查询，默认false。 当前字段已废弃(该字段已废弃，保留定义以兼容历史接口，新接入请勿使用。)
 	 */
 	@ApiField("direct_normal_irradiance")
+	@Deprecated
 	private Boolean directNormalIrradiance;
 
 	/**
-	 * 是否查询直接法向辐照瞬时值。true表示查询，false或未传表示不查询。支持短期天气预测。
+	 * 是否查询直接法向量辐照瞬时值。true表示查询，false表示不查询，默认false。支持短期天气预测。 当前字段已废弃(该字段已废弃，保留定义以兼容历史接口，新接入请勿使用。)
 	 */
 	@ApiField("direct_normal_irradiance_instant")
+	@Deprecated
 	private Boolean directNormalIrradianceInstant;
 
 	/**
-	 * 直接辐照的标记，true表示查询，默认false
+	 * 是否查询直接辐照。true表示查询，false表示不查询，默认false。
 	 */
 	@ApiField("direct_radiation")
 	private Boolean directRadiation;
 
 	/**
-	 * 是否查询直接辐照瞬时值。true表示查询，false或未传表示不查询。支持短期天气预测。
+	 * 是否查询直接辐照瞬时值。true表示查询，false表示不查询，默认false。支持短期天气预测。
 	 */
 	@ApiField("direct_radiation_instant")
 	private Boolean directRadiationInstant;
 
 	/**
-	 * 是否查询直接辐照平均值。true表示查询，false或未传表示不查询。支持短期天气预测。
+	 * 是否查询直接辐照平均值。true表示查询，false表示不查询，默认false。支持短期天气预测。
 	 */
 	@ApiField("direct_radiation_mean")
 	private Boolean directRadiationMean;
 
 	/**
-	 * 是否查询降水量。true表示查询，false或未传表示不查询。支持短期天气预测。
+	 * 是否查询降水量。true表示查询，false表示不查询，默认false。支持短期天气预测。
 	 */
 	@ApiField("precipitation")
 	private Boolean precipitation;
 
 	/**
-	 * 降雨概率的标记，true表示查询，默认false
+	 * 是否查询降雨概率。true表示查询，false表示不查询，默认false。
 	 */
 	@ApiField("precipitation_probability")
 	private Boolean precipitationProbability;
 
 	/**
-	 * 海平面大气压的标记，true表示查询，默认false
+	 * 是否查询海平面大气压。true表示查询，false表示不查询，默认false。
 	 */
 	@ApiField("pressure_msl")
 	private Boolean pressureMsl;
 
 	/**
-	 * 是否查询降雨量。true表示查询，false或未传表示不查询。支持短期天气预测。
+	 * 是否查询降雨量。true表示查询，false表示不查询，默认false。支持短期天气预测。 当前字段已废弃(该字段已废弃，保留定义以兼容历史接口，新接入请勿使用。)
 	 */
 	@ApiField("rain")
+	@Deprecated
 	private Boolean rain;
 
 	/**
-	 * 地面两米处的相对空气湿度标记，true表示查询，默认false
+	 * 是否查询地面2米处相对空气湿度。true表示查询，false表示不查询，默认false。
 	 */
 	@ApiField("relative_humidity_2m")
 	private Boolean relativeHumidity2m;
 
 	/**
-	 * 分钟级降水量（临近预报）,支持未来2小时的降雨预报数据。
+	 * 是否查询短临降水。true表示查询，false表示不查询，默认false。分钟级降水量（临近预报），支持未来2小时的降雨预报数据。
 	 */
 	@ApiField("short_term_rain")
 	private Boolean shortTermRain;
 
 	/**
-	 * 短波辐照的标记，true表示查询，默认false
+	 * 是否查询短波辐照。true表示查询，false表示不查询，默认false。
 	 */
 	@ApiField("shortwave_radiation")
 	private Boolean shortwaveRadiation;
 
 	/**
-	 * 是否查询短波辐照瞬时值。true表示查询，false或未传表示不查询。支持短期天气预测。
+	 * 是否查询短波辐照瞬时值。true表示查询，false表示不查询，默认false。支持短期天气预测。
 	 */
 	@ApiField("shortwave_radiation_instant")
 	private Boolean shortwaveRadiationInstant;
 
 	/**
-	 * 是否查询短波辐照平均值。true表示查询，false或未传表示不查询。支持短期天气预测。
+	 * 是否查询短波辐照平均值。true表示查询，false表示不查询，默认false。支持短期天气预测。
 	 */
 	@ApiField("shortwave_radiation_mean")
 	private Boolean shortwaveRadiationMean;
 
 	/**
-	 * 是否查询降雪量。true表示查询，false或未传表示不查询。支持短期天气预测。
+	 * 是否查询降雪量。true表示查询，false表示不查询，默认false。支持短期天气预测。 当前字段已废弃(该字段已废弃，保留定义以兼容历史接口，新接入请勿使用。)
 	 */
 	@ApiField("snowfall")
+	@Deprecated
 	private Boolean snowfall;
 
 	/**
-	 * 是否查询0至10厘米土壤水分。true表示查询，false或未传表示不查询。支持历史实测天气查询。
+	 * 是否查询0至10厘米土壤水分。true表示查询，false表示不查询，默认false。支持历史实测天气查询。
 	 */
 	@ApiField("soil_moisture_0_to_10")
 	private Boolean soilMoisture0To10;
 
 	/**
-	 * 是否查询0至5厘米土壤水分。true表示查询，false或未传表示不查询。支持历史实测天气查询。
+	 * 是否查询0至5厘米土壤水分。true表示查询，false表示不查询，默认false。支持历史实测天气查询。
 	 */
 	@ApiField("soil_moisture_0_to_5")
 	private Boolean soilMoisture0To5;
 
 	/**
-	 * 是否查询100至200厘米土壤水分。true表示查询，false或未传表示不查询。支持历史实测天气查询。
+	 * 是否查询100至200厘米土壤水分。true表示查询，false表示不查询，默认false。支持历史实测天气查询。
 	 */
 	@ApiField("soil_moisture_100_to_200")
 	private Boolean soilMoisture100To200;
 
 	/**
-	 * 是否查询10至40厘米土壤水分。true表示查询，false或未传表示不查询。支持历史实测天气查询。
+	 * 是否查询10至40厘米土壤水分。true表示查询，false表示不查询，默认false。支持历史实测天气查询。
 	 */
 	@ApiField("soil_moisture_10_to_40")
 	private Boolean soilMoisture10To40;
 
 	/**
-	 * 是否查询40至100厘米土壤水分。true表示查询，false或未传表示不查询。支持历史实测天气查询。
+	 * 是否查询40至100厘米土壤水分。true表示查询，false表示不查询，默认false。支持历史实测天气查询。
 	 */
 	@ApiField("soil_moisture_40_to_100")
 	private Boolean soilMoisture40To100;
 
 	/**
-	 * 是否查询10厘米土壤温度。true表示查询，false或未传表示不查询。支持历史实测天气查询。
+	 * 是否查询10厘米土壤温度。true表示查询，false表示不查询，默认false。支持历史实测天气查询。
 	 */
 	@ApiField("soil_temperature_10")
 	private Boolean soilTemperature10;
 
 	/**
-	 * 是否查询100厘米土壤温度。true表示查询，false或未传表示不查询。支持历史实测天气查询。
+	 * 是否查询100厘米土壤温度。true表示查询，false表示不查询，默认false。支持历史实测天气查询。
 	 */
 	@ApiField("soil_temperature_100")
 	private Boolean soilTemperature100;
 
 	/**
-	 * 是否查询200厘米土壤温度。true表示查询，false或未传表示不查询。支持历史实测天气查询。
+	 * 是否查询200厘米土壤温度。true表示查询，false表示不查询，默认false。支持历史实测天气查询。
 	 */
 	@ApiField("soil_temperature_200")
 	private Boolean soilTemperature200;
 
 	/**
-	 * 是否查询40厘米土壤温度。true表示查询，false或未传表示不查询。支持历史实测天气查询。
+	 * 是否查询40厘米土壤温度。true表示查询，false表示不查询，默认false。支持历史实测天气查询。
 	 */
 	@ApiField("soil_temperature_40")
 	private Boolean soilTemperature40;
 
 	/**
-	 * 是否查询5厘米土壤温度。true表示查询，false或未传表示不查询。支持历史实测天气查询。
+	 * 是否查询5厘米土壤温度。true表示查询，false表示不查询，默认false。支持历史实测天气查询。
 	 */
 	@ApiField("soil_temperature_5")
 	private Boolean soilTemperature5;
 
 	/**
-	 * 地表大气压的标记，true表示查询，默认false
+	 * 是否查询地表大气压。true表示查询，false表示不查询，默认false。
 	 */
 	@ApiField("surface_pressure")
 	private Boolean surfacePressure;
 
 	/**
-	 * 地面两米处的空气温度标记，true表示查询，默认false
+	 * 是否查询地面2米处空气温度。true表示查询，false表示不查询，默认false。
 	 */
 	@ApiField("temperature_2m")
 	private Boolean temperature2m;
 
 	/**
-	 * 是否查询100米U风速分量。true表示查询，false或未传表示不查询。支持短期天气预测。
+	 * 是否查询地面100米处U风速分量。true表示查询，false表示不查询，默认false。支持短期天气预测。
 	 */
 	@ApiField("u_wind_100m")
 	private Boolean uWind100m;
 
 	/**
-	 * 是否查询10米U风速分量。true表示查询，false或未传表示不查询。支持短期天气预测及历史实测。
+	 * 是否查询地面10米处U风速分量。true表示查询，false表示不查询，默认false。支持短期天气预测及历史实测。
 	 */
 	@ApiField("u_wind_10m")
 	private Boolean uWind10m;
 
 	/**
-	 * 是否查询120米U风速分量。true表示查询，false或未传表示不查询。支持短期天气预测。
+	 * 是否查询地面120米处U风速分量。true表示查询，false表示不查询，默认false。支持短期天气预测。
 	 */
 	@ApiField("u_wind_120m")
 	private Boolean uWind120m;
 
 	/**
-	 * 是否查询180米U风速分量。true表示查询，false或未传表示不查询。支持短期天气预测。
+	 * 是否查询地面180米处U风速分量。true表示查询，false表示不查询，默认false。支持短期天气预测。
 	 */
 	@ApiField("u_wind_180m")
 	private Boolean uWind180m;
 
 	/**
-	 * 是否查询80米U风速分量。true表示查询，false或未传表示不查询。支持短期天气预测。
+	 * 是否查询地面80米处U风速分量。true表示查询，false表示不查询，默认false。支持短期天气预测。
 	 */
 	@ApiField("u_wind_80m")
 	private Boolean uWind80m;
 
 	/**
-	 * 是否查询100米V风速分量。true表示查询，false或未传表示不查询。支持短期天气预测。
+	 * 是否查询地面100米处V风速分量。true表示查询，false表示不查询，默认false。支持短期天气预测。
 	 */
 	@ApiField("v_wind_100m")
 	private Boolean vWind100m;
 
 	/**
-	 * 是否查询10米V风速分量。true表示查询，false或未传表示不查询。支持短期天气预测及历史实测。
+	 * 是否查询地面10米处V风速分量。true表示查询，false表示不查询，默认false。支持短期天气预测及历史实测。
 	 */
 	@ApiField("v_wind_10m")
 	private Boolean vWind10m;
 
 	/**
-	 * 是否查询120米V风速分量。true表示查询，false或未传表示不查询。支持短期天气预测。
+	 * 是否查询地面120米处V风速分量。true表示查询，false表示不查询，默认false。支持短期天气预测。
 	 */
 	@ApiField("v_wind_120m")
 	private Boolean vWind120m;
 
 	/**
-	 * 是否查询180米V风速分量。true表示查询，false或未传表示不查询。支持短期天气预测。
+	 * 是否查询地面180米处V风速分量。true表示查询，false表示不查询，默认false。支持短期天气预测。
 	 */
 	@ApiField("v_wind_180m")
 	private Boolean vWind180m;
 
 	/**
-	 * 是否查询80米V风速分量。true表示查询，false或未传表示不查询。支持短期天气预测。
+	 * 是否查询地面80米处V风速分量。true表示查询，false表示不查询，默认false。支持短期天气预测。
 	 */
 	@ApiField("v_wind_80m")
 	private Boolean vWind80m;
 
 	/**
-	 * 是否查询天气代码。true表示查询，false或未传表示不查询。支持短期天气预测。
+	 * 是否查询天气代码。true表示查询，false表示不查询，默认false。支持短期天气预测。
 	 */
 	@ApiField("weather_code")
 	private Boolean weatherCode;
 
 	/**
-	 * 是否查询天气现象数值码。true表示查询，false或未传表示不查询。
+	 * 是否查询天气现象数值码。true表示查询，false表示不查询，默认false。
 	 */
 	@ApiField("weather_type_code")
 	private Boolean weatherTypeCode;
 
 	/**
-	 * 是否查询100米高度风向。true表示查询，false或未传表示不查询。支持短期天气预测。
+	 * 是否查询地面100米处风向。true表示查询，false表示不查询，默认false。支持短期天气预测。
 	 */
 	@ApiField("wind_direction_100m")
 	private Boolean windDirection100m;
 
 	/**
-	 * 地面10米处风向标记，true表示查询，默认false
+	 * 是否查询地面10米处风向。true表示查询，false表示不查询，默认false。
 	 */
 	@ApiField("wind_direction_10m")
 	private Boolean windDirection10m;
 
 	/**
-	 * 是否查询120米高度风向。true表示查询，false或未传表示不查询。支持短期天气预测。
+	 * 是否查询地面120米处风向。true表示查询，false表示不查询，默认false。支持短期天气预测。
 	 */
 	@ApiField("wind_direction_120m")
 	private Boolean windDirection120m;
 
 	/**
-	 * 是否查询180米高度风向。true表示查询，false或未传表示不查询。支持短期天气预测。
+	 * 是否查询地面180米处风向。true表示查询，false表示不查询，默认false。支持短期天气预测。
 	 */
 	@ApiField("wind_direction_180m")
 	private Boolean windDirection180m;
 
 	/**
-	 * 地面80米处风向的标记，true表示查询，默认false
+	 * 是否查询地面80米处风向。true表示查询，false表示不查询，默认false。
 	 */
 	@ApiField("wind_direction_80m")
 	private Boolean windDirection80m;
 
 	/**
-	 * 是否查询10米高度阵风。true表示查询，false或未传表示不查询。支持短期天气预测。
+	 * 是否查询地面10米处阵风。true表示查询，false表示不查询，默认false。支持短期天气预测。
 	 */
 	@ApiField("wind_gusts_10m")
 	private Boolean windGusts10m;
 
 	/**
-	 * 是否查询100米高度风速。true表示查询，false或未传表示不查询。支持短期天气预测。
+	 * 是否查询地面100米处风速。true表示查询，false表示不查询，默认false。支持短期天气预测。
 	 */
 	@ApiField("wind_speed_100m")
 	private Boolean windSpeed100m;
 
 	/**
-	 * 地面10米处风速标记，true表示查询，默认false
+	 * 是否查询地面10米处风速。true表示查询，false表示不查询，默认false。
 	 */
 	@ApiField("wind_speed_10m")
 	private Boolean windSpeed10m;
 
 	/**
-	 * 地面120米处风速标记，true表示查询，默认false
+	 * 是否查询地面120米处风速。true表示查询，false表示不查询，默认false。
 	 */
 	@ApiField("wind_speed_120m")
 	private Boolean windSpeed120m;
 
 	/**
-	 * 是否查询180米高度风速。true表示查询，false或未传表示不查询。支持短期天气预测。
+	 * 是否查询地面180米处风速。true表示查询，false表示不查询，默认false。支持短期天气预测。
 	 */
 	@ApiField("wind_speed_180m")
 	private Boolean windSpeed180m;
 
 	/**
-	 * 地面80米处风速的标记，true表示查询，默认false
+	 * 是否查询地面80米处风速。true表示查询，false表示不查询，默认false。
 	 */
 	@ApiField("wind_speed_80m")
 	private Boolean windSpeed80m;

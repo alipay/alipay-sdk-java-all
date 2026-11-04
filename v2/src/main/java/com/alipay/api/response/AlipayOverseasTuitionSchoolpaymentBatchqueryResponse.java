@@ -16,7 +16,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOverseasTuitionSchoolpaymentBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8412249662457365212L;
+	private static final long serialVersionUID = 2683386657145377938L;
 
 	/** 
 	 * 商户在支付宝开设的账号ID

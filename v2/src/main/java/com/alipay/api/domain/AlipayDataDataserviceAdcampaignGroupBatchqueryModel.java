@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayDataDataserviceAdcampaignGroupBatchqueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8782167888468518282L;
+	private static final long serialVersionUID = 4514571112457659735L;
 
 	/**
 	 * 出价方式类型

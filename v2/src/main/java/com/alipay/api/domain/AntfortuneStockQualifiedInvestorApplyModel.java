@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AntfortuneStockQualifiedInvestorApplyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7243251744388843843L;
+	private static final long serialVersionUID = 1168578198311353437L;
 
 	/**
 	 * 身份证号的md5值 32位 大写

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DivinationBizContextDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 7345557284518683671L;
+	private static final long serialVersionUID = 5125255278797694888L;
 
 	/**
 	 * 签文类别

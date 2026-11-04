@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RecycleAssessProductVO extends AlipayObject {
 
-	private static final long serialVersionUID = 5126214577898575952L;
+	private static final long serialVersionUID = 8492115961964476965L;
 
 	/**
 	 * 估价最高金额、固定价

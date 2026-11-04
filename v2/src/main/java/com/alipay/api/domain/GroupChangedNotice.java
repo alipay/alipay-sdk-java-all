@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class GroupChangedNotice extends AlipayObject {
 
-	private static final long serialVersionUID = 3389296754129642573L;
+	private static final long serialVersionUID = 5387664578963886912L;
 
 	/**
 	 * 消息创建时间

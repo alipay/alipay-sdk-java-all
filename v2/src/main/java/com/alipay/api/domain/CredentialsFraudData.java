@@ -12,7 +12,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CredentialsFraudData extends AlipayObject {
 
-	private static final long serialVersionUID = 5863313281855227451L;
+	private static final long serialVersionUID = 8785439891655174844L;
 
 	/**
 	 * Wallet所在设备的设备id映射的uuid。

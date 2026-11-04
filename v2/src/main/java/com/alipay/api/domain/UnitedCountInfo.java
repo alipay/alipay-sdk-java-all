@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class UnitedCountInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6837528573927842137L;
+	private static final long serialVersionUID = 4456752788818132389L;
 
 	/**
 	 * 日上限

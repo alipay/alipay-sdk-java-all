@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DistLogisticsInfoDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 3825379856283775673L;
+	private static final long serialVersionUID = 7143755252514817455L;
 
 	/**
 	 * 快递公司名称

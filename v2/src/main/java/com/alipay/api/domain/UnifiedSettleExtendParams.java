@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class UnifiedSettleExtendParams extends AlipayObject {
 
-	private static final long serialVersionUID = 3841718799348818865L;
+	private static final long serialVersionUID = 6573957299274468267L;
 
 	/**
 	 * 提现到银行卡备注

@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCloudCloudpromoTrainstationStopvehicleSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8731158593728755889L;
+	private static final long serialVersionUID = 6421129688258974663L;
 
 	/**
 	 * 停车照片链接，车辆状态是已停入，需要传该参数

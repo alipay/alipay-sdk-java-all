@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.data.dataservice.adcampaign.creative.batchquery request
  * 
  * @author auto create
- * @since 1.0, 2026-10-20 19:41:32
+ * @since 1.0, 2026-11-02 19:57:08
  */
 public class AlipayDataDataserviceAdcampaignCreativeBatchqueryRequest implements AlipayRequest<AlipayDataDataserviceAdcampaignCreativeBatchqueryResponse> {
 

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class InstallmentNoInfoDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 6757581777523282677L;
+	private static final long serialVersionUID = 2322371544676149298L;
 
 	/**
 	 * 当前分期数

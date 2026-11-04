@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class OpenApiOrganizationNodeInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1515486637635995718L;
+	private static final long serialVersionUID = 2146258973415526115L;
 
 	/**
 	 * 组织节点名称

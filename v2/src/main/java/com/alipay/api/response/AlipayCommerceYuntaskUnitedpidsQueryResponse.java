@@ -14,7 +14,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceYuntaskUnitedpidsQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8213146723447367781L;
+	private static final long serialVersionUID = 3387294196537482551L;
 
 	/** 
 	 * 返回该unitedId关联的pid列表

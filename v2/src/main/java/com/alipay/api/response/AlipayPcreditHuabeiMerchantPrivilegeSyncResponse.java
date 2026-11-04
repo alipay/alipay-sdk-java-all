@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayPcreditHuabeiMerchantPrivilegeSyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3117746387571945159L;
+	private static final long serialVersionUID = 4845437169998324232L;
 
 	
 

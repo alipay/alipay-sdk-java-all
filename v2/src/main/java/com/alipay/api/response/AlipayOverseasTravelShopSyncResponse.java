@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOverseasTravelShopSyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5864352976432941154L;
+	private static final long serialVersionUID = 4896379262762625587L;
 
 	/** 
 	 * 当前店铺业务状态。NORMAL：正常开业中；CLOSED

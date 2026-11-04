@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayFundTransMultistepQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7636311155824269313L;
+	private static final long serialVersionUID = 6546533941338786478L;
 
 	/** 
 	 * 订单明细

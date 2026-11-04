@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AppVersionInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 5642961487623426857L;
+	private static final long serialVersionUID = 3657567979134744125L;
 
 	/**
 	 * 版本号，一般为x.y.x格式，其中x、y、z都是数字

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceEducateSemesterInfoSaveModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8653586172143185654L;
+	private static final long serialVersionUID = 5175392995893361676L;
 
 	/**
 	 * 学期结束日期，格式：yyyyMMdd

@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenAtechspayToolQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5149349247192568713L;
+	private static final long serialVersionUID = 7717839921225968841L;
 
 	/** 
 	 * 诊断详情

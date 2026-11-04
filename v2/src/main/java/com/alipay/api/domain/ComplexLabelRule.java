@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ComplexLabelRule extends AlipayObject {
 
-	private static final long serialVersionUID = 6748681416769382968L;
+	private static final long serialVersionUID = 4372164699749311725L;
 
 	/**
 	 * 标签id

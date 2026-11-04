@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class NbDrawSize extends AlipayObject {
 
-	private static final long serialVersionUID = 2272162932819526115L;
+	private static final long serialVersionUID = 5653549454331589559L;
 
 	/**
 	 * 图片高度，单位像素

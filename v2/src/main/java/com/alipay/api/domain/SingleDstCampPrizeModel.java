@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SingleDstCampPrizeModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5399568743348534164L;
+	private static final long serialVersionUID = 1182219759312591575L;
 
 	/**
 	 * 预算id

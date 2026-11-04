@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DeliveryTemplateRule extends AlipayObject {
 
-	private static final long serialVersionUID = 1474713128785348215L;
+	private static final long serialVersionUID = 5263531791927412484L;
 
 	/**
 	 * 指定商家消息区域

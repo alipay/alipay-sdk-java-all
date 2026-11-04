@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class HmEquityInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1171374668215673584L;
+	private static final long serialVersionUID = 4359164915473255455L;
 
 	/**
 	 * 是否激活

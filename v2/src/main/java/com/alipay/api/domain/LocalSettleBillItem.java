@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class LocalSettleBillItem extends AlipayObject {
 
-	private static final long serialVersionUID = 8587552953861145263L;
+	private static final long serialVersionUID = 3471295993294192593L;
 
 	/**
 	 * 支付宝优惠（元）

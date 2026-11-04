@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class OmsItemDeleteReq extends AlipayObject {
 
-	private static final long serialVersionUID = 8536755266449894987L;
+	private static final long serialVersionUID = 1857136815588444655L;
 
 	/**
 	 * 系统注册账号名

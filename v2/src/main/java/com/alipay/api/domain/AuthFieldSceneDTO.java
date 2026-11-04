@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AuthFieldSceneDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 3129514984115943748L;
+	private static final long serialVersionUID = 3263731217796724878L;
 
 	/**
 	 * 场景CODE

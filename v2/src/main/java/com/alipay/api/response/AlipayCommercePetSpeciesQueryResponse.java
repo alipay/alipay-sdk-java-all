@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommercePetSpeciesQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3561335326974433767L;
+	private static final long serialVersionUID = 3779849378632222586L;
 
 	/** 
 	 * 宠物品种列表

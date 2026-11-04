@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ZFTWithholdingInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 3413815895638836944L;
+	private static final long serialVersionUID = 2355834352389238958L;
 
 	/**
 	 * 代扣签约场景码

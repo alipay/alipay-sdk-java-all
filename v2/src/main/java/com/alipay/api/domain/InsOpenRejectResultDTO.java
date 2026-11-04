@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class InsOpenRejectResultDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 5788851653396546543L;
+	private static final long serialVersionUID = 8144728727386984989L;
 
 	/**
 	 * 产品编码

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayMarketingCampaignCommoneventApplyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5885445776288393795L;
+	private static final long serialVersionUID = 6876566693371848858L;
 
 	/**
 	 * 与event关联的数据

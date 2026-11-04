@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class FxiaokeCreateOrUpdateLeadsPredictRecordItemRequest extends AlipayObject {
 
-	private static final long serialVersionUID = 4382352284418645823L;
+	private static final long serialVersionUID = 2238183289268673475L;
 
 	/**
 	 * 商品类目code

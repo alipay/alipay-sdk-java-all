@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayMarketingToolFengdieSitesBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2798314619588198763L;
+	private static final long serialVersionUID = 1221791452698186633L;
 
 	/** 
 	 * 获取云凤蝶站点列表返回值模型

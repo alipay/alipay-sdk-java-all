@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCloudFundWalletConsultResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7321684851534528355L;
+	private static final long serialVersionUID = 5737739576198325295L;
 
 	/** 
 	 * 实际可以提现/销户后退的金额，单位：元

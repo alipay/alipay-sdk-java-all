@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayEcoContractProcessDeleteModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8251247278927892984L;
+	private static final long serialVersionUID = 2552769586855512858L;
 
 	/**
 	 * MCCCode

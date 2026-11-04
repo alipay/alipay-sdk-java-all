@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCircularZftIndirectModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2735168439279444484L;
+	private static final long serialVersionUID = 8688345329841298949L;
 
 	/**
 	 * 默认结算账号

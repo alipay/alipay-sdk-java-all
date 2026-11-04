@@ -14,7 +14,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenMiniOrderCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1832298896183696744L;
+	private static final long serialVersionUID = 1444938691645615992L;
 
 	/** 
 	 * 芝麻信用创单相关参数

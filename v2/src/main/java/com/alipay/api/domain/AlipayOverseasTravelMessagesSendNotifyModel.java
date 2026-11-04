@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOverseasTravelMessagesSendNotifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7827859178316286676L;
+	private static final long serialVersionUID = 2546345585463923881L;
 
 	/**
 	 * 消息参数，钱包服务端使用该字段值去组装对应的模板参数

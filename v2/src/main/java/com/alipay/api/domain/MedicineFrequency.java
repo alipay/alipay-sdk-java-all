@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MedicineFrequency extends AlipayObject {
 
-	private static final long serialVersionUID = 7712155291977229365L;
+	private static final long serialVersionUID = 2791351188813465758L;
 
 	/**
 	 * 单次剂量数值（克）

@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 订单数据大字段，用于安全防控
  *
  * @author auto create
- * @since 1.0, 2025-12-15 10:37:42
+ * @since 1.0, 2026-10-29 10:20:10
  */
 public class FreightFlowOrderSupInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4769384145255171791L;
+	private static final long serialVersionUID = 7384916159381959515L;
 
 	/**
 	 * 收货人电话

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayMerchantSolcreditserviceprodDeductionorderCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5856988983549115558L;
+	private static final long serialVersionUID = 4147465147961385675L;
 
 	/**
 	 * 扣押金必填，不能大于押金剩余金额

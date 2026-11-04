@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AntfortuneQuotationPlateIndexQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3421561734687951929L;
+	private static final long serialVersionUID = 1668514353138728882L;
 
 	/** 
 	 * 用于返回板块的信息

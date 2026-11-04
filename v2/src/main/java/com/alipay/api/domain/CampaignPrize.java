@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class CampaignPrize extends AlipayObject {
 
-	private static final long serialVersionUID = 3143859664493643628L;
+	private static final long serialVersionUID = 8634136781365223379L;
 
 	/**
 	 * 用于标识活动可以享受的实际优惠的金额，单位元

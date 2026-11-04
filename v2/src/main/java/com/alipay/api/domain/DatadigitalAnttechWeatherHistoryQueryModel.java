@@ -9,17 +9,23 @@ import com.alipay.api.internal.mapping.ApiField;
  * 气象预测查询服务
  *
  * @author auto create
- * @since 1.0, 2026-10-15 15:34:33
+ * @since 1.0, 2026-10-31 20:16:17
  */
 public class DatadigitalAnttechWeatherHistoryQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7453263664649899337L;
+	private static final long serialVersionUID = 7417283928661766462L;
 
 	/**
 	 * 蚂蚁数科气象服务产品码，找蚂蚁数科运营同学获取
 	 */
 	@ApiField("agreement_code")
 	private String agreementCode;
+
+	/**
+	 * 查询地区的城市名称，支持全称或简称。
+	 */
+	@ApiField("city")
+	private String city;
 
 	/**
 	 * 查询气象的结束日期，忽略时分秒。
@@ -38,6 +44,12 @@ public class DatadigitalAnttechWeatherHistoryQueryModel extends AlipayObject {
 	private Date dateStart;
 
 	/**
+	 * 查询地区的区县名称，支持全称或简称。
+	 */
+	@ApiField("district")
+	private String district;
+
+	/**
 	 * 纬度，单位°
 	 */
 	@ApiField("latitude")
@@ -48,6 +60,12 @@ public class DatadigitalAnttechWeatherHistoryQueryModel extends AlipayObject {
 	 */
 	@ApiField("longitude")
 	private String longitude;
+
+	/**
+	 * 查询地区的省份名称，支持全称或简称。
+	 */
+	@ApiField("province")
+	private String province;
 
 	/**
 	 * 请求流水
@@ -74,6 +92,13 @@ public class DatadigitalAnttechWeatherHistoryQueryModel extends AlipayObject {
 		this.agreementCode = agreementCode;
 	}
 
+	public String getCity() {
+		return this.city;
+	}
+	public void setCity(String city) {
+		this.city = city;
+	}
+
 	public Date getDateEnd() {
 		return this.dateEnd;
 	}
@@ -88,6 +113,13 @@ public class DatadigitalAnttechWeatherHistoryQueryModel extends AlipayObject {
 		this.dateStart = dateStart;
 	}
 
+	public String getDistrict() {
+		return this.district;
+	}
+	public void setDistrict(String district) {
+		this.district = district;
+	}
+
 	public String getLatitude() {
 		return this.latitude;
 	}
@@ -100,6 +132,13 @@ public class DatadigitalAnttechWeatherHistoryQueryModel extends AlipayObject {
 	}
 	public void setLongitude(String longitude) {
 		this.longitude = longitude;
+	}
+
+	public String getProvince() {
+		return this.province;
+	}
+	public void setProvince(String province) {
+		this.province = province;
 	}
 
 	public String getRequestId() {

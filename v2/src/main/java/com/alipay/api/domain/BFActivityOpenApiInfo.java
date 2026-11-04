@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class BFActivityOpenApiInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 3216961617779832688L;
+	private static final long serialVersionUID = 5748445761697573336L;
 
 	/**
 	 * 活动收费配置信息

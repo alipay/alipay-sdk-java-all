@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceMedicalMedfollowupBadgeNotifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6823147352227777972L;
+	private static final long serialVersionUID = 3216877299727359985L;
 
 	/**
 	 * 动作

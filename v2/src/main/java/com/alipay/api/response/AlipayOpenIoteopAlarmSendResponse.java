@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenIoteopAlarmSendResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6439268111456174376L;
+	private static final long serialVersionUID = 4587259963549241324L;
 
 	
 

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class NfcPointRefreshExposureRule extends AlipayObject {
 
-	private static final long serialVersionUID = 2679465324415872192L;
+	private static final long serialVersionUID = 1291686335826163955L;
 
 	/**
 	 * 以刷新后的值决定是否展示进度条

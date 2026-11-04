@@ -9,11 +9,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 问诊订单变更同步域内互联网医院平台
  *
  * @author auto create
- * @since 1.0, 2026-09-28 18:27:54
+ * @since 1.0, 2026-10-31 17:18:03
  */
 public class AlipayCommerceMedicalHyInquiryorderSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3453181816849697893L;
+	private static final long serialVersionUID = 5738131753866547428L;
 
 	/**
 	 * 医生语音总结（音频文件链接）

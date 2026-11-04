@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AppItemVoucherQuerySendRuleInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 3135994413439286236L;
+	private static final long serialVersionUID = 8369393795243762295L;
 
 	/**
 	 * 是否做身份证号限制

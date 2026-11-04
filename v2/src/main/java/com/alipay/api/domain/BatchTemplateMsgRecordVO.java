@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BatchTemplateMsgRecordVO extends AlipayObject {
 
-	private static final long serialVersionUID = 5351656764777253644L;
+	private static final long serialVersionUID = 5263177829283717455L;
 
 	/**
 	 * 批量发送记录ID，唯一标识一次消息模板批量查询

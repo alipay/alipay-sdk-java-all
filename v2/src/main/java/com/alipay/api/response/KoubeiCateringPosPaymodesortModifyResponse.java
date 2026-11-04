@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class KoubeiCateringPosPaymodesortModifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4446521123332669253L;
+	private static final long serialVersionUID = 4127846855991355695L;
 
 	
 

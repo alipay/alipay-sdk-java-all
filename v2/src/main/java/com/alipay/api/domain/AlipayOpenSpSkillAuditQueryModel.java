@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOpenSpSkillAuditQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6741314538152415826L;
+	private static final long serialVersionUID = 3162521387786145449L;
 
 	/**
 	 * SKILL能力编码code

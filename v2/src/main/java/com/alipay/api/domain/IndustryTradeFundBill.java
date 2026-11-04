@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class IndustryTradeFundBill extends AlipayObject {
 
-	private static final long serialVersionUID = 4679486817127648873L;
+	private static final long serialVersionUID = 7647379591696783297L;
 
 	/**
 	 * 该支付工具类型所使用的金额

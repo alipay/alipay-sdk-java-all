@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: aft.finsecure.riskplus.security.policy.query request
  * 
  * @author auto create
- * @since 1.0, 2024-07-04 16:38:08
+ * @since 1.0, 2026-11-01 00:07:59
  */
 public class AftFinsecureRiskplusSecurityPolicyQueryRequest implements AlipayRequest<AftFinsecureRiskplusSecurityPolicyQueryResponse> {
 

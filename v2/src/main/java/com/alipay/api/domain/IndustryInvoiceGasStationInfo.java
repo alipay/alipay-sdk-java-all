@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 加油站特定要素明细
  *
  * @author auto create
- * @since 1.0, 2026-10-20 15:05:47
+ * @since 1.0, 2026-10-30 19:06:07
  */
 public class IndustryInvoiceGasStationInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 8221674356548921521L;
+	private static final long serialVersionUID = 3379618839819815717L;
 
 	/**
 	 * 支付渠道

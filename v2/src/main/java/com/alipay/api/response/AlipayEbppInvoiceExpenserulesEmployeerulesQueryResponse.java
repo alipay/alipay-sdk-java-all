@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayEbppInvoiceExpenserulesEmployeerulesQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5316825987171459716L;
+	private static final long serialVersionUID = 5738382944593826765L;
 
 	/** 
 	 * 员工已绑定费控规则列表

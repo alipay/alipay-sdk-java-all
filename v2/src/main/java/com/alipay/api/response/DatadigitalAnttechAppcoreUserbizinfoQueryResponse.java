@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class DatadigitalAnttechAppcoreUserbizinfoQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2353359427187189684L;
+	private static final long serialVersionUID = 2511974511989661881L;
 
 	/** 
 	 * 用户的供热信息，温度单位为摄氏度

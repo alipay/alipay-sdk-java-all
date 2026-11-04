@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipaySecurityProdFingerprintDeleteModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8341584666288545792L;
+	private static final long serialVersionUID = 1539446911438543889L;
 
 	/**
 	 * IFAA协议的版本，目前为2.0

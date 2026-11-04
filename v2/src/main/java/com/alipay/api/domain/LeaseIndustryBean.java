@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class LeaseIndustryBean extends AlipayObject {
 
-	private static final long serialVersionUID = 2848132668192126116L;
+	private static final long serialVersionUID = 1192314885853382464L;
 
 	/**
 	 * 商品可用的城市列表

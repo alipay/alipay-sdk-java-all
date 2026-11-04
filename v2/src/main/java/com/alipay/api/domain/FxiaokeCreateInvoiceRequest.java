@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class FxiaokeCreateInvoiceRequest extends AlipayObject {
 
-	private static final long serialVersionUID = 5749251147792712719L;
+	private static final long serialVersionUID = 4679365514364891821L;
 
 	/**
 	 * 附件

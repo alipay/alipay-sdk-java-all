@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CreateESignTaskFileVO extends AlipayObject {
 
-	private static final long serialVersionUID = 6354362825424259485L;
+	private static final long serialVersionUID = 1261539972342152675L;
 
 	/**
 	 * 文件唯一id 64 位

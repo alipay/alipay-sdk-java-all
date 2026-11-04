@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.ebpp.invoice.institution.expenserule.create response.
  * 
  * @author auto create
- * @since 1.0, 2026-09-08 19:22:54
+ * @since 1.0, 2026-10-30 10:03:01
  */
 public class AlipayEbppInvoiceInstitutionExpenseruleCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4593926379131524251L;
+	private static final long serialVersionUID = 8515315224788284537L;
 
 	/** 
 	 * 使用规则id

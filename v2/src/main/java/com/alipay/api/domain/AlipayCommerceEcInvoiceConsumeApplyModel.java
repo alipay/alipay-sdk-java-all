@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayCommerceEcInvoiceConsumeApplyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2859817814141593964L;
+	private static final long serialVersionUID = 3675933423175484122L;
 
 	/**
 	 * 支付宝交易号，可通过查询企业码账单详情获取

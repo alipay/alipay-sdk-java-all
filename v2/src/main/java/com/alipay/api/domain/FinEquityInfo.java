@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class FinEquityInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6455543856777997619L;
+	private static final long serialVersionUID = 3847915891573231221L;
 
 	/**
 	 * 权益有效期的结束时间，如不传则以约定时间为准

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class InvoiceTaskInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 2834722594218322356L;
+	private static final long serialVersionUID = 7271639445563613876L;
 
 	/**
 	 * 回票完成时间

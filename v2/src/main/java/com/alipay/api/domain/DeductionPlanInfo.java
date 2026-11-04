@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DeductionPlanInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 8584912591667954284L;
+	private static final long serialVersionUID = 2395955946739133842L;
 
 	/**
 	 * 凭证次序号

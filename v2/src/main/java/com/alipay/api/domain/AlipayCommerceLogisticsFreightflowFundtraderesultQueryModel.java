@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 货运企业支付收银台资金支付结果查询
  *
  * @author auto create
- * @since 1.0, 2025-11-13 11:22:41
+ * @since 1.0, 2026-10-29 10:20:10
  */
 public class AlipayCommerceLogisticsFreightflowFundtraderesultQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6171312141795994931L;
+	private static final long serialVersionUID = 2543283689484576922L;
 
 	/**
 	 * 创单时的biz_no

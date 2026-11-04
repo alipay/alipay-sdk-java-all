@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class InsurancePreAuthInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 8753777255981194174L;
+	private static final long serialVersionUID = 1646235587963381573L;
 
 	/**
 	 * 格式：yyyy-MM-dd HH:mm:ss

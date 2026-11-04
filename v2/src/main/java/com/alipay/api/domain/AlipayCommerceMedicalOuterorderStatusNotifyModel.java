@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceMedicalOuterorderStatusNotifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8237744715239586513L;
+	private static final long serialVersionUID = 7278696981349544537L;
 
 	/**
 	 * 咨询场景

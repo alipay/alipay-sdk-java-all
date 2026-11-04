@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceLotteryPresentlistQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8243881742261731545L;
+	private static final long serialVersionUID = 3488799776881337333L;
 
 	/**
 	 * 结束日期，格式为yyyyMMdd

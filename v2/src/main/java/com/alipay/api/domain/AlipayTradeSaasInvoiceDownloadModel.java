@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayTradeSaasInvoiceDownloadModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3242615584554411283L;
+	private static final long serialVersionUID = 4741948493569668299L;
 
 	/**
 	 * 发票下载类型1=PDF、2=OFD、3=XML

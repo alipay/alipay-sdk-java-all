@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SubMerchantModifyDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 8818573463743712112L;
+	private static final long serialVersionUID = 3299773166218222935L;
 
 	/**
 	 * 平台商模式，派单后真实的二级商户id

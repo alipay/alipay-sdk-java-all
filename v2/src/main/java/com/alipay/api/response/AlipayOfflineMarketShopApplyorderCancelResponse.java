@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOfflineMarketShopApplyorderCancelResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5137129654118589692L;
+	private static final long serialVersionUID = 6475841555715786314L;
 
 	/** 
 	 * 申请撤销成功接口同步返回的支付宝申请流水号。

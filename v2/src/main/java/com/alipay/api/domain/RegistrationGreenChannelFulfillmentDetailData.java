@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RegistrationGreenChannelFulfillmentDetailData extends AlipayObject {
 
-	private static final long serialVersionUID = 7413737155245189255L;
+	private static final long serialVersionUID = 3377255761765229129L;
 
 	/**
 	 * 就医信息

@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PayForPrivilegeUserRelation extends AlipayObject {
 
-	private static final long serialVersionUID = 4116759582947898263L;
+	private static final long serialVersionUID = 6166632563244147485L;
 
 	/**
 	 * 关系建立时间

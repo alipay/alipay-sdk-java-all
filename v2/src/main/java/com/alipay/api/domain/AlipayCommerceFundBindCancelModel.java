@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceFundBindCancelModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7694752119613548458L;
+	private static final long serialVersionUID = 3622898988962587881L;
 
 	/**
 	 * 需解绑的协议号

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PayConfig extends AlipayObject {
 
-	private static final long serialVersionUID = 6666731779516699688L;
+	private static final long serialVersionUID = 3569963711867342359L;
 
 	/**
 	 * 银行渠道模式。YES时必传，可选的字段枚举说明：{BANK:指定银行;BANK_CARD:指定银行卡；BIN:指定银行BIN}

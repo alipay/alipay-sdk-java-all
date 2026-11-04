@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AntArchiveIdentityCertificate extends AlipayObject {
 
-	private static final long serialVersionUID = 7226625746739926613L;
+	private static final long serialVersionUID = 2878567275217383169L;
 
 	/**
 	 * 证件名

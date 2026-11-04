@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MybankCreditSupplychainArUnsignModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2164889592837818776L;
+	private static final long serialVersionUID = 4391217893273971574L;
 
 	/**
 	 * 协议产品码

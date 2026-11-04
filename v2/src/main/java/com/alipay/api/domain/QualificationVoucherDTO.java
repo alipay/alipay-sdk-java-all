@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class QualificationVoucherDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 6727123893746779977L;
+	private static final long serialVersionUID = 7338953226828884672L;
 
 	/**
 	 * 可用金额，单位元

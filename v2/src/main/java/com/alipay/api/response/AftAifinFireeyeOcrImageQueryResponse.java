@@ -9,11 +9,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: aft.aifin.fireeye.ocr.image.query response.
  * 
  * @author auto create
- * @since 1.0, 2024-07-04 16:54:57
+ * @since 1.0, 2026-11-01 00:07:59
  */
 public class AftAifinFireeyeOcrImageQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8791626799524567893L;
+	private static final long serialVersionUID = 2121354978434654629L;
 
 	/** 
 	 * 识别结果字段，这个是一个JSON字符串

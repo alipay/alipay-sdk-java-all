@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CommonKeyword extends AlipayObject {
 
-	private static final long serialVersionUID = 1357699195176672764L;
+	private static final long serialVersionUID = 1119129844597777148L;
 
 	/**
 	 * 回传的值对应的参数名

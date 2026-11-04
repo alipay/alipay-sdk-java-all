@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class NxActivityVoucherInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 2633298169196158591L;
+	private static final long serialVersionUID = 2646621652599783899L;
 
 	/**
 	 * 商品LOGO地址。

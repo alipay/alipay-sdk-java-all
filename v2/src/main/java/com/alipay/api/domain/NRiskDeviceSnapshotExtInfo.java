@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class NRiskDeviceSnapshotExtInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 8276583345548663558L;
+	private static final long serialVersionUID = 4258428941739852588L;
 
 	/**
 	 * 设备关联的外部点位信息

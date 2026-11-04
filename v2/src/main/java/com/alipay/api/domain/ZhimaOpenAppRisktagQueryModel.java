@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ZhimaOpenAppRisktagQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7294314597446244735L;
+	private static final long serialVersionUID = 1634451217355552193L;
 
 	/**
 	 * 数据类型，风报标识，例 行政处罚，裁判文书

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class MybankEcnyWalletBindQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3856942328792826117L;
+	private static final long serialVersionUID = 6891443294225941157L;
 
 	/** 
 	 * 绑定协议编号

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AdConversionJoinWindow extends AlipayObject {
 
-	private static final long serialVersionUID = 4387494658655225217L;
+	private static final long serialVersionUID = 6783279717666546723L;
 
 	/**
 	 * ONE_DAY("1d", "1天"),

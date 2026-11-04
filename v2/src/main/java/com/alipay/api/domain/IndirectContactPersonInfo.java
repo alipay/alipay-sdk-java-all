@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class IndirectContactPersonInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 3161891623614749193L;
+	private static final long serialVersionUID = 5515641839964794712L;
 
 	/**
 	 * 联系人身份证件号。

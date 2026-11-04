@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RegressionInDomian extends AlipayObject {
 
-	private static final long serialVersionUID = 6473766367919227444L;
+	private static final long serialVersionUID = 1383692736591238511L;
 
 	/**
 	 * a下普通字段a

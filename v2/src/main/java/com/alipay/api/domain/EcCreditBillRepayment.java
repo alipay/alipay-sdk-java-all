@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class EcCreditBillRepayment extends AlipayObject {
 
-	private static final long serialVersionUID = 4411331421622389294L;
+	private static final long serialVersionUID = 5525843487914622319L;
 
 	/**
 	 * 银行借据单号

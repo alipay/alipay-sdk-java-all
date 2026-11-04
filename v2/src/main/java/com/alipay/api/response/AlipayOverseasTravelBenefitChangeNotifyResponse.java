@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOverseasTravelBenefitChangeNotifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1648361346156938294L;
+	private static final long serialVersionUID = 8798682481724382365L;
 
 	/** 
 	 * 收单站在gn的id

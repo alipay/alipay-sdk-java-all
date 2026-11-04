@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CopyrightMaterialFile extends AlipayObject {
 
-	private static final long serialVersionUID = 5451279666372128524L;
+	private static final long serialVersionUID = 7212216377448856656L;
 
 	/**
 	 * 授权文件通过上传接口上传后得到的文件id

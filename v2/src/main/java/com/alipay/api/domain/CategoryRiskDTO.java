@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CategoryRiskDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 1548776212289854941L;
+	private static final long serialVersionUID = 5862114333543934211L;
 
 	/**
 	 * 风控类目code，为必传字段

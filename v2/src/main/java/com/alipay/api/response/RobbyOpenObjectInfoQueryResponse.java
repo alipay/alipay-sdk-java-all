@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class RobbyOpenObjectInfoQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8158793694341679572L;
+	private static final long serialVersionUID = 5522385982554349955L;
 
 	/** 
 	 * null

@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class SubsidySimpleRequest extends AlipayObject {
 
-	private static final long serialVersionUID = 3516998299779331496L;
+	private static final long serialVersionUID = 8861575495721749436L;
 
 	/**
 	 * 收单模式（淘外场景使用）

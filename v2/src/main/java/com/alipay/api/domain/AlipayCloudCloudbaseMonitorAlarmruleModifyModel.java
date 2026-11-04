@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayCloudCloudbaseMonitorAlarmruleModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8399492979958773271L;
+	private static final long serialVersionUID = 2618975323752182326L;
 
 	/**
 	 * 报警级别

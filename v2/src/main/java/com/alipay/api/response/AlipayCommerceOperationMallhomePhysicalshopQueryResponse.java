@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceOperationMallhomePhysicalshopQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4683594959387351252L;
+	private static final long serialVersionUID = 4549979712288285159L;
 
 	/** 
 	 * 起始页

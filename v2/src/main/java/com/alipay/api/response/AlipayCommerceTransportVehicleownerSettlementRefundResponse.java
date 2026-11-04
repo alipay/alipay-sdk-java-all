@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceTransportVehicleownerSettlementRefundResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1265647993934225891L;
+	private static final long serialVersionUID = 1166224567254693692L;
 
 	/** 
 	 * 买家在支付宝的用户id

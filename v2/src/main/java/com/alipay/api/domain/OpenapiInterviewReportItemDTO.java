@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class OpenapiInterviewReportItemDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 5679389264265717781L;
+	private static final long serialVersionUID = 5138856182279883484L;
 
 	/**
 	 * 面试间ID

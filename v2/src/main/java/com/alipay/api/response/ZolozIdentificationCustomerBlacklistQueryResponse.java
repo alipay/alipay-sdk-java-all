@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class ZolozIdentificationCustomerBlacklistQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5179723424884952661L;
+	private static final long serialVersionUID = 1415512244875164443L;
 
 	/** 
 	 * 详细原因

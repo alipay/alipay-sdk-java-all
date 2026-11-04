@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class WriteoffOrderParam extends AlipayObject {
 
-	private static final long serialVersionUID = 8173116714559474552L;
+	private static final long serialVersionUID = 3788271356573726525L;
 
 	/**
 	 * 当前子订单是否已结清

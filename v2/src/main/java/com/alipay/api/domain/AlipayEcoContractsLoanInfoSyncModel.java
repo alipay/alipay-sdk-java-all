@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayEcoContractsLoanInfoSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8168263534446253748L;
+	private static final long serialVersionUID = 4159797852654734973L;
 
 	/**
 	 * 合约信息列表

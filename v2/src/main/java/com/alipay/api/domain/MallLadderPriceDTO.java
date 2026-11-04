@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MallLadderPriceDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 8572663679523722753L;
+	private static final long serialVersionUID = 4869435146352138219L;
 
 	/**
 	 * 阶梯价格关联的商品报价Id值

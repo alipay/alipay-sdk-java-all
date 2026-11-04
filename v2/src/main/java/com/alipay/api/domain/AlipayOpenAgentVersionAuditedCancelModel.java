@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOpenAgentVersionAuditedCancelModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4222855626145927191L;
+	private static final long serialVersionUID = 1785231859487592229L;
 
 	/**
 	 * 智能体版本号

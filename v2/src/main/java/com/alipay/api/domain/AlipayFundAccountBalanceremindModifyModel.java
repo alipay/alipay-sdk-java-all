@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayFundAccountBalanceremindModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1815335837124691727L;
+	private static final long serialVersionUID = 3559813718523838867L;
 
 	/**
 	 * 场景码，固定传：MODIFY_PLAN

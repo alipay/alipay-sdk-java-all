@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ETCRefundItemDto extends AlipayObject {
 
-	private static final long serialVersionUID = 4141496747221797256L;
+	private static final long serialVersionUID = 1211417649317947526L;
 
 	/**
 	 * 退款类目

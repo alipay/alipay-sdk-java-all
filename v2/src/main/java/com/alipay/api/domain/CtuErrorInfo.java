@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CtuErrorInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 8862428256288572644L;
+	private static final long serialVersionUID = 1338156691244977914L;
 
 	/**
 	 * ctu事件发送校验结果：

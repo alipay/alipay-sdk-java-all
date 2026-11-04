@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CodeCouponInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 8845382866243656485L;
+	private static final long serialVersionUID = 8224845938326185728L;
 
 	/**
 	 * 领取时间

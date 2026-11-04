@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipaySecurityRiskLicenseSuwenIdentifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4845733183982435739L;
+	private static final long serialVersionUID = 7832242773645635812L;
 
 	/** 
 	 * 素问工单id

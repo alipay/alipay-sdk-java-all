@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AntPcinstpromoPcinstpromoChannelvoucherSendModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7676218584186629783L;
+	private static final long serialVersionUID = 2238244991558571484L;
 
 	/**
 	 * P站配置的活动id

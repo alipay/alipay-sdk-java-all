@@ -7,17 +7,29 @@ import com.alipay.api.internal.mapping.ApiField;
  * 历史气象查询服务
  *
  * @author auto create
- * @since 1.0, 2026-10-15 15:38:37
+ * @since 1.0, 2026-10-31 20:16:41
  */
 public class DatadigitalAnttechWeatherFutureQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6567991645147745638L;
+	private static final long serialVersionUID = 7257961956186288527L;
 
 	/**
 	 * 蚂蚁数科气象服务产品码，找蚂蚁数科运营同学获取
 	 */
 	@ApiField("agreement_code")
 	private String agreementCode;
+
+	/**
+	 * 查询地区的城市名称，支持全称或简称。地区与经纬度二选一，同名地区请补充上级信息。
+	 */
+	@ApiField("city")
+	private String city;
+
+	/**
+	 * 查询地区的区县名称，支持全称或简称。地区与经纬度二选一，同名地区请补充上级信息。
+	 */
+	@ApiField("district")
+	private String district;
 
 	/**
 	 * 以今天为起点的需要预测天数,范围为 1 到 16 之间的整数，输入1则表示仅查询今天预测数据
@@ -44,6 +56,12 @@ public class DatadigitalAnttechWeatherFutureQueryModel extends AlipayObject {
 	private Long pastDays;
 
 	/**
+	 * 查询地区的省份名称，支持全称或简称。地区与经纬度二选一，同名地区请补充上级信息。
+	 */
+	@ApiField("province")
+	private String province;
+
+	/**
 	 * 请求ID
 	 */
 	@ApiField("request_id")
@@ -66,6 +84,20 @@ public class DatadigitalAnttechWeatherFutureQueryModel extends AlipayObject {
 	}
 	public void setAgreementCode(String agreementCode) {
 		this.agreementCode = agreementCode;
+	}
+
+	public String getCity() {
+		return this.city;
+	}
+	public void setCity(String city) {
+		this.city = city;
+	}
+
+	public String getDistrict() {
+		return this.district;
+	}
+	public void setDistrict(String district) {
+		this.district = district;
 	}
 
 	public Long getForecastDays() {
@@ -94,6 +126,13 @@ public class DatadigitalAnttechWeatherFutureQueryModel extends AlipayObject {
 	}
 	public void setPastDays(Long pastDays) {
 		this.pastDays = pastDays;
+	}
+
+	public String getProvince() {
+		return this.province;
+	}
+	public void setProvince(String province) {
+		this.province = province;
 	}
 
 	public String getRequestId() {

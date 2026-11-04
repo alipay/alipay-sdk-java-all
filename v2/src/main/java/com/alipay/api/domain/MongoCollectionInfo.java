@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MongoCollectionInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 8735865132389893916L;
+	private static final long serialVersionUID = 5172362898467154222L;
 
 	/**
 	 * 集合名称

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEbppIndustrySalaryAccountbalanceQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2422371628123916836L;
+	private static final long serialVersionUID = 8676217566493266844L;
 
 	/**
 	 * 卡号类型

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class Roadinter extends AlipayObject {
 
-	private static final long serialVersionUID = 1173489853962439236L;
+	private static final long serialVersionUID = 4855454225556326564L;
 
 	/**
 	 * 输入点相对路口的方位

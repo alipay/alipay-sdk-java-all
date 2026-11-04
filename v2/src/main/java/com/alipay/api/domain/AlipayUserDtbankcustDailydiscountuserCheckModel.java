@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayUserDtbankcustDailydiscountuserCheckModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6874155523912288553L;
+	private static final long serialVersionUID = 7636835854259763951L;
 
 	/**
 	 * 用户在支付宝实名认证过的支付宝账号

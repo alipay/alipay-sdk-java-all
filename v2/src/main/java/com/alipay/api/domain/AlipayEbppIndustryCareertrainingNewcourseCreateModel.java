@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 创建职业培训课程信息V2
  *
  * @author auto create
- * @since 1.0, 2026-08-27 09:48:04
+ * @since 1.0, 2026-11-01 15:12:58
  */
 public class AlipayEbppIndustryCareertrainingNewcourseCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4846138368878666983L;
+	private static final long serialVersionUID = 8371461988618113517L;
 
 	/**
 	 * null
@@ -187,6 +187,18 @@ public class AlipayEbppIndustryCareertrainingNewcourseCreateModel extends Alipay
 	private Boolean ptProvideVenueAndEquipment;
 
 	/**
+	 * 购买完成文案
+	 */
+	@ApiField("purchase_complete_text")
+	private String purchaseCompleteText;
+
+	/**
+	 * 购买开关
+	 */
+	@ApiField("purchase_switch")
+	private Boolean purchaseSwitch;
+
+	/**
 	 * 关联程度
 	 */
 	@ApiField("relation_degree")
@@ -255,7 +267,7 @@ public class AlipayEbppIndustryCareertrainingNewcourseCreateModel extends Alipay
 	private Long vcMinutes;
 
 	/**
-	 * 视频课-有效期单位，月或年
+	 * 视频课-有效期单位，日或月或年
 	 */
 	@ApiField("vc_validity_unit")
 	private String vcValidityUnit;
@@ -453,6 +465,20 @@ public class AlipayEbppIndustryCareertrainingNewcourseCreateModel extends Alipay
 	}
 	public void setPtProvideVenueAndEquipment(Boolean ptProvideVenueAndEquipment) {
 		this.ptProvideVenueAndEquipment = ptProvideVenueAndEquipment;
+	}
+
+	public String getPurchaseCompleteText() {
+		return this.purchaseCompleteText;
+	}
+	public void setPurchaseCompleteText(String purchaseCompleteText) {
+		this.purchaseCompleteText = purchaseCompleteText;
+	}
+
+	public Boolean getPurchaseSwitch() {
+		return this.purchaseSwitch;
+	}
+	public void setPurchaseSwitch(Boolean purchaseSwitch) {
+		this.purchaseSwitch = purchaseSwitch;
 	}
 
 	public String getRelationDegree() {

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.commerce.rent.order.aftersale.create request
  * 
  * @author auto create
- * @since 1.0, 2026-06-15 11:02:56
+ * @since 1.0, 2026-11-02 14:28:02
  */
 public class AlipayCommerceRentOrderAftersaleCreateRequest implements AlipayRequest<AlipayCommerceRentOrderAftersaleCreateResponse> {
 

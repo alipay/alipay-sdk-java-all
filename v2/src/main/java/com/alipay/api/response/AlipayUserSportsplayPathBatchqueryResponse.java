@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayUserSportsplayPathBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3723267774921526892L;
+	private static final long serialVersionUID = 1135382257711156547L;
 
 	/** 
 	 * 路线列表

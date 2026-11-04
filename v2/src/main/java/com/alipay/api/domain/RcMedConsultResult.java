@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class RcMedConsultResult extends AlipayObject {
 
-	private static final long serialVersionUID = 1256379368873453484L;
+	private static final long serialVersionUID = 1392861649491794497L;
 
 	/**
 	 * 素问医疗信息咨询结果

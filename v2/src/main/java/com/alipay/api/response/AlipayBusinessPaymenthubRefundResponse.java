@@ -14,7 +14,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayBusinessPaymenthubRefundResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3149274533696572423L;
+	private static final long serialVersionUID = 4671388997778843722L;
 
 	/** 
 	 * 聚合支付的支付渠道，支付宝分配。

@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ExpenseQuotaInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 8746526341154121186L;
+	private static final long serialVersionUID = 3159258394648689448L;
 
 	/**
 	 * 额度对应的币种

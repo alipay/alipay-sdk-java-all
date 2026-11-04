@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayOpenIotmbsImageModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1662343147832325379L;
+	private static final long serialVersionUID = 1414586772125566385L;
 
 	/**
 	 * 配置的图片id列表

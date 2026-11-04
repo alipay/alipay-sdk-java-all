@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayEbppIndustryEducertifyTokenCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6536714294167834275L;
+	private static final long serialVersionUID = 6687894495715126357L;
 
 	/** 
 	 * 学历认证票据,有效期2小时

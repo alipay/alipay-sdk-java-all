@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class TrendDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 3226831876756329558L;
+	private static final long serialVersionUID = 8394357971991986825L;
 
 	/**
 	 * 成交额：根据所属市场，A股元，港股港币元

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEcoEprintTokenRefreshModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1167251585584493755L;
+	private static final long serialVersionUID = 8427844497539255123L;
 
 	/**
 	 * 应用ID

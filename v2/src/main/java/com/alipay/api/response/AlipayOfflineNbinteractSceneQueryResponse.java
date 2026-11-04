@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOfflineNbinteractSceneQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5215346318272475514L;
+	private static final long serialVersionUID = 8446325729854482485L;
 
 	/** 
 	 * 设备互动链接绑定状态

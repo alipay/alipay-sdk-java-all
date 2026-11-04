@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CoreMaterialPoData extends AlipayObject {
 
-	private static final long serialVersionUID = 4822469589773253689L;
+	private static final long serialVersionUID = 2556973952673349456L;
 
 	/**
 	 * 已到货数量，单位是个

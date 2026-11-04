@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ActivityCopyResult extends AlipayObject {
 
-	private static final long serialVersionUID = 3573532582132344699L;
+	private static final long serialVersionUID = 4312124167578362725L;
 
 	/**
 	 * 活动权益复制内容，和入参中copy_content相对应，表示其执行结果

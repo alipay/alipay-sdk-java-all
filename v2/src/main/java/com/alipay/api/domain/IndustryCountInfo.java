@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class IndustryCountInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4781866257558921187L;
+	private static final long serialVersionUID = 6691779885142384336L;
 
 	/**
 	 * 集团成员行业分布

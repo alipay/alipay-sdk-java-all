@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MybankPaymentTradeBankRootQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8188765237216448526L;
+	private static final long serialVersionUID = 1889141946754454188L;
 
 	/**
 	 * 支持全称，或部分名称

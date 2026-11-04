@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.commerce.medical.authinfo.auth.query request
  * 
  * @author auto create
- * @since 1.0, 2024-11-05 10:52:20
+ * @since 1.0, 2026-11-02 15:04:34
  */
 public class AlipayCommerceMedicalAuthinfoAuthQueryRequest implements AlipayRequest<AlipayCommerceMedicalAuthinfoAuthQueryResponse> {
 

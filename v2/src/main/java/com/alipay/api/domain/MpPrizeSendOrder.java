@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MpPrizeSendOrder extends AlipayObject {
 
-	private static final long serialVersionUID = 8639932243926448771L;
+	private static final long serialVersionUID = 7327317234152971487L;
 
 	/**
 	 * 活动id

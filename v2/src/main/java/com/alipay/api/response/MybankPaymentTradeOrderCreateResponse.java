@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class MybankPaymentTradeOrderCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8812499694516954998L;
+	private static final long serialVersionUID = 3698375853888959699L;
 
 	
 

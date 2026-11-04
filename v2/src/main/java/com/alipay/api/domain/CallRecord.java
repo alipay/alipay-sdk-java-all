@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CallRecord extends AlipayObject {
 
-	private static final long serialVersionUID = 2268617242489484293L;
+	private static final long serialVersionUID = 3625846899745332877L;
 
 	/**
 	 * 通话ID

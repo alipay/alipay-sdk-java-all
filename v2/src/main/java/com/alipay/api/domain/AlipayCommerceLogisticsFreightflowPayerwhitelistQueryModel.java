@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 运企付_入金通知付方白名单查询
  *
  * @author auto create
- * @since 1.0, 2026-01-06 11:42:42
+ * @since 1.0, 2026-10-29 10:20:11
  */
 public class AlipayCommerceLogisticsFreightflowPayerwhitelistQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8461191154135172127L;
+	private static final long serialVersionUID = 2464236969911147729L;
 
 	/**
 	 * 白名单中的单个元素类型不填时，则把owner_account_no下面所有的白名单列表返回，如填写则按照此类型过滤

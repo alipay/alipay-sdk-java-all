@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: anttech.data.collect.blockchain.sync request
  * 
  * @author auto create
- * @since 1.0, 2019-12-02 22:32:02
+ * @since 1.0, 2026-11-01 00:04:48
  */
 public class AnttechDataCollectBlockchainSyncRequest implements AlipayRequest<AnttechDataCollectBlockchainSyncResponse> {
 

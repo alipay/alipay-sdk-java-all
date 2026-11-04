@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.medical.medinqp.packagemateria.create response.
  * 
  * @author auto create
- * @since 1.0, 2026-10-21 13:57:58
+ * @since 1.0, 2026-10-30 15:12:38
  */
 public class AlipayCommerceMedicalMedinqpPackagemateriaCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7381529927874561542L;
+	private static final long serialVersionUID = 1867123768355598226L;
 
 	/** 
 	 * 画眉渲染返回的海报图 URL

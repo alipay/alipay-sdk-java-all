@@ -7,11 +7,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.user.agreement.delegation.cancel response.
  * 
  * @author auto create
- * @since 1.0, 2026-10-19 15:42:48
+ * @since 1.0, 2026-11-02 16:12:59
  */
 public class AlipayUserAgreementDelegationCancelResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4587967276943218397L;
+	private static final long serialVersionUID = 1143124588413254957L;
 
 	
 

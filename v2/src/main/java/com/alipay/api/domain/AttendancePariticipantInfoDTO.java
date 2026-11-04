@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AttendancePariticipantInfoDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 2582631527681513679L;
+	private static final long serialVersionUID = 1824266968211828883L;
 
 	/**
 	 * 主体补充参数

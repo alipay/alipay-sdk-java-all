@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 货运企业支付吱口令生成
  *
  * @author auto create
- * @since 1.0, 2026-05-11 17:07:45
+ * @since 1.0, 2026-10-29 10:20:11
  */
 public class AlipayCommerceLogisticsFreightflowShakecodeCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3387774448188391122L;
+	private static final long serialVersionUID = 4437193544435496518L;
 
 	/**
 	 * 业务场景

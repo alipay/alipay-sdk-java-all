@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayUserAigcDiyitemConsultModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4667353593864755565L;
+	private static final long serialVersionUID = 8665335539957983526L;
 
 	/**
 	 * 支付宝AIGC订单ID

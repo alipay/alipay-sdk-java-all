@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceHotelLockerUserinfoSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3429234538366627952L;
+	private static final long serialVersionUID = 7592592446135625831L;
 
 	/**
 	 * 用户支付宝openid

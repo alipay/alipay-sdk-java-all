@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class CloudbusPredictResult extends AlipayObject {
 
-	private static final long serialVersionUID = 2731812319914397565L;
+	private static final long serialVersionUID = 7569911252861571713L;
 
 	/**
 	 * 执行任务状态描述

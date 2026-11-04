@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class JointAccountQuotaRespDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 6442264739625257887L;
+	private static final long serialVersionUID = 2894155717285494536L;
 
 	/**
 	 * 额度生效起始日期，精确到分钟。

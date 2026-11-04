@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class KbOrderShopModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5786229384736258763L;
+	private static final long serialVersionUID = 8368799641415383326L;
 
 	/**
 	 * 门店ID

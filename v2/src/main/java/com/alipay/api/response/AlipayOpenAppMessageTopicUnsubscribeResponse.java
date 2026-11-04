@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenAppMessageTopicUnsubscribeResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8191195519532682825L;
+	private static final long serialVersionUID = 5367462842689644294L;
 
 	
 

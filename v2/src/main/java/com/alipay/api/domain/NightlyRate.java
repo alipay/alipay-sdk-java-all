@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class NightlyRate extends AlipayObject {
 
-	private static final long serialVersionUID = 2797228892454748187L;
+	private static final long serialVersionUID = 6494113859895624936L;
 
 	/**
 	 * 加床价

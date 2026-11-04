@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayUserAccountFreezeGetResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4773412861279831644L;
+	private static final long serialVersionUID = 6877314395476699226L;
 
 	/** 
 	 * 冻结金额列表

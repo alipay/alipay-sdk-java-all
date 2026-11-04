@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BookTimeParam extends AlipayObject {
 
-	private static final long serialVersionUID = 3676144464761723565L;
+	private static final long serialVersionUID = 2334518891528689365L;
 
 	/**
 	 * 修改后的预约结束时间

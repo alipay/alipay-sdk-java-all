@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayEcoTextVoiceNotifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3254411885789851176L;
+	private static final long serialVersionUID = 1765183744386269575L;
 
 	/**
 	 * 语音回调列表

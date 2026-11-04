@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class HbmtActivityInfoVO extends AlipayObject {
 
-	private static final long serialVersionUID = 7676753592525271746L;
+	private static final long serialVersionUID = 4118347397451396972L;
 
 	/**
 	 * 活动通用描述

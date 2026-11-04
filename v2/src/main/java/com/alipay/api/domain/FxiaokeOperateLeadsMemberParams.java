@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class FxiaokeOperateLeadsMemberParams extends AlipayObject {
 
-	private static final long serialVersionUID = 7213527667498128289L;
+	private static final long serialVersionUID = 4684765289172119349L;
 
 	/**
 	 * 纷享销客商机成员主键

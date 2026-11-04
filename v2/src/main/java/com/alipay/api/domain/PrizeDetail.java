@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PrizeDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 2396174242259897456L;
+	private static final long serialVersionUID = 5484111138295575986L;
 
 	/**
 	 * 中奖时间

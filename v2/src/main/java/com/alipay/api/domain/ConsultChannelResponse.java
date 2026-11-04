@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ConsultChannelResponse extends AlipayObject {
 
-	private static final long serialVersionUID = 6694331576327568648L;
+	private static final long serialVersionUID = 1691799116389534971L;
 
 	/**
 	 * 渠道

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CountInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 5248314846157762638L;
+	private static final long serialVersionUID = 5219955887787953582L;
 
 	/**
 	 * 飞猪内容id

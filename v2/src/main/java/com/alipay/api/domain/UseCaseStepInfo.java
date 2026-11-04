@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class UseCaseStepInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 5388876283633116731L;
+	private static final long serialVersionUID = 5276321729279889163L;
 
 	/**
 	 * 方法描述

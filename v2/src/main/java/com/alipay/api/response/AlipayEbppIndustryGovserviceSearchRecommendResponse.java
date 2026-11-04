@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayEbppIndustryGovserviceSearchRecommendResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8543347417922445597L;
+	private static final long serialVersionUID = 7181884433126874812L;
 
 	/** 
 	 * 搜到的服务列表

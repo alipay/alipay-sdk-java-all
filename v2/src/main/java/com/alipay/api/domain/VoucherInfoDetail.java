@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class VoucherInfoDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 4526388349361385776L;
+	private static final long serialVersionUID = 4873573388248367593L;
 
 	/**
 	 * ISTORE拿铁满50减10券

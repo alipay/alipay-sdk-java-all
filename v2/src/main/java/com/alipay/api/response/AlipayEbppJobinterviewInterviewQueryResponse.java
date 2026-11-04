@@ -8,6 +8,7 @@ import com.alipay.api.domain.DetectionDetail;
 import com.alipay.api.domain.EliminationRuleDetailItem;
 import com.alipay.api.domain.QuestionDetails;
 import com.alipay.api.domain.ReportUrlItem;
+import com.alipay.api.domain.SocialRiskInfo;
 
 import com.alipay.api.AlipayResponse;
 
@@ -15,11 +16,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.ebpp.jobinterview.interview.query response.
  * 
  * @author auto create
- * @since 1.0, 2026-09-08 19:12:52
+ * @since 1.0, 2026-11-02 22:02:59
  */
 public class AlipayEbppJobinterviewInterviewQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6431833265257388734L;
+	private static final long serialVersionUID = 2441932527833293523L;
 
 	/** 
 	 * 候选人基本信息
@@ -128,6 +129,12 @@ public class AlipayEbppJobinterviewInterviewQueryResponse extends AlipayResponse
 	 */
 	@ApiField("score")
 	private Long score;
+
+	/** 
+	 * 社会风险明细
+	 */
+	@ApiField("social_risk_info")
+	private SocialRiskInfo socialRiskInfo;
 
 	/** 
 	 * 面试状态（对外 6 态：REGISTERED/OPENED/IN_PROGRESS/SUBMITTED/SCORING/FINISHED/CANCELED/NOT_CREATED）
@@ -259,6 +266,13 @@ public class AlipayEbppJobinterviewInterviewQueryResponse extends AlipayResponse
 	}
 	public Long getScore( ) {
 		return this.score;
+	}
+
+	public void setSocialRiskInfo(SocialRiskInfo socialRiskInfo) {
+		this.socialRiskInfo = socialRiskInfo;
+	}
+	public SocialRiskInfo getSocialRiskInfo( ) {
+		return this.socialRiskInfo;
 	}
 
 	public void setStatus(String status) {

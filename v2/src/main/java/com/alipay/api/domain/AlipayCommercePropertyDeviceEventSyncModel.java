@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommercePropertyDeviceEventSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5267428414527974317L;
+	private static final long serialVersionUID = 1548624369187659746L;
 
 	/**
 	 * 设备SN，唯一标识触发事件的门禁设备。

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class LogisticsFacadeResponse extends AlipayObject {
 
-	private static final long serialVersionUID = 8114418811274579139L;
+	private static final long serialVersionUID = 2569854784858726969L;
 
 	/**
 	 * 物流状态

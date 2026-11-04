@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PayForPrivilegeRechargeCardUseLog extends AlipayObject {
 
-	private static final long serialVersionUID = 4693143123155155155L;
+	private static final long serialVersionUID = 5374323557692521741L;
 
 	/**
 	 * 交易总金额

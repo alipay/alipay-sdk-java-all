@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOpenIotbpaasDevicebindApplyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7365735224413262541L;
+	private static final long serialVersionUID = 4688779266623166365L;
 
 	/**
 	 * 绑定token，用于查询绑定状态

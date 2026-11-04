@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceTransportEbikerentalDiscountPreconsultResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1552336596968344235L;
+	private static final long serialVersionUID = 6566898978395565679L;
 
 	/** 
 	 * 订单优惠金额，单位元

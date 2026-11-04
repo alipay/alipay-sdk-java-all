@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class Terminal extends AlipayObject {
 
-	private static final long serialVersionUID = 7817143815312996621L;
+	private static final long serialVersionUID = 7746419423585658942L;
 
 	/**
 	 * 终端运行环境MAC地址列表，多个用“,”分割

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceEducateSchoolcardOrderSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8726312866757323349L;
+	private static final long serialVersionUID = 2347734399866887617L;
 
 	/**
 	 * 实际金额（总支付金额），单位为【元】

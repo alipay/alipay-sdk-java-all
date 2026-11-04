@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * null
  *
  * @author auto create
- * @since 1.0, 2026-10-28 09:55:29
+ * @since 1.0, 2026-10-31 20:17:58
  */
 public class WeatherAlertDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 4832661179912384312L;
+	private static final long serialVersionUID = 4237694169284284416L;
 
 	/**
 	 * 平台极端天气预警 code，与外部数据源 eventType.code 一对一映射，用于标识预警事件类型。

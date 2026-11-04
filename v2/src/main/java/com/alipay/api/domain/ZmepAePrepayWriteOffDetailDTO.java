@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ZmepAePrepayWriteOffDetailDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 7333826268864856947L;
+	private static final long serialVersionUID = 3428454357186696461L;
 
 	/**
 	 * 子单是否结清

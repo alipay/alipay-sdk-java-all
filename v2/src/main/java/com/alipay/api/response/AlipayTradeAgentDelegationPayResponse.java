@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.trade.agent.delegation.pay response.
  * 
  * @author auto create
- * @since 1.0, 2026-09-14 17:08:56
+ * @since 1.0, 2026-11-02 17:37:58
  */
 public class AlipayTradeAgentDelegationPayResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2834739936858293681L;
+	private static final long serialVersionUID = 8773756552174991651L;
 
 	/** 
 	 * 支付宝交易号

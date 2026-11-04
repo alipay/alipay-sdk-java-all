@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayFundCardGenerateCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8541623875194726866L;
+	private static final long serialVersionUID = 5755141461928254237L;
 
 	/** 
 	 * 接收制卡请求落地之后的返回的支付宝制卡单号

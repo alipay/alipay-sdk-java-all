@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class KmsBakingCheckDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 1753291628698422684L;
+	private static final long serialVersionUID = 3849224381454367124L;
 
 	/**
 	 * 回传结束时间，格式yyyy-MM-dd HH:mm:ss

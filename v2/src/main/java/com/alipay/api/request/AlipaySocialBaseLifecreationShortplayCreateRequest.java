@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.social.base.lifecreation.shortplay.create request
  * 
  * @author auto create
- * @since 1.0, 2026-10-21 11:23:00
+ * @since 1.0, 2026-10-29 16:57:58
  */
 public class AlipaySocialBaseLifecreationShortplayCreateRequest implements AlipayRequest<AlipaySocialBaseLifecreationShortplayCreateResponse> {
 

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DutyResidueAmount extends AlipayObject {
 
-	private static final long serialVersionUID = 4521669537774715222L;
+	private static final long serialVersionUID = 7746635128899999497L;
 
 	/**
 	 * 保障详情

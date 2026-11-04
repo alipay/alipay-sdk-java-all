@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceAsiangamesHotelstatusQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6153792729641292578L;
+	private static final long serialVersionUID = 4814386971978173913L;
 
 	/**
 	 * 当前页码，不传默认为1

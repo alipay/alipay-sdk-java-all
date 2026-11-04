@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AftersaleSerialInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6358566967612869224L;
+	private static final long serialVersionUID = 7374964753457915871L;
 
 	/**
 	 * 支付宝侧的凭证核销次序号

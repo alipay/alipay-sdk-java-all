@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.trade.subscription.create response.
  * 
  * @author auto create
- * @since 1.0, 2026-10-21 16:13:39
+ * @since 1.0, 2026-10-30 17:17:59
  */
 public class AlipayTradeSubscriptionCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5864512282399461951L;
+	private static final long serialVersionUID = 8736348356376474695L;
 
 	/** 
 	 * 长链，适用于跳转拉起支付宝端

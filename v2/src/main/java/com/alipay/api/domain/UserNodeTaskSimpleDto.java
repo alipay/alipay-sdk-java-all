@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class UserNodeTaskSimpleDto extends AlipayObject {
 
-	private static final long serialVersionUID = 5523464316192229494L;
+	private static final long serialVersionUID = 6528182155783452637L;
 
 	/**
 	 * 服务商额外配置信息

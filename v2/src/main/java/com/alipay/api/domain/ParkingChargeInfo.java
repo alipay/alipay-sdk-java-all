@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ParkingChargeInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1215645123961843261L;
+	private static final long serialVersionUID = 2467296446158988852L;
 
 	/**
 	 * 计费金额；单位元；

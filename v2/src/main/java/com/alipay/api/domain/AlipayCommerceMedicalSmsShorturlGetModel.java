@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceMedicalSmsShorturlGetModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6471253422419394557L;
+	private static final long serialVersionUID = 1158861318996277289L;
 
 	/**
 	 * 如果身份类型是IDENTITY_CARD，这个必填

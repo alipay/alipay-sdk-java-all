@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MyBkAccountVO extends AlipayObject {
 
-	private static final long serialVersionUID = 1229731835211654221L;
+	private static final long serialVersionUID = 5297368722237383925L;
 
 	/**
 	 * 账号外标，如支付宝登录号

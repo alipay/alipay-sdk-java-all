@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOverseasTravelRateBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2345559899662425395L;
+	private static final long serialVersionUID = 7716382114998231965L;
 
 	/** 
 	 * 汇率描述

@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class RoboOperatingHours extends AlipayObject {
 
-	private static final long serialVersionUID = 8736629491131849198L;
+	private static final long serialVersionUID = 2338516416581396892L;
 
 	/**
 	 * 每周运营星期天数

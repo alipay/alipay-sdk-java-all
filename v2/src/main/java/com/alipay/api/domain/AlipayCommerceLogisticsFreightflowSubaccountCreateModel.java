@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceLogisticsFreightflowSubaccountCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5493471895243791568L;
+	private static final long serialVersionUID = 4395522377437868125L;
 
 	/**
 	 * 物流公司编码

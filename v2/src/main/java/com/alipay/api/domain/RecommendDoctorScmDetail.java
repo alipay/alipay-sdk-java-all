@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RecommendDoctorScmDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 7871958129166468624L;
+	private static final long serialVersionUID = 7861196491751537785L;
 
 	/**
 	 * 业务埋点

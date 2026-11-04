@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.ebpp.industry.careertraining.newcourse.create response.
  * 
  * @author auto create
- * @since 1.0, 2026-08-27 09:48:04
+ * @since 1.0, 2026-11-01 15:12:58
  */
 public class AlipayEbppIndustryCareertrainingNewcourseCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6358287724445388831L;
+	private static final long serialVersionUID = 1859779841238468231L;
 
 	/** 
 	 * 课程ID

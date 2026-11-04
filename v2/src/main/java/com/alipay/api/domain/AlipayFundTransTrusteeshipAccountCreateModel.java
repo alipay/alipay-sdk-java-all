@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayFundTransTrusteeshipAccountCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3389866623882595691L;
+	private static final long serialVersionUID = 7629742146585164363L;
 
 	/**
 	 * 开户产品码，开户的具体业务类型

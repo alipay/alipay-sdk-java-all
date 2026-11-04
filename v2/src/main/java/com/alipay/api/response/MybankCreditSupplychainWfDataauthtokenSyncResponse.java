@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class MybankCreditSupplychainWfDataauthtokenSyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3642799861971158443L;
+	private static final long serialVersionUID = 7856541857969564784L;
 
 	/** 
 	 * 请求受理成功与否

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ScenicAuditQueryReq extends AlipayObject {
 
-	private static final long serialVersionUID = 4396612222855478394L;
+	private static final long serialVersionUID = 2468652778314469463L;
 
 	/**
 	 * 服务商负责的景区小程序APPID

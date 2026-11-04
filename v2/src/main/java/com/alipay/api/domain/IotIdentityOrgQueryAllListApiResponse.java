@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class IotIdentityOrgQueryAllListApiResponse extends AlipayObject {
 
-	private static final long serialVersionUID = 1322771232456319735L;
+	private static final long serialVersionUID = 5815866988726754312L;
 
 	/**
 	 * 签约的机构列表

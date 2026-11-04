@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DeepFakeResult extends AlipayObject {
 
-	private static final long serialVersionUID = 2876347294175546911L;
+	private static final long serialVersionUID = 7895348636462941582L;
 
 	/**
 	 * 检测明细

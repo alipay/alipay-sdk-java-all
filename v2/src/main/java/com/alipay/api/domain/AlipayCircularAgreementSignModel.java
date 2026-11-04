@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCircularAgreementSignModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7691726663374436177L;
+	private static final long serialVersionUID = 5292754769679739283L;
 
 	/**
 	 * 绑定的收款钱包信息Id

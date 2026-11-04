@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class CinemaList extends AlipayObject {
 
-	private static final long serialVersionUID = 4377493222638489751L;
+	private static final long serialVersionUID = 8271626941998537944L;
 
 	/**
 	 * 影城地址

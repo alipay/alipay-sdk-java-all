@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenAppRoomrentListQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1813418354897775426L;
+	private static final long serialVersionUID = 8129327322468598669L;
 
 	/** 
 	 * 商品列表

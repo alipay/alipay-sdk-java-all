@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceMerchantcardTemplatepriceDeleteResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4629775598723932942L;
+	private static final long serialVersionUID = 2712861514846433663L;
 
 	/** 
 	 * 已处理的商品模板ID。

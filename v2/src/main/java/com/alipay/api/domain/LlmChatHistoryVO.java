@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class LlmChatHistoryVO extends AlipayObject {
 
-	private static final long serialVersionUID = 8468416728975997762L;
+	private static final long serialVersionUID = 4532444247577258187L;
 
 	/**
 	 * 智能体id

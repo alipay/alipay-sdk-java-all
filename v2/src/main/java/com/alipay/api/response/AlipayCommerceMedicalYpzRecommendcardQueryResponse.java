@@ -23,7 +23,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceMedicalYpzRecommendcardQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8337117748263232745L;
+	private static final long serialVersionUID = 7215556196465761981L;
 
 	/** 
 	 * 阿福带下载卡

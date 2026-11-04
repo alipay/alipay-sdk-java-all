@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class TaxInfoDto extends AlipayObject {
 
-	private static final long serialVersionUID = 1287973726142117534L;
+	private static final long serialVersionUID = 2893149245284322232L;
 
 	/**
 	 * 地址

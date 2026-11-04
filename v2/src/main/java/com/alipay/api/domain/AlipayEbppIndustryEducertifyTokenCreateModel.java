@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEbppIndustryEducertifyTokenCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5325865578459962673L;
+	private static final long serialVersionUID = 5622268588842548438L;
 
 	/**
 	 * 业务ID,一般为UUID字符串

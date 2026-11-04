@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEcoContractsLoanAuthSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1258189584346318781L;
+	private static final long serialVersionUID = 3674792745827599675L;
 
 	/**
 	 * 支付宝用户ID

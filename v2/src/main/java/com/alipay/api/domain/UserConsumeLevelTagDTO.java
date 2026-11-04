@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class UserConsumeLevelTagDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 8446932637547431389L;
+	private static final long serialVersionUID = 3273721477444212169L;
 
 	/**
 	 * 用户消费能力占比

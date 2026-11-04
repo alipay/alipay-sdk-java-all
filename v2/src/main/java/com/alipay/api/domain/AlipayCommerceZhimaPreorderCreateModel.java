@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceZhimaPreorderCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1554626652497459741L;
+	private static final long serialVersionUID = 8838819197765596881L;
 
 	/**
 	 * alipay_store_id

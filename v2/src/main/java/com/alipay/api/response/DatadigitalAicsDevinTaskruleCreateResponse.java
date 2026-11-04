@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class DatadigitalAicsDevinTaskruleCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3829278961873748314L;
+	private static final long serialVersionUID = 4752453144577218736L;
 
 	/** 
 	 * 任务code

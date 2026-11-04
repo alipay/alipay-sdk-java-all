@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class NowpayProduct extends AlipayObject {
 
-	private static final long serialVersionUID = 1376265865749735283L;
+	private static final long serialVersionUID = 2235699596694294118L;
 
 	/**
 	 * 创建时间，yyyy-MM-dd HH:mm:ss
