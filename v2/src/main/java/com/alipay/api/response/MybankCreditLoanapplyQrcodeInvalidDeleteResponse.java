@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class MybankCreditLoanapplyQrcodeInvalidDeleteResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7869798848972367123L;
+	private static final long serialVersionUID = 2496114663849657829L;
 
 	/** 
 	 * true:失效成功 false:失效失败

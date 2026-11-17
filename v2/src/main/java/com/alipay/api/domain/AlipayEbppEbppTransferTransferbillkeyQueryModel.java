@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 查询用户户号绑定状态
  *
  * @author auto create
- * @since 1.0, 2026-10-08 14:21:58
+ * @since 1.0, 2026-11-12 10:43:43
  */
 public class AlipayEbppEbppTransferTransferbillkeyQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4761636191175535917L;
+	private static final long serialVersionUID = 8643856475157937418L;
 
 	/**
 	 * 户号所属的出账机构

@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceLogisticsFreightflowPayerwhitelistQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2868496625631971837L;
+	private static final long serialVersionUID = 2689628759152633324L;
 
 	/** 
 	 * null

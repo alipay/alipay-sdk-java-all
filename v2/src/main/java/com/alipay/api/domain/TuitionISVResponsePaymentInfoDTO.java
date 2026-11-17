@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class TuitionISVResponsePaymentInfoDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 2829468623443892748L;
+	private static final long serialVersionUID = 4278276722153556279L;
 
 	/**
 	 * 账户名

@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 查询课程下视频资源
  *
  * @author auto create
- * @since 1.0, 2026-10-27 10:44:37
+ * @since 1.0, 2026-11-04 15:31:15
  */
 public class AlipayDigitalmgmtEmbenefitCoursetreeQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1342739768516887325L;
+	private static final long serialVersionUID = 5231867747321225614L;
 
 	/**
 	 * 课程 id（精确匹配，二选一，优先）通过线下数据提供给用户

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceLogisticsDeviceVolumeSetModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6569567397452416646L;
+	private static final long serialVersionUID = 4669275965457314121L;
 
 	/**
 	 * 设备序列号

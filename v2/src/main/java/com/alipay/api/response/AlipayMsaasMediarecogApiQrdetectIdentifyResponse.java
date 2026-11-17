@@ -14,7 +14,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayMsaasMediarecogApiQrdetectIdentifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6216762836541526286L;
+	private static final long serialVersionUID = 5556829566259868428L;
 
 	/** 
 	 * 是否有二维码

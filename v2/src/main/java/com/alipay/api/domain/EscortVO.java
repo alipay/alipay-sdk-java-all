@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class EscortVO extends AlipayObject {
 
-	private static final long serialVersionUID = 5671353656164873186L;
+	private static final long serialVersionUID = 2885699586172294856L;
 
 	/**
 	 * 履约单号

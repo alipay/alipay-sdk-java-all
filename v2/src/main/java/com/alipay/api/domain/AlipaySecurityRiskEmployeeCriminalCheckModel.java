@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipaySecurityRiskEmployeeCriminalCheckModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1398954245155379735L;
+	private static final long serialVersionUID = 2154354835946387296L;
 
 	/**
 	 * 雇员身份证号

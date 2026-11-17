@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceMedicalTradeQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4533725172682823426L;
+	private static final long serialVersionUID = 2481993963273241732L;
 
 	/** 
 	 * 医保个账支付金额

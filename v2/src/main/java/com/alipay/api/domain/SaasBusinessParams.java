@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 商户业务参数。用于透传业务扩展信息。
  *
  * @author auto create
- * @since 1.0, 2026-10-23 09:12:56
+ * @since 1.0, 2026-11-12 15:43:02
  */
 public class SaasBusinessParams extends AlipayObject {
 
-	private static final long serialVersionUID = 2646698946476753441L;
+	private static final long serialVersionUID = 7125547839262373211L;
 
 	/**
 	 * 校园卡编号

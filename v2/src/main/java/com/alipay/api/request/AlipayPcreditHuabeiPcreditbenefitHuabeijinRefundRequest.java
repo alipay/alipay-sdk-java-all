@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.pcredit.huabei.pcreditbenefit.huabeijin.refund request
  * 
  * @author auto create
- * @since 1.0, 2026-11-03 09:39:09
+ * @since 1.0, 2026-11-03 09:43:00
  */
 public class AlipayPcreditHuabeiPcreditbenefitHuabeijinRefundRequest implements AlipayRequest<AlipayPcreditHuabeiPcreditbenefitHuabeijinRefundResponse> {
 

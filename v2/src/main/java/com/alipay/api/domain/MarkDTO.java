@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class MarkDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 7858531681522152147L;
+	private static final long serialVersionUID = 1295918697234459596L;
 
 	/**
 	 * null

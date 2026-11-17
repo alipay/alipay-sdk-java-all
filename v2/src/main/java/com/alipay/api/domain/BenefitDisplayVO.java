@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BenefitDisplayVO extends AlipayObject {
 
-	private static final long serialVersionUID = 3272897635748745942L;
+	private static final long serialVersionUID = 3124319887921546162L;
 
 	/**
 	 * 券生效时间

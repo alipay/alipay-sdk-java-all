@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class YpzSdkPhoneQualityStatDTOOne extends AlipayObject {
 
-	private static final long serialVersionUID = 5437594445222698411L;
+	private static final long serialVersionUID = 1771948817986216299L;
 
 	/**
 	 * 事件名称

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AgWeatherForecastInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7895271582139972236L;
+	private static final long serialVersionUID = 1313399217442385357L;
 
 	/**
 	 * 数据实际日期，YYYYMMDD

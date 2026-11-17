@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class FormTemplateRelationDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 7855831956141562981L;
+	private static final long serialVersionUID = 7893248334218363855L;
 
 	/**
 	 * form_template_id + 关联关系查询 + 数据库。

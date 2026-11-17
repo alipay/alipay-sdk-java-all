@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class JsonOpenidTest extends AlipayObject {
 
-	private static final long serialVersionUID = 3581612177387673156L;
+	private static final long serialVersionUID = 8855837416826711939L;
 
 	/**
 	 * 1

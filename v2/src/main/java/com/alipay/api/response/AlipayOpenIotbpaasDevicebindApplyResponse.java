@@ -9,11 +9,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.open.iotbpaas.devicebind.apply response.
  * 
  * @author auto create
- * @since 1.0, 2026-07-27 14:02:51
+ * @since 1.0, 2026-11-10 15:29:27
  */
 public class AlipayOpenIotbpaasDevicebindApplyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1139447554486673433L;
+	private static final long serialVersionUID = 5342241767775961515L;
 
 	/** 
 	 * 绑定信息

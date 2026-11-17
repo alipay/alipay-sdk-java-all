@@ -14,7 +14,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipaySecurityProdHaiguanNoauthCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6816286223688786742L;
+	private static final long serialVersionUID = 4363752839582387828L;
 
 	/** 
 	 * 23

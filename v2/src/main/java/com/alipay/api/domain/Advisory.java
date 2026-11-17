@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 履约顾问数据
  *
  * @author auto create
- * @since 1.0, 2026-04-20 16:58:02
+ * @since 1.0, 2026-11-06 10:20:04
  */
 public class Advisory extends AlipayObject {
 
-	private static final long serialVersionUID = 7776948469348899181L;
+	private static final long serialVersionUID = 3323498691125877637L;
 
 	/**
 	 * 医生ID

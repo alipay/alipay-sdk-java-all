@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class KoubeiCateringDishCookcatetopSyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8356428918653376178L;
+	private static final long serialVersionUID = 3186116542218455167L;
 
 	
 

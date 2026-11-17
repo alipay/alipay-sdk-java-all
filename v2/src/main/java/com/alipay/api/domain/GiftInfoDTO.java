@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class GiftInfoDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 2132142928594596739L;
+	private static final long serialVersionUID = 3663699291173342512L;
 
 	/**
 	 * 消费最低金额限制

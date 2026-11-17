@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class TicketInfoDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 5441721967752386895L;
+	private static final long serialVersionUID = 1678324245887556162L;
 
 	/**
 	 * 演出地点所属的城市

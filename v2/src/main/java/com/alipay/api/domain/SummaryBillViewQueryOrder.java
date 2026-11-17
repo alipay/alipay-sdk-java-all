@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 账单查询请求
  *
  * @author auto create
- * @since 1.0, 2022-11-03 16:34:12
+ * @since 1.0, 2026-11-06 17:18:21
  */
 public class SummaryBillViewQueryOrder extends AlipayObject {
 
-	private static final long serialVersionUID = 3275536519995484774L;
+	private static final long serialVersionUID = 2359385383116881875L;
 
 	/**
 	 * 合约号

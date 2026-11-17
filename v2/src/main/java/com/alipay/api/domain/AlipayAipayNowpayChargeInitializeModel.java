@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 初始化收费配置
  *
  * @author auto create
- * @since 1.0, 2026-09-02 00:47:51
+ * @since 1.0, 2026-11-12 20:52:37
  */
 public class AlipayAipayNowpayChargeInitializeModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4316113428875411683L;
+	private static final long serialVersionUID = 1226998169352986914L;
 
 	/**
 	 * 配置完成返回平台地址

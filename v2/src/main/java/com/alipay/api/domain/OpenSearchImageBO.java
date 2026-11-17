@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class OpenSearchImageBO extends AlipayObject {
 
-	private static final long serialVersionUID = 1311482216142961523L;
+	private static final long serialVersionUID = 4522987395634885145L;
 
 	/**
 	 * 图片资源的唯一ID，用于资源有问题的时候，快速定位资源

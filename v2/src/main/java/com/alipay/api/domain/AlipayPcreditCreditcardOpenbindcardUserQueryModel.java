@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayPcreditCreditcardOpenbindcardUserQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1524216114991442142L;
+	private static final long serialVersionUID = 8818643446864956756L;
 
 	/**
 	 * 外部绑卡活动业务编码

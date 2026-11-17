@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayPayAppBainaPrizeReturnModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8215772637542941185L;
+	private static final long serialVersionUID = 8256261616561517532L;
 
 	/**
 	 * 下单商品id

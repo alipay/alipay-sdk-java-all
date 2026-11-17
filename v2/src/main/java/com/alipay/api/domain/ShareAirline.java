@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ShareAirline extends AlipayObject {
 
-	private static final long serialVersionUID = 4588266426761162585L;
+	private static final long serialVersionUID = 8626982512229961314L;
 
 	/**
 	 * 共享航班主飞航司二字码

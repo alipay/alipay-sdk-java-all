@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 检查检验类预约信息
  *
  * @author auto create
- * @since 1.0, 2026-05-18 16:34:21
+ * @since 1.0, 2026-11-06 10:20:04
  */
 public class ExaminationBookInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 3283264914632987461L;
+	private static final long serialVersionUID = 6631994968981938423L;
 
 	/**
 	 * 预约结束时间

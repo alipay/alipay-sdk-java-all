@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayInsSceneMobileScreenRefundModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5128898833618126262L;
+	private static final long serialVersionUID = 6635542717289822334L;
 
 	/**
 	 * 请求渠道来源

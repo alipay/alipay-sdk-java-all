@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class TuitionQueryOrder extends AlipayObject {
 
-	private static final long serialVersionUID = 4222812184418392192L;
+	private static final long serialVersionUID = 2328917959665511879L;
 
 	/**
 	 * 支付宝订单号

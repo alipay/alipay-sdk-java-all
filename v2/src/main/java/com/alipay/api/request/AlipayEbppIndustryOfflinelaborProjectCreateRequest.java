@@ -11,7 +11,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.ebpp.industry.offlinelabor.project.create request
  * 
  * @author auto create
- * @since 1.0, 2025-10-23 20:47:40
+ * @since 1.0, 2026-11-11 09:48:01
  */
 public class AlipayEbppIndustryOfflinelaborProjectCreateRequest implements AlipayRequest<AlipayEbppIndustryOfflinelaborProjectCreateResponse> {
 
@@ -19,7 +19,7 @@ public class AlipayEbppIndustryOfflinelaborProjectCreateRequest implements Alipa
 	private String apiVersion="1.0";
 
 	/** 
-	* 项目和岗位创建
+	* 身份核验项目创建
 	 */
 	private String bizContent;
 

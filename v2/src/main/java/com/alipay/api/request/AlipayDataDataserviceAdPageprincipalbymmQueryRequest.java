@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.data.dataservice.ad.pageprincipalbymm.query request
  * 
  * @author auto create
- * @since 1.0, 2026-11-02 15:30:49
+ * @since 1.0, 2026-11-05 21:02:57
  */
 public class AlipayDataDataserviceAdPageprincipalbymmQueryRequest implements AlipayRequest<AlipayDataDataserviceAdPageprincipalbymmQueryResponse> {
 

@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceMedicalHzreferralformDetailGetResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1492568378519217291L;
+	private static final long serialVersionUID = 3398399461366246993L;
 
 	/** 
 	 * 患者的年龄，单位“岁”

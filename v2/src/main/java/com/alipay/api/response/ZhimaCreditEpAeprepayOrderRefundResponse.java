@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class ZhimaCreditEpAeprepayOrderRefundResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2848658199889937612L;
+	private static final long serialVersionUID = 4162759179922789271L;
 
 	
 

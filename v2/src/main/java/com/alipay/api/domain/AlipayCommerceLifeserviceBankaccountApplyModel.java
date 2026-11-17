@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceLifeserviceBankaccountApplyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1365986596237395226L;
+	private static final long serialVersionUID = 1653593398562149232L;
 
 	/**
 	 * 默认 false，设置为 true 的时候会忽略 brand 和 site

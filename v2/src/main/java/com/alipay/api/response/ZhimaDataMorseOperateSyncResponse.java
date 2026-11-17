@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class ZhimaDataMorseOperateSyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4545442219733925414L;
+	private static final long serialVersionUID = 1654835289413969884L;
 
 	/** 
 	 * 交易流水号，一次交易的唯一标识

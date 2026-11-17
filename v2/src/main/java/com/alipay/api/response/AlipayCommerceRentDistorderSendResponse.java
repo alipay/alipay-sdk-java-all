@@ -7,11 +7,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.rent.distorder.send response.
  * 
  * @author auto create
- * @since 1.0, 2026-10-28 15:12:57
+ * @since 1.0, 2026-11-06 12:42:59
  */
 public class AlipayCommerceRentDistorderSendResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7444423473627774942L;
+	private static final long serialVersionUID = 1519233296762985967L;
 
 	
 

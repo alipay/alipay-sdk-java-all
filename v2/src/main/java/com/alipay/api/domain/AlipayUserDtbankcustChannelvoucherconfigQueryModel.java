@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayUserDtbankcustChannelvoucherconfigQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8314227662944642724L;
+	private static final long serialVersionUID = 1496672388925948317L;
 
 	/**
 	 * 在开放活动平台配置活动的唯一id，唯一标志一个活动

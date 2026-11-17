@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class InsOption extends AlipayObject {
 
-	private static final long serialVersionUID = 1665945494256291886L;
+	private static final long serialVersionUID = 2278222333963396315L;
 
 	/**
 	 * 保额key

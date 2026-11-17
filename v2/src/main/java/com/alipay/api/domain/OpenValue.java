@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class OpenValue extends AlipayObject {
 
-	private static final long serialVersionUID = 7863888249784455647L;
+	private static final long serialVersionUID = 2781713671581549925L;
 
 	/**
 	 * 用户OpenID

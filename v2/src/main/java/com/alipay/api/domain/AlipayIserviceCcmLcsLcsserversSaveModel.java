@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayIserviceCcmLcsLcsserversSaveModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1499835831259148478L;
+	private static final long serialVersionUID = 1489549733221617368L;
 
 	/**
 	 * 轻聊客服数据添加类型

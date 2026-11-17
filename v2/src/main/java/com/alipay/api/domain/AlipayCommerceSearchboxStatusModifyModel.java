@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayCommerceSearchboxStatusModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2313853722991572876L;
+	private static final long serialVersionUID = 5875116613277687133L;
 
 	/**
 	 * 类目ID,建议长度控制在 128 字符之内

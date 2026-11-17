@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOpenLotterymallExchangerecordstatusSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3625778313517124123L;
+	private static final long serialVersionUID = 7798753855934747569L;
 
 	/**
 	 * 环境信息，PRE预发环境，PROD线上

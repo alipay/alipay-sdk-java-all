@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayDataDataserviceBusinessReportQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5569715275649128173L;
+	private static final long serialVersionUID = 1283841786753234983L;
 
 	/**
 	 * 商圈内品牌排行榜的行业筛选条件;

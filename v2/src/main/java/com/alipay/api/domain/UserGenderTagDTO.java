@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class UserGenderTagDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 2495336825258342589L;
+	private static final long serialVersionUID = 8526893585571457312L;
 
 	/**
 	 * 用户性别占比

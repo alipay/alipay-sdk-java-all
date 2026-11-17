@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipaySocialBaseLifecreationShortplayPublishModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6125446248631382251L;
+	private static final long serialVersionUID = 8784146195973934193L;
 
 	/**
 	 * 短剧唯一标识（剧库ID）

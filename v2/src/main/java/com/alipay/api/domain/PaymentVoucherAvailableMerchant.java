@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class PaymentVoucherAvailableMerchant extends AlipayObject {
 
-	private static final long serialVersionUID = 7513979325768327881L;
+	private static final long serialVersionUID = 4225627779363445523L;
 
 	/**
 	 * 优惠券可核销的直连商户PID

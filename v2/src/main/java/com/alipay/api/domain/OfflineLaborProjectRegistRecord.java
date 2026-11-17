@@ -4,14 +4,14 @@ import com.alipay.api.AlipayObject;
 import com.alipay.api.internal.mapping.ApiField;
 
 /**
- * 项目登记记录
+ * null
  *
  * @author auto create
- * @since 1.0, 2026-07-17 14:32:50
+ * @since 1.0, 2026-11-11 09:48:01
  */
 public class OfflineLaborProjectRegistRecord extends AlipayObject {
 
-	private static final long serialVersionUID = 7616383873678597315L;
+	private static final long serialVersionUID = 1128299813543857366L;
 
 	/**
 	 * 用户支付宝账号

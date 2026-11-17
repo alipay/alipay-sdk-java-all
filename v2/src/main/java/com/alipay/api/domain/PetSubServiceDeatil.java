@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PetSubServiceDeatil extends AlipayObject {
 
-	private static final long serialVersionUID = 2855933651867439475L;
+	private static final long serialVersionUID = 4524363465572697433L;
 
 	/**
 	 * 实际时间

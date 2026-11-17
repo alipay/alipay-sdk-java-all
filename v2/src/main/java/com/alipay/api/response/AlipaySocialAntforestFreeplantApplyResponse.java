@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipaySocialAntforestFreeplantApplyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8397599437623359237L;
+	private static final long serialVersionUID = 6532755887716281333L;
 
 	/** 
 	 * 证书ID

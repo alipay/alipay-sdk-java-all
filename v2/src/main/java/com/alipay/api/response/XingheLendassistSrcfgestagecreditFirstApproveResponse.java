@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class XingheLendassistSrcfgestagecreditFirstApproveResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2583952575856481811L;
+	private static final long serialVersionUID = 1559823963281818295L;
 
 	/** 
 	 * 政企员工团购分期授信初审返回的唯一申请单号

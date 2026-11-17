@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.commerce.transport.airticket.order.sync request
  * 
  * @author auto create
- * @since 1.0, 2026-08-07 13:57:48
+ * @since 1.0, 2026-11-04 17:16:15
  */
 public class AlipayCommerceTransportAirticketOrderSyncRequest implements AlipayRequest<AlipayCommerceTransportAirticketOrderSyncResponse> {
 

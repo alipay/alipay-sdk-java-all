@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class GovernGoodsMerchantTrans extends AlipayObject {
 
-	private static final long serialVersionUID = 7557663463422366742L;
+	private static final long serialVersionUID = 8425551958694358844L;
 
 	/**
 	 * 异常交易ID

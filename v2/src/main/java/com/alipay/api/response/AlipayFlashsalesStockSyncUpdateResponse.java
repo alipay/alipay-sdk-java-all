@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayFlashsalesStockSyncUpdateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2524282264559122974L;
+	private static final long serialVersionUID = 4351312989771533638L;
 
 	/** 
 	 * 成功时返回的业务参数信息。

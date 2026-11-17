@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DatadigitalAicsDevinTtsmessageQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2888876116891463626L;
+	private static final long serialVersionUID = 7215756217793533757L;
 
 	/**
 	 * 通话ID，从通话记录中获取

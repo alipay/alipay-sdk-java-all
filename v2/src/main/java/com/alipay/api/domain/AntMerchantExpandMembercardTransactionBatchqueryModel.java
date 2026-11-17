@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AntMerchantExpandMembercardTransactionBatchqueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8762121759287547412L;
+	private static final long serialVersionUID = 5417266371554683172L;
 
 	/**
 	 * 交易明细类型，指定要查询的明细类型，枚举如下：

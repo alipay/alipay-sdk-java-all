@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BenefitAccountRecycleInfoDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 5348133433568288889L;
+	private static final long serialVersionUID = 7367532772933473543L;
 
 	/**
 	 * 回收账号设置，一旦设定，后续逆向退款的资金流向该账号

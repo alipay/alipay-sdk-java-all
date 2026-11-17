@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class QrCodeBusinessParam extends AlipayObject {
 
-	private static final long serialVersionUID = 8894388389312268114L;
+	private static final long serialVersionUID = 8623342979118118294L;
 
 	/**
 	 * 商户PID

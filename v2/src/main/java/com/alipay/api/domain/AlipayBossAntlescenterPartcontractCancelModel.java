@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayBossAntlescenterPartcontractCancelModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5353782152634293813L;
+	private static final long serialVersionUID = 5193853765832464926L;
 
 	/**
 	 * 合同编号

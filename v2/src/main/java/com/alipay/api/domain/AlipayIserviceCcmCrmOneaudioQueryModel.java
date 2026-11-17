@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayIserviceCcmCrmOneaudioQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8164239298121566659L;
+	private static final long serialVersionUID = 5559249824299723363L;
 
 	/**
 	 * acid，从通话记录获取

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class VoucherTemplateBudgetDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 7883528734191761223L;
+	private static final long serialVersionUID = 7483437742176227382L;
 
 	/**
 	 * 当前可用余额，单位：分

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ShopCategoryImage extends AlipayObject {
 
-	private static final long serialVersionUID = 1577697571847469171L;
+	private static final long serialVersionUID = 5154389635224365124L;
 
 	/**
 	 * 二级类目code。注意这里要填的是【二级code】。

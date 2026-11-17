@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class RatePlan extends AlipayObject {
 
-	private static final long serialVersionUID = 1145946155621981194L;
+	private static final long serialVersionUID = 1874172557673759444L;
 
 	/**
 	 * 对应的预订规则编号列表

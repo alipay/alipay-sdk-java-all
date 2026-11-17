@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class LifeServiceServiceInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4586423237298263159L;
+	private static final long serialVersionUID = 1488349687654414773L;
 
 	/**
 	 * 预约时是否需要指定手艺人

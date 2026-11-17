@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayBossRelatedBillConsultModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4227837932813161954L;
+	private static final long serialVersionUID = 3386492555566789911L;
 
 	/**
 	 * 业务发生时间,格式为 2022-02-02

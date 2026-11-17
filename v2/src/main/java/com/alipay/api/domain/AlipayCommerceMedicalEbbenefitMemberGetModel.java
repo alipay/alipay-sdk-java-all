@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 获取家庭成员信息
  *
  * @author auto create
- * @since 1.0, 2025-01-08 15:27:56
+ * @since 1.0, 2026-11-11 15:07:54
  */
 public class AlipayCommerceMedicalEbbenefitMemberGetModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7792822375121594154L;
+	private static final long serialVersionUID = 7661864667716996153L;
 
 	/**
 	 * 会员id

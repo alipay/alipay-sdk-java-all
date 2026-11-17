@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ZolozAuthenticationCustomerAnonymousfacesearchMatchModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7344373856565717835L;
+	private static final long serialVersionUID = 5314326825617889191L;
 
 	/**
 	 * 防攻击能力参数

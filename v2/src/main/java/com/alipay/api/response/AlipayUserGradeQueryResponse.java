@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayUserGradeQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6813813296769545242L;
+	private static final long serialVersionUID = 1131437321579132536L;
 
 	/** 
 	 * 用户的蚂蚁会员积分余额

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MultiStageAmountConfigDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 5693328381644536929L;
+	private static final long serialVersionUID = 5676123845642296349L;
 
 	/**
 	 * 每期租金(单位元),最多2位小数

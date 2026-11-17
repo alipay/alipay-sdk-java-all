@@ -11,7 +11,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.msaas.mediarecog.aivisionstored.shop.unbind request
  * 
  * @author auto create
- * @since 1.0, 2026-02-10 17:27:43
+ * @since 1.0, 2026-11-09 14:58:13
  */
 public class AlipayMsaasMediarecogAivisionstoredShopUnbindRequest implements AlipayRequest<AlipayMsaasMediarecogAivisionstoredShopUnbindResponse> {
 

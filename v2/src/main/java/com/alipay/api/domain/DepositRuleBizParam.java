@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DepositRuleBizParam extends AlipayObject {
 
-	private static final long serialVersionUID = 8763192696678331786L;
+	private static final long serialVersionUID = 2158113957571563925L;
 
 	/**
 	 * 是否发内部消息

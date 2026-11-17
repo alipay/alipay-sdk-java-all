@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class RentPlanInfoDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 4882792915798585143L;
+	private static final long serialVersionUID = 5167193668718754528L;
 
 	/**
 	 * 租金分期计划

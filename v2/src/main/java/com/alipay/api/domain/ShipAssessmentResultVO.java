@@ -7,11 +7,17 @@ import com.alipay.api.internal.mapping.ApiField;
  * 发货评估结果
  *
  * @author auto create
- * @since 1.0, 2026-10-31 22:43:29
+ * @since 1.0, 2026-11-07 09:32:56
  */
 public class ShipAssessmentResultVO extends AlipayObject {
 
-	private static final long serialVersionUID = 6756349994318279548L;
+	private static final long serialVersionUID = 8396495657614995943L;
+
+	/**
+	 * 是否为定制版优质订单 true-优质订单 false-非优质订单
+	 */
+	@ApiField("custom_ship_quality_flag")
+	private Boolean customShipQualityFlag;
 
 	/**
 	 * 错误原因，当发货评估结果为null时返回
@@ -49,6 +55,13 @@ public class ShipAssessmentResultVO extends AlipayObject {
 	 */
 	@ApiField("vertical_risk")
 	private ShipVerticalRiskVO verticalRisk;
+
+	public Boolean getCustomShipQualityFlag() {
+		return this.customShipQualityFlag;
+	}
+	public void setCustomShipQualityFlag(Boolean customShipQualityFlag) {
+		this.customShipQualityFlag = customShipQualityFlag;
+	}
 
 	public String getErrorReason() {
 		return this.errorReason;

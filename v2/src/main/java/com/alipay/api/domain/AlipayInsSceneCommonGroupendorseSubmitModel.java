@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayInsSceneCommonGroupendorseSubmitModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2542775772438934683L;
+	private static final long serialVersionUID = 4543113386244894736L;
 
 	/**
 	 * 子批单的实付保费;单位:分

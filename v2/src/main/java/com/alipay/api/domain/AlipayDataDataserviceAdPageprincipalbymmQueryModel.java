@@ -1,17 +1,20 @@
 package com.alipay.api.domain;
 
+import java.util.List;
+
 import com.alipay.api.AlipayObject;
 import com.alipay.api.internal.mapping.ApiField;
+import com.alipay.api.internal.mapping.ApiListField;
 
 /**
  * 妈妈查询商家信息接口
  *
  * @author auto create
- * @since 1.0, 2025-05-13 16:45:46
+ * @since 1.0, 2026-11-05 20:58:43
  */
 public class AlipayDataDataserviceAdPageprincipalbymmQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8822123158424486287L;
+	private static final long serialVersionUID = 1539993735599347853L;
 
 	/**
 	 * 登录用户支付宝统一ID,2088开头字符串。登录校验和可反查出user_id。
@@ -42,6 +45,13 @@ public class AlipayDataDataserviceAdPageprincipalbymmQueryModel extends AlipayOb
 	 */
 	@ApiField("page_size")
 	private Long pageSize;
+
+	/**
+	 * 账户id列表，用于精确匹配
+	 */
+	@ApiListField("principal_id_list")
+	@ApiField("number")
+	private List<Long> principalIdList;
 
 	/**
 	 * 商家标志,唯一值,在广告投放平台商家详情获取。
@@ -88,6 +98,13 @@ public class AlipayDataDataserviceAdPageprincipalbymmQueryModel extends AlipayOb
 	}
 	public void setPageSize(Long pageSize) {
 		this.pageSize = pageSize;
+	}
+
+	public List<Long> getPrincipalIdList() {
+		return this.principalIdList;
+	}
+	public void setPrincipalIdList(List<Long> principalIdList) {
+		this.principalIdList = principalIdList;
 	}
 
 	public String getPrincipalTag() {

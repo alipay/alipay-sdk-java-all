@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.aipay.agent.payment.verify response.
  * 
  * @author auto create
- * @since 1.0, 2026-07-07 12:22:55
+ * @since 1.0, 2026-11-13 12:24:42
  */
 public class AlipayAipayAgentPaymentVerifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1833221633773734541L;
+	private static final long serialVersionUID = 6847769479446918639L;
 
 	/** 
 	 * 支付凭证是否有效

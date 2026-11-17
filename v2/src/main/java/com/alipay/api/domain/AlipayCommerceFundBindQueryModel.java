@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceFundBindQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5158193966389139271L;
+	private static final long serialVersionUID = 2776322122923182181L;
 
 	/**
 	 * 绑卡流水号，此处需要绑卡接口指定的out_bind_no

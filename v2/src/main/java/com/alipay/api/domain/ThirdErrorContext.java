@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ThirdErrorContext extends AlipayObject {
 
-	private static final long serialVersionUID = 2783679392821612891L;
+	private static final long serialVersionUID = 1679377998646583531L;
 
 	/**
 	 * 支付宝三代错误码内部值

@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 学生认证照片同步
  *
  * @author auto create
- * @since 1.0, 2026-10-08 10:52:56
+ * @since 1.0, 2026-11-12 15:37:57
  */
 public class AlipayCommerceEducateStudentverifyPhotoSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1175514681678714752L;
+	private static final long serialVersionUID = 5777762349954929381L;
 
 	/**
 	 * 宿主小程序 ID
@@ -26,10 +26,17 @@ public class AlipayCommerceEducateStudentverifyPhotoSyncModel extends AlipayObje
 	private String outStudentId;
 
 	/**
-	 * 注册底片地址AFTS _URL
+	 * 注册底片地址AFTS _URL 当前字段已废弃(该字段有数据泄漏风险，安全组要求废弃，已采用新字段process_file_id代替)
 	 */
 	@ApiField("photo_url")
+	@Deprecated
 	private String photoUrl;
+
+	/**
+	 * 注册底片地址AFTS的FileID
+	 */
+	@ApiField("process_file_id")
+	private String processFileId;
 
 	public String getIsvAppId() {
 		return this.isvAppId;
@@ -50,6 +57,13 @@ public class AlipayCommerceEducateStudentverifyPhotoSyncModel extends AlipayObje
 	}
 	public void setPhotoUrl(String photoUrl) {
 		this.photoUrl = photoUrl;
+	}
+
+	public String getProcessFileId() {
+		return this.processFileId;
+	}
+	public void setProcessFileId(String processFileId) {
+		this.processFileId = processFileId;
 	}
 
 }

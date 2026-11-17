@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceIotnspplaycenterActivityQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4698396722749597159L;
+	private static final long serialVersionUID = 7535229929253316823L;
 
 	/**
 	 * 碰出惊喜活动ID，可从碰出惊喜活动创建或活动查询结果中获取。

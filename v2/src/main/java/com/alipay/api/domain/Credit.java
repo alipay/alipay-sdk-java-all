@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class Credit extends AlipayObject {
 
-	private static final long serialVersionUID = 2375239359936387998L;
+	private static final long serialVersionUID = 7479489639928984533L;
 
 	/**
 	 * 可用金额，单位分

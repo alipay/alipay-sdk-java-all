@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class InteligentForbiddenTime extends AlipayObject {
 
-	private static final long serialVersionUID = 4284752692456249784L;
+	private static final long serialVersionUID = 4268729849671263855L;
 
 	/**
 	 * 不可用日期区间，仅支持到天

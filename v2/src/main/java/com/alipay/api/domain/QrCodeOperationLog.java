@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class QrCodeOperationLog extends AlipayObject {
 
-	private static final long serialVersionUID = 4396292647325656346L;
+	private static final long serialVersionUID = 7297515493868222372L;
 
 	/**
 	 * 能量码所属的goods_id

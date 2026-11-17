@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 按量付费预下单接口
  *
  * @author auto create
- * @since 1.0, 2026-09-24 13:47:56
+ * @since 1.0, 2026-11-13 13:55:03
  */
 public class AlipayAipayAgentPaymentPrecreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1264773448844878455L;
+	private static final long serialVersionUID = 1739268889164531524L;
 
 	/**
 	 * 接口付费金额，单位元

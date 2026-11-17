@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AnttechNftBlessBodhileafQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5896454262138884875L;
+	private static final long serialVersionUID = 3197883981286623355L;
 
 	/** 
 	 * 当前菩提叶余额

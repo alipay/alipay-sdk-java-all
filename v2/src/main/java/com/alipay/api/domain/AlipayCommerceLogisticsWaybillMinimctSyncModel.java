@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayCommerceLogisticsWaybillMinimctSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3297631995521855911L;
+	private static final long serialVersionUID = 5741783397222613814L;
 
 	/**
 	 * 物流公司编码，具体详见接口开发文档

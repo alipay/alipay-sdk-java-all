@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ProfitSharingRequest extends AlipayObject {
 
-	private static final long serialVersionUID = 8442765629728552189L;
+	private static final long serialVersionUID = 3433214721621391194L;
 
 	/**
 	 * 参与分账的目标支付宝账号 2088**********34

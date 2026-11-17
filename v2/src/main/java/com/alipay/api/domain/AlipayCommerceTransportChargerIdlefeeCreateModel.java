@@ -9,11 +9,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 创建超时占位费订单
  *
  * @author auto create
- * @since 1.0, 2026-08-20 11:47:56
+ * @since 1.0, 2026-11-09 17:43:01
  */
 public class AlipayCommerceTransportChargerIdlefeeCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5367121549622853176L;
+	private static final long serialVersionUID = 1476525535853624698L;
 
 	/**
 	 * 占位费计费规则或者单价

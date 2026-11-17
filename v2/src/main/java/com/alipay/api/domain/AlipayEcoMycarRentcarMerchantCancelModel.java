@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEcoMycarRentcarMerchantCancelModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1638578986383455326L;
+	private static final long serialVersionUID = 2197182687798346441L;
 
 	/**
 	 * 取消原因

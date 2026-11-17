@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayMarketingCashlessvoucherTemplateCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1118876714544641929L;
+	private static final long serialVersionUID = 3539364819559248121L;
 
 	/** 
 	 * 模板ID

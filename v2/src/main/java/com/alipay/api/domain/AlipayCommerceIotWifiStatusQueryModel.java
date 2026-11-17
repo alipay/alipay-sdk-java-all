@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceIotWifiStatusQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3823384419235576365L;
+	private static final long serialVersionUID = 5697189248621718164L;
 
 	/**
 	 * 设备唯一id

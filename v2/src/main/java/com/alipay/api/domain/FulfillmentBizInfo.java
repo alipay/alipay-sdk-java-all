@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * Saas履约单查询返回数据结果字段
  *
  * @author auto create
- * @since 1.0, 2026-07-17 11:22:51
+ * @since 1.0, 2026-11-06 10:20:05
  */
 public class FulfillmentBizInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1515575251663791788L;
+	private static final long serialVersionUID = 1518865777264671678L;
 
 	/**
 	 * 顾问类数据
@@ -78,6 +78,12 @@ public class FulfillmentBizInfo extends AlipayObject {
 	 */
 	@ApiField("registration_green_channel")
 	private FulfillmentBizVO registrationGreenChannel;
+
+	/**
+	 * SOS救援信息
+	 */
+	@ApiField("sos_info")
+	private SosInfo sosInfo;
 
 	public Advisory getAdvisory() {
 		return this.advisory;
@@ -154,6 +160,13 @@ public class FulfillmentBizInfo extends AlipayObject {
 	}
 	public void setRegistrationGreenChannel(FulfillmentBizVO registrationGreenChannel) {
 		this.registrationGreenChannel = registrationGreenChannel;
+	}
+
+	public SosInfo getSosInfo() {
+		return this.sosInfo;
+	}
+	public void setSosInfo(SosInfo sosInfo) {
+		this.sosInfo = sosInfo;
 	}
 
 }

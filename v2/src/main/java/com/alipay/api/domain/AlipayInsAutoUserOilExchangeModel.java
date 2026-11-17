@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayInsAutoUserOilExchangeModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6371596914775836191L;
+	private static final long serialVersionUID = 4665658478285322644L;
 
 	/**
 	 * 验证point与benefitId的一致性，才能使用对应的积分

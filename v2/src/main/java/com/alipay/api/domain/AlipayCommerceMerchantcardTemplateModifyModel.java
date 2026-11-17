@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 卡模版修改
  *
  * @author auto create
- * @since 1.0, 2026-10-10 10:20:24
+ * @since 1.0, 2026-11-06 15:48:48
  */
 public class AlipayCommerceMerchantcardTemplateModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1733612237593429674L;
+	private static final long serialVersionUID = 7745772167289251518L;
 
 	/**
 	 * 卡信息

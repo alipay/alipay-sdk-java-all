@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 获取团购神券列表
  *
  * @author auto create
- * @since 1.0, 2026-10-12 13:45:14
+ * @since 1.0, 2026-11-03 20:32:57
  */
 public class AlipayOpenSpNordercateringVouchersQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2549486935487488677L;
+	private static final long serialVersionUID = 2811653633324246389L;
 
 	/**
 	 * 设备app token

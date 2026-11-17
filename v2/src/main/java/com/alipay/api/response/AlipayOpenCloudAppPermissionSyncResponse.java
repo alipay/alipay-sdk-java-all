@@ -14,7 +14,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenCloudAppPermissionSyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4255137114143963526L;
+	private static final long serialVersionUID = 5298127183826345856L;
 
 	/** 
 	 * 接口权限列表

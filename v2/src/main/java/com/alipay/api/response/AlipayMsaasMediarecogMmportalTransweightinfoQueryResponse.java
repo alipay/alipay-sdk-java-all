@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayMsaasMediarecogMmportalTransweightinfoQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3715382981465184751L;
+	private static final long serialVersionUID = 1677672526986624538L;
 
 	/** 
 	 * 是否成功

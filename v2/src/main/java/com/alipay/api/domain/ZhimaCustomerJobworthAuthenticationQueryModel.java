@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ZhimaCustomerJobworthAuthenticationQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6436634289274842913L;
+	private static final long serialVersionUID = 2878182331318288572L;
 
 	/**
 	 * 证件号

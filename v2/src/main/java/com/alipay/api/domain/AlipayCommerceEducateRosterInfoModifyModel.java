@@ -11,11 +11,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 花名册信息修改
  *
  * @author auto create
- * @since 1.0, 2025-09-04 16:22:00
+ * @since 1.0, 2026-11-12 14:55:17
  */
 public class AlipayCommerceEducateRosterInfoModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3227786488832512583L;
+	private static final long serialVersionUID = 1421139722817354449L;
 
 	/**
 	 * 证件号

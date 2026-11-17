@@ -9,11 +9,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.transport.airticket.order.sync response.
  * 
  * @author auto create
- * @since 1.0, 2026-08-07 13:57:48
+ * @since 1.0, 2026-11-04 17:16:15
  */
 public class AlipayCommerceTransportAirticketOrderSyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8742537361254956984L;
+	private static final long serialVersionUID = 6871853351641151867L;
 
 	/** 
 	 * 订单修改时间，与请求入参的modified_time保持一致

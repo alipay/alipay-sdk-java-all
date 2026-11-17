@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MccInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 8589564395454899734L;
+	private static final long serialVersionUID = 5597867464457656162L;
 
 	/**
 	 * 调用方内部定义的MCC编号

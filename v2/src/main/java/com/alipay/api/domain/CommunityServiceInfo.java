@@ -4,14 +4,20 @@ import com.alipay.api.AlipayObject;
 import com.alipay.api.internal.mapping.ApiField;
 
 /**
- * 小区服务信息
+ * 小区服务信息，测试版本
  *
  * @author auto create
- * @since 1.0, 2021-04-30 15:39:18
+ * @since 1.0, 2026-11-12 21:41:14
  */
 public class CommunityServiceInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4323413615684245784L;
+	private static final long serialVersionUID = 6627616289854714647L;
+
+	/**
+	 * 预缴开关
+	 */
+	@ApiField("prepay_enabled")
+	private Boolean prepayEnabled;
 
 	/**
 	 * 服务类型
@@ -34,6 +40,13 @@ public class CommunityServiceInfo extends AlipayObject {
 	 */
 	@ApiField("status")
 	private String status;
+
+	public Boolean getPrepayEnabled() {
+		return this.prepayEnabled;
+	}
+	public void setPrepayEnabled(Boolean prepayEnabled) {
+		this.prepayEnabled = prepayEnabled;
+	}
 
 	public String getServiceType() {
 		return this.serviceType;

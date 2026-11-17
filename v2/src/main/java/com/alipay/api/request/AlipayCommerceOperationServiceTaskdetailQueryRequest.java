@@ -11,7 +11,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.commerce.operation.service.taskdetail.query request
  * 
  * @author auto create
- * @since 1.0, 2026-09-20 15:57:52
+ * @since 1.0, 2026-11-12 10:48:02
  */
 public class AlipayCommerceOperationServiceTaskdetailQueryRequest implements AlipayRequest<AlipayCommerceOperationServiceTaskdetailQueryResponse> {
 

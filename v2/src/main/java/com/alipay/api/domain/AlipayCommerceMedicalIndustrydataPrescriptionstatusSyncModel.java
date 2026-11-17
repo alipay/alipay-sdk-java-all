@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceMedicalIndustrydataPrescriptionstatusSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1794259182976585692L;
+	private static final long serialVersionUID = 1847444359917913111L;
 
 	/**
 	 * 支付宝用户openId

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayEcoMapGeocodingReverseResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5319811132994166597L;
+	private static final long serialVersionUID = 3689189746634355844L;
 
 	/** 
 	 * 城市名称

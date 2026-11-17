@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class ZhimaMerchantLogoImageUploadResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3846975216596721528L;
+	private static final long serialVersionUID = 5543389344657135933L;
 
 	/** 
 	 * 上传图片后生成的图片地址

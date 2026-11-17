@@ -18,6 +18,7 @@ import com.alipay.api.domain.MiniOrderAddressInfoDTO;
 import com.alipay.api.domain.ShopInfoDTO;
 import com.alipay.api.domain.StagePayPlanVO;
 import com.alipay.api.domain.BizUnitInfoVO;
+import com.alipay.api.domain.VirtualDeliverInfoVO;
 
 import com.alipay.api.AlipayResponse;
 
@@ -25,11 +26,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.open.mini.order.query response.
  * 
  * @author auto create
- * @since 1.0, 2026-10-21 19:17:59
+ * @since 1.0, 2026-11-09 14:08:02
  */
 public class AlipayOpenMiniOrderQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1521964565637579349L;
+	private static final long serialVersionUID = 4158831557896877868L;
 
 	/** 
 	 * 订单受理信息，租赁类型订单且通过快捷下单场景特有
@@ -193,6 +194,12 @@ public class AlipayOpenMiniOrderQueryResponse extends AlipayResponse {
 	 */
 	@ApiField("user_id")
 	private String userId;
+
+	/** 
+	 * 虚拟履约账户信息
+	 */
+	@ApiField("virtual_deliver_info")
+	private VirtualDeliverInfoVO virtualDeliverInfo;
 
 	public void setAcceptInfo(AcceptInfoVO acceptInfo) {
 		this.acceptInfo = acceptInfo;
@@ -381,6 +388,13 @@ public class AlipayOpenMiniOrderQueryResponse extends AlipayResponse {
 	}
 	public String getUserId( ) {
 		return this.userId;
+	}
+
+	public void setVirtualDeliverInfo(VirtualDeliverInfoVO virtualDeliverInfo) {
+		this.virtualDeliverInfo = virtualDeliverInfo;
+	}
+	public VirtualDeliverInfoVO getVirtualDeliverInfo( ) {
+		return this.virtualDeliverInfo;
 	}
 
 }

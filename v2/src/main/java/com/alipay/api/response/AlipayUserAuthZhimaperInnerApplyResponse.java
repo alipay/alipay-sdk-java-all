@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayUserAuthZhimaperInnerApplyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2673432316778591999L;
+	private static final long serialVersionUID = 2486714488379532767L;
 
 	/** 
 	 * 访问令牌。通过该令牌调用需要授权类接口

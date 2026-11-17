@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BPOpenApiTicketOperateTrace extends AlipayObject {
 
-	private static final long serialVersionUID = 5372689439939281425L;
+	private static final long serialVersionUID = 2774769294519489194L;
 
 	/**
 	 * 所做的操作

@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayFundAccountBillQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1863189257466386998L;
+	private static final long serialVersionUID = 6764392372229561316L;
 
 	/** 
 	 * 账单详情

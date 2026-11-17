@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayOpenAppServiceMiniappnearbypoiQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7515524669918688854L;
+	private static final long serialVersionUID = 6469621553475248644L;
 
 	/**
 	 * poiCode列表

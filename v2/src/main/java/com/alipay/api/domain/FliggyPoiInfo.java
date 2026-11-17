@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class FliggyPoiInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6411954572653513419L;
+	private static final long serialVersionUID = 7749177887953785263L;
 
 	/**
 	 * 业务code标识poi同步结果

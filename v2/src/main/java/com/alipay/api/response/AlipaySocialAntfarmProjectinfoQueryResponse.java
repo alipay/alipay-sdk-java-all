@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipaySocialAntfarmProjectinfoQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3387155112579857794L;
+	private static final long serialVersionUID = 3177442924425481614L;
 
 	/** 
 	 * 正在进行的项目，含当前正在进行的标的物

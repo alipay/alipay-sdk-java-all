@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayUserDtbankQrcodeCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8856744433525128164L;
+	private static final long serialVersionUID = 8363753129175625563L;
 
 	/** 
 	 * 银行码码值

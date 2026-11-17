@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class InsPreOrdeNotifyDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 1474318813665722462L;
+	private static final long serialVersionUID = 7662432398536175812L;
 
 	/**
 	 * 预下单外部幂等key

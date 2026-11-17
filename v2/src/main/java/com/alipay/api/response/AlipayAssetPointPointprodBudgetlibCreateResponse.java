@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayAssetPointPointprodBudgetlibCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3136454638675922733L;
+	private static final long serialVersionUID = 7818248192812917627L;
 
 	/** 
 	 * 预算库余额

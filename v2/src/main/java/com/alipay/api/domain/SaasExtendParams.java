@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 收单扩展参数。具体字段按SaasExtendParams结构传入。
  *
  * @author auto create
- * @since 1.0, 2026-10-23 09:12:56
+ * @since 1.0, 2026-11-12 15:43:02
  */
 public class SaasExtendParams extends AlipayObject {
 
-	private static final long serialVersionUID = 3854467997917657319L;
+	private static final long serialVersionUID = 2696895976945544972L;
 
 	/**
 	 * 卡类型

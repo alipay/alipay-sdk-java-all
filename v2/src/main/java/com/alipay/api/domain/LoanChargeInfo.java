@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class LoanChargeInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 8466668735786228856L;
+	private static final long serialVersionUID = 3586212962649584888L;
 
 	/**
 	 * 费用编码

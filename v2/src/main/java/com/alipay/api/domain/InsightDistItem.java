@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class InsightDistItem extends AlipayObject {
 
-	private static final long serialVersionUID = 2179849484142988861L;
+	private static final long serialVersionUID = 8186345975461142387L;
 
 	/**
 	 * 分布区间的名字，比如男女，年龄段等

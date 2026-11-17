@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayFundAllocTransferQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8857682288453381853L;
+	private static final long serialVersionUID = 1186268226173873294L;
 
 	/** 
 	 * 分佣的转账时间

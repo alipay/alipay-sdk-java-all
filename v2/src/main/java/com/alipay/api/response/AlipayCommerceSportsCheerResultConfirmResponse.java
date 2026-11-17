@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceSportsCheerResultConfirmResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5589212527574495616L;
+	private static final long serialVersionUID = 4192363257437414746L;
 
 	/** 
 	 * 用户流水号

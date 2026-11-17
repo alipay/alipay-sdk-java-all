@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class IndirectExtraCredentials extends AlipayObject {
 
-	private static final long serialVersionUID = 4713739754555113719L;
+	private static final long serialVersionUID = 6242433744977859392L;
 
 	/**
 	 * 待确认商户号列表，最多20个

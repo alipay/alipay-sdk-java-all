@@ -3,6 +3,7 @@ package com.alipay.api.response;
 import java.util.List;
 import com.alipay.api.internal.mapping.ApiField;
 import com.alipay.api.internal.mapping.ApiListField;
+import com.alipay.api.domain.IndustrySpecificInfo;
 import com.alipay.api.domain.InvoiceMerchantItem;
 
 import com.alipay.api.AlipayResponse;
@@ -11,11 +12,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.ec.invoiceresult.consume.query response.
  * 
  * @author auto create
- * @since 1.0, 2026-10-14 15:28:54
+ * @since 1.0, 2026-11-03 14:57:59
  */
 public class AlipayCommerceEcInvoiceresultConsumeQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8111937112872282564L;
+	private static final long serialVersionUID = 2352398439756553284L;
 
 	/** 
 	 * 支付宝交易号
@@ -64,6 +65,12 @@ public class AlipayCommerceEcInvoiceresultConsumeQueryResponse extends AlipayRes
 	 */
 	@ApiField("fail_message")
 	private String failMessage;
+
+	/** 
+	 * 行业特定要素
+	 */
+	@ApiField("industry_specific_info")
+	private IndustrySpecificInfo industrySpecificInfo;
 
 	/** 
 	 * 发票总金额（单位：元）
@@ -222,6 +229,13 @@ public class AlipayCommerceEcInvoiceresultConsumeQueryResponse extends AlipayRes
 	}
 	public String getFailMessage( ) {
 		return this.failMessage;
+	}
+
+	public void setIndustrySpecificInfo(IndustrySpecificInfo industrySpecificInfo) {
+		this.industrySpecificInfo = industrySpecificInfo;
+	}
+	public IndustrySpecificInfo getIndustrySpecificInfo( ) {
+		return this.industrySpecificInfo;
 	}
 
 	public void setInvoiceAmount(String invoiceAmount) {

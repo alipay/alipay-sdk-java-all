@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceCommonTaokerewardQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1579471672194284222L;
+	private static final long serialVersionUID = 1145361931575743738L;
 
 	/** 
 	 * 激励记录信息

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipaySecurityRiskContentDetectModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1132324811156827236L;
+	private static final long serialVersionUID = 6126949142349746521L;
 
 	/**
 	 * 需要识别的文本。

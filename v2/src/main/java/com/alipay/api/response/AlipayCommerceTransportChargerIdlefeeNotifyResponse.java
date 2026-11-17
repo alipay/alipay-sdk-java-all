@@ -7,11 +7,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.transport.charger.idlefee.notify response.
  * 
  * @author auto create
- * @since 1.0, 2026-08-20 11:47:55
+ * @since 1.0, 2026-11-09 17:43:02
  */
 public class AlipayCommerceTransportChargerIdlefeeNotifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8726933558161454897L;
+	private static final long serialVersionUID = 3584995875196578954L;
 
 	
 

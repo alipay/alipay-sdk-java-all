@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 分销订单发货
  *
  * @author auto create
- * @since 1.0, 2026-10-28 15:12:57
+ * @since 1.0, 2026-11-06 12:42:59
  */
 public class AlipayCommerceRentDistorderSendModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2332249936969162245L;
+	private static final long serialVersionUID = 7613431681124311884L;
 
 	/**
 	 * 分销订单号

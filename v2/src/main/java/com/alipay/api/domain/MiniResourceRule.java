@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MiniResourceRule extends AlipayObject {
 
-	private static final long serialVersionUID = 7896863488932127962L;
+	private static final long serialVersionUID = 8592661857675764589L;
 
 	/**
 	 * 选品类目ID，在type为CHOOSE_RULE的时候必填

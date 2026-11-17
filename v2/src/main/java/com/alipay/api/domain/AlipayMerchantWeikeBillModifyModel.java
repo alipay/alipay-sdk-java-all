@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayMerchantWeikeBillModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4648328382262263922L;
+	private static final long serialVersionUID = 6842456952223154672L;
 
 	/**
 	 * 当月实发劳务费，单位元

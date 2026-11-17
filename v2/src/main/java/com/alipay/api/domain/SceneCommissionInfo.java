@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class SceneCommissionInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 8234588816518519417L;
+	private static final long serialVersionUID = 7477889552495319366L;
 
 	/**
 	 * 抽佣结束时间

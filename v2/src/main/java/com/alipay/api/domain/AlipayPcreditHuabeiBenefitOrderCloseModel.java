@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayPcreditHuabeiBenefitOrderCloseModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1438466945735762347L;
+	private static final long serialVersionUID = 4785763159983422333L;
 
 	/**
 	 * 支付宝用户id

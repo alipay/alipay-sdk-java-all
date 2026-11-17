@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 交易组件查询订单接口
  *
  * @author auto create
- * @since 1.0, 2026-10-21 19:04:59
+ * @since 1.0, 2026-11-06 14:48:29
  */
 public class AlipayOpenMiniOrderQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5318683526622171867L;
+	private static final long serialVersionUID = 8753696851728657694L;
 
 	/**
 	 * 支付宝用户open_id

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MedicalOverallMetric extends AlipayObject {
 
-	private static final long serialVersionUID = 1799222111351353542L;
+	private static final long serialVersionUID = 2282547919941839231L;
 
 	/**
 	 * 日均服务次数

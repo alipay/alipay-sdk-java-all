@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceRentSubmerchantCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3363553425225941667L;
+	private static final long serialVersionUID = 8527618329949559776L;
 
 	/**
 	 * 商户名称

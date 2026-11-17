@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * null
  *
  * @author auto create
- * @since 1.0, 2025-10-23 20:47:40
+ * @since 1.0, 2026-11-11 09:48:01
  */
 public class OfflineLaborProjectJob extends AlipayObject {
 
-	private static final long serialVersionUID = 1494389516893772168L;
+	private static final long serialVersionUID = 1599478245424341683L;
 
 	/**
 	 * 学历要求

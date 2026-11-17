@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class EduOcrResult extends AlipayObject {
 
-	private static final long serialVersionUID = 8592793331237157761L;
+	private static final long serialVersionUID = 2382415548623547389L;
 
 	/**
 	 * 出生年月日

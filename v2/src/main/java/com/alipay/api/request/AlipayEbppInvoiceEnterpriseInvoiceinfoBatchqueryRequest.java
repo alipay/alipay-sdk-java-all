@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.ebpp.invoice.enterprise.invoiceinfo.batchquery request
  * 
  * @author auto create
- * @since 1.0, 2025-11-03 20:27:41
+ * @since 1.0, 2026-11-03 13:52:58
  */
 public class AlipayEbppInvoiceEnterpriseInvoiceinfoBatchqueryRequest implements AlipayRequest<AlipayEbppInvoiceEnterpriseInvoiceinfoBatchqueryResponse> {
 

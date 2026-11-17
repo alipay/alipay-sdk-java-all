@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CrowdSummary extends AlipayObject {
 
-	private static final long serialVersionUID = 1132187252458617943L;
+	private static final long serialVersionUID = 3682979776515183177L;
 
 	/**
 	 * 人群数量

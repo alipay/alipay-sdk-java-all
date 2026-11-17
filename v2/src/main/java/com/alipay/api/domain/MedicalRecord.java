@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MedicalRecord extends AlipayObject {
 
-	private static final long serialVersionUID = 5134799331593595534L;
+	private static final long serialVersionUID = 2368456798798138758L;
 
 	/**
 	 * 就诊日期,格式：yyyy-MM-dd

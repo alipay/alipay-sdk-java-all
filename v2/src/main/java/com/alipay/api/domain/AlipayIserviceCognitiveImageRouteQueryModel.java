@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayIserviceCognitiveImageRouteQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7246582463549641275L;
+	private static final long serialVersionUID = 1341785848244577478L;
 
 	/**
 	 * 业务id

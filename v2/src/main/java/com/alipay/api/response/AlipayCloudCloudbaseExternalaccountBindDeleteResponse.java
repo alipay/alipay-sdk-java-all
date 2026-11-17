@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCloudCloudbaseExternalaccountBindDeleteResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4193361921545636236L;
+	private static final long serialVersionUID = 5433587422929157266L;
 
 	/** 
 	 * 解绑结果

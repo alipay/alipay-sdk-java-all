@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class TemplateActionMiniAppUrlDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 8615432673946324387L;
+	private static final long serialVersionUID = 6812131162384359985L;
 
 	/**
 	 * 行动点按钮是否在列表页展示，true 或 false，不填则默认false；

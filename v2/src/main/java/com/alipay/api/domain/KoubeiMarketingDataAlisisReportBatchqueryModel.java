@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class KoubeiMarketingDataAlisisReportBatchqueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5129278186141641924L;
+	private static final long serialVersionUID = 7499392267913389837L;
 
 	/**
 	 * 当前页码

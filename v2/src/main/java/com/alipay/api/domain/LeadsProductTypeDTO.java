@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class LeadsProductTypeDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 1596355643659787917L;
+	private static final long serialVersionUID = 1864232769616633826L;
 
 	/**
 	 * 维保开始时间

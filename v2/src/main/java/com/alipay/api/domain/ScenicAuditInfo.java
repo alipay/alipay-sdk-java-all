@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ScenicAuditInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7373945375494282174L;
+	private static final long serialVersionUID = 6143327658684393342L;
 
 	/**
 	 * 审核信息

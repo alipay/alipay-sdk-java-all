@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 查询原始订单关联的尾款单列表
  *
  * @author auto create
- * @since 1.0, 2026-06-05 17:32:56
+ * @since 1.0, 2026-11-12 19:13:00
  */
 public class AlipayCommerceMerchantcardTailpaymentQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5331555732429618318L;
+	private static final long serialVersionUID = 1592143911895374221L;
 
 	/**
 	 * 预约品必填； 非预约品，不用填
@@ -36,6 +36,12 @@ public class AlipayCommerceMerchantcardTailpaymentQueryModel extends AlipayObjec
 	 */
 	@ApiField("page_size")
 	private Long pageSize;
+
+	/**
+	 * 尾款id
+	 */
+	@ApiField("tail_payment_id")
+	private String tailPaymentId;
 
 	public String getMainBookingOrderId() {
 		return this.mainBookingOrderId;
@@ -63,6 +69,13 @@ public class AlipayCommerceMerchantcardTailpaymentQueryModel extends AlipayObjec
 	}
 	public void setPageSize(Long pageSize) {
 		this.pageSize = pageSize;
+	}
+
+	public String getTailPaymentId() {
+		return this.tailPaymentId;
+	}
+	public void setTailPaymentId(String tailPaymentId) {
+		this.tailPaymentId = tailPaymentId;
 	}
 
 }

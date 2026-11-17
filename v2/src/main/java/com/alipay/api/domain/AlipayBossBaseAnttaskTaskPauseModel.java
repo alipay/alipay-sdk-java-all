@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayBossBaseAnttaskTaskPauseModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1559227864955333919L;
+	private static final long serialVersionUID = 2655146657973946631L;
 
 	/**
 	 * 接入时的systemType

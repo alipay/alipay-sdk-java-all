@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCloudCloudbaseQuotacontrolFeeitemQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5293795688796328491L;
+	private static final long serialVersionUID = 7486653875885637857L;
 
 	/** 
 	 * 额度指标列表

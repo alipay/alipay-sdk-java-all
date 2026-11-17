@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 获取核销凭证
  *
  * @author auto create
- * @since 1.0, 2026-10-12 13:47:58
+ * @since 1.0, 2026-11-03 20:32:57
  */
 public class AlipayOpenSpNordercateringCertificatesQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1269342718592975878L;
+	private static final long serialVersionUID = 4372171167432991634L;
 
 	/**
 	 * 点餐端类型

@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayDataDataserviceTreeapifourteenRainystestQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8867135155125671437L;
+	private static final long serialVersionUID = 3194868756266345869L;
 
 	/** 
 	 * test case for pre

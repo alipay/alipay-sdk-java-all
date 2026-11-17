@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.commerce.iot.shopcode.query request
  * 
  * @author auto create
- * @since 1.0, 2026-07-27 14:02:50
+ * @since 1.0, 2026-11-10 15:28:04
  */
 public class AlipayCommerceIotShopcodeQueryRequest implements AlipayRequest<AlipayCommerceIotShopcodeQueryResponse> {
 

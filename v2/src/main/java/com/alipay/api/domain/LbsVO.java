@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 经纬度信息
  *
  * @author auto create
- * @since 1.0, 2026-07-31 21:17:51
+ * @since 1.0, 2026-11-12 11:28:03
  */
 public class LbsVO extends AlipayObject {
 
-	private static final long serialVersionUID = 7411761978845161811L;
+	private static final long serialVersionUID = 4253256964484882775L;
 
 	/**
 	 * 纬度（单位：度，WGS84 坐标系，字符串形式）。

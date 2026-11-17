@@ -11,7 +11,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.commerce.medical.device.data.send request
  * 
  * @author auto create
- * @since 1.0, 2026-10-26 16:47:54
+ * @since 1.0, 2026-11-10 17:02:58
  */
 public class AlipayCommerceMedicalDeviceDataSendRequest implements AlipayRequest<AlipayCommerceMedicalDeviceDataSendResponse> {
 

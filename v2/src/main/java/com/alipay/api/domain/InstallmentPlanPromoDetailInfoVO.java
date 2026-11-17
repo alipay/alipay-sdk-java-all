@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class InstallmentPlanPromoDetailInfoVO extends AlipayObject {
 
-	private static final long serialVersionUID = 8829838379878925819L;
+	private static final long serialVersionUID = 3895553857125452565L;
 
 	/**
 	 * 商家优惠金额，不区分出资方式，单位元

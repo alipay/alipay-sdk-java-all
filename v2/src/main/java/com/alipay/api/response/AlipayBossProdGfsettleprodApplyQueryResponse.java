@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayBossProdGfsettleprodApplyQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1243621575231911314L;
+	private static final long serialVersionUID = 1569355668937824381L;
 
 	/** 
 	 * 付款（开票）申请

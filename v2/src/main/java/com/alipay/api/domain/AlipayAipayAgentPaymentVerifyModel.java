@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * A2A商户支付凭证验证
  *
  * @author auto create
- * @since 1.0, 2026-07-07 12:22:55
+ * @since 1.0, 2026-11-13 12:24:42
  */
 public class AlipayAipayAgentPaymentVerifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1753498661193218928L;
+	private static final long serialVersionUID = 8778432636479673933L;
 
 	/**
 	 * 客户端会话标识，用于校验买家安全性、真实性

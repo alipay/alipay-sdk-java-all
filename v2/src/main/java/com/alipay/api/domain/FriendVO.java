@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class FriendVO extends AlipayObject {
 
-	private static final long serialVersionUID = 5774828776398475316L;
+	private static final long serialVersionUID = 6725648594584245872L;
 
 	/**
 	 * 好友open_id

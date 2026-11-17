@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BookInfoVO extends AlipayObject {
 
-	private static final long serialVersionUID = 8756428494584294783L;
+	private static final long serialVersionUID = 4858385279458929327L;
 
 	/**
 	 * 疫苗预约接种时间

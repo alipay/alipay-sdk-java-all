@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipaySecurityProdIrisCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5721242267721725681L;
+	private static final long serialVersionUID = 8887431297972978936L;
 
 	/**
 	 * 虹膜注册的关联token，用于关联跨设备分次注册

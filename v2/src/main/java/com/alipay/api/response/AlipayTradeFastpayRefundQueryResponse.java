@@ -21,7 +21,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayTradeFastpayRefundQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1861596135917661422L;
+	private static final long serialVersionUID = 5412922395826194182L;
 
 	/** 
 	 * 银行卡冲退信息；

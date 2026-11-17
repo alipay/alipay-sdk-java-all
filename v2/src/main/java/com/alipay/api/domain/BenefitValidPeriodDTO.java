@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BenefitValidPeriodDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 2577627873385324987L;
+	private static final long serialVersionUID = 3714883798844365392L;
 
 	/**
 	 * 当type为 RELATIVE时，该字段必填

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AntMerchantOrderReverseSupplierApplyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1284934872728399732L;
+	private static final long serialVersionUID = 2436138918865175811L;
 
 	/**
 	 * 供应商逆向申请明细

@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class VoyagerSegmentOfPassengersChangedInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 5157143869968953218L;
+	private static final long serialVersionUID = 7844431642158497571L;
 
 	/**
 	 * 到达机场是否变更

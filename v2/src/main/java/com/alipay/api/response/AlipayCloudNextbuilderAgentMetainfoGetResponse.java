@@ -14,7 +14,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCloudNextbuilderAgentMetainfoGetResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4789687445297327278L;
+	private static final long serialVersionUID = 1679776662289586335L;
 
 	/** 
 	 * 创作者平台agentId

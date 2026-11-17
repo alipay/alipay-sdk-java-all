@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenNppdUserpointDeleteResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2462647291547935482L;
+	private static final long serialVersionUID = 4642645939663666979L;
 
 	
 

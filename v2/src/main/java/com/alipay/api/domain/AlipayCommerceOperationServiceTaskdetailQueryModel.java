@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 数字化解决方案流量币服务详情查询
  *
  * @author auto create
- * @since 1.0, 2026-09-20 15:57:52
+ * @since 1.0, 2026-11-12 10:48:02
  */
 public class AlipayCommerceOperationServiceTaskdetailQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1567729126952924386L;
+	private static final long serialVersionUID = 8593728243777777226L;
 
 	/**
 	 * 查询类型

@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 结果对象
  *
  * @author auto create
- * @since 1.0, 2026-10-20 14:52:58
+ * @since 1.0, 2026-11-10 17:53:00
  */
 public class SaleForceCouponCreateResponseDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 3381363975962332381L;
+	private static final long serialVersionUID = 5424359122322584197L;
 
 	/**
 	 * 海图费用减免记录id

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class FunImageWeshineItemDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 6195198197258499517L;
+	private static final long serialVersionUID = 1836253926162768618L;
 
 	/**
 	 * 闪萌表情包查询接口返回的表情包gif图片地址

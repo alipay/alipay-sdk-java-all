@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class KoubeiTradeTicketTicketcodeCancelModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1153622726217697129L;
+	private static final long serialVersionUID = 7254731634642142869L;
 
 	/**
 	 * 券码类型。默认INTERNAL_CODE。枚举值如下：

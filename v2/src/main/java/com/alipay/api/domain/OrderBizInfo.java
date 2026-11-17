@@ -11,20 +11,20 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 交易单数据
  *
  * @author auto create
- * @since 1.0, 2026-07-23 10:42:21
+ * @since 1.0, 2026-11-06 10:20:05
  */
 public class OrderBizInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7226549275395635275L;
+	private static final long serialVersionUID = 3814925367457621254L;
 
 	/**
-	 * 订单优惠后金额
+	 * 订单优惠后金额，单位：元
 	 */
 	@ApiField("amount_discount")
 	private String amountDiscount;
 
 	/**
-	 * 订单原始价格
+	 * 订单原始价格，单位：元
 	 */
 	@ApiField("amount_original")
 	private String amountOriginal;

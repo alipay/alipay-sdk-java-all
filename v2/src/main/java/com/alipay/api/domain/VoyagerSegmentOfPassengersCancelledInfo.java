@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class VoyagerSegmentOfPassengersCancelledInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 2153338299266865966L;
+	private static final long serialVersionUID = 3394853311915466334L;
 
 	/**
 	 * 到达城市

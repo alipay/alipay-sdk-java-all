@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceMedicalPatternWordsQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1558171774911197983L;
+	private static final long serialVersionUID = 1215227884895785897L;
 
 	/** 
 	 * 底纹词数据列表

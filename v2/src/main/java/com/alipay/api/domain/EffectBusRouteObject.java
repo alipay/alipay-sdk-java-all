@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class EffectBusRouteObject extends AlipayObject {
 
-	private static final long serialVersionUID = 6631831389858254712L;
+	private static final long serialVersionUID = 1562467483629213168L;
 
 	/**
 	 * 变化比例

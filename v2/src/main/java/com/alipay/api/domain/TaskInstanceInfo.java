@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class TaskInstanceInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 5258634364116577963L;
+	private static final long serialVersionUID = 2424851133263815839L;
 
 	/**
 	 * 当前进度，单位为笔，例如12为12笔

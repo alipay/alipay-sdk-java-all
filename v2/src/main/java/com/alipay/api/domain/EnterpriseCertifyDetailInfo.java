@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class EnterpriseCertifyDetailInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1365551737984313715L;
+	private static final long serialVersionUID = 4677985554328966481L;
 
 	/**
 	 * 认证完成时间

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CreditWithdrawApplyInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 3671282244218297851L;
+	private static final long serialVersionUID = 5381222451842942572L;
 
 	/**
 	 * 支付宝流水号

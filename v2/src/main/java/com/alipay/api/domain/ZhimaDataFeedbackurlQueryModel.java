@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ZhimaDataFeedbackurlQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2723319682492127624L;
+	private static final long serialVersionUID = 5117215655776235486L;
 
 	/**
 	 * 在支付宝商户版注册支付宝账号id

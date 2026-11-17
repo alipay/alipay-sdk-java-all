@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AichatPushMsgVO extends AlipayObject {
 
-	private static final long serialVersionUID = 2424964699345369662L;
+	private static final long serialVersionUID = 2651861421877147558L;
 
 	/**
 	 * 待推送的消息内容

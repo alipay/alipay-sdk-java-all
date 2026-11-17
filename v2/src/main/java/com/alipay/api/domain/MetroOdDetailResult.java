@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class MetroOdDetailResult extends AlipayObject {
 
-	private static final long serialVersionUID = 4723995775127721843L;
+	private static final long serialVersionUID = 7783972847774548578L;
 
 	/**
 	 * 返回码

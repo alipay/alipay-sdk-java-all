@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.open.sp.inteop.settle.create response.
  * 
  * @author auto create
- * @since 1.0, 2026-10-14 14:22:57
+ * @since 1.0, 2026-11-11 15:18:02
  */
 public class AlipayOpenSpInteopSettleCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6716425177428736819L;
+	private static final long serialVersionUID = 8355271616932688133L;
 
 	/** 
 	 * 一体化作业子项申请单号

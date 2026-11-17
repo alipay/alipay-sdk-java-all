@@ -9,11 +9,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 物业小区绑定关系修改
  *
  * @author auto create
- * @since 1.0, 2021-11-09 14:31:51
+ * @since 1.0, 2026-11-12 21:41:16
  */
 public class AlipayEbppCommunityRelationshipModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1364268936314911919L;
+	private static final long serialVersionUID = 2167499845281962838L;
 
 	/**
 	 * 每个小区默认的收款帐号为授权物业的支付宝账号，默认不用传该参数。 但为满足部分物业公司财务要求，允许开发者为每个小区服务传入一个指定的物业收款帐号，开发者需要在直付通中设置银行卡相关信息
@@ -74,6 +74,13 @@ public class AlipayEbppCommunityRelationshipModifyModel extends AlipayObject {
 	 */
 	@ApiField("out_bill_url")
 	private String outBillUrl;
+
+	/**
+	 * 1.预缴开关，只有物业缴费开通预缴服务才需传入该字段。不需要开通或其他服务无需传入该字段；
+2.物业缴费传值时进入免审通道，调用里有实际变化的字段只有 prepay_enabled 一个，即其他审核字段传了但值和现值一样（无实际变化）。
+	 */
+	@ApiField("prepay_enabled")
+	private Boolean prepayEnabled;
 
 	/**
 	 * 服务结束时间，格式：yyyy-MM-dd HH:mm:ss（精度只到日期）
@@ -163,6 +170,13 @@ public class AlipayEbppCommunityRelationshipModifyModel extends AlipayObject {
 	}
 	public void setOutBillUrl(String outBillUrl) {
 		this.outBillUrl = outBillUrl;
+	}
+
+	public Boolean getPrepayEnabled() {
+		return this.prepayEnabled;
+	}
+	public void setPrepayEnabled(Boolean prepayEnabled) {
+		this.prepayEnabled = prepayEnabled;
 	}
 
 	public Date getServiceEnd() {

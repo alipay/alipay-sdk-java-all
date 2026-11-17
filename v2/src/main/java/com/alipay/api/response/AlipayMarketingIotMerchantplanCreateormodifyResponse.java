@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.marketing.iot.merchantplan.createormodify response.
  * 
  * @author auto create
- * @since 1.0, 2023-08-24 22:47:33
+ * @since 1.0, 2026-11-10 15:32:59
  */
 public class AlipayMarketingIotMerchantplanCreateormodifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7369742877862852195L;
+	private static final long serialVersionUID = 6659146256686359458L;
 
 	/** 
 	 * 商家活动ID

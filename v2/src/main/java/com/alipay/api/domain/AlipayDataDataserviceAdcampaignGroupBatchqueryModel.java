@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 查询单元列表
  *
  * @author auto create
- * @since 1.0, 2026-07-29 11:15:45
+ * @since 1.0, 2026-11-12 22:27:34
  */
 public class AlipayDataDataserviceAdcampaignGroupBatchqueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4514571112457659735L;
+	private static final long serialVersionUID = 4649773829698193512L;
 
 	/**
 	 * 出价方式类型
@@ -58,6 +58,18 @@ public class AlipayDataDataserviceAdcampaignGroupBatchqueryModel extends AlipayO
 	 */
 	@ApiField("market_target_code")
 	private String marketTargetCode;
+
+	/**
+	 * 修改结束时间，用于通过修改时间筛选
+	 */
+	@ApiField("modify_end_time")
+	private String modifyEndTime;
+
+	/**
+	 * 修改开始时间，用于通过修改时间筛选
+	 */
+	@ApiField("modify_start_time")
+	private String modifyStartTime;
 
 	/**
 	 * 每页数量[1,100]闭区间
@@ -136,6 +148,20 @@ public class AlipayDataDataserviceAdcampaignGroupBatchqueryModel extends AlipayO
 	}
 	public void setMarketTargetCode(String marketTargetCode) {
 		this.marketTargetCode = marketTargetCode;
+	}
+
+	public String getModifyEndTime() {
+		return this.modifyEndTime;
+	}
+	public void setModifyEndTime(String modifyEndTime) {
+		this.modifyEndTime = modifyEndTime;
+	}
+
+	public String getModifyStartTime() {
+		return this.modifyStartTime;
+	}
+	public void setModifyStartTime(String modifyStartTime) {
+		this.modifyStartTime = modifyStartTime;
 	}
 
 	public Long getPageSize() {

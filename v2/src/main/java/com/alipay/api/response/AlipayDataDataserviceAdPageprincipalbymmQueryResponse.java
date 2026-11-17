@@ -11,11 +11,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.data.dataservice.ad.pageprincipalbymm.query response.
  * 
  * @author auto create
- * @since 1.0, 2026-11-02 15:30:49
+ * @since 1.0, 2026-11-05 21:02:57
  */
 public class AlipayDataDataserviceAdPageprincipalbymmQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5387798966491838741L;
+	private static final long serialVersionUID = 4237757915752722268L;
 
 	/** 
 	 * 查询结果数据列表，当无数据时，查询数据为空

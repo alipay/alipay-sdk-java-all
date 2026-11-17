@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ParamValidateTest extends AlipayObject {
 
-	private static final long serialVersionUID = 3665513983866766612L;
+	private static final long serialVersionUID = 8549238595657338387L;
 
 	/**
 	 * 1

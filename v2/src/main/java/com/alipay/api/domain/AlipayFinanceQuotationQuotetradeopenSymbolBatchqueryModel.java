@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 股票码表批量查询
  *
  * @author auto create
- * @since 1.0, 2025-04-16 11:41:45
+ * @since 1.0, 2026-11-08 21:41:00
  */
 public class AlipayFinanceQuotationQuotetradeopenSymbolBatchqueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2854855218424322682L;
+	private static final long serialVersionUID = 4831554146789538565L;
 
 	/**
 	 * 股票唯一编码，symbol=code.market

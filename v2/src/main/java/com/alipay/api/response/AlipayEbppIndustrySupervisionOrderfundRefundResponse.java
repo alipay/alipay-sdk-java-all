@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayEbppIndustrySupervisionOrderfundRefundResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7266289815133385275L;
+	private static final long serialVersionUID = 8376864619734321168L;
 
 	/** 
 	 * 订单金额，整数，单位分

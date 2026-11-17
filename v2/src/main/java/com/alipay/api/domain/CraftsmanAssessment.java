@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class CraftsmanAssessment extends AlipayObject {
 
-	private static final long serialVersionUID = 6557436222157754554L;
+	private static final long serialVersionUID = 8428296826812933118L;
 
 	/**
 	 * 子评分项

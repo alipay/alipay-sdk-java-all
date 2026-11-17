@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayUserPointDeductModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3114936772162486455L;
+	private static final long serialVersionUID = 7844675439755295436L;
 
 	/**
 	 * 蚂蚁会员平台上的权益所对应的编号

@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayContentCommercialStoreitemBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6153978755777577263L;
+	private static final long serialVersionUID = 3733434696542245887L;
 
 	/** 
 	 * 带货车商品相关信息结果

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEbppIndustryBotStreamCancelModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3352741353284784876L;
+	private static final long serialVersionUID = 5739767632547278873L;
 
 	/**
 	 * 问答机器人id

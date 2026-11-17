@@ -14,7 +14,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class KoubeiMarketingCampaignIntelligentTemplateConsultResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8127343783126978946L;
+	private static final long serialVersionUID = 3617153947277485281L;
 
 	/** 
 	 * 营销模板的编号

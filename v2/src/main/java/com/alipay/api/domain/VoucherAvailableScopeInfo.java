@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class VoucherAvailableScopeInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7242498589286731195L;
+	private static final long serialVersionUID = 4224887618965925814L;
 
 	/**
 	 * 券可用账号。

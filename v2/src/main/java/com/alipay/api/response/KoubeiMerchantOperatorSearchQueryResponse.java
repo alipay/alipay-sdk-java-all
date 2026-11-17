@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class KoubeiMerchantOperatorSearchQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7415393766499458867L;
+	private static final long serialVersionUID = 2136741186596588438L;
 
 	/** 
 	 * 根据不同条件查询返回的口碑商家中心操作员列表

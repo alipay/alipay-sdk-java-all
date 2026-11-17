@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommercePropertyFiledetectionQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2287124427844321997L;
+	private static final long serialVersionUID = 5666227515856947815L;
 
 	/**
 	 * 编码code

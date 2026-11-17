@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DtBankActivityTypeInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 8756581622136369514L;
+	private static final long serialVersionUID = 5292279612253398798L;
 
 	/**
 	 * 活动类型

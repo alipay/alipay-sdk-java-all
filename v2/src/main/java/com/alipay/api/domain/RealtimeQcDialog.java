@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RealtimeQcDialog extends AlipayObject {
 
-	private static final long serialVersionUID = 3384988912819556697L;
+	private static final long serialVersionUID = 5324338499662618899L;
 
 	/**
 	 * Long类型

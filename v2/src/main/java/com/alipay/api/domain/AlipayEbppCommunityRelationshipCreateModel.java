@@ -9,11 +9,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 物业小区绑定关系创建
  *
  * @author auto create
- * @since 1.0, 2021-11-09 14:29:37
+ * @since 1.0, 2026-11-12 21:41:03
  */
 public class AlipayEbppCommunityRelationshipCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6127535568891948153L;
+	private static final long serialVersionUID = 5173537992829276512L;
 
 	/**
 	 * 每个小区默认的收款帐号为授权物业的支付宝账号，默认不用传该参数。
@@ -83,6 +83,12 @@ BANK_CARD_ID - 银行卡号
 	 */
 	@ApiField("out_bill_url")
 	private String outBillUrl;
+
+	/**
+	 * 预缴开关，只有物业缴费开通预缴服务才需传入该字段。不需要开通或其他服务无需传入该字段。
+	 */
+	@ApiField("prepay_enabled")
+	private Boolean prepayEnabled;
 
 	/**
 	 * 物业公司的短名,在创建物业公司时生成
@@ -179,6 +185,13 @@ BANK_CARD_ID - 银行卡号
 	}
 	public void setOutBillUrl(String outBillUrl) {
 		this.outBillUrl = outBillUrl;
+	}
+
+	public Boolean getPrepayEnabled() {
+		return this.prepayEnabled;
+	}
+	public void setPrepayEnabled(Boolean prepayEnabled) {
+		this.prepayEnabled = prepayEnabled;
 	}
 
 	public String getPropertyShortName() {

@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 小区服务状态查询接口
  *
  * @author auto create
- * @since 1.0, 2021-11-09 14:34:42
+ * @since 1.0, 2026-11-12 21:41:14
  */
 public class AlipayEbppCommunityServiceQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7434429521322176684L;
+	private static final long serialVersionUID = 8821232834282174596L;
 
 	/**
 	 * 小区短名

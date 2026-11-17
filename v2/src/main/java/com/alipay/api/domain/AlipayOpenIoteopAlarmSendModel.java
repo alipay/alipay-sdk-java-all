@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOpenIoteopAlarmSendModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8633275366499429783L;
+	private static final long serialVersionUID = 2163871113286885942L;
 
 	/**
 	 * 报警规则id

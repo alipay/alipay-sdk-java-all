@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayDataDataserviceAdcrowdInterestcategoryBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4522717986863549946L;
+	private static final long serialVersionUID = 7629625942916774315L;
 
 	/** 
 	 * 行为兴趣人群类目数据

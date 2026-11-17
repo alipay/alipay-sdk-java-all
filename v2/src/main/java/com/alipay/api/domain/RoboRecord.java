@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RoboRecord extends AlipayObject {
 
-	private static final long serialVersionUID = 2666225699751346414L;
+	private static final long serialVersionUID = 5477464795396643919L;
 
 	/**
 	 * 行程结束时间

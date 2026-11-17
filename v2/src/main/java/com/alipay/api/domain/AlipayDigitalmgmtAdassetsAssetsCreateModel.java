@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 数资平台档案管理系统资产接入接口
  *
  * @author auto create
- * @since 1.0, 2026-10-30 14:33:01
+ * @since 1.0, 2026-11-11 17:56:52
  */
 public class AlipayDigitalmgmtAdassetsAssetsCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7424772616694338179L;
+	private static final long serialVersionUID = 4274781628134846619L;
 
 	/**
 	 * 系统名称

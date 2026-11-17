@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOpenNppdUserorderSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1254875242633515592L;
+	private static final long serialVersionUID = 4375956916472732766L;
 
 	/**
 	 * 订单金额，单位分

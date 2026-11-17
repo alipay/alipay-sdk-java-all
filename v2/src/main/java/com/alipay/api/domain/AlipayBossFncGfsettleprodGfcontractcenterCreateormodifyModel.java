@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayBossFncGfsettleprodGfcontractcenterCreateormodifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6825325566356264535L;
+	private static final long serialVersionUID = 7899569635579481485L;
 
 	/**
 	 * 用于承载合同同步信息

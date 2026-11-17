@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PointLogInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 8453158592914693828L;
+	private static final long serialVersionUID = 1834657458644331823L;
 
 	/**
 	 * 积分明细数量

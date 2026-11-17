@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * TPA渠道开通白名单同步
  *
  * @author auto create
- * @since 1.0, 2026-09-04 18:22:55
+ * @since 1.0, 2026-11-09 20:27:56
  */
 public class AlipayCommerceMedicalInsuranceTpawhiteuserSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6375321153295992354L;
+	private static final long serialVersionUID = 3526533959412628535L;
 
 	/**
 	 * 支付宝给出固定值，见文档

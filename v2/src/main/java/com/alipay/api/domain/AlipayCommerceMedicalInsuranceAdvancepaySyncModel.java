@@ -10,11 +10,17 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 商保码-垫付申请状态同步
  *
  * @author auto create
- * @since 1.0, 2026-08-21 13:40:40
+ * @since 1.0, 2026-11-09 20:23:48
  */
 public class AlipayCommerceMedicalInsuranceAdvancepaySyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4757277615118696876L;
+	private static final long serialVersionUID = 7118955873254728541L;
+
+	/**
+	 * 本次追加的垫付金额，单位：元
+	 */
+	@ApiField("add_apply_amount")
+	private String addApplyAmount;
 
 	/**
 	 * 垫付申请结果描述。垫付申请失败时，需给出失败原因
@@ -114,6 +120,12 @@ public class AlipayCommerceMedicalInsuranceAdvancepaySyncModel extends AlipayObj
 	private String outHospitalId;
 
 	/**
+	 * 本次追偿的垫付金额，单位：元，保留两位小数
+	 */
+	@ApiField("pending_balance_amount")
+	private String pendingBalanceAmount;
+
+	/**
 	 * 垫资对应保司的用户保单号，如垫资的实际理赔保司为众安，那么该保单号为众安对应的保单号
 	 */
 	@ApiField("policy_no")
@@ -142,6 +154,13 @@ public class AlipayCommerceMedicalInsuranceAdvancepaySyncModel extends AlipayObj
 	 */
 	@ApiField("user_id")
 	private String userId;
+
+	public String getAddApplyAmount() {
+		return this.addApplyAmount;
+	}
+	public void setAddApplyAmount(String addApplyAmount) {
+		this.addApplyAmount = addApplyAmount;
+	}
 
 	public String getAdvanceApplyDesc() {
 		return this.advanceApplyDesc;
@@ -253,6 +272,13 @@ public class AlipayCommerceMedicalInsuranceAdvancepaySyncModel extends AlipayObj
 	}
 	public void setOutHospitalId(String outHospitalId) {
 		this.outHospitalId = outHospitalId;
+	}
+
+	public String getPendingBalanceAmount() {
+		return this.pendingBalanceAmount;
+	}
+	public void setPendingBalanceAmount(String pendingBalanceAmount) {
+		this.pendingBalanceAmount = pendingBalanceAmount;
 	}
 
 	public String getPolicyNo() {

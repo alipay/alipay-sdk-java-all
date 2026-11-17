@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipaySocialBaseIdpdrivenSendModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2273154189486426135L;
+	private static final long serialVersionUID = 8695992825175375698L;
 
 	/**
 	 * 参数名：asset_id

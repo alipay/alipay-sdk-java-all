@@ -11,7 +11,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.digitalmgmt.embenefit.coursetree.query request
  * 
  * @author auto create
- * @since 1.0, 2026-10-27 10:44:37
+ * @since 1.0, 2026-11-04 15:31:15
  */
 public class AlipayDigitalmgmtEmbenefitCoursetreeQueryRequest implements AlipayRequest<AlipayDigitalmgmtEmbenefitCoursetreeQueryResponse> {
 

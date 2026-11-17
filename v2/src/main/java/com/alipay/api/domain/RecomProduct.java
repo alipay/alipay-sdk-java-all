@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class RecomProduct extends AlipayObject {
 
-	private static final long serialVersionUID = 7528267541122417942L;
+	private static final long serialVersionUID = 6421614433166668575L;
 
 	/**
 	 * 裸价

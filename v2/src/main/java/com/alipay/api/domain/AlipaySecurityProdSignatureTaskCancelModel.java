@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 支付宝可信电子签名任务撤销
  *
  * @author auto create
- * @since 1.0, 2022-09-28 18:14:10
+ * @since 1.0, 2026-11-12 17:55:37
  */
 public class AlipaySecurityProdSignatureTaskCancelModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3252536786363588551L;
+	private static final long serialVersionUID = 5159922629734453855L;
 
 	/**
 	 * 业务流水号，与初始化接口保持一致

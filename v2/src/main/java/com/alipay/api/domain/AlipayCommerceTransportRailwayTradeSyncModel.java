@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceTransportRailwayTradeSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3388491538593314731L;
+	private static final long serialVersionUID = 8117186791142918835L;
 
 	/**
 	 * 业务日期，用于判断对账时间，格式为yyyyMMdd

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayMarketingActivityVoucherSendModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3323944283334324813L;
+	private static final long serialVersionUID = 8166244111713487951L;
 
 	/**
 	 * 活动id

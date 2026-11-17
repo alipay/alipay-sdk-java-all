@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class VoucherTemplateLiteInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 5195772454829369788L;
+	private static final long serialVersionUID = 1588445269186228464L;
 
 	/**
 	 * 模板激活时间。草稿状态的模板该项为空

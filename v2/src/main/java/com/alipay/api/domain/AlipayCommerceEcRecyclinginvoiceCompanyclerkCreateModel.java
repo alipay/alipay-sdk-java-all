@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 反向企业营业员创建
  *
  * @author auto create
- * @since 1.0, 2026-04-27 18:00:26
+ * @since 1.0, 2026-11-03 11:26:02
  */
 public class AlipayCommerceEcRecyclinginvoiceCompanyclerkCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2782163889291457218L;
+	private static final long serialVersionUID = 3515775877453965334L;
 
 	/**
 	 * 员工名称，新增开票员时以乐企可信开票员信息为准
@@ -52,6 +52,12 @@ public class AlipayCommerceEcRecyclinginvoiceCompanyclerkCreateModel extends Ali
 	 */
 	@ApiField("out_clerk_id")
 	private String outClerkId;
+
+	/**
+	 * 服务商提供的页面跳转地址，选填，用于营业员后续页面跳转。
+	 */
+	@ApiField("service_provider_url")
+	private String serviceProviderUrl;
 
 	/**
 	 * 企业（商户）税号
@@ -99,6 +105,13 @@ public class AlipayCommerceEcRecyclinginvoiceCompanyclerkCreateModel extends Ali
 	}
 	public void setOutClerkId(String outClerkId) {
 		this.outClerkId = outClerkId;
+	}
+
+	public String getServiceProviderUrl() {
+		return this.serviceProviderUrl;
+	}
+	public void setServiceProviderUrl(String serviceProviderUrl) {
+		this.serviceProviderUrl = serviceProviderUrl;
 	}
 
 	public String getTaxNo() {

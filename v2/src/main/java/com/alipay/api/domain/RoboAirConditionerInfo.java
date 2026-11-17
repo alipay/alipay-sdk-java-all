@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RoboAirConditionerInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 5247799413869884563L;
+	private static final long serialVersionUID = 4264437826474159119L;
 
 	/**
 	 * 是否有空调能力，1无，2有

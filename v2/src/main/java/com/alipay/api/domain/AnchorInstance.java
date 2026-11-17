@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AnchorInstance extends AlipayObject {
 
-	private static final long serialVersionUID = 6425662312175932915L;
+	private static final long serialVersionUID = 1451527921634649632L;
 
 	/**
 	 * 锚定物ID

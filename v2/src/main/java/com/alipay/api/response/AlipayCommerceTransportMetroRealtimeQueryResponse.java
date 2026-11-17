@@ -12,11 +12,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.transport.metro.realtime.query response.
  * 
  * @author auto create
- * @since 1.0, 2026-07-31 21:17:51
+ * @since 1.0, 2026-11-12 11:28:03
  */
 public class AlipayCommerceTransportMetroRealtimeQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5648756766753373633L;
+	private static final long serialVersionUID = 4694954246239912889L;
 
 	/** 
 	 * 经纬度信息

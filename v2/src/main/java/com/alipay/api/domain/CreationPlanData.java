@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class CreationPlanData extends AlipayObject {
 
-	private static final long serialVersionUID = 5151958878381113916L;
+	private static final long serialVersionUID = 6385412221268597323L;
 
 	/**
 	 * 定向的设备sn列表

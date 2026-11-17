@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * saas支付创单
  *
  * @author auto create
- * @since 1.0, 2026-10-23 09:12:56
+ * @since 1.0, 2026-11-12 15:43:02
  */
 public class AlipayTradeSaasOrderCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6164266237551741196L;
+	private static final long serialVersionUID = 2739914936393994965L;
 
 	/**
 	 * null

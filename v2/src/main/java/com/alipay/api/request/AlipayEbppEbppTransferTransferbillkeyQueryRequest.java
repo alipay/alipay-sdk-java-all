@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.ebpp.ebpp.transfer.transferbillkey.query request
  * 
  * @author auto create
- * @since 1.0, 2026-11-02 16:45:35
+ * @since 1.0, 2026-11-12 10:48:02
  */
 public class AlipayEbppEbppTransferTransferbillkeyQueryRequest implements AlipayRequest<AlipayEbppEbppTransferTransferbillkeyQueryResponse> {
 

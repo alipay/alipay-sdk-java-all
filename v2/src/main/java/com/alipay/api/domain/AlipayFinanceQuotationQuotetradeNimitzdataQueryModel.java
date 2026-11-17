@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayFinanceQuotationQuotetradeNimitzdataQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3629948953466587588L;
+	private static final long serialVersionUID = 2374171825152511563L;
 
 	/**
 	 * 行情数据集请求

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MybankCreditGuaranteeTradedrivePayModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4767115335979943568L;
+	private static final long serialVersionUID = 1367992178134744367L;
 
 	/**
 	 * 业务日期

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class FsFundInfoForm extends AlipayObject {
 
-	private static final long serialVersionUID = 3471238248777971454L;
+	private static final long serialVersionUID = 5161514213224153635L;
 
 	/**
 	 * 退款时为出资方退款金额，单位：元

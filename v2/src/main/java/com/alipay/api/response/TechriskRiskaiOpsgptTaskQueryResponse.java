@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class TechriskRiskaiOpsgptTaskQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7159738713757278287L;
+	private static final long serialVersionUID = 3636787646868325352L;
 
 	/** 
 	 * 模型输出的结果响应。

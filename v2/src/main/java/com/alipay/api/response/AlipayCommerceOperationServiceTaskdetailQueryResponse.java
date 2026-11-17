@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.operation.service.taskdetail.query response.
  * 
  * @author auto create
- * @since 1.0, 2026-09-20 15:57:52
+ * @since 1.0, 2026-11-12 10:48:02
  */
 public class AlipayCommerceOperationServiceTaskdetailQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7389491467694687121L;
+	private static final long serialVersionUID = 4788846533936251167L;
 
 	/** 
 	 * 查询类型
@@ -28,7 +28,7 @@ EARN_DETAIL：data[{outBizNo:外部业务单号,sendTime:发放时间,amount:获
 LAUNCH_DETAIL：data[{launchChannel:投放渠道,deductTime:扣除时间,deductCoinAmount:扣除流量币数量}],pageInfo{pageNum,pageSize,totalPages,totalRecords}
 EFFECT_SUMMARY：data{launchAmount:投放总量,launchSuccessCnt:投放成功量,cliNum:点击用户数,tradeNum:成交交易数}
 RULE_STATUS：data{taskType:活动类型,shopList[{shopId:关联的闪购门店ID,shopName:门店名称}]}
-SHOP_EFFECT：data[{shopId:闪购门店ID,sendCnt:投放量,expCnt:曝光量,clkCnt:点击量,conversionRate:转化率,orderCnt:成交订单数}],pageInfo{pageNum,pageSize,totalPages,totalRecords}。
+SHOP_EFFECT：data[{shopId:闪购门店ID,sendCnt:投放量,expCnt:曝光量,clkCnt:点击量,conversionRate:转化率,orderCnt:成交订单数}],pageInfo{pageNum,pageSize,totalPages,totalRecords}SIGNUP_USER：data[{smid:smid,signupSource:报名渠道,signupTime:报名时间}],pageInfo{pageNum,pageSize,totalPages,totalRecords}。
 	 */
 	@ApiField("response_data")
 	private String responseData;

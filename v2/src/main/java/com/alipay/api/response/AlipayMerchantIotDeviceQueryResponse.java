@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.merchant.iot.device.query response.
  * 
  * @author auto create
- * @since 1.0, 2025-08-13 15:42:40
+ * @since 1.0, 2026-11-10 15:29:27
  */
 public class AlipayMerchantIotDeviceQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3818732151395775455L;
+	private static final long serialVersionUID = 7655844613484471979L;
 
 	/** 
 	 * 商户类型。direct表示直连商户，indirect表示间连商户。

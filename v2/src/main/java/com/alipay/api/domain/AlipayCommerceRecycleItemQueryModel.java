@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceRecycleItemQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3836513238284864826L;
+	private static final long serialVersionUID = 5469182428482795858L;
 
 	/**
 	 * 产品code，用来描述商品的SPU_ID

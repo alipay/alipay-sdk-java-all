@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class RemoveTagResponse extends AlipayObject {
 
-	private static final long serialVersionUID = 6358157863586285822L;
+	private static final long serialVersionUID = 3674428914564141627L;
 
 	/**
 	 * 批量去标接口结果列表

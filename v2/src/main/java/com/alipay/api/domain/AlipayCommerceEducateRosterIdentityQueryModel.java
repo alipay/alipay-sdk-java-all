@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 花名册人员详情查询
  *
  * @author auto create
- * @since 1.0, 2025-09-04 16:05:02
+ * @since 1.0, 2026-11-12 14:54:43
  */
 public class AlipayCommerceEducateRosterIdentityQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4742728847979564112L;
+	private static final long serialVersionUID = 8549855163763135113L;
 
 	/**
 	 * 机构内标

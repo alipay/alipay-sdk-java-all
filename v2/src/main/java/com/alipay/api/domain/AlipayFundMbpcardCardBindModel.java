@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayFundMbpcardCardBindModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6887919191992282732L;
+	private static final long serialVersionUID = 4552679416931743128L;
 
 	/**
 	 * 支付宝账号

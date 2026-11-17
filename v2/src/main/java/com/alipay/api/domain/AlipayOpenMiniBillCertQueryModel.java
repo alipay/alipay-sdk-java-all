@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 单凭证结算明细查询
  *
  * @author auto create
- * @since 1.0, 2026-10-10 20:08:11
+ * @since 1.0, 2026-11-09 10:52:35
  */
 public class AlipayOpenMiniBillCertQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8846516918886884859L;
+	private static final long serialVersionUID = 5779492676513627136L;
 
 	/**
 	 * 凭证id（支付宝平台基于券码code生成的唯一id）

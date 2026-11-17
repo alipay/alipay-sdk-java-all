@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class OrderModifyEnterpriseInfoOpenApiVO extends AlipayObject {
 
-	private static final long serialVersionUID = 2768972833889387214L;
+	private static final long serialVersionUID = 6845734842322418879L;
 
 	/**
 	 * 企业营业执照照片

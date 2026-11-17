@@ -9,11 +9,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.iot.receipt.detail.query response.
  * 
  * @author auto create
- * @since 1.0, 2024-07-04 16:55:11
+ * @since 1.0, 2026-11-10 15:32:58
  */
 public class AlipayCommerceIotReceiptDetailQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8425948193358443678L;
+	private static final long serialVersionUID = 2336492925212278387L;
 
 	/** 
 	 * 电子小票详情信息

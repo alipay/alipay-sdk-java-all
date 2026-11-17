@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RoboSeatHeatingInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1897236248975397283L;
+	private static final long serialVersionUID = 2841394487873524145L;
 
 	/**
 	 * 座椅加热档位信息

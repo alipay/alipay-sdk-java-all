@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class CreativeRefuseExtendInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4292117511714821842L;
+	private static final long serialVersionUID = 7441557583678845975L;
 
 	/**
 	 * 创意审核拒绝的附加信息之图片列表

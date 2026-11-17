@@ -11,11 +11,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * saleforce券申请提交
  *
  * @author auto create
- * @since 1.0, 2026-10-20 14:52:58
+ * @since 1.0, 2026-11-10 17:53:00
  */
 public class AnttechOceanbaseObglobalSfcloudfeereductionCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8452848183716245454L;
+	private static final long serialVersionUID = 3578742522554893657L;
 
 	/**
 	 * 申请理由
@@ -105,6 +105,24 @@ public class AnttechOceanbaseObglobalSfcloudfeereductionCreateModel extends Alip
 	private List<String> painSpotList;
 
 	/**
+	 * 管理风险与客户预期
+	 */
+	@ApiField("poc_risks_and_expectations")
+	private String pocRisksAndExpectations;
+
+	/**
+	 * 测试计划的价值主张
+	 */
+	@ApiField("poc_value_propositions")
+	private String pocValuePropositions;
+
+	/**
+	 * 赢单信心程度评估
+	 */
+	@ApiField("poc_win_confidence")
+	private String pocWinConfidence;
+
+	/**
 	 * 减免理由
 	 */
 	@ApiField("reduction_reason")
@@ -121,6 +139,12 @@ public class AnttechOceanbaseObglobalSfcloudfeereductionCreateModel extends Alip
 	 */
 	@ApiField("sales_force_id")
 	private String salesForceId;
+
+	/**
+	 * sf商机项目阶段
+	 */
+	@ApiField("sales_stage")
+	private String salesStage;
 
 	/**
 	 * 三方uid
@@ -232,6 +256,27 @@ public class AnttechOceanbaseObglobalSfcloudfeereductionCreateModel extends Alip
 		this.painSpotList = painSpotList;
 	}
 
+	public String getPocRisksAndExpectations() {
+		return this.pocRisksAndExpectations;
+	}
+	public void setPocRisksAndExpectations(String pocRisksAndExpectations) {
+		this.pocRisksAndExpectations = pocRisksAndExpectations;
+	}
+
+	public String getPocValuePropositions() {
+		return this.pocValuePropositions;
+	}
+	public void setPocValuePropositions(String pocValuePropositions) {
+		this.pocValuePropositions = pocValuePropositions;
+	}
+
+	public String getPocWinConfidence() {
+		return this.pocWinConfidence;
+	}
+	public void setPocWinConfidence(String pocWinConfidence) {
+		this.pocWinConfidence = pocWinConfidence;
+	}
+
 	public String getReductionReason() {
 		return this.reductionReason;
 	}
@@ -251,6 +296,13 @@ public class AnttechOceanbaseObglobalSfcloudfeereductionCreateModel extends Alip
 	}
 	public void setSalesForceId(String salesForceId) {
 		this.salesForceId = salesForceId;
+	}
+
+	public String getSalesStage() {
+		return this.salesStage;
+	}
+	public void setSalesStage(String salesStage) {
+		this.salesStage = salesStage;
 	}
 
 	public String getThirdPartyPassportId() {

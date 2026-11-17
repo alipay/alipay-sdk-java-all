@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenSpNordermaterialsMaterialsBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6475718515793819951L;
+	private static final long serialVersionUID = 7237733339851767697L;
 
 	/** 
 	 * 数据列表

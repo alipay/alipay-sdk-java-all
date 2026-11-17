@@ -11,11 +11,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.marketing.certificate.certification.prepareuse response.
  * 
  * @author auto create
- * @since 1.0, 2026-10-27 16:42:58
+ * @since 1.0, 2026-11-03 14:28:02
  */
 public class AlipayMarketingCertificateCertificationPrepareuseResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4719586511121788257L;
+	private static final long serialVersionUID = 1684268328348242345L;
 
 	/** 
 	 * 凭证信息列表

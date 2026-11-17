@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenSearchboxUpgradePreconsultResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3721283994928236183L;
+	private static final long serialVersionUID = 2256295214431465391L;
 
 	/** 
 	 * 准入校验

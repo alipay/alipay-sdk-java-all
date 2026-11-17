@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PhoneNumberItem extends AlipayObject {
 
-	private static final long serialVersionUID = 6179419432485956455L;
+	private static final long serialVersionUID = 1318491949957494284L;
 
 	/**
 	 * 电话号码（下拉选中值，对应任务outboundCaller）

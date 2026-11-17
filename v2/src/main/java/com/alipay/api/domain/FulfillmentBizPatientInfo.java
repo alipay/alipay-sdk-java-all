@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 就诊人信息
  *
  * @author auto create
- * @since 1.0, 2026-07-17 11:22:50
+ * @since 1.0, 2026-11-06 10:20:04
  */
 public class FulfillmentBizPatientInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 2521734911838757143L;
+	private static final long serialVersionUID = 8218433142465923953L;
 
 	/**
 	 * 年龄

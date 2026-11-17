@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 苹果查询链接接口
  *
  * @author auto create
- * @since 1.0, 2026-10-22 15:20:37
+ * @since 1.0, 2026-11-05 19:10:01
  */
 public class AlipayCommerceEducateVerifyConsultModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3529466483271369331L;
+	private static final long serialVersionUID = 5824189184419676228L;
 
 	/**
 	 * 重定向链接列表

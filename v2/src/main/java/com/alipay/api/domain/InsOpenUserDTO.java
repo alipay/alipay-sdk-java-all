@@ -7,17 +7,23 @@ import com.alipay.api.internal.mapping.ApiField;
  * 开放平台用户模型
  *
  * @author auto create
- * @since 1.0, 2024-07-09 14:47:50
+ * @since 1.0, 2026-11-06 16:55:34
  */
 public class InsOpenUserDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 1176717927914533836L;
+	private static final long serialVersionUID = 2118217549222865699L;
 
 	/**
 	 * 地址
 	 */
 	@ApiField("address")
 	private String address;
+
+	/**
+	 * 银行名称
+	 */
+	@ApiField("bank_name")
+	private String bankName;
 
 	/**
 	 * 证件名称
@@ -67,11 +73,24 @@ public class InsOpenUserDTO extends AlipayObject {
 	@ApiField("user_type")
 	private String userType;
 
+	/**
+	 * 收款账户类型
+	 */
+	@ApiField("withdraw_account_type")
+	private String withdrawAccountType;
+
 	public String getAddress() {
 		return this.address;
 	}
 	public void setAddress(String address) {
 		this.address = address;
+	}
+
+	public String getBankName() {
+		return this.bankName;
+	}
+	public void setBankName(String bankName) {
+		this.bankName = bankName;
 	}
 
 	public String getIdCardName() {
@@ -128,6 +147,13 @@ public class InsOpenUserDTO extends AlipayObject {
 	}
 	public void setUserType(String userType) {
 		this.userType = userType;
+	}
+
+	public String getWithdrawAccountType() {
+		return this.withdrawAccountType;
+	}
+	public void setWithdrawAccountType(String withdrawAccountType) {
+		this.withdrawAccountType = withdrawAccountType;
 	}
 
 }

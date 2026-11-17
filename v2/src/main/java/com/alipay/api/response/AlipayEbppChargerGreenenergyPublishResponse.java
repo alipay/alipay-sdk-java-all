@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayEbppChargerGreenenergyPublishResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1826834136479216329L;
+	private static final long serialVersionUID = 7255155892339745447L;
 
 	
 

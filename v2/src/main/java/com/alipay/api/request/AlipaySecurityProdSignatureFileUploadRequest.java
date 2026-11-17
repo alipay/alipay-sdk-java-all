@@ -13,7 +13,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.security.prod.signature.file.upload request
  * 
  * @author auto create
- * @since 1.0, 2025-08-18 14:57:34
+ * @since 1.0, 2026-11-12 17:55:01
  */
 public class AlipaySecurityProdSignatureFileUploadRequest implements AlipayUploadRequest<AlipaySecurityProdSignatureFileUploadResponse> {
 

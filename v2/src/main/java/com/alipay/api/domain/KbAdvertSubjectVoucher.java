@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class KbAdvertSubjectVoucher extends AlipayObject {
 
-	private static final long serialVersionUID = 5612756952858725168L;
+	private static final long serialVersionUID = 2723693441416728534L;
 
 	/**
 	 * 品牌名称(支持模糊匹配)

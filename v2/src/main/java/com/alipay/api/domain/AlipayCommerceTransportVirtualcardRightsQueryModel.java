@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayCommerceTransportVirtualcardRightsQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7543269494212782759L;
+	private static final long serialVersionUID = 7631975989964974133L;
 
 	/**
 	 * 卡号

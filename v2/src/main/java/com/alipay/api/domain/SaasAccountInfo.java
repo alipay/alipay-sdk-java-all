@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * null
  *
  * @author auto create
- * @since 1.0, 2026-10-23 09:12:56
+ * @since 1.0, 2026-11-12 15:43:02
  */
 public class SaasAccountInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7799831881453525586L;
+	private static final long serialVersionUID = 5335839132162581737L;
 
 	/**
 	 * SaaS客户ID

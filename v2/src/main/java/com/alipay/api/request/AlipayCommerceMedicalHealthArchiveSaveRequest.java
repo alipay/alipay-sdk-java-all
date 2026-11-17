@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.commerce.medical.health.archive.save request
  * 
  * @author auto create
- * @since 1.0, 2025-08-06 17:56:30
+ * @since 1.0, 2026-11-04 10:11:00
  */
 public class AlipayCommerceMedicalHealthArchiveSaveRequest implements AlipayRequest<AlipayCommerceMedicalHealthArchiveSaveResponse> {
 

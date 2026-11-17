@@ -19,7 +19,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceWithholdrepayorderTradeRefundResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7256939913138359318L;
+	private static final long serialVersionUID = 8393179519351872627L;
 
 	/** 
 	 * 用户的登录id

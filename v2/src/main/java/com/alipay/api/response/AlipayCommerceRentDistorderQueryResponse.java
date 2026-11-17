@@ -19,7 +19,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceRentDistorderQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1291845736964336239L;
+	private static final long serialVersionUID = 1194898273625583577L;
 
 	/** 
 	 * 是否租三免一订单

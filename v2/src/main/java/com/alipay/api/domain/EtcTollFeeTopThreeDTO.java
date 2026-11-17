@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class EtcTollFeeTopThreeDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 4449572265337391953L;
+	private static final long serialVersionUID = 4457355881674919942L;
 
 	/**
 	 * 通行费金额(元）

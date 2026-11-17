@@ -11,7 +11,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.trade.saas.invoice.query request
  * 
  * @author auto create
- * @since 1.0, 2026-08-26 11:42:49
+ * @since 1.0, 2026-11-10 18:17:58
  */
 public class AlipayTradeSaasInvoiceQueryRequest implements AlipayRequest<AlipayTradeSaasInvoiceQueryResponse> {
 

@@ -9,11 +9,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 通知超时占位费支付状态
  *
  * @author auto create
- * @since 1.0, 2026-08-20 11:47:55
+ * @since 1.0, 2026-11-09 17:43:02
  */
 public class AlipayCommerceTransportChargerIdlefeeNotifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2595428958754695373L;
+	private static final long serialVersionUID = 1599612645753332723L;
 
 	/**
 	 * 支付宝用户OPENID

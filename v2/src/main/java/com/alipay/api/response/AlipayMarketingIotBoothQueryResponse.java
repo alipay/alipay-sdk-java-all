@@ -11,11 +11,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.marketing.iot.booth.query response.
  * 
  * @author auto create
- * @since 1.0, 2021-07-09 11:02:37
+ * @since 1.0, 2026-11-10 15:28:05
  */
 public class AlipayMarketingIotBoothQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2142983655177521543L;
+	private static final long serialVersionUID = 3812973844645335881L;
 
 	/** 
 	 * 用于链路埋点，识别权益触发链路

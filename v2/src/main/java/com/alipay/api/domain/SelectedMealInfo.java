@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class SelectedMealInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6794959529393746959L;
+	private static final long serialVersionUID = 6475727896289737992L;
 
 	/**
 	 * 套餐的加价.仅当type=COMBO时有效

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ZmAuthParams extends AlipayObject {
 
-	private static final long serialVersionUID = 8892232148773499326L;
+	private static final long serialVersionUID = 8828751838995922397L;
 
 	/**
 	 * 商户在芝麻端申请的appId

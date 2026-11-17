@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class HmAppointInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 8758399741967543122L;
+	private static final long serialVersionUID = 3123872792781687884L;
 
 	/**
 	 * 年龄

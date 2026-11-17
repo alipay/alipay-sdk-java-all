@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class GuardrailsBiz extends AlipayObject {
 
-	private static final long serialVersionUID = 5424182466856775587L;
+	private static final long serialVersionUID = 3793126388116735934L;
 
 	/**
 	 * 护栏业务编码

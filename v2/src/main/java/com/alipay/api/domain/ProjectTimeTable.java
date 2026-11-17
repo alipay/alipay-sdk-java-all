@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ProjectTimeTable extends AlipayObject {
 
-	private static final long serialVersionUID = 5746993364924659239L;
+	private static final long serialVersionUID = 6544736215974296177L;
 
 	/**
 	 * 计划开始时间

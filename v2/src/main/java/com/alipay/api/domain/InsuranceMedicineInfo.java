@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class InsuranceMedicineInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6818638833284318458L;
+	private static final long serialVersionUID = 8866889342561481145L;
 
 	/**
 	 * 药品总价，单位：元，保留2位小数

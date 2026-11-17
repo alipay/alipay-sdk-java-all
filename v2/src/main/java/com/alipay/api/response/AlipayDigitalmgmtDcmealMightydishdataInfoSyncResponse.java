@@ -7,11 +7,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.digitalmgmt.dcmeal.mightydishdata.info.sync response.
  * 
  * @author auto create
- * @since 1.0, 2026-04-09 09:17:44
+ * @since 1.0, 2026-11-11 15:23:11
  */
 public class AlipayDigitalmgmtDcmealMightydishdataInfoSyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8722153845919542171L;
+	private static final long serialVersionUID = 2833356376988329189L;
 
 	
 

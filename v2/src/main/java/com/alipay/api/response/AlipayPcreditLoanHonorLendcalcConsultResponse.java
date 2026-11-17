@@ -17,7 +17,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayPcreditLoanHonorLendcalcConsultResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7275332869965331164L;
+	private static final long serialVersionUID = 3884777215325651672L;
 
 	/** 
 	 * 综合年利率, 示例12.95【即12.95%】 (优惠后)

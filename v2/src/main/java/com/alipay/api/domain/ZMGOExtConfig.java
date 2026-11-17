@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ZMGOExtConfig extends AlipayObject {
 
-	private static final long serialVersionUID = 4431876253986142858L;
+	private static final long serialVersionUID = 5713181793363589628L;
 
 	/**
 	 * 文本内容填充规则ID

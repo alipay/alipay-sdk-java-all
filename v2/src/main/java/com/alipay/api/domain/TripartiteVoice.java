@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class TripartiteVoice extends AlipayObject {
 
-	private static final long serialVersionUID = 2432357186222819596L;
+	private static final long serialVersionUID = 6379314382912147855L;
 
 	/**
 	 * anteye一级意图

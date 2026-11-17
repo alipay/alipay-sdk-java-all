@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 场景查询保单详情页链接
  *
  * @author auto create
- * @since 1.0, 2026-04-22 16:20:21
+ * @since 1.0, 2026-11-06 16:55:50
  */
 public class AlipayInsScenePolicyUrlQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4346347297516385722L;
+	private static final long serialVersionUID = 3194857765816364475L;
 
 	/**
 	 * 业务id
@@ -24,6 +24,12 @@ public class AlipayInsScenePolicyUrlQueryModel extends AlipayObject {
 	 */
 	@ApiField("partner_org_id")
 	private String partnerOrgId;
+
+	/**
+	 * 保单号
+	 */
+	@ApiField("policy_no")
+	private String policyNo;
 
 	/**
 	 * 预下单
@@ -43,6 +49,13 @@ public class AlipayInsScenePolicyUrlQueryModel extends AlipayObject {
 	}
 	public void setPartnerOrgId(String partnerOrgId) {
 		this.partnerOrgId = partnerOrgId;
+	}
+
+	public String getPolicyNo() {
+		return this.policyNo;
+	}
+	public void setPolicyNo(String policyNo) {
+		this.policyNo = policyNo;
 	}
 
 	public String getPreOrderId() {

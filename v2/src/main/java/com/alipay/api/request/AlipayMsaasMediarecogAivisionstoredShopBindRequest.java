@@ -11,7 +11,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.msaas.mediarecog.aivisionstored.shop.bind request
  * 
  * @author auto create
- * @since 1.0, 2026-02-10 17:32:43
+ * @since 1.0, 2026-11-09 14:56:14
  */
 public class AlipayMsaasMediarecogAivisionstoredShopBindRequest implements AlipayRequest<AlipayMsaasMediarecogAivisionstoredShopBindResponse> {
 

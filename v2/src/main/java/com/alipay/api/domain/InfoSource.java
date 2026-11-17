@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class InfoSource extends AlipayObject {
 
-	private static final long serialVersionUID = 4484474345961911458L;
+	private static final long serialVersionUID = 2769146927849182562L;
 
 	/**
 	 * 儿童信息来源的类型，目前支持name

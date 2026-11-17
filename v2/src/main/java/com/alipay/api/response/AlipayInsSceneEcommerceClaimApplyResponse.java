@@ -9,11 +9,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.ins.scene.ecommerce.claim.apply response.
  * 
  * @author auto create
- * @since 1.0, 2026-10-22 12:35:20
+ * @since 1.0, 2026-11-06 16:57:59
  */
 public class AlipayInsSceneEcommerceClaimApplyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8479535552299641923L;
+	private static final long serialVersionUID = 4648291671484911496L;
 
 	/** 
 	 * 理赔单摘要

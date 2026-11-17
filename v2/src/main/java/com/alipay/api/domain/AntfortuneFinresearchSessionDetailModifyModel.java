@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AntfortuneFinresearchSessionDetailModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2281128678731727189L;
+	private static final long serialVersionUID = 1428289771694795612L;
 
 	/**
 	 * 本次会话的主体ID

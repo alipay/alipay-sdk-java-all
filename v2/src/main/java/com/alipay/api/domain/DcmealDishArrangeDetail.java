@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DcmealDishArrangeDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 7369941813569398998L;
+	private static final long serialVersionUID = 4845358543541728316L;
 
 	/**
 	 * 排菜ID

@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class SuggestQuestionsDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 5785274258713498682L;
+	private static final long serialVersionUID = 2362825198865944168L;
 
 	/**
 	 * 推荐问题列表

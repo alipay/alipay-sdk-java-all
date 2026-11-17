@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class TaxRefundUserName extends AlipayObject {
 
-	private static final long serialVersionUID = 8275785621976626562L;
+	private static final long serialVersionUID = 7788658868425594535L;
 
 	/**
 	 * 用户的名字

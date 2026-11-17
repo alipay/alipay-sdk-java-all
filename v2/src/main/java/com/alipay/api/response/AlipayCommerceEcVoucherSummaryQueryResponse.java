@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceEcVoucherSummaryQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8853156611876931682L;
+	private static final long serialVersionUID = 6745514893415281773L;
 
 	/** 
 	 * 发票信息列表

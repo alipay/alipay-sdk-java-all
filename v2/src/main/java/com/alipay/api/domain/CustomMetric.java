@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class CustomMetric extends AlipayObject {
 
-	private static final long serialVersionUID = 8167943566241685424L;
+	private static final long serialVersionUID = 7615658245491377726L;
 
 	/**
 	 * 监控共建自定义指标数据产生的时间戳

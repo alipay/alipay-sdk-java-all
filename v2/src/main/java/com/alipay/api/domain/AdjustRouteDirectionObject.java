@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AdjustRouteDirectionObject extends AlipayObject {
 
-	private static final long serialVersionUID = 2899149174537113931L;
+	private static final long serialVersionUID = 3393231391974339735L;
 
 	/**
 	 * 调整详情

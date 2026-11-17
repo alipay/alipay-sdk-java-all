@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * null
  *
  * @author auto create
- * @since 1.0, 2026-09-17 14:22:56
+ * @since 1.0, 2026-11-12 15:52:56
  */
 public class ShopProductPriceModifyResult extends AlipayObject {
 
-	private static final long serialVersionUID = 8719778917922394638L;
+	private static final long serialVersionUID = 4489683623914351765L;
 
 	/**
 	 * 当前门店处理失败时返回的业务错误码。

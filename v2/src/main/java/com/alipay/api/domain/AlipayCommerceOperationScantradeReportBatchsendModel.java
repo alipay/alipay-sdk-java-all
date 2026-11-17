@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayCommerceOperationScantradeReportBatchsendModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8422696871588496896L;
+	private static final long serialVersionUID = 6324163423755641683L;
 
 	/**
 	 * 场景编码，碰开放扫码交易：PENG_OPEN_SCAN

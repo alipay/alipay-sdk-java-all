@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class TrafficAirticketOrderShareInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4843658899973839269L;
+	private static final long serialVersionUID = 6756566168388773686L;
 
 	/**
 	 * 主飞（实际承运）航司二字码

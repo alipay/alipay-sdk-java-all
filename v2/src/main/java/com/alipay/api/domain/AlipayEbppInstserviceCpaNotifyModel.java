@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEbppInstserviceCpaNotifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1829751654447894866L;
+	private static final long serialVersionUID = 8813196813547639425L;
 
 	/**
 	 * 该值是CPA任务投放全链路进行唯一归因的标记。

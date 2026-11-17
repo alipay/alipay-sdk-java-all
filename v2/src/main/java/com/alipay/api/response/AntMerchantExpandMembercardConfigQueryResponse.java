@@ -17,7 +17,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AntMerchantExpandMembercardConfigQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6111376879963571623L;
+	private static final long serialVersionUID = 8786219856267313517L;
 
 	/** 
 	 * 安心充会员卡面的详细信息

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ActivityReward extends AlipayObject {
 
-	private static final long serialVersionUID = 1263589339797363977L;
+	private static final long serialVersionUID = 8692316924955981196L;
 
 	/**
 	 * 权益奖品配置信息

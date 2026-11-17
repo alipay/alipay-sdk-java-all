@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.security.aipay.apass.submit response.
  * 
  * @author auto create
- * @since 1.0, 2026-10-17 11:42:59
+ * @since 1.0, 2026-11-03 19:42:56
  */
 public class AlipaySecurityAipayApassSubmitResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4378313872994621424L;
+	private static final long serialVersionUID = 8179369586891173579L;
 
 	/** 
 	 * agent注册的身份token，若为空则说明设备注册失败

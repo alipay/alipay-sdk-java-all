@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayContentLiveAnchorAccesstokenApplyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3211614958877311822L;
+	private static final long serialVersionUID = 1361159573148998132L;
 
 	/**
 	 * 当action=REFRESH时，必须传入原access_token

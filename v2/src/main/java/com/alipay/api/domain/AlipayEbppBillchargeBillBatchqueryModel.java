@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayEbppBillchargeBillBatchqueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6277547455687227223L;
+	private static final long serialVersionUID = 6488627985571546624L;
 
 	/**
 	 * 待查账的户号列表

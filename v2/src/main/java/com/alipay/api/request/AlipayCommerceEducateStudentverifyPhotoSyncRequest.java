@@ -11,7 +11,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.commerce.educate.studentverify.photo.sync request
  * 
  * @author auto create
- * @since 1.0, 2026-10-08 10:52:56
+ * @since 1.0, 2026-11-12 15:37:57
  */
 public class AlipayCommerceEducateStudentverifyPhotoSyncRequest implements AlipayRequest<AlipayCommerceEducateStudentverifyPhotoSyncResponse> {
 

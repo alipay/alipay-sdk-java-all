@@ -8,11 +8,23 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.medical.medinqp.packagemateria.create response.
  * 
  * @author auto create
- * @since 1.0, 2026-10-30 15:12:38
+ * @since 1.0, 2026-11-05 14:42:58
  */
 public class AlipayCommerceMedicalMedinqpPackagemateriaCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1867123768355598226L;
+	private static final long serialVersionUID = 6892783757593132193L;
+
+	/** 
+	 * 画眉渲染返回的海报图 URL背图
+	 */
+	@ApiField("back_poster_url")
+	private String backPosterUrl;
+
+	/** 
+	 * 物料内容信息
+	 */
+	@ApiField("materia_content")
+	private String materiaContent;
 
 	/** 
 	 * 画眉渲染返回的海报图 URL
@@ -31,6 +43,20 @@ public class AlipayCommerceMedicalMedinqpPackagemateriaCreateResponse extends Al
 	 */
 	@ApiField("redirect_url")
 	private String redirectUrl;
+
+	public void setBackPosterUrl(String backPosterUrl) {
+		this.backPosterUrl = backPosterUrl;
+	}
+	public String getBackPosterUrl( ) {
+		return this.backPosterUrl;
+	}
+
+	public void setMateriaContent(String materiaContent) {
+		this.materiaContent = materiaContent;
+	}
+	public String getMateriaContent( ) {
+		return this.materiaContent;
+	}
 
 	public void setPosterUrl(String posterUrl) {
 		this.posterUrl = posterUrl;

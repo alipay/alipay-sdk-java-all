@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayUserDtbankcustDailydiscountuserSignupResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3283424871931314427L;
+	private static final long serialVersionUID = 5497558619933565757L;
 
 	/** 
 	 * 天天减报名结果

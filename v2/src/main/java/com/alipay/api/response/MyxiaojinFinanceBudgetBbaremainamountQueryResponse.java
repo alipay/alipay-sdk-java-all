@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class MyxiaojinFinanceBudgetBbaremainamountQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5716213298571142797L;
+	private static final long serialVersionUID = 6132657597219342452L;
 
 	/** 
 	 * BBA可用、剩余金额

@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceMedicalDeviceCredentialGenerateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6364924341751723494L;
+	private static final long serialVersionUID = 3413269174395613231L;
 
 	/** 
 	 * 剩余额度(个)

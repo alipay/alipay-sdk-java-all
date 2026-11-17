@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class HDFPrescription extends AlipayObject {
 
-	private static final long serialVersionUID = 4428596837559157721L;
+	private static final long serialVersionUID = 4179258788389734319L;
 
 	/**
 	 * 审核时间

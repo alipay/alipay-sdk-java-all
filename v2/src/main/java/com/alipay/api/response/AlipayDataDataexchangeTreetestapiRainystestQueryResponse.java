@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.data.dataexchange.treetestapi.rainystest.query response.
  * 
  * @author auto create
- * @since 1.0, 2026-05-25 10:52:45
+ * @since 1.0, 2026-11-08 16:32:58
  */
 public class AlipayDataDataexchangeTreetestapiRainystestQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3777337751836414366L;
+	private static final long serialVersionUID = 8815292699768458166L;
 
 	/** 
 	 * 支付宝用户的userId。sdsdsd

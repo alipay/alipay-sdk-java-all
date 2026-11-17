@@ -11,11 +11,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 极简模式承保
  *
  * @author auto create
- * @since 1.0, 2026-07-17 10:55:25
+ * @since 1.0, 2026-11-06 19:15:10
  */
 public class AlipayInsSceneSimplestPolicyApplyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6316887727786429597L;
+	private static final long serialVersionUID = 8728396586221419974L;
 
 	/**
 	 * 定制参数

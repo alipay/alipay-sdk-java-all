@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCloudCloudrunCallcontainerSessionApplyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4459115184245624172L;
+	private static final long serialVersionUID = 5545166341854517183L;
 
 	/** 
 	 * 单次会话ID，后续都需要传递，如果超时了需要新申请

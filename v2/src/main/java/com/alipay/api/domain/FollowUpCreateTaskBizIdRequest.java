@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class FollowUpCreateTaskBizIdRequest extends AlipayObject {
 
-	private static final long serialVersionUID = 7872221358257269495L;
+	private static final long serialVersionUID = 5766918132975584413L;
 
 	/**
 	 * 蚂蚁健康OpenID

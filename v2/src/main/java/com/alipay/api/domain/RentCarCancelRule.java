@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RentCarCancelRule extends AlipayObject {
 
-	private static final long serialVersionUID = 8173192833563663772L;
+	private static final long serialVersionUID = 2528452343785959817L;
 
 	/**
 	 * 规则内容

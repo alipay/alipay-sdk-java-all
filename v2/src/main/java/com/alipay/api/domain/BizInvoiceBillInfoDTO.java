@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class BizInvoiceBillInfoDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 6639214529811846989L;
+	private static final long serialVersionUID = 6426474669756131497L;
 
 	/**
 	 * 金额，单位为各币种的“元”单位，精确到小数点后两位。

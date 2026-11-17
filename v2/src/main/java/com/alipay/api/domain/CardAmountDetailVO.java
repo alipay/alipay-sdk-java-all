@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CardAmountDetailVO extends AlipayObject {
 
-	private static final long serialVersionUID = 3382699233129619412L;
+	private static final long serialVersionUID = 1641981971785245695L;
 
 	/**
 	 * 转入金额

@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class KbadvertVoucherManual extends AlipayObject {
 
-	private static final long serialVersionUID = 2121134291985812192L;
+	private static final long serialVersionUID = 3835439212226776769L;
 
 	/**
 	 * 说明

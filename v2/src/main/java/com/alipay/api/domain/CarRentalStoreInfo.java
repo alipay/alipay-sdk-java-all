@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class CarRentalStoreInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 2384429151412315285L;
+	private static final long serialVersionUID = 4533325863192226459L;
 
 	/**
 	 * 门店营业时间

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RcSmartAuditResponse extends AlipayObject {
 
-	private static final long serialVersionUID = 6492386513336285629L;
+	private static final long serialVersionUID = 6278515585773527337L;
 
 	/**
 	 * 解语花风险内容结果

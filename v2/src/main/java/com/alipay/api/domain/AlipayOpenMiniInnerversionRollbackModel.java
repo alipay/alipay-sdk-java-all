@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOpenMiniInnerversionRollbackModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6613732142591119952L;
+	private static final long serialVersionUID = 6576862454233995295L;
 
 	/**
 	 * 回滚版本

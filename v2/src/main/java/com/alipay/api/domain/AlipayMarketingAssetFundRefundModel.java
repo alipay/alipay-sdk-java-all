@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayMarketingAssetFundRefundModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2568298588259735556L;
+	private static final long serialVersionUID = 5634962572736762145L;
 
 	/**
 	 * 权益资金信息，包括权益id和权益数量

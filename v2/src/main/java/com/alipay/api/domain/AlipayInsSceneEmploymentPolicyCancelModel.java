@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayInsSceneEmploymentPolicyCancelModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8543355685459242272L;
+	private static final long serialVersionUID = 1346157484294949397L;
 
 	/**
 	 * cainiao

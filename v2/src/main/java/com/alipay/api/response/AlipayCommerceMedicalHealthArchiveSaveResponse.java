@@ -9,11 +9,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.medical.health.archive.save response.
  * 
  * @author auto create
- * @since 1.0, 2025-08-06 17:56:30
+ * @since 1.0, 2026-11-04 10:11:00
  */
 public class AlipayCommerceMedicalHealthArchiveSaveResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1143627614566195973L;
+	private static final long serialVersionUID = 8339216156911836515L;
 
 	/** 
 	 * 结果数据

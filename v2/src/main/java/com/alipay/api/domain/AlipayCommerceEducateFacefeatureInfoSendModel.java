@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayCommerceEducateFacefeatureInfoSendModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7391649352198944888L;
+	private static final long serialVersionUID = 6714687884768552635L;
 
 	/**
 	 * 人脸算法版本

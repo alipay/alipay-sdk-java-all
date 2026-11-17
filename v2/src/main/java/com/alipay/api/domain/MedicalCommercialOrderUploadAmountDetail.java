@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MedicalCommercialOrderUploadAmountDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 1667221351112246316L;
+	private static final long serialVersionUID = 6119537427979619723L;
 
 	/**
 	 * 金额，精确到小数点后2位，单位为元

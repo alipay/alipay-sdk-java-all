@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class OcrData extends AlipayObject {
 
-	private static final long serialVersionUID = 8658792113294542541L;
+	private static final long serialVersionUID = 6786432559418911489L;
 
 	/**
 	 * ocr按业务类型返回的字段key

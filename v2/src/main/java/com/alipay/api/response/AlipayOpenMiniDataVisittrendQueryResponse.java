@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenMiniDataVisittrendQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8472977934748883143L;
+	private static final long serialVersionUID = 3791134182336248378L;
 
 	/** 
 	 * 小程序实时访问趋势结果

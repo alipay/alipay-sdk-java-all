@@ -11,11 +11,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.ec.shop.productprice.modify response.
  * 
  * @author auto create
- * @since 1.0, 2026-09-17 14:22:56
+ * @since 1.0, 2026-11-12 15:52:56
  */
 public class AlipayCommerceEcShopProductpriceModifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6369213222751414277L;
+	private static final long serialVersionUID = 5251635722842984538L;
 
 	/** 
 	 * null

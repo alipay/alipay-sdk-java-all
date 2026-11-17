@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AnttechAiCvRsResultGetModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7351673467935462518L;
+	private static final long serialVersionUID = 8698129246143837928L;
 
 	/**
 	 * 要查询预测数据的围栏经纬度信息

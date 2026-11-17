@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PresetQuesiton extends AlipayObject {
 
-	private static final long serialVersionUID = 1354822821542357383L;
+	private static final long serialVersionUID = 4382349389764354612L;
 
 	/**
 	 * 问题的父id

@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * null
  *
  * @author auto create
- * @since 1.0, 2026-10-31 22:43:29
+ * @since 1.0, 2026-11-07 09:32:56
  */
 public class ConsultFailReason extends AlipayObject {
 
-	private static final long serialVersionUID = 4845683176946253828L;
+	private static final long serialVersionUID = 2525719632721526667L;
 
 	/**
 	 * 咨询失败原因枚举编码

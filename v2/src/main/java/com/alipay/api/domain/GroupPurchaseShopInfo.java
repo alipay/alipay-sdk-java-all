@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class GroupPurchaseShopInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7112165377886753425L;
+	private static final long serialVersionUID = 1461843982535436773L;
 
 	/**
 	 * 店铺银行卡信息 当前字段已废弃(业务变更，参数结构发生变更)

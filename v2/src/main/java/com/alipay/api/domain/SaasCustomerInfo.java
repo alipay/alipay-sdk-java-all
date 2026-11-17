@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 本次交易按需静默创建的SaaS客户信息
  *
  * @author auto create
- * @since 1.0, 2026-10-23 09:12:56
+ * @since 1.0, 2026-11-12 15:43:02
  */
 public class SaasCustomerInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 5516839263112512432L;
+	private static final long serialVersionUID = 2216386667572827665L;
 
 	/**
 	 * SaaS客户ID

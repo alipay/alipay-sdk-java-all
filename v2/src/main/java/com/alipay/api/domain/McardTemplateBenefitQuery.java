@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class McardTemplateBenefitQuery extends AlipayObject {
 
-	private static final long serialVersionUID = 1699468943176811426L;
+	private static final long serialVersionUID = 4375968548835662591L;
 
 	/**
 	 * 权益描述信息

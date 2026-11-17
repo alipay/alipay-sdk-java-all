@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenSpNcoilopenProductionprogressQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6497835852118565919L;
+	private static final long serialVersionUID = 6468234246159253542L;
 
 	/** 
 	 * 当前页码

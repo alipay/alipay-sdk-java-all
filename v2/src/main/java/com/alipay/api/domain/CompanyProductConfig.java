@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class CompanyProductConfig extends AlipayObject {
 
-	private static final long serialVersionUID = 8847798132717995935L;
+	private static final long serialVersionUID = 3843479541886582627L;
 
 	/**
 	 * 银行卡收款月度额度（最近两个月）

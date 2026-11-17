@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayUserApplepayPbstatusQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4231231379863919743L;
+	private static final long serialVersionUID = 5318654817169835927L;
 
 	/**
 	 * 当前的状态

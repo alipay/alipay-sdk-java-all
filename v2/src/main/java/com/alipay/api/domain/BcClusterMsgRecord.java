@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class BcClusterMsgRecord extends AlipayObject {
 
-	private static final long serialVersionUID = 1199886716769533271L;
+	private static final long serialVersionUID = 5628233222162382756L;
 
 	/**
 	 * 业务方id，消息发送时可传入，消息列表返回

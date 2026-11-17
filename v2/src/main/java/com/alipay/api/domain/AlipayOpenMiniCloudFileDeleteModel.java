@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayOpenMiniCloudFileDeleteModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1824255323898269867L;
+	private static final long serialVersionUID = 1549418128116412579L;
 
 	/**
 	 * 云环境ID,在云托管平台获取

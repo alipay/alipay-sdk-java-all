@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenAppItempromoactivityListDeleteResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5395666473572438311L;
+	private static final long serialVersionUID = 8349213916271867852L;
 
 	/** 
 	 * 失败商品列表

@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayPcreditHuabeiDiscountBillQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1142133558866278478L;
+	private static final long serialVersionUID = 6169565444396837625L;
 
 	/**
 	 * 账单创建结束时间，与开始时间相距不能超过一个月

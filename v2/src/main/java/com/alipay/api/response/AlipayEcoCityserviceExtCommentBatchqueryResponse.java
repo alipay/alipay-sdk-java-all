@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayEcoCityserviceExtCommentBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4769514255554566772L;
+	private static final long serialVersionUID = 5211849923552711772L;
 
 	/** 
 	 * 评价列表

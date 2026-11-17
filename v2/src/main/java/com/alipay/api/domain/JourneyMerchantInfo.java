@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class JourneyMerchantInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 3544751739979385898L;
+	private static final long serialVersionUID = 5733937959966367417L;
 
 	/**
 	 * 扩展信息

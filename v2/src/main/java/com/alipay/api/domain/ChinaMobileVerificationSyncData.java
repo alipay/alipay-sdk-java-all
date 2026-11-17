@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ChinaMobileVerificationSyncData extends AlipayObject {
 
-	private static final long serialVersionUID = 5263649631428876284L;
+	private static final long serialVersionUID = 1799415599885673165L;
 
 	/**
 	 * 核销来源为收银台商家券时必填

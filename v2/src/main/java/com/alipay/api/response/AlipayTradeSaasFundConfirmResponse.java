@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.trade.saas.fund.confirm response.
  * 
  * @author auto create
- * @since 1.0, 2026-10-23 09:12:56
+ * @since 1.0, 2026-11-10 21:28:00
  */
 public class AlipayTradeSaasFundConfirmResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7785674363812343421L;
+	private static final long serialVersionUID = 2842214162655445664L;
 
 	/** 
 	 * Fundds已受理的超额部分自动退款金额，单位为元；等额认款时为0.00。
@@ -43,6 +43,12 @@ public class AlipayTradeSaasFundConfirmResponse extends AlipayResponse {
 	 */
 	@ApiField("fund_no")
 	private String fundNo;
+
+	/** 
+	 * 原入金机构打款备注，有值时原文返回，保留空白，不参与认款匹配。
+	 */
+	@ApiField("inst_remark")
+	private String instRemark;
 
 	/** 
 	 * SaaS交易主单号。无订单认款时由SaaS根据资金流水补建。
@@ -101,6 +107,13 @@ public class AlipayTradeSaasFundConfirmResponse extends AlipayResponse {
 	}
 	public String getFundNo( ) {
 		return this.fundNo;
+	}
+
+	public void setInstRemark(String instRemark) {
+		this.instRemark = instRemark;
+	}
+	public String getInstRemark( ) {
+		return this.instRemark;
 	}
 
 	public void setOrderNo(String orderNo) {

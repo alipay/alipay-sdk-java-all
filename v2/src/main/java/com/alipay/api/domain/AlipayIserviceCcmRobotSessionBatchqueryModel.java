@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayIserviceCcmRobotSessionBatchqueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4799253876664351823L;
+	private static final long serialVersionUID = 1355531818776539318L;
 
 	/**
 	 * 开始时间戳（单位毫秒）

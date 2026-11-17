@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PetPhoto extends AlipayObject {
 
-	private static final long serialVersionUID = 3493469737676271737L;
+	private static final long serialVersionUID = 2444981478581173366L;
 
 	/**
 	 * 宠物照片类型，

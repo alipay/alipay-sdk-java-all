@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 分页信息
  *
  * @author auto create
- * @since 1.0, 2026-11-02 10:12:58
+ * @since 1.0, 2026-11-03 09:58:01
  */
 public class PageResInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1894589471149447592L;
+	private static final long serialVersionUID = 3644683751443967464L;
 
 	/**
 	 * 页码

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class GasDiscountInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6281724833169239474L;
+	private static final long serialVersionUID = 8665168142228187221L;
 
 	/**
 	 * 优惠金额 （单位：元）

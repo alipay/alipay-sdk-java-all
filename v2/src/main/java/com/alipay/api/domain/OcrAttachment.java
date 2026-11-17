@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class OcrAttachment extends AlipayObject {
 
-	private static final long serialVersionUID = 3778965795711747887L;
+	private static final long serialVersionUID = 5697892187517975561L;
 
 	/**
 	 * 附件id

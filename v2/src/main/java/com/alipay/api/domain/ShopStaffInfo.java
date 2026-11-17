@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ShopStaffInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4244581919587782786L;
+	private static final long serialVersionUID = 3391682454516758983L;
 
 	/**
 	 * 服务人员描述

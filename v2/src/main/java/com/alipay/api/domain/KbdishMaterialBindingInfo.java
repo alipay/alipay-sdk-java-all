@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class KbdishMaterialBindingInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7288177639698995467L;
+	private static final long serialVersionUID = 5146866386172154961L;
 
 	/**
 	 * 加料id

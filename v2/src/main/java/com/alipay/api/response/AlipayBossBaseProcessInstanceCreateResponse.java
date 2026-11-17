@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayBossBaseProcessInstanceCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3855637235886584237L;
+	private static final long serialVersionUID = 2674219537718864284L;
 
 	/** 
 	 * 创建的实例

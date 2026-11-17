@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class CcSyncCrowdInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6879581657817838216L;
+	private static final long serialVersionUID = 8489327612747678668L;
 
 	/**
 	 * 来源app

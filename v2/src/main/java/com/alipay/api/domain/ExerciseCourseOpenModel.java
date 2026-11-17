@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ExerciseCourseOpenModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4199565411729232225L;
+	private static final long serialVersionUID = 4118184178956676396L;
 
 	/**
 	 * 课程类型：团课(CLASS),私教(PRIVATE_LESSON)

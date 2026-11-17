@@ -11,11 +11,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.open.mini.bill.cert.query response.
  * 
  * @author auto create
- * @since 1.0, 2026-10-16 21:22:58
+ * @since 1.0, 2026-11-09 14:03:00
  */
 public class AlipayOpenMiniBillCertQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7379231562945163643L;
+	private static final long serialVersionUID = 1393238558617499131L;
 
 	/** 
 	 * 查询返回的账单

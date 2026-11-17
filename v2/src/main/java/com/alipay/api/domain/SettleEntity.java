@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SettleEntity extends AlipayObject {
 
-	private static final long serialVersionUID = 4796288524715346157L;
+	private static final long serialVersionUID = 3891984664688437143L;
 
 	/**
 	 * 结算主体资产业务类型，settled 表示已结算资产

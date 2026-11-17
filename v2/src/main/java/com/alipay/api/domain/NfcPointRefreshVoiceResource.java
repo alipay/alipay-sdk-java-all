@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class NfcPointRefreshVoiceResource extends AlipayObject {
 
-	private static final long serialVersionUID = 1637551717212553187L;
+	private static final long serialVersionUID = 1647287531854978833L;
 
 	/**
 	 * 语音适配的设备类型

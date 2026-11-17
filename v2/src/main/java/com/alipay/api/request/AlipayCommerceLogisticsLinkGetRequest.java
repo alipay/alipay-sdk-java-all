@@ -11,7 +11,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.commerce.logistics.link.get request
  * 
  * @author auto create
- * @since 1.0, 2026-11-02 17:25:10
+ * @since 1.0, 2026-11-12 11:37:58
  */
 public class AlipayCommerceLogisticsLinkGetRequest implements AlipayRequest<AlipayCommerceLogisticsLinkGetResponse> {
 

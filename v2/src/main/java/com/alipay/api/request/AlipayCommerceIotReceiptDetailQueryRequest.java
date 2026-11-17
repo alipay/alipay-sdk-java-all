@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.commerce.iot.receipt.detail.query request
  * 
  * @author auto create
- * @since 1.0, 2024-07-04 16:55:11
+ * @since 1.0, 2026-11-10 15:32:58
  */
 public class AlipayCommerceIotReceiptDetailQueryRequest implements AlipayRequest<AlipayCommerceIotReceiptDetailQueryResponse> {
 

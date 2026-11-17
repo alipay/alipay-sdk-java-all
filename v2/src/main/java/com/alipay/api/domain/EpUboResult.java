@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 数据明细
  *
  * @author auto create
- * @since 1.0, 2026-10-28 11:07:58
+ * @since 1.0, 2026-11-04 12:38:00
  */
 public class EpUboResult extends AlipayObject {
 
-	private static final long serialVersionUID = 4483479958761321791L;
+	private static final long serialVersionUID = 2691159613454884838L;
 
 	/**
 	 * 统一社会信用代码或者注册号

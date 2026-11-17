@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayPcreditLoanSideloansignClosePreconsultResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2181956859275359466L;
+	private static final long serialVersionUID = 6829723167491188615L;
 
 	/** 
 	 * 关闭申请状态 returnCode为SUCCESS。可选值：

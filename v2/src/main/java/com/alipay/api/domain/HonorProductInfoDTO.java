@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class HonorProductInfoDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 8632568281543995759L;
+	private static final long serialVersionUID = 2219881242632712416L;
 
 	/**
 	 * 年利率, 示例: 23.4 【即23.4%】

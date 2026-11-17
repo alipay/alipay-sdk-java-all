@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOpenIotmbsIsvopendoorSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6642845372476278135L;
+	private static final long serialVersionUID = 5633946837577184552L;
 
 	/**
 	 * 外部传入的用户id

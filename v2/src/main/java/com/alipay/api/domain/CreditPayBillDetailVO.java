@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CreditPayBillDetailVO extends AlipayObject {
 
-	private static final long serialVersionUID = 8326918829629524829L;
+	private static final long serialVersionUID = 3782424711952195273L;
 
 	/**
 	 * 出账日

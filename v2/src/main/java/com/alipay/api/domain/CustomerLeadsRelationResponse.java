@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class CustomerLeadsRelationResponse extends AlipayObject {
 
-	private static final long serialVersionUID = 3374786942148634972L;
+	private static final long serialVersionUID = 8324872826434337495L;
 
 	/**
 	 * 海图客户归属BD花名

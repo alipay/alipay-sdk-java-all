@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayPcreditLoanApplyUserCertifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7593641591868549762L;
+	private static final long serialVersionUID = 7746497346154415434L;
 
 	/** 
 	 * 校验结果：目前可能返回的认证结果有：

@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class Singltem extends AlipayObject {
 
-	private static final long serialVersionUID = 3359396132611645328L;
+	private static final long serialVersionUID = 6839479625774735288L;
 
 	/**
 	 * 外部商品ID

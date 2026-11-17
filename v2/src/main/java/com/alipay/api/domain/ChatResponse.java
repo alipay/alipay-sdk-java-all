@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ChatResponse extends AlipayObject {
 
-	private static final long serialVersionUID = 5475981888566759342L;
+	private static final long serialVersionUID = 7551845137757955831L;
 
 	/**
 	 * Agent回答内容

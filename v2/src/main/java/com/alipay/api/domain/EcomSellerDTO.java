@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 电商卖家模型
  *
  * @author auto create
- * @since 1.0, 2025-03-19 16:08:56
+ * @since 1.0, 2026-11-06 16:55:34
  */
 public class EcomSellerDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 7345839371499438354L;
+	private static final long serialVersionUID = 2513559419198943297L;
 
 	/**
 	 * 卖家联系地址
@@ -141,6 +141,12 @@ TAOBAO 淘宝账户
 	 */
 	@ApiField("seller_user_type")
 	private String sellerUserType;
+
+	/**
+	 * 1对公 2 对私
+	 */
+	@ApiField("withdraw_account_type")
+	private String withdrawAccountType;
 
 	public String getAddress() {
 		return this.address;
@@ -287,6 +293,13 @@ TAOBAO 淘宝账户
 	}
 	public void setSellerUserType(String sellerUserType) {
 		this.sellerUserType = sellerUserType;
+	}
+
+	public String getWithdrawAccountType() {
+		return this.withdrawAccountType;
+	}
+	public void setWithdrawAccountType(String withdrawAccountType) {
+		this.withdrawAccountType = withdrawAccountType;
 	}
 
 }

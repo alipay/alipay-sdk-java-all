@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayBossAntlescenterPartcontractreviewApplyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3824113814387517911L;
+	private static final long serialVersionUID = 2713315769993848265L;
 
 	/**
 	 * 审核页面地址

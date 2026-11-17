@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCloudCloudbaseWalletRechargeVerifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6354771839855921881L;
+	private static final long serialVersionUID = 8513525734486568223L;
 
 	/**
 	 * 小程序AppID

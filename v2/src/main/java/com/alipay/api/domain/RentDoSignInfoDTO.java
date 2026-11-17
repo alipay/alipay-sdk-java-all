@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RentDoSignInfoDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 2196221651336179532L;
+	private static final long serialVersionUID = 6722728595121114896L;
 
 	/**
 	 * 预授权信息。不传表示当前订单不使用预授权及芝麻免押

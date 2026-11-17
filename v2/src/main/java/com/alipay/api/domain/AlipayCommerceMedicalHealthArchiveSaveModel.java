@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 医疗健康档案数据保存接口
  *
  * @author auto create
- * @since 1.0, 2025-03-10 17:34:55
+ * @since 1.0, 2026-11-04 10:11:00
  */
 public class AlipayCommerceMedicalHealthArchiveSaveModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1865437888322272173L;
+	private static final long serialVersionUID = 2746149699998115859L;
 
 	/**
 	 * 会话ID

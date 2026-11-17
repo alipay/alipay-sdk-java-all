@@ -11,11 +11,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.digitalmgmt.embenefit.coursetree.query response.
  * 
  * @author auto create
- * @since 1.0, 2026-10-27 10:44:37
+ * @since 1.0, 2026-11-04 15:31:15
  */
 public class AlipayDigitalmgmtEmbenefitCoursetreeQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8794622681524498257L;
+	private static final long serialVersionUID = 4213556386585517385L;
 
 	/** 
 	 * null
@@ -35,6 +35,12 @@ public class AlipayDigitalmgmtEmbenefitCoursetreeQueryResponse extends AlipayRes
 	 */
 	@ApiField("course_name")
 	private String courseName;
+
+	/** 
+	 * 课程封面地址；示例地址仅供参考
+	 */
+	@ApiField("image")
+	private String image;
 
 	/** 
 	 * 课程状态：ONLINE 上架；OFFLINE 下架
@@ -73,6 +79,13 @@ public class AlipayDigitalmgmtEmbenefitCoursetreeQueryResponse extends AlipayRes
 	}
 	public String getCourseName( ) {
 		return this.courseName;
+	}
+
+	public void setImage(String image) {
+		this.image = image;
+	}
+	public String getImage( ) {
+		return this.image;
 	}
 
 	public void setStatus(String status) {

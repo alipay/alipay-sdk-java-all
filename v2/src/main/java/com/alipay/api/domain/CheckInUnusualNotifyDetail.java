@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CheckInUnusualNotifyDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 1325571535425443126L;
+	private static final long serialVersionUID = 1534414268376419367L;
 
 	/**
 	 * 已打卡人数。

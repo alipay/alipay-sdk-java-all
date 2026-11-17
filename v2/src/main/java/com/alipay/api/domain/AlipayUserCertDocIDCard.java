@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayUserCertDocIDCard extends AlipayObject {
 
-	private static final long serialVersionUID = 6741923613396234814L;
+	private static final long serialVersionUID = 6376616789237637546L;
 
 	/**
 	 * 身份证国徽页照片BASE64编码

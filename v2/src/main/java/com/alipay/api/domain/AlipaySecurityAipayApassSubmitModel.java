@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * AI付_APASS_QWEN注册
  *
  * @author auto create
- * @since 1.0, 2026-10-17 11:42:59
+ * @since 1.0, 2026-11-03 19:42:56
  */
 public class AlipaySecurityAipayApassSubmitModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1512914637449489655L;
+	private static final long serialVersionUID = 4199134657562594558L;
 
 	/**
 	 * JWT，payload 的 `extensions` 含 appName / appSign / resourceId / deviceId / clawType

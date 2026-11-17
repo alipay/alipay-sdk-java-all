@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class PayForPrivilegeCardTemplateConfig extends AlipayObject {
 
-	private static final long serialVersionUID = 7543752254988241815L;
+	private static final long serialVersionUID = 6218969959463627634L;
 
 	/**
 	 * 卡模板的辅助信息项列表

@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayInsSceneHealthDrugcatalogueBatchqueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6845485566267674512L;
+	private static final long serialVersionUID = 8271413348216287141L;
 
 	/**
 	 * 蚂蚁合约单号

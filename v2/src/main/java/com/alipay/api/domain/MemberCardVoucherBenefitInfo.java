@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MemberCardVoucherBenefitInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4168263242952266436L;
+	private static final long serialVersionUID = 2442762752217673182L;
 
 	/**
 	 * 券权益奖励次数

@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayEcoSignFlowCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5554849921314373461L;
+	private static final long serialVersionUID = 1428193779426794971L;
 
 	/**
 	 * 附件信息

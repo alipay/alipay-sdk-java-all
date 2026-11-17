@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class KoubeiCateringOrderPayCancelResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4176293633978192833L;
+	private static final long serialVersionUID = 4634192375491776514L;
 
 	/** 
 	 * 撤销操作:REFUND-退款,CLOSE-关闭

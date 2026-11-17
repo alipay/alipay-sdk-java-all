@@ -9,11 +9,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 医疗移动支付场景创单
  *
  * @author auto create
- * @since 1.0, 2026-09-15 16:38:23
+ * @since 1.0, 2026-11-09 17:39:53
  */
 public class AlipayCommerceMedicalTradeDirectCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6595575652443613152L;
+	private static final long serialVersionUID = 5419421111387391175L;
 
 	/**
 	 * 蚂蚁健康用户的openId

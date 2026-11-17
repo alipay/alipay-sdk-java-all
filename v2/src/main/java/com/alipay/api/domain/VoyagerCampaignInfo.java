@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class VoyagerCampaignInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 3855146289169477731L;
+	private static final long serialVersionUID = 4289876433489455484L;
 
 	/**
 	 * 用户是否可领（活动非进行中或券已用完时为 false）

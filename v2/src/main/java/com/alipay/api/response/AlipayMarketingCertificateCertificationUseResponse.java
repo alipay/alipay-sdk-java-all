@@ -11,11 +11,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.marketing.certificate.certification.use response.
  * 
  * @author auto create
- * @since 1.0, 2026-10-27 20:07:58
+ * @since 1.0, 2026-11-03 14:28:02
  */
 public class AlipayMarketingCertificateCertificationUseResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1397164842333791245L;
+	private static final long serialVersionUID = 5491549423685474167L;
 
 	/** 
 	 * 凭证核销结果

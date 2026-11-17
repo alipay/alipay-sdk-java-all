@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOfflineProviderBroadcastCoilBindModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1159164619337383651L;
+	private static final long serialVersionUID = 5173819913734462252L;
 
 	/**
 	 * 线圈NFCURL。服务商从线圈读取后原样传入。nfc_url和tag_sn必须传入至少一个值。

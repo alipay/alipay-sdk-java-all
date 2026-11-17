@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceMedicalBankcardCertificationQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5397412992993962828L;
+	private static final long serialVersionUID = 5157852253652728946L;
 
 	/** 
 	 * 银行卡是否绑定查询的出参

@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class TechriskInnovateCloudbaseenvWorkspaceBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4141729561376664176L;
+	private static final long serialVersionUID = 8432947865274384952L;
 
 	/** 
 	 * 环境变量集合

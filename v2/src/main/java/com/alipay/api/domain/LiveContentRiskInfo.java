@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class LiveContentRiskInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7347125348514463779L;
+	private static final long serialVersionUID = 7645877288555919593L;
 
 	/**
 	 * 当前规则命中的风险详情信息，譬如风险在图片的坐标、位置信息,坐标对应文字。

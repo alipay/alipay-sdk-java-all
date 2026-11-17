@@ -11,11 +11,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.ebpp.ebpp.transfer.transferbillkey.query response.
  * 
  * @author auto create
- * @since 1.0, 2026-11-02 16:45:35
+ * @since 1.0, 2026-11-12 10:48:02
  */
 public class AlipayEbppEbppTransferTransferbillkeyQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8421982318396998184L;
+	private static final long serialVersionUID = 7649886222722413957L;
 
 	/** 
 	 * 转供户号信息集合

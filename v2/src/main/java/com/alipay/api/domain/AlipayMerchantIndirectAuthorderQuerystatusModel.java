@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayMerchantIndirectAuthorderQuerystatusModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8483257246653553695L;
+	private static final long serialVersionUID = 4682478211869854661L;
 
 	/**
 	 * 商家认证申请单号，参数二选一

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AnttechOceanbaseEntityroleDeleteModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5269818625167813822L;
+	private static final long serialVersionUID = 4444386676286465791L;
 
 	/**
 	 * OceanBase Cloud的用户Id，可从个人中心获取

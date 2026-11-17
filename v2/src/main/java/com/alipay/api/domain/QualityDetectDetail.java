@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class QualityDetectDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 1666354191987771551L;
+	private static final long serialVersionUID = 7383573431345475741L;
 
 	/**
 	 * 线圈烧录的UTC时间戳

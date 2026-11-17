@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SamePersonContent extends AlipayObject {
 
-	private static final long serialVersionUID = 7248392161767314146L;
+	private static final long serialVersionUID = 5483246575936459911L;
 
 	/**
 	 * 用户当前脱敏登录账号

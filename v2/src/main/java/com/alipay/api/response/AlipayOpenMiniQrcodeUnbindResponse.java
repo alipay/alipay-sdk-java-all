@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenMiniQrcodeUnbindResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5277782572448736747L;
+	private static final long serialVersionUID = 6326199563827866129L;
 
 	
 

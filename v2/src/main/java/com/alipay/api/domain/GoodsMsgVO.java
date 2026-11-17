@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class GoodsMsgVO extends AlipayObject {
 
-	private static final long serialVersionUID = 4762857636613947867L;
+	private static final long serialVersionUID = 4755351527685919383L;
 
 	/**
 	 * 多个商品投放类型支持优惠券

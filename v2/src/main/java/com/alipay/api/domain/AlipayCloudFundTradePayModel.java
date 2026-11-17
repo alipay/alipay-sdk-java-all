@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCloudFundTradePayModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8792679936131928812L;
+	private static final long serialVersionUID = 6232865479726371897L;
 
 	/**
 	 * 代扣协议号, 对应于签约时，支付宝返回的协议号

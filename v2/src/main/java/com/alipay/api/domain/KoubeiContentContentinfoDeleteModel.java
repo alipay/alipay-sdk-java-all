@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class KoubeiContentContentinfoDeleteModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3521255262961252627L;
+	private static final long serialVersionUID = 8341736839792893939L;
 
 	/**
 	 * 口碑端内容唯一id，必填

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenAppYufalingsanyaowubYufalingsanyaowubQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7421318619225847244L;
+	private static final long serialVersionUID = 8239452963521751675L;
 
 	/** 
 	 * yufaa

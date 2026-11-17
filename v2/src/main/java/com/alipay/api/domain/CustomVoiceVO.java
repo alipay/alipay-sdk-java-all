@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CustomVoiceVO extends AlipayObject {
 
-	private static final long serialVersionUID = 1448127683224885365L;
+	private static final long serialVersionUID = 6471656356435286763L;
 
 	/**
 	 * 语音文件id

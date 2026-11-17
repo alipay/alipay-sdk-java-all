@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayMerchantPayforprivilegePromotionplanModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1581913587452364635L;
+	private static final long serialVersionUID = 2765925317732427798L;
 
 	/**
 	 * 充值方案的结束时间

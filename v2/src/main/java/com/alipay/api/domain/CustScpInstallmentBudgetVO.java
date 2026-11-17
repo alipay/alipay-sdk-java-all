@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CustScpInstallmentBudgetVO extends AlipayObject {
 
-	private static final long serialVersionUID = 6359969765276811966L;
+	private static final long serialVersionUID = 1443781742628921272L;
 
 	/**
 	 * 是否可以还款

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCloudCloudpromoTravelRecordQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2882899927819187635L;
+	private static final long serialVersionUID = 3595375921229254113L;
 
 	/**
 	 * 游历记录ID

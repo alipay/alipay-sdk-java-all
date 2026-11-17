@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOfflineProviderIndflowPrizeRecommendResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4834914624184573128L;
+	private static final long serialVersionUID = 8139115156617236112L;
 
 	/** 
 	 * null

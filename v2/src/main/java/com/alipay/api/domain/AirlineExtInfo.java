@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AirlineExtInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7848825115125471214L;
+	private static final long serialVersionUID = 3254827689196887356L;
 
 	/**
 	 * 航班到达的准点率

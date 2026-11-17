@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayFundAccountThaworfreezeModifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5328997525618429143L;
+	private static final long serialVersionUID = 5841454855749351397L;
 
 	/** 
 	 * 淘宝uid

@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceMedicalHealthmanagemDoctorSettleModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5639512537851447456L;
+	private static final long serialVersionUID = 7577511646784734712L;
 
 	/**
 	 * 医生核算的金额，精确到分，仅支持人民币

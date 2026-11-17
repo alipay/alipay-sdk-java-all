@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class OcrTrainScanInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6383721349831391891L;
+	private static final long serialVersionUID = 1399156643194385385L;
 
 	/**
 	 * 目的地

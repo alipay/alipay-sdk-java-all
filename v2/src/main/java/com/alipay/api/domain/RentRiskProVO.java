@@ -8,11 +8,11 @@ import com.alipay.api.internal.mapping.ApiField;
 短租：Sn_Level类型结果, risk_level字段取值范围S1-S5 （S1-S3：低风险，S4：中风险，S5：高风险）
  *
  * @author auto create
- * @since 1.0, 2026-10-31 22:43:29
+ * @since 1.0, 2026-11-07 09:32:56
  */
 public class RentRiskProVO extends AlipayObject {
 
-	private static final long serialVersionUID = 3442228699296844671L;
+	private static final long serialVersionUID = 4452221366155157839L;
 
 	/**
 	 * 描述信息

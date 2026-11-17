@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ValidationRule extends AlipayObject {
 
-	private static final long serialVersionUID = 7624671818949585496L;
+	private static final long serialVersionUID = 2785224153646529383L;
 
 	/**
 	 * 0-不支持费控，1-支持费控

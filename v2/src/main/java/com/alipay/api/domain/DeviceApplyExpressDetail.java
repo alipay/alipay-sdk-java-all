@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DeviceApplyExpressDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 8876314535697335894L;
+	private static final long serialVersionUID = 5812387781756669584L;
 
 	/**
 	 * 物流节点发生的时间

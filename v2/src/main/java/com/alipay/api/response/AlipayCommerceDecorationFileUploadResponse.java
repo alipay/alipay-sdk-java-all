@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceDecorationFileUploadResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1426748975457262938L;
+	private static final long serialVersionUID = 7431592483638743236L;
 
 	/** 
 	 * 文件所在业务场景下关联的支付宝侧业务ID，与bizScene字段配合使用

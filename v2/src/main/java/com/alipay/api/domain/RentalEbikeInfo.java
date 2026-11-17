@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class RentalEbikeInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 8413795458399867472L;
+	private static final long serialVersionUID = 1334357477285757594L;
 
 	/**
 	 * 车辆唯一标识ID

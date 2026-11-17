@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AntMerchantExpandIndirectActivityCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5828534388866949691L;
+	private static final long serialVersionUID = 4345313997668763215L;
 
 	/**
 	 * 活动类型，间连商户报名的支付宝活动类型。

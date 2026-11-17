@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class TimeRangeInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1264382426345124839L;
+	private static final long serialVersionUID = 4439378549231676644L;
 
 	/**
 	 * 开始时间  格式：HH:mm:ss

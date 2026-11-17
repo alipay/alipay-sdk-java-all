@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class MerchantIndirectCollectionAnalysisTimeLineRecord extends AlipayObject {
 
-	private static final long serialVersionUID = 1527889591363691831L;
+	private static final long serialVersionUID = 6865877663398433413L;
 
 	/**
 	 * 渠道维度 收款摘要信息

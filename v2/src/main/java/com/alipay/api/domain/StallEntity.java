@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class StallEntity extends AlipayObject {
 
-	private static final long serialVersionUID = 1589911114698515571L;
+	private static final long serialVersionUID = 7666688666448616324L;
 
 	/**
 	 * 档口下菜品集合

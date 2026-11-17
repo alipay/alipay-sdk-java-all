@@ -11,11 +11,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.marketing.certificate.certification.batchquery response.
  * 
  * @author auto create
- * @since 1.0, 2026-10-27 20:07:58
+ * @since 1.0, 2026-11-03 14:28:02
  */
 public class AlipayMarketingCertificateCertificationBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8591383918567835315L;
+	private static final long serialVersionUID = 6891457535563518961L;
 
 	/** 
 	 * 凭证信息列表

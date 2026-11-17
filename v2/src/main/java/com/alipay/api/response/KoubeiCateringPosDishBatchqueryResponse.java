@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class KoubeiCateringPosDishBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4372393862446716599L;
+	private static final long serialVersionUID = 6589811939693664236L;
 
 	/** 
 	 * 菜谱中的菜品的列表

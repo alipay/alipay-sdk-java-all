@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayEbppInvoiceMerchantlistEnterApplyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5198499533191176471L;
+	private static final long serialVersionUID = 1821158352824918577L;
 
 	/**
 	 * 商户品牌信息

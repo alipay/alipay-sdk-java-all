@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayEbppCommunityExternalbillsyncUploadModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4671928752799689755L;
+	private static final long serialVersionUID = 4752892617321942379L;
 
 	/**
 	 * 小区短名，本接口只支持按小区纬度动账

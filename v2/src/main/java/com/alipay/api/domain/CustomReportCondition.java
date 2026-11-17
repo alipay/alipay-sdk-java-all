@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class CustomReportCondition extends AlipayObject {
 
-	private static final long serialVersionUID = 8894234677158224151L;
+	private static final long serialVersionUID = 6496634471578239287L;
 
 	/**
 	 * 规则KEY-为空则为创建规则，否则更新规则

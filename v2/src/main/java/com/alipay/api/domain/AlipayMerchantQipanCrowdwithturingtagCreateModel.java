@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayMerchantQipanCrowdwithturingtagCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7749518447554585924L;
+	private static final long serialVersionUID = 6519692578769298285L;
 
 	/**
 	 * 安全应用范围

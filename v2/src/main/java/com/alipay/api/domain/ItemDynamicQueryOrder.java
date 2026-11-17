@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ItemDynamicQueryOrder extends AlipayObject {
 
-	private static final long serialVersionUID = 8823274491395644653L;
+	private static final long serialVersionUID = 7587849182272565656L;
 
 	/**
 	 * 商品类目ID

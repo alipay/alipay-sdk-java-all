@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 支付宝可信电子签名申请
  *
  * @author auto create
- * @since 1.0, 2022-09-28 18:13:34
+ * @since 1.0, 2026-11-12 17:55:48
  */
 public class AlipaySecurityProdSignatureTaskApplyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6895468466256889866L;
+	private static final long serialVersionUID = 4726832222433288365L;
 
 	/**
 	 * 外部应用名称，由支付宝统一分配，无法自助获取。

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOverseasTravelRatePromotionVerifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6221666113883681325L;
+	private static final long serialVersionUID = 8743778764845769273L;
 
 	/**
 	 * 业务扩展参数

@@ -11,11 +11,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 出行机票订单数据同步
  *
  * @author auto create
- * @since 1.0, 2026-08-07 13:52:36
+ * @since 1.0, 2026-11-04 17:16:15
  */
 public class AlipayCommerceTransportAirticketOrderSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3879821821796952372L;
+	private static final long serialVersionUID = 3239919453113918763L;
 
 	/**
 	 * 订单总金额，币种：人民币，单位：元

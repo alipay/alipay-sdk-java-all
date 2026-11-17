@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class IcrowdUseResp extends AlipayObject {
 
-	private static final long serialVersionUID = 1113139697381587466L;
+	private static final long serialVersionUID = 1757646177735155472L;
 
 	/**
 	 * 方法ID

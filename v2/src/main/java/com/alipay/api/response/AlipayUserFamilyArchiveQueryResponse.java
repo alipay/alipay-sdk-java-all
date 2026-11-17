@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayUserFamilyArchiveQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3759711823864858119L;
+	private static final long serialVersionUID = 8626485265391596273L;
 
 	/** 
 	 * 家庭档案列表，包含档案id、档案详情等

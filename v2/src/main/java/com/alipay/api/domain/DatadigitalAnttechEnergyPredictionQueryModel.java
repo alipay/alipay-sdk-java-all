@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 能源数据预测结果查询
  *
  * @author auto create
- * @since 1.0, 2026-08-14 16:52:50
+ * @since 1.0, 2026-11-10 17:52:17
  */
 public class DatadigitalAnttechEnergyPredictionQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6782876495534184559L;
+	private static final long serialVersionUID = 6381247953851351869L;
 
 	/**
 	 * 蚂蚁数科服务产品码，找蚂蚁数科运营同学获取

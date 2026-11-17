@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipaySocialAntsportsCurrentpathQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1252148614668541743L;
+	private static final long serialVersionUID = 5285132451925449324L;
 
 	/**
 	 * 日期。格式yyyy-MM-dd

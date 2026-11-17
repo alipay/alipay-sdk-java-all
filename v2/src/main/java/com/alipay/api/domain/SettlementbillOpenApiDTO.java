@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SettlementbillOpenApiDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 3818986238739784369L;
+	private static final long serialVersionUID = 8221882232113894713L;
 
 	/**
 	 * 外部的业务单据号

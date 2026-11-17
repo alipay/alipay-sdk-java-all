@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * null
  *
  * @author auto create
- * @since 1.0, 2026-10-27 10:44:37
+ * @since 1.0, 2026-11-04 15:31:15
  */
 public class YXTAttachmentDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 3535832762996226772L;
+	private static final long serialVersionUID = 1836441447653921116L;
 
 	/**
 	 * 附件id

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class FixedRentBillingRuleDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 2335347638757919482L;
+	private static final long serialVersionUID = 8319127842559375625L;
 
 	/**
 	 * 按期数时必填

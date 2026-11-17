@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 资商通订单对账接口
  *
  * @author auto create
- * @since 1.0, 2026-06-17 17:10:34
+ * @since 1.0, 2026-11-12 19:05:31
  */
 public class AlipayCommerceRentOrderBillQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6592629167559861311L;
+	private static final long serialVersionUID = 4862418642692936491L;
 
 	/**
 	 * 交易组件订单号

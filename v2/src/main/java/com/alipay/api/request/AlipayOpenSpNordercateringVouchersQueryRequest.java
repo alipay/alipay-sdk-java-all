@@ -11,7 +11,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.open.sp.nordercatering.vouchers.query request
  * 
  * @author auto create
- * @since 1.0, 2026-10-12 13:45:14
+ * @since 1.0, 2026-11-03 20:32:57
  */
 public class AlipayOpenSpNordercateringVouchersQueryRequest implements AlipayRequest<AlipayOpenSpNordercateringVouchersQueryResponse> {
 

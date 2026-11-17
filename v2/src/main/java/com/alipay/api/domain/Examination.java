@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 履约检查检验数据
  *
  * @author auto create
- * @since 1.0, 2026-09-15 12:29:08
+ * @since 1.0, 2026-11-06 10:20:04
  */
 public class Examination extends AlipayObject {
 
-	private static final long serialVersionUID = 3892641536588619322L;
+	private static final long serialVersionUID = 7836918769726416812L;
 
 	/**
 	 * 应用id

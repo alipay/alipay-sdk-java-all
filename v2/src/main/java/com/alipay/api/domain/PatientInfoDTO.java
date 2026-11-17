@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PatientInfoDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 7234796979297132295L;
+	private static final long serialVersionUID = 6325469282362287557L;
 
 	/**
 	 * 年纪

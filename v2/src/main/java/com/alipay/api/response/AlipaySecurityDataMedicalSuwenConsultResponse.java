@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipaySecurityDataMedicalSuwenConsultResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4853729546113428777L;
+	private static final long serialVersionUID = 5522987412859956985L;
 
 	/** 
 	 * 素问医疗信息咨询结果列表

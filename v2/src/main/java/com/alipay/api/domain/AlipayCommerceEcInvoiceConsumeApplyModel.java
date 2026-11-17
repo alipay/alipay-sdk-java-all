@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 企业码账单申请开票
  *
  * @author auto create
- * @since 1.0, 2026-10-14 11:04:32
+ * @since 1.0, 2026-11-03 15:12:59
  */
 public class AlipayCommerceEcInvoiceConsumeApplyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3675933423175484122L;
+	private static final long serialVersionUID = 1158473191727624991L;
 
 	/**
 	 * 支付宝交易号，可通过查询企业码账单详情获取

@@ -9,11 +9,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 灯火广告操作日志分页查询
  *
  * @author auto create
- * @since 1.0, 2026-11-02 10:12:58
+ * @since 1.0, 2026-11-03 09:58:01
  */
 public class AlipayDataDataserviceAdOperatelogBatchqueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3758277152251834748L;
+	private static final long serialVersionUID = 4528868857239276198L;
 
 	/**
 	 * 结束时间。和开始时间不能相差超过7天

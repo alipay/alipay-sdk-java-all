@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayEbppIndustryJobHealthcertQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8361282172573788354L;
+	private static final long serialVersionUID = 5152225274676687243L;
 
 	/** 
 	 * 是否有证，有证返回true，无证返回false

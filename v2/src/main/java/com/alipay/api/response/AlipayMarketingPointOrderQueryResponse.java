@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.marketing.point.order.query response.
  * 
  * @author auto create
- * @since 1.0, 2026-10-22 10:27:55
+ * @since 1.0, 2026-11-04 21:12:59
  */
 public class AlipayMarketingPointOrderQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2543522923773926127L;
+	private static final long serialVersionUID = 7311724574574612146L;
 
 	/** 
 	 * 订单发奖状态，发奖成功：SUCCESS，未发奖：NOT_AWARDED
@@ -49,6 +49,24 @@ public class AlipayMarketingPointOrderQueryResponse extends AlipayResponse {
 	 */
 	@ApiField("point_amount")
 	private String pointAmount;
+
+	/** 
+	 * 优惠券活动id
+	 */
+	@ApiField("voucher_activity_id")
+	private String voucherActivityId;
+
+	/** 
+	 * 优惠券模板id
+	 */
+	@ApiField("voucher_template_id")
+	private String voucherTemplateId;
+
+	/** 
+	 * 商家优惠券:MERCHANT_ACTIVITY ; 平台优惠券:PLATFORM_ACTIVITY;
+	 */
+	@ApiField("voucher_type")
+	private String voucherType;
 
 	public void setAwardStatus(String awardStatus) {
 		this.awardStatus = awardStatus;
@@ -90,6 +108,27 @@ public class AlipayMarketingPointOrderQueryResponse extends AlipayResponse {
 	}
 	public String getPointAmount( ) {
 		return this.pointAmount;
+	}
+
+	public void setVoucherActivityId(String voucherActivityId) {
+		this.voucherActivityId = voucherActivityId;
+	}
+	public String getVoucherActivityId( ) {
+		return this.voucherActivityId;
+	}
+
+	public void setVoucherTemplateId(String voucherTemplateId) {
+		this.voucherTemplateId = voucherTemplateId;
+	}
+	public String getVoucherTemplateId( ) {
+		return this.voucherTemplateId;
+	}
+
+	public void setVoucherType(String voucherType) {
+		this.voucherType = voucherType;
+	}
+	public String getVoucherType( ) {
+		return this.voucherType;
 	}
 
 }

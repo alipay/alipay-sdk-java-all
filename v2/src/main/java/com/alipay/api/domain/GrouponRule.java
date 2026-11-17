@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class GrouponRule extends AlipayObject {
 
-	private static final long serialVersionUID = 5368398562388466619L;
+	private static final long serialVersionUID = 3137578439645629966L;
 
 	/**
 	 * 拼团成团人数

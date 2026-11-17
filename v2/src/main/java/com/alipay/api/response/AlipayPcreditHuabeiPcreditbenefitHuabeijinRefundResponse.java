@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.pcredit.huabei.pcreditbenefit.huabeijin.refund response.
  * 
  * @author auto create
- * @since 1.0, 2026-11-03 09:39:09
+ * @since 1.0, 2026-11-03 09:43:00
  */
 public class AlipayPcreditHuabeiPcreditbenefitHuabeijinRefundResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3326493368284355195L;
+	private static final long serialVersionUID = 5422498676631323749L;
 
 	/** 
 	 * 用户发奖活动调用成功之后给用户的单据id，用于后续的变更操作

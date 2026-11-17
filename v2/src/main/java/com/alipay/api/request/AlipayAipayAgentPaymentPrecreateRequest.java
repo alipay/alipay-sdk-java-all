@@ -11,7 +11,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.aipay.agent.payment.precreate request
  * 
  * @author auto create
- * @since 1.0, 2026-09-24 13:47:56
+ * @since 1.0, 2026-11-13 13:55:03
  */
 public class AlipayAipayAgentPaymentPrecreateRequest implements AlipayRequest<AlipayAipayAgentPaymentPrecreateResponse> {
 

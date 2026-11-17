@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.open.iotbpaas.lavidabilldetail.query response.
  * 
  * @author auto create
- * @since 1.0, 2026-07-27 14:02:51
+ * @since 1.0, 2026-11-10 15:29:26
  */
 public class AlipayOpenIotbpaasLavidabilldetailQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7274763827787664317L;
+	private static final long serialVersionUID = 2833154521679261132L;
 
 	/** 
 	 * 交易号

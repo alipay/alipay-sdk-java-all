@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 输出户号信息
  *
  * @author auto create
- * @since 1.0, 2026-10-08 14:21:58
+ * @since 1.0, 2026-11-12 10:43:43
  */
 public class TransferBillkey extends AlipayObject {
 
-	private static final long serialVersionUID = 5146625192574827213L;
+	private static final long serialVersionUID = 3186674159385485389L;
 
 	/**
 	 * 户号信息
@@ -25,6 +25,12 @@ public class TransferBillkey extends AlipayObject {
 	@ApiField("inst_id")
 	private String instId;
 
+	/**
+	 * 二级户号键
+	 */
+	@ApiField("second_level_keys")
+	private String secondLevelKeys;
+
 	public String getBillKey() {
 		return this.billKey;
 	}
@@ -37,6 +43,13 @@ public class TransferBillkey extends AlipayObject {
 	}
 	public void setInstId(String instId) {
 		this.instId = instId;
+	}
+
+	public String getSecondLevelKeys() {
+		return this.secondLevelKeys;
+	}
+	public void setSecondLevelKeys(String secondLevelKeys) {
+		this.secondLevelKeys = secondLevelKeys;
 	}
 
 }

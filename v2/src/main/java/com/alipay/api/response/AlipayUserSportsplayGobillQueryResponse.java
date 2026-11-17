@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayUserSportsplayGobillQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4775837953166367889L;
+	private static final long serialVersionUID = 5429989943598183958L;
 
 	/** 
 	 * Go业务时间 时间戳

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOpenSearchSubservicekeywordDeleteModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2473824168974434145L;
+	private static final long serialVersionUID = 4298964886143142726L;
 
 	/**
 	 * 关键词配置ID

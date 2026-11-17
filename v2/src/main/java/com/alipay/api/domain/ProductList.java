@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 门店商品全量快照，传入空列表会下架所有商品。
  *
  * @author auto create
- * @since 1.0, 2026-09-17 14:22:32
+ * @since 1.0, 2026-11-12 14:48:34
  */
 public class ProductList extends AlipayObject {
 
-	private static final long serialVersionUID = 2549447824123391218L;
+	private static final long serialVersionUID = 2757431286986454775L;
 
 	/**
 	 * 商品折扣价，单位为元。

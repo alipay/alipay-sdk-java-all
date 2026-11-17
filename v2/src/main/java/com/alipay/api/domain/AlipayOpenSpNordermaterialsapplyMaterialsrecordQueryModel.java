@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 碰点餐物料铺设回传查询
  *
  * @author auto create
- * @since 1.0, 2026-07-09 14:02:55
+ * @since 1.0, 2026-11-11 17:45:28
  */
 public class AlipayOpenSpNordermaterialsapplyMaterialsrecordQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3267843978929119486L;
+	private static final long serialVersionUID = 4832379236125356712L;
 
 	/**
 	 * 门店业务ID

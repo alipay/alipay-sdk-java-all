@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayBossFncSubaccountAccountApplyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4137596426396719611L;
+	private static final long serialVersionUID = 2289414259555155259L;
 
 	/**
 	 * 子户创建申请

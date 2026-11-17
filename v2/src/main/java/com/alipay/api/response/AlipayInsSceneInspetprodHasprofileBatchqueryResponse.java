@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayInsSceneInspetprodHasprofileBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8293144355847382486L;
+	private static final long serialVersionUID = 6259676223473224492L;
 
 	/** 
 	 * 示例List<QueryProfileDTO>

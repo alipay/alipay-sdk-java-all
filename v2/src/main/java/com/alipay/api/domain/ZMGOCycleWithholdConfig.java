@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class ZMGOCycleWithholdConfig extends AlipayObject {
 
-	private static final long serialVersionUID = 3333945217366488485L;
+	private static final long serialVersionUID = 4576179744397513798L;
 
 	/**
 	 * 扣款计划

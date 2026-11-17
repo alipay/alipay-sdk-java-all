@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CreativityFatigue extends AlipayObject {
 
-	private static final long serialVersionUID = 6356278276922469362L;
+	private static final long serialVersionUID = 7585894524634913585L;
 
 	/**
 	 * 展位内容id

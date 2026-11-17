@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PreCreateWaybillIstd extends AlipayObject {
 
-	private static final long serialVersionUID = 7667432152754959389L;
+	private static final long serialVersionUID = 3644632788166861674L;
 
 	/**
 	 * 优惠券费用

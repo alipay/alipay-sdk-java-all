@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RecycleRoyaltyRelationVO extends AlipayObject {
 
-	private static final long serialVersionUID = 8546515614429932925L;
+	private static final long serialVersionUID = 2768434993925337519L;
 
 	/**
 	 * 绑定的角色id

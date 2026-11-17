@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DiscountByDayModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8393647912678521233L;
+	private static final long serialVersionUID = 2684431243294262829L;
 
 	/**
 	 * 开始天数，最小为1

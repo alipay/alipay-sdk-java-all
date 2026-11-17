@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DepositForm extends AlipayObject {
 
-	private static final long serialVersionUID = 2895574626563844296L;
+	private static final long serialVersionUID = 6253663762932494741L;
 
 	/**
 	 * 充值金额（单位为元，必须大于0且最多小数点后两位）

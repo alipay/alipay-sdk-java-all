@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayIserviceMindvJobCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6212267468351835782L;
+	private static final long serialVersionUID = 8542662449527729973L;
 
 	/**
 	 * 任务创建后发布的域名信息，枚举值:

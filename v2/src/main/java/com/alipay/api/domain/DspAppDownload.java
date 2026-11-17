@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class DspAppDownload extends AlipayObject {
 
-	private static final long serialVersionUID = 6198841494762224711L;
+	private static final long serialVersionUID = 8541844613514646897L;
 
 	/**
 	 * 应用下载扩展

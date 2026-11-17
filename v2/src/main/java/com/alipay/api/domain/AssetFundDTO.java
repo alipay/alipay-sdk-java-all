@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AssetFundDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 2138932383262731325L;
+	private static final long serialVersionUID = 1131484146736725786L;
 
 	/**
 	 * 资产数额，单位元

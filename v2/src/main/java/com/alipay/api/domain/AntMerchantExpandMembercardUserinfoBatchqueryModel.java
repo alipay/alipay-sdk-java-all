@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AntMerchantExpandMembercardUserinfoBatchqueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7225366997411533692L;
+	private static final long serialVersionUID = 3351865954848631874L;
 
 	/**
 	 * 商家的安心充配置的唯一编号

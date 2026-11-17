@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AreaCode extends AlipayObject {
 
-	private static final long serialVersionUID = 4143513569882526479L;
+	private static final long serialVersionUID = 1736543215394946193L;
 
 	/**
 	 * 区域类型

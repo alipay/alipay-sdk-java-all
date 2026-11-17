@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceAsiangamesHotelstatusQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1825235381435566668L;
+	private static final long serialVersionUID = 5814516659952779982L;
 
 	/** 
 	 * 列表展示

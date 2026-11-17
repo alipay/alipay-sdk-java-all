@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * null
  *
  * @author auto create
- * @since 1.0, 2026-10-31 22:43:29
+ * @since 1.0, 2026-11-07 09:32:56
  */
 public class ShipGoodsRiskVO extends AlipayObject {
 
-	private static final long serialVersionUID = 5392162119931665895L;
+	private static final long serialVersionUID = 1654453561423481562L;
 
 	/**
 	 * true-建议发货

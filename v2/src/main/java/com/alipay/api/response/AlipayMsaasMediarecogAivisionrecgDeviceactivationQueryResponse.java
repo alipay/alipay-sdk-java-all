@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayMsaasMediarecogAivisionrecgDeviceactivationQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8589551984342338685L;
+	private static final long serialVersionUID = 1269526521812955196L;
 
 	/** 
 	 * 激活状态结果

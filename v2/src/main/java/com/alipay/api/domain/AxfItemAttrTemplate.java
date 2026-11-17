@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AxfItemAttrTemplate extends AlipayObject {
 
-	private static final long serialVersionUID = 3112128862972288473L;
+	private static final long serialVersionUID = 7799238355517791189L;
 
 	/**
 	 * 属性说明

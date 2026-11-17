@@ -7,11 +7,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.iot.receipt.operation.submit response.
  * 
  * @author auto create
- * @since 1.0, 2024-07-04 16:55:11
+ * @since 1.0, 2026-11-10 15:32:58
  */
 public class AlipayCommerceIotReceiptOperationSubmitResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2355961864335716143L;
+	private static final long serialVersionUID = 5699617367916449116L;
 
 	
 

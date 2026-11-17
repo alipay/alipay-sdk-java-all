@@ -11,11 +11,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 更新报案申请信息接口
  *
  * @author auto create
- * @since 1.0, 2026-09-28 11:03:09
+ * @since 1.0, 2026-11-06 16:55:36
  */
 public class AlipayInsSceneClaimApplyModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5756242322117326656L;
+	private static final long serialVersionUID = 6694416954374285487L;
 
 	/**
 	 * 事故发生地址

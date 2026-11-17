@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class KeyValueDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 2388392361843418649L;
+	private static final long serialVersionUID = 4291523782799647371L;
 
 	/**
 	 * map中的key

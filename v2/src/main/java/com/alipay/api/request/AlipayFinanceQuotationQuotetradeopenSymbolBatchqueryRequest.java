@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.finance.quotation.quotetradeopen.symbol.batchquery request
  * 
  * @author auto create
- * @since 1.0, 2026-10-20 15:57:04
+ * @since 1.0, 2026-11-08 21:42:57
  */
 public class AlipayFinanceQuotationQuotetradeopenSymbolBatchqueryRequest implements AlipayRequest<AlipayFinanceQuotationQuotetradeopenSymbolBatchqueryResponse> {
 

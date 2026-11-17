@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SearchScoreInfoBO extends AlipayObject {
 
-	private static final long serialVersionUID = 4859957621822646453L;
+	private static final long serialVersionUID = 5358894777528439658L;
 
 	/**
 	 * 权威分，十分制

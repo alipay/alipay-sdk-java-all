@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * ISV同步护士信息给SAAS
  *
  * @author auto create
- * @since 1.0, 2026-10-26 10:52:59
+ * @since 1.0, 2026-11-10 14:12:15
  */
 public class AlipayCommerceMedicalFulfillmentNurseSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6352723619549956411L;
+	private static final long serialVersionUID = 8438481615186818384L;
 
 	/**
 	 * 预计出报告结束时间，示例：2026-06-25 12:30

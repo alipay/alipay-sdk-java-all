@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayIserviceIsportalLoginencryptjwtQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5539338893925865992L;
+	private static final long serialVersionUID = 3197919728924291998L;
 
 	/**
 	 * 过期秒数

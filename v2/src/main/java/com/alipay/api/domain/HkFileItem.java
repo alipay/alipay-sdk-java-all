@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class HkFileItem extends AlipayObject {
 
-	private static final long serialVersionUID = 3817483878848534737L;
+	private static final long serialVersionUID = 2578434588661575566L;
 
 	/**
 	 * 文件类别:医疗收据/医疗报告等

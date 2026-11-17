@@ -7,11 +7,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.rent.order.modify response.
  * 
  * @author auto create
- * @since 1.0, 2026-09-17 11:07:59
+ * @since 1.0, 2026-11-10 17:15:49
  */
 public class AlipayCommerceRentOrderModifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6392211365611388256L;
+	private static final long serialVersionUID = 7545896758111983798L;
 
 	
 

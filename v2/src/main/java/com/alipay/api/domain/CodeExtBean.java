@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CodeExtBean extends AlipayObject {
 
-	private static final long serialVersionUID = 5145767924737637537L;
+	private static final long serialVersionUID = 3392872523774656715L;
 
 	/**
 	 * 渠道信息

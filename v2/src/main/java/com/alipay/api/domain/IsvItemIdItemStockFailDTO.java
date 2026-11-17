@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class IsvItemIdItemStockFailDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 1584248956119964789L;
+	private static final long serialVersionUID = 5831536577158786286L;
 
 	/**
 	 * 记录本条疫苗操作失败原因

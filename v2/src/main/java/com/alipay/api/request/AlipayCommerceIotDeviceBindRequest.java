@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.commerce.iot.device.bind request
  * 
  * @author auto create
- * @since 1.0, 2022-03-31 11:49:44
+ * @since 1.0, 2026-11-10 15:32:59
  */
 public class AlipayCommerceIotDeviceBindRequest implements AlipayRequest<AlipayCommerceIotDeviceBindResponse> {
 

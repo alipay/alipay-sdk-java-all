@@ -13,11 +13,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.rent.order.bill.query response.
  * 
  * @author auto create
- * @since 1.0, 2026-06-17 17:17:57
+ * @since 1.0, 2026-11-12 19:08:01
  */
 public class AlipayCommerceRentOrderBillQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7461291728769966715L;
+	private static final long serialVersionUID = 3469118973455565652L;
 
 	/** 
 	 * 交易组件订单号

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCloudCloudpromoMessageTemplateDeleteModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7487992423519117454L;
+	private static final long serialVersionUID = 8769326797918546869L;
 
 	/**
 	 * 短信模板Code

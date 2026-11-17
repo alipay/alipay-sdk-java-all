@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class KmsBakingSalesForecastDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 7784676577314925471L;
+	private static final long serialVersionUID = 3564668633319482753L;
 
 	/**
 	 * 预测日期

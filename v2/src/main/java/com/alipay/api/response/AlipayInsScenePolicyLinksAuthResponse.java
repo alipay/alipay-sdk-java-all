@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayInsScenePolicyLinksAuthResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1611552643881977269L;
+	private static final long serialVersionUID = 5179813393165716977L;
 
 	/** 
 	 * 保单链接列表

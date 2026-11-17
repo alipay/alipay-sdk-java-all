@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AesElecSignFileDO extends AlipayObject {
 
-	private static final long serialVersionUID = 6228664627913963395L;
+	private static final long serialVersionUID = 6424497481517885934L;
 
 	/**
 	 * 文件id，唯一关联签约人组件信息

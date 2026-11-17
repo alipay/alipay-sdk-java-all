@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 查询链接时，一次请求里的订单信息
  *
  * @author auto create
- * @since 1.0, 2026-04-18 12:20:47
+ * @since 1.0, 2026-11-05 19:10:01
  */
 public class VerifyOrderInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 8579693246514223259L;
+	private static final long serialVersionUID = 5278269161588164234L;
 
 	/**
 	 * 用于标识是线上还是线下门店

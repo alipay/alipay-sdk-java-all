@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceEcApprovalCancelModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1476249169149848615L;
+	private static final long serialVersionUID = 4859464145425425118L;
 
 	/**
 	 * 企业id

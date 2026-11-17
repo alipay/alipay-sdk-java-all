@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceLogisticsWaybillOperationConfirmModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4118552385712372947L;
+	private static final long serialVersionUID = 3716527996216789964L;
 
 	/**
 	 * 接口调用方的渠道名称，由支付宝分配

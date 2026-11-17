@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 创建尾款
  *
  * @author auto create
- * @since 1.0, 2026-06-05 17:32:56
+ * @since 1.0, 2026-11-12 19:13:00
  */
 public class AlipayCommerceMerchantcardTailpaymentCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1716777695379133241L;
+	private static final long serialVersionUID = 2324513511523295759L;
 
 	/**
 	 * 预约品必填；
@@ -28,6 +28,14 @@ public class AlipayCommerceMerchantcardTailpaymentCreateModel extends AlipayObje
 	 */
 	@ApiField("main_order_id")
 	private String mainOrderId;
+
+	/**
+	 * 尾款的yuan's单类型
+LF：表示main_order_id字段需要传入商户在安心生活的订单id
+MERCHANT：表示main_order_id是商户自己的订单id
+	 */
+	@ApiField("main_order_type")
+	private String mainOrderType;
 
 	/**
 	 * 外部订单号
@@ -55,10 +63,22 @@ public class AlipayCommerceMerchantcardTailpaymentCreateModel extends AlipayObje
 	private List<LifeServiceTailPaymentServiceProgram> servicePrograms;
 
 	/**
+	 * 当尾款核销后需要结算到指定门店的时候，传入该值；不传默认按照商户pid结算
+	 */
+	@ApiField("settle_shop_id")
+	private String settleShopId;
+
+	/**
 	 * 单位：元
 	 */
 	@ApiField("tail_payment_order_price_yuan")
 	private String tailPaymentOrderPriceYuan;
+
+	/**
+	 * 当main_order_type=MERCHANT的时候必传，传入的值必须是已经开通的类目的三级类目节点code
+	 */
+	@ApiField("third_category_code")
+	private String thirdCategoryCode;
 
 	public String getMainBookingOrderId() {
 		return this.mainBookingOrderId;
@@ -72,6 +92,13 @@ public class AlipayCommerceMerchantcardTailpaymentCreateModel extends AlipayObje
 	}
 	public void setMainOrderId(String mainOrderId) {
 		this.mainOrderId = mainOrderId;
+	}
+
+	public String getMainOrderType() {
+		return this.mainOrderType;
+	}
+	public void setMainOrderType(String mainOrderType) {
+		this.mainOrderType = mainOrderType;
 	}
 
 	public String getOutOrderId() {
@@ -102,11 +129,25 @@ public class AlipayCommerceMerchantcardTailpaymentCreateModel extends AlipayObje
 		this.servicePrograms = servicePrograms;
 	}
 
+	public String getSettleShopId() {
+		return this.settleShopId;
+	}
+	public void setSettleShopId(String settleShopId) {
+		this.settleShopId = settleShopId;
+	}
+
 	public String getTailPaymentOrderPriceYuan() {
 		return this.tailPaymentOrderPriceYuan;
 	}
 	public void setTailPaymentOrderPriceYuan(String tailPaymentOrderPriceYuan) {
 		this.tailPaymentOrderPriceYuan = tailPaymentOrderPriceYuan;
+	}
+
+	public String getThirdCategoryCode() {
+		return this.thirdCategoryCode;
+	}
+	public void setThirdCategoryCode(String thirdCategoryCode) {
+		this.thirdCategoryCode = thirdCategoryCode;
 	}
 
 }

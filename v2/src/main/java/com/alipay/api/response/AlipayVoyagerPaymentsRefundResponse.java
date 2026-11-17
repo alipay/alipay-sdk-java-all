@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayVoyagerPaymentsRefundResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1574474971389796917L;
+	private static final long serialVersionUID = 8166898176985621227L;
 
 	/** 
 	 * 退款金额

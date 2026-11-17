@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayBossBaseFrastressQuerybiztreeQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8857235439694114994L;
+	private static final long serialVersionUID = 2239734649684819916L;
 
 	/**
 	 * 节点id

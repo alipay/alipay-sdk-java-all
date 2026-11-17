@@ -9,11 +9,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 凭证账单详情
  *
  * @author auto create
- * @since 1.0, 2026-08-13 14:15:09
+ * @since 1.0, 2026-11-09 10:48:47
  */
 public class CertBillDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 6577991526743655893L;
+	private static final long serialVersionUID = 7218177342128285519L;
 
 	/**
 	 * 平台接收商家核销请求后的核销处理时间
@@ -106,6 +106,12 @@ public class CertBillDetail extends AlipayObject {
 	private String originPrice;
 
 	/**
+	 * 其他第三方补贴（元），如银行补贴
+	 */
+	@ApiField("other_third_party_subsidy")
+	private String otherThirdPartySubsidy;
+
+	/**
 	 * 表示平台出资补贴金额。单位：元
 	 */
 	@ApiField("platform_discount")
@@ -116,6 +122,12 @@ public class CertBillDetail extends AlipayObject {
 	 */
 	@ApiField("real_pay")
 	private String realPay;
+
+	/**
+	 * 商家收款方式，目前只有总部统一收款和分店收款
+	 */
+	@ApiField("receive_mode")
+	private String receiveMode;
 
 	/**
 	 * 券商品售价，单位：元
@@ -229,6 +241,12 @@ settle_type为“REFUND”：代表“退款时间” 当前字段已废弃(字�
 	@ApiField("verify_time")
 	private Date verifyTime;
 
+	/**
+	 * 提现成功时间
+	 */
+	@ApiField("withdraw_success_time")
+	private String withdrawSuccessTime;
+
 	public Date getAlipayVerifyTime() {
 		return this.alipayVerifyTime;
 	}
@@ -334,6 +352,13 @@ settle_type为“REFUND”：代表“退款时间” 当前字段已废弃(字�
 		this.originPrice = originPrice;
 	}
 
+	public String getOtherThirdPartySubsidy() {
+		return this.otherThirdPartySubsidy;
+	}
+	public void setOtherThirdPartySubsidy(String otherThirdPartySubsidy) {
+		this.otherThirdPartySubsidy = otherThirdPartySubsidy;
+	}
+
 	public String getPlatformDiscount() {
 		return this.platformDiscount;
 	}
@@ -346,6 +371,13 @@ settle_type为“REFUND”：代表“退款时间” 当前字段已废弃(字�
 	}
 	public void setRealPay(String realPay) {
 		this.realPay = realPay;
+	}
+
+	public String getReceiveMode() {
+		return this.receiveMode;
+	}
+	public void setReceiveMode(String receiveMode) {
+		this.receiveMode = receiveMode;
 	}
 
 	public String getSalePrice() {
@@ -472,6 +504,13 @@ settle_type为“REFUND”：代表“退款时间” 当前字段已废弃(字�
 	}
 	public void setVerifyTime(Date verifyTime) {
 		this.verifyTime = verifyTime;
+	}
+
+	public String getWithdrawSuccessTime() {
+		return this.withdrawSuccessTime;
+	}
+	public void setWithdrawSuccessTime(String withdrawSuccessTime) {
+		this.withdrawSuccessTime = withdrawSuccessTime;
 	}
 
 }

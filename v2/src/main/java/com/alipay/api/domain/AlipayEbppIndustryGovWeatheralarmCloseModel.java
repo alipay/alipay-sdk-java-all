@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEbppIndustryGovWeatheralarmCloseModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8214543517834925649L;
+	private static final long serialVersionUID = 5311452929118236916L;
 
 	/**
 	 * 天气预警唯一id

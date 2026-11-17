@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayPayInstructCloudBindModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3884547771977752951L;
+	private static final long serialVersionUID = 7642475569742783118L;
 
 	/**
 	 * 绑定时从 N 设备 KD4 接收的 SN

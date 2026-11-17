@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlarmTimeConfig extends AlipayObject {
 
-	private static final long serialVersionUID = 3856897276835194791L;
+	private static final long serialVersionUID = 2157968918339892744L;
 
 	/**
 	 * 生效开始时间(格式：HH:mm:dd)

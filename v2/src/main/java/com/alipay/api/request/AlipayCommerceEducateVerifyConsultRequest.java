@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.commerce.educate.verify.consult request
  * 
  * @author auto create
- * @since 1.0, 2026-10-22 15:32:56
+ * @since 1.0, 2026-11-05 19:22:58
  */
 public class AlipayCommerceEducateVerifyConsultRequest implements AlipayRequest<AlipayCommerceEducateVerifyConsultResponse> {
 

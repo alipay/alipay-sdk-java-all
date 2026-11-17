@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class OssPostUploadFormData extends AlipayObject {
 
-	private static final long serialVersionUID = 8769625444626363673L;
+	private static final long serialVersionUID = 5623171968595966847L;
 
 	/**
 	 * POST Form上传表单的参数名

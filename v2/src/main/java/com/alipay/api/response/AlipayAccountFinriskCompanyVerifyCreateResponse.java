@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.account.finrisk.company.verify.create response.
  * 
  * @author auto create
- * @since 1.0, 2026-09-10 14:22:52
+ * @since 1.0, 2026-11-11 10:52:50
  */
 public class AlipayAccountFinriskCompanyVerifyCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3545995271127146788L;
+	private static final long serialVersionUID = 8533542423275924293L;
 
 	/** 
 	 * 二代结果码

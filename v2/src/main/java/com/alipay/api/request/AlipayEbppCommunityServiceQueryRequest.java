@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.ebpp.community.service.query request
  * 
  * @author auto create
- * @since 1.0, 2024-07-04 17:31:51
+ * @since 1.0, 2026-11-12 21:43:01
  */
 public class AlipayEbppCommunityServiceQueryRequest implements AlipayRequest<AlipayEbppCommunityServiceQueryResponse> {
 

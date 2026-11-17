@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayFundJointaccountMemberQuitResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5351295964988283535L;
+	private static final long serialVersionUID = 5299156235584972151L;
 
 	
 

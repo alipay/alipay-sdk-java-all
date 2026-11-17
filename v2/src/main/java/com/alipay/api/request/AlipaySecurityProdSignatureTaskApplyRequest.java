@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.security.prod.signature.task.apply request
  * 
  * @author auto create
- * @since 1.0, 2025-08-18 14:47:36
+ * @since 1.0, 2026-11-12 17:55:48
  */
 public class AlipaySecurityProdSignatureTaskApplyRequest implements AlipayRequest<AlipaySecurityProdSignatureTaskApplyResponse> {
 

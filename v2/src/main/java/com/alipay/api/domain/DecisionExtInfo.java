@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DecisionExtInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 5214324277853897348L;
+	private static final long serialVersionUID = 5261725645784993575L;
 
 	/**
 	 * 省份编码，由入参传入后拼接到结果数据中

@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AdConversion extends AlipayObject {
 
-	private static final long serialVersionUID = 1817839985866821929L;
+	private static final long serialVersionUID = 5153767413736537553L;
 
 	/**
 	 * 资产类型代码(asset)。标识广告投放在哪个端/载体

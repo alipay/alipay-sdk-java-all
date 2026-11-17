@@ -11,7 +11,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.digitalmgmt.embenefit.masterdata.employee.sync request
  * 
  * @author auto create
- * @since 1.0, 2026-10-27 10:57:57
+ * @since 1.0, 2026-11-11 10:32:59
  */
 public class AlipayDigitalmgmtEmbenefitMasterdataEmployeeSyncRequest implements AlipayRequest<AlipayDigitalmgmtEmbenefitMasterdataEmployeeSyncResponse> {
 

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class GrantBankCard extends AlipayObject {
 
-	private static final long serialVersionUID = 2722833227783883361L;
+	private static final long serialVersionUID = 1732618633118657257L;
 
 	/**
 	 * 支付宝绑卡唯一ID

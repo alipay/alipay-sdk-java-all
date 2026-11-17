@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.trade.saas.order.query response.
  * 
  * @author auto create
- * @since 1.0, 2026-10-23 09:12:56
+ * @since 1.0, 2026-11-13 14:29:11
  */
 public class AlipayTradeSaasOrderQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8847475876275354484L;
+	private static final long serialVersionUID = 5227446462274457848L;
 
 	/** 
 	 * 银行转账实际付款账号。仅在银行转账支付成功且渠道返回该信息时返回。
@@ -43,6 +43,12 @@ public class AlipayTradeSaasOrderQueryResponse extends AlipayResponse {
 	 */
 	@ApiField("close_reason")
 	private String closeReason;
+
+	/** 
+	 * 原入金机构打款备注，有值时原文返回，保留空白，不参与认款匹配。
+	 */
+	@ApiField("inst_remark")
+	private String instRemark;
 
 	/** 
 	 * 商户订单备注。创建收款单时传入则原样返回。
@@ -143,6 +149,13 @@ public class AlipayTradeSaasOrderQueryResponse extends AlipayResponse {
 	}
 	public String getCloseReason( ) {
 		return this.closeReason;
+	}
+
+	public void setInstRemark(String instRemark) {
+		this.instRemark = instRemark;
+	}
+	public String getInstRemark( ) {
+		return this.instRemark;
 	}
 
 	public void setMemo(String memo) {

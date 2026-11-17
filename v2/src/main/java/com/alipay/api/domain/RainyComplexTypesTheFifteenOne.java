@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class RainyComplexTypesTheFifteenOne extends AlipayObject {
 
-	private static final long serialVersionUID = 2777488322257955862L;
+	private static final long serialVersionUID = 5398862875396968976L;
 
 	/**
 	 * 用于标记支付宝用户在应用下的唯一标识

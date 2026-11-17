@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayInsAutoUserOilRefundModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8779791957492846677L;
+	private static final long serialVersionUID = 3536583619523661513L;
 
 	/**
 	 * 原始使用积分时候的request_id，只有使用过的积分才能返回

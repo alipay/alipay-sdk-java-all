@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOpenAppHexidemoModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2737552547692116988L;
+	private static final long serialVersionUID = 4658715797891297447L;
 
 	/**
 	 * 查询对象

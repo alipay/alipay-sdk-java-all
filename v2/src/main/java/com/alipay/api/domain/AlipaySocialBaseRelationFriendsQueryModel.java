@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipaySocialBaseRelationFriendsQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6771453314723588272L;
+	private static final long serialVersionUID = 7248365295267182998L;
 
 	/**
 	 * 获取类型。1=获取双向好友   2=获取双向+单向好友

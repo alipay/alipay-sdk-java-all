@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class TimePeriodConfig extends AlipayObject {
 
-	private static final long serialVersionUID = 1698566942155625865L;
+	private static final long serialVersionUID = 3441994951262557361L;
 
 	/**
 	 * 自提时段列表，包含时段开始时间和结束时间

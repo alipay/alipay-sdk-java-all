@@ -14,7 +14,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceOperationGamemarketingBenefitApplyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8135994763118313796L;
+	private static final long serialVersionUID = 2588592416479765356L;
 
 	/** 
 	 * 返回值是个卡券兑换码的列表

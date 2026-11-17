@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayIserviceCsfuAgentstatusCheckModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1471457838363866941L;
+	private static final long serialVersionUID = 8451275862151428462L;
 
 	/**
 	 * 坐席code标识

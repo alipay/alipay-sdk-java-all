@@ -17,7 +17,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayUserAccountZavatarAvatarQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2173662587599647892L;
+	private static final long serialVersionUID = 2129776542222923819L;
 
 	/** 
 	 * 用户保存数字形象信息

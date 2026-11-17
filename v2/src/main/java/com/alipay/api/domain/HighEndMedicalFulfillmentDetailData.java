@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 高端医疗对象
  *
  * @author auto create
- * @since 1.0, 2026-07-03 17:56:03
+ * @since 1.0, 2026-11-06 10:20:04
  */
 public class HighEndMedicalFulfillmentDetailData extends AlipayObject {
 
-	private static final long serialVersionUID = 6537577939881112735L;
+	private static final long serialVersionUID = 6423698852447278699L;
 
 	/**
 	 * 预约备选时间
@@ -26,7 +26,7 @@ public class HighEndMedicalFulfillmentDetailData extends AlipayObject {
 	private String appointmentTime;
 
 	/**
-	 * 账单金额（已核销时必填）
+	 * 账单金额（已核销时必填）。单位：元
 	 */
 	@ApiField("bill_amount")
 	private String billAmount;

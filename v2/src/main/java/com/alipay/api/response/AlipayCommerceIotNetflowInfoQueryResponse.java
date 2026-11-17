@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceIotNetflowInfoQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7658897519735184951L;
+	private static final long serialVersionUID = 8156367843777926193L;
 
 	/** 
 	 * 流量充值记录信息

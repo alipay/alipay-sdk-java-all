@@ -1,5 +1,6 @@
 package com.alipay.api.response;
 
+import java.util.Date;
 import com.alipay.api.internal.mapping.ApiField;
 
 import com.alipay.api.AlipayResponse;
@@ -8,11 +9,23 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.ins.scene.simplest.policy.apply response.
  * 
  * @author auto create
- * @since 1.0, 2026-07-17 10:57:54
+ * @since 1.0, 2026-11-06 20:02:59
  */
 public class AlipayInsSceneSimplestPolicyApplyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4269778492782595236L;
+	private static final long serialVersionUID = 1859512432933434775L;
+
+	/** 
+	 * 保单失效时间
+	 */
+	@ApiField("effect_end_time")
+	private Date effectEndTime;
+
+	/** 
+	 * 保单生效时间
+	 */
+	@ApiField("effect_start_time")
+	private Date effectStartTime;
 
 	/** 
 	 * 保单号
@@ -25,6 +38,20 @@ public class AlipayInsSceneSimplestPolicyApplyResponse extends AlipayResponse {
 	 */
 	@ApiField("pre_order_id")
 	private String preOrderId;
+
+	public void setEffectEndTime(Date effectEndTime) {
+		this.effectEndTime = effectEndTime;
+	}
+	public Date getEffectEndTime( ) {
+		return this.effectEndTime;
+	}
+
+	public void setEffectStartTime(Date effectStartTime) {
+		this.effectStartTime = effectStartTime;
+	}
+	public Date getEffectStartTime( ) {
+		return this.effectStartTime;
+	}
 
 	public void setPolicyNo(String policyNo) {
 		this.policyNo = policyNo;

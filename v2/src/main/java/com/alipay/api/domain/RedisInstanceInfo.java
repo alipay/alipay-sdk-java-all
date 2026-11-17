@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RedisInstanceInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4495311391389134234L;
+	private static final long serialVersionUID = 6448987381678381874L;
 
 	/**
 	 * Redis实例ID

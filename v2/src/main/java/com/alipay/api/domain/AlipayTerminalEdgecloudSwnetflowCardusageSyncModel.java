@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayTerminalEdgecloudSwnetflowCardusageSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7368514327535433166L;
+	private static final long serialVersionUID = 2837293675635148556L;
 
 	/**
 	 * 上次同步时日流量，单位KB

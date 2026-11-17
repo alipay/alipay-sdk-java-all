@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 操作记录详情列表
  *
  * @author auto create
- * @since 1.0, 2026-11-02 10:12:58
+ * @since 1.0, 2026-11-03 09:58:01
  */
 public class OperateLogDetailResponse extends AlipayObject {
 
-	private static final long serialVersionUID = 2471948682499522366L;
+	private static final long serialVersionUID = 2176583399175741659L;
 
 	/**
 	 * 操作时间，格式 yyyy-MM-dd HH:mm:ss

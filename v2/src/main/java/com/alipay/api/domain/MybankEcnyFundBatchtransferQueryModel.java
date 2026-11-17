@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MybankEcnyFundBatchtransferQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5626766397845238454L;
+	private static final long serialVersionUID = 5599299547474553517L;
 
 	/**
 	 * 网商银行订单号

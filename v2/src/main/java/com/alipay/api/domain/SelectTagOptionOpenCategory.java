@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SelectTagOptionOpenCategory extends AlipayObject {
 
-	private static final long serialVersionUID = 2365928389254351914L;
+	private static final long serialVersionUID = 4415263585738541981L;
 
 	/**
 	 * 可选标签值列表

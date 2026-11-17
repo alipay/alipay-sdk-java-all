@@ -11,7 +11,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.commerce.transport.charger.idlefee.create request
  * 
  * @author auto create
- * @since 1.0, 2026-08-20 11:47:56
+ * @since 1.0, 2026-11-09 17:43:01
  */
 public class AlipayCommerceTransportChargerIdlefeeCreateRequest implements AlipayRequest<AlipayCommerceTransportChargerIdlefeeCreateResponse> {
 

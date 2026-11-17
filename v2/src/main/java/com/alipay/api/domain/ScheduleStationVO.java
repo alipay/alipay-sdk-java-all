@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 地铁站点时刻信息
  *
  * @author auto create
- * @since 1.0, 2026-07-31 21:12:13
+ * @since 1.0, 2026-11-12 11:24:59
  */
 public class ScheduleStationVO extends AlipayObject {
 
-	private static final long serialVersionUID = 1242852262837297993L;
+	private static final long serialVersionUID = 6618755457596291743L;
 
 	/**
 	 * 列车预计到达该站的时间，单位：秒。当前站点为 0 表示列车已到站/即将到站。
@@ -30,6 +30,18 @@ public class ScheduleStationVO extends AlipayObject {
 	 */
 	@ApiField("order")
 	private String order;
+
+	/**
+	 * 列车第二趟预计到达该站的时间，单位：秒。当前站点为 0 表示列车已到站/即将到站。
+	 */
+	@ApiField("second_est_time_in_sec")
+	private Long secondEstTimeInSec;
+
+	/**
+	 * 列车第二趟在该站的停靠时刻，格式为 hh:mm
+	 */
+	@ApiField("second_train_stop_time")
+	private String secondTrainStopTime;
 
 	/**
 	 * 站点编码
@@ -62,6 +74,20 @@ public class ScheduleStationVO extends AlipayObject {
 	}
 	public void setOrder(String order) {
 		this.order = order;
+	}
+
+	public Long getSecondEstTimeInSec() {
+		return this.secondEstTimeInSec;
+	}
+	public void setSecondEstTimeInSec(Long secondEstTimeInSec) {
+		this.secondEstTimeInSec = secondEstTimeInSec;
+	}
+
+	public String getSecondTrainStopTime() {
+		return this.secondTrainStopTime;
+	}
+	public void setSecondTrainStopTime(String secondTrainStopTime) {
+		this.secondTrainStopTime = secondTrainStopTime;
 	}
 
 	public String getStationCode() {

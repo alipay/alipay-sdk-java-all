@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayUserAntstarshipShareAcceptResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5152841959493247633L;
+	private static final long serialVersionUID = 6768872635661613655L;
 
 	
 

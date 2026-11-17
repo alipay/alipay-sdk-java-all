@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DepartmentData extends AlipayObject {
 
-	private static final long serialVersionUID = 1238668285482278896L;
+	private static final long serialVersionUID = 4642743858412699322L;
 
 	/**
 	 * 呼吸道疾病

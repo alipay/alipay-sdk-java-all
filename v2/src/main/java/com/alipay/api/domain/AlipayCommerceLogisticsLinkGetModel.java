@@ -7,17 +7,23 @@ import com.alipay.api.internal.mapping.ApiField;
  * 获取物流业务场景链接
  *
  * @author auto create
- * @since 1.0, 2026-11-02 17:25:10
+ * @since 1.0, 2026-11-12 11:37:58
  */
 public class AlipayCommerceLogisticsLinkGetModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4725547996243894351L;
+	private static final long serialVersionUID = 6571373594359593143L;
 
 	/**
 	 * 小件员和驿站结算的支付宝账号
 	 */
 	@ApiField("expressman_alipay_logon_id")
 	private String expressmanAlipayLogonId;
+
+	/**
+	 * 商户签约协议号：商户系统内"同一商户、同一用户、同一产品码、同一签约场景"下唯一的签约号。
+	 */
+	@ApiField("external_agreement_no")
+	private String externalAgreementNo;
 
 	/**
 	 * 物流产品配置生成，用于标识物流业务场景以及执行的动作
@@ -60,6 +66,13 @@ public class AlipayCommerceLogisticsLinkGetModel extends AlipayObject {
 	}
 	public void setExpressmanAlipayLogonId(String expressmanAlipayLogonId) {
 		this.expressmanAlipayLogonId = expressmanAlipayLogonId;
+	}
+
+	public String getExternalAgreementNo() {
+		return this.externalAgreementNo;
+	}
+	public void setExternalAgreementNo(String externalAgreementNo) {
+		this.externalAgreementNo = externalAgreementNo;
 	}
 
 	public String getLogisticsBizSceneAction() {

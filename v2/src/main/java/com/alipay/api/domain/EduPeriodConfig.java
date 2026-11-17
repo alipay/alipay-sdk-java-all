@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class EduPeriodConfig extends AlipayObject {
 
-	private static final long serialVersionUID = 2662113133486471784L;
+	private static final long serialVersionUID = 3744863137269521932L;
 
 	/**
 	 * 课时结束时间，格式"HH:mm"

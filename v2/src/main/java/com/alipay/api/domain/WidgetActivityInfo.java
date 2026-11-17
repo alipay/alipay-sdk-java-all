@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class WidgetActivityInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 3666149372863531426L;
+	private static final long serialVersionUID = 8452284698371377315L;
 
 	/**
 	 * 活动点击跳转到小程序的链接地址

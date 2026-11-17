@@ -7,11 +7,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.medical.device.data.send response.
  * 
  * @author auto create
- * @since 1.0, 2026-10-26 16:47:54
+ * @since 1.0, 2026-11-10 17:02:58
  */
 public class AlipayCommerceMedicalDeviceDataSendResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5762879797375829678L;
+	private static final long serialVersionUID = 3479394285228643652L;
 
 	
 

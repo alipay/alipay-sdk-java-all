@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * null
  *
  * @author auto create
- * @since 1.0, 2026-10-12 13:47:58
+ * @since 1.0, 2026-11-03 20:32:57
  */
 public class CertificateSimpleInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4791442676237626715L;
+	private static final long serialVersionUID = 5729115196523967495L;
 
 	/**
 	 * 凭证ID

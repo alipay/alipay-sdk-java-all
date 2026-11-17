@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ApInvoiceBillLinkOrderRequest extends AlipayObject {
 
-	private static final long serialVersionUID = 3216315258694972934L;
+	private static final long serialVersionUID = 7389931677337877424L;
 
 	/**
 	 * 开票金额，金额为null或为0均视为未填关联金额

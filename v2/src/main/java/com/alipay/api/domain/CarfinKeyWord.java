@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CarfinKeyWord extends AlipayObject {
 
-	private static final long serialVersionUID = 5777328473266951741L;
+	private static final long serialVersionUID = 4356461452163599162L;
 
 	/**
 	 * 用于在PDF中检索签名位置使用的关键字

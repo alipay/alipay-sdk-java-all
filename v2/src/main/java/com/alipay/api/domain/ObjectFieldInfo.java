@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ObjectFieldInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4244437386269225931L;
+	private static final long serialVersionUID = 2496172637432564635L;
 
 	/**
 	 * 属性key，如是否医保等，必须在对象库字段表里存在

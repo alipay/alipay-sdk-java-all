@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BizCard extends AlipayObject {
 
-	private static final long serialVersionUID = 3746275851335691194L;
+	private static final long serialVersionUID = 5629366552861532623L;
 
 	/**
 	 * 卡生效日期

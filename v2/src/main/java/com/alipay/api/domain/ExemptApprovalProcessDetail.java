@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ExemptApprovalProcessDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 1555641284121743546L;
+	private static final long serialVersionUID = 5725182416588184827L;
 
 	/**
 	 * 豁免申请流程状态

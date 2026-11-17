@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ObjKLineDTOWrapper extends AlipayObject {
 
-	private static final long serialVersionUID = 3589866519338466679L;
+	private static final long serialVersionUID = 4617936298127575479L;
 
 	/**
 	 * 业务数据，类型为ObjKLineDTOWrapper

@@ -11,11 +11,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.security.prod.signature.task.apply response.
  * 
  * @author auto create
- * @since 1.0, 2025-08-18 14:47:36
+ * @since 1.0, 2026-11-12 17:55:48
  */
 public class AlipaySecurityProdSignatureTaskApplyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6174342471247664885L;
+	private static final long serialVersionUID = 6236365981442942392L;
 
 	/** 
 	 * 签约订单id，关联了若干个签约任务id。

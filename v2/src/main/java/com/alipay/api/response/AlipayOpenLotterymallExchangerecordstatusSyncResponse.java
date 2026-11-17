@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenLotterymallExchangerecordstatusSyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2423877622195592143L;
+	private static final long serialVersionUID = 3869965978173995436L;
 
 	/** 
 	 * 如果success为false，errorCode表示具体的失败错误码

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SingleDynamicData extends AlipayObject {
 
-	private static final long serialVersionUID = 1554776645319522194L;
+	private static final long serialVersionUID = 4812425317818479337L;
 
 	/**
 	 * 过期时间，单位为秒

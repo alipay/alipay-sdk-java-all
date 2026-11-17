@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 电商申请报案
  *
  * @author auto create
- * @since 1.0, 2025-06-04 10:02:01
+ * @since 1.0, 2026-11-06 16:55:34
  */
 public class AlipayInsSceneEcommerceClaimApplyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8614137841179776612L;
+	private static final long serialVersionUID = 6534248698854819432L;
 
 	/**
 	 * 申请报案金额（单位：分）

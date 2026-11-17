@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.medical.ebbenefit.member.get response.
  * 
  * @author auto create
- * @since 1.0, 2025-01-08 15:32:22
+ * @since 1.0, 2026-11-11 15:07:54
  */
 public class AlipayCommerceMedicalEbbenefitMemberGetResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7745561966416834529L;
+	private static final long serialVersionUID = 8791412768873243189L;
 
 	/** 
 	 * 家庭成员地址

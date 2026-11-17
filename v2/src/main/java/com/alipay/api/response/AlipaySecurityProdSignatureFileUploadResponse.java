@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.security.prod.signature.file.upload response.
  * 
  * @author auto create
- * @since 1.0, 2025-08-18 14:57:34
+ * @since 1.0, 2026-11-12 17:55:01
  */
 public class AlipaySecurityProdSignatureFileUploadResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7435232516251517255L;
+	private static final long serialVersionUID = 6347117367335727273L;
 
 	/** 
 	 * 文件唯一标识，用于apply接口传入

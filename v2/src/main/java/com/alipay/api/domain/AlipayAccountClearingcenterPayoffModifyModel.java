@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayAccountClearingcenterPayoffModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4456162412341397916L;
+	private static final long serialVersionUID = 3165812444979399189L;
 
 	/**
 	 * 是否高优先级处理登记薄

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ActivePayAndPrepayReverseCancelOpenApiOrder extends AlipayObject {
 
-	private static final long serialVersionUID = 4427113539553383775L;
+	private static final long serialVersionUID = 8126198365148534399L;
 
 	/**
 	 * 撤销金额 一元=100分

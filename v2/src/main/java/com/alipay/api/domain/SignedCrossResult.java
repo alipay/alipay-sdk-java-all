@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SignedCrossResult extends AlipayObject {
 
-	private static final long serialVersionUID = 6325115153989355946L;
+	private static final long serialVersionUID = 5847892934344948393L;
 
 	/**
 	 * 骑缝章签署区位置横坐标，px

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AntfortuneMarketingBlackcarduserUserinfoQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6539782874377292585L;
+	private static final long serialVersionUID = 1855228245342139878L;
 
 	/**
 	 * 用户证件号，AES加密

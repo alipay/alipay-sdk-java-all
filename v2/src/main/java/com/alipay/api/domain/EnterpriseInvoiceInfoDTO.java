@@ -11,11 +11,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 发票流水信息
  *
  * @author auto create
- * @since 1.0, 2025-11-03 20:24:46
+ * @since 1.0, 2026-11-03 13:48:16
  */
 public class EnterpriseInvoiceInfoDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 6188558588347169671L;
+	private static final long serialVersionUID = 5669778475894618192L;
 
 	/**
 	 * 防伪码

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MedicalServiceMagaCardDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 2619191382196432581L;
+	private static final long serialVersionUID = 5223848476447848189L;
 
 	/**
 	 * 描述

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayUserAsaingameScheduleAddModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4179774516126594274L;
+	private static final long serialVersionUID = 2266455159958625712L;
 
 	/**
 	 * 如果要加入到某一天，则必传。 如果新建则非必传

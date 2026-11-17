@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RentCarRefundItem extends AlipayObject {
 
-	private static final long serialVersionUID = 1121717866713718196L;
+	private static final long serialVersionUID = 3715593741413162232L;
 
 	/**
 	 * 用于对账，对应业务账单中的商家订单号字段

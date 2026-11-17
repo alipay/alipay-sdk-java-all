@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceSearchboxCategorySyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4586747139636697333L;
+	private static final long serialVersionUID = 4259223135274147129L;
 
 	/**
 	 * 品牌box业务类型，业务约定值

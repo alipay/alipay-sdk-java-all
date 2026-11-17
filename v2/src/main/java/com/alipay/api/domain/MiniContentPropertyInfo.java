@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class MiniContentPropertyInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1563381836258787534L;
+	private static final long serialVersionUID = 5716318548576575737L;
 
 	/**
 	 * 属性key，必须是平台预先定义的，否则不允许录入

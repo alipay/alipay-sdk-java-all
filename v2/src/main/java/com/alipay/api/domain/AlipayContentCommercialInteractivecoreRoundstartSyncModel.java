@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayContentCommercialInteractivecoreRoundstartSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4242617914894518991L;
+	private static final long serialVersionUID = 3654298597248268665L;
 
 	/**
 	 * 玩法token

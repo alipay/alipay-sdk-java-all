@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceAcommunicationCreditphonePayinadvanceCancelModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5614894742382176384L;
+	private static final long serialVersionUID = 6362834582555313739L;
 
 	/**
 	 * 提前结清支付宝订单号

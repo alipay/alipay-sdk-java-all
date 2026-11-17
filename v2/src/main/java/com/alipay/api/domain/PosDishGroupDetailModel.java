@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PosDishGroupDetailModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7193142716233214895L;
+	private static final long serialVersionUID = 3344571743991664971L;
 
 	/**
 	 * 详情菜的加价

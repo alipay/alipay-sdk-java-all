@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AdReportMetricDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 2565643537718842498L;
+	private static final long serialVersionUID = 3887817692431641221L;
 
 	/**
 	 * 指标对客描述

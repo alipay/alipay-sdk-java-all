@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceTransportTaxiBibifanQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3432366353774247576L;
+	private static final long serialVersionUID = 2647723943883981316L;
 
 	/**
 	 * 司机身份证号

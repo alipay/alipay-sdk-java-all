@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class LifeServiceRoomStockBusyTime extends AlipayObject {
 
-	private static final long serialVersionUID = 4566363415367154443L;
+	private static final long serialVersionUID = 7163589749815597949L;
 
 	/**
 	 * 无法预约的原因

@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 股票码表对象
  *
  * @author auto create
- * @since 1.0, 2020-10-26 14:22:24
+ * @since 1.0, 2026-11-08 21:41:00
  */
 public class SymbolDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 3418163558361553148L;
+	private static final long serialVersionUID = 2695594219398571179L;
 
 	/**
 	 * 股票code
@@ -42,6 +42,12 @@ public class SymbolDTO extends AlipayObject {
 	 */
 	@ApiField("list_type")
 	private String listType;
+
+	/**
+	 * 股票上市首日日期，Unix 毫秒时间戳；仅在码表提供该日期时返回。
+	 */
+	@ApiField("listed_first_date")
+	private Long listedFirstDate;
 
 	/**
 	 * 市场
@@ -112,6 +118,13 @@ public class SymbolDTO extends AlipayObject {
 	}
 	public void setListType(String listType) {
 		this.listType = listType;
+	}
+
+	public Long getListedFirstDate() {
+		return this.listedFirstDate;
+	}
+	public void setListedFirstDate(Long listedFirstDate) {
+		this.listedFirstDate = listedFirstDate;
 	}
 
 	public String getMarket() {

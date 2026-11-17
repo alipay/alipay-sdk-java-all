@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayTradeSaasOrderRefundModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5364119298419891337L;
+	private static final long serialVersionUID = 3621727262639415417L;
 
 	/**
 	 * SaaS客户ID。传入时用于增强订单归属校验。

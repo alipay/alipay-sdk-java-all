@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceMedicalCardExchangeCheckResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1736698583128362927L;
+	private static final long serialVersionUID = 4476395911684822625L;
 
 	/** 
 	 * 该手机号已开通过支付宝健康会员

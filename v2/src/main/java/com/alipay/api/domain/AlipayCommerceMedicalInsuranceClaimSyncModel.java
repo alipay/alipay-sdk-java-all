@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayCommerceMedicalInsuranceClaimSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3187233922766427252L;
+	private static final long serialVersionUID = 7236283833777417694L;
 
 	/**
 	 * TPA垫付金额，单位为元，精确到小数点后两位

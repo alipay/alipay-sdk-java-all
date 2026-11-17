@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class TicketInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7132531759681681195L;
+	private static final long serialVersionUID = 4895316894771966428L;
 
 	/**
 	 * 店铺地址

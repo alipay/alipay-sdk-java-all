@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 查询企业码账单开票结果
  *
  * @author auto create
- * @since 1.0, 2026-10-14 15:28:54
+ * @since 1.0, 2026-11-03 14:57:59
  */
 public class AlipayCommerceEcInvoiceresultConsumeQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2665227496918922429L;
+	private static final long serialVersionUID = 1464325983273516431L;
 
 	/**
 	 * 企业id，可通过查询入驻企业码企业详情获取

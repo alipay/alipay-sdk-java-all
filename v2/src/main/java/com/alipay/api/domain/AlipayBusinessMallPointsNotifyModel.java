@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayBusinessMallPointsNotifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6595134995663399952L;
+	private static final long serialVersionUID = 4116117141577777246L;
 
 	/**
 	 * 支付宝用户id

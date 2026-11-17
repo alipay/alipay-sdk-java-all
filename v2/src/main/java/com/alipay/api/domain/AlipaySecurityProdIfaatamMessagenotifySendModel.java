@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipaySecurityProdIfaatamMessagenotifySendModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1641986121896686871L;
+	private static final long serialVersionUID = 1557147751963477582L;
 
 	/**
 	 * 业务操作类型

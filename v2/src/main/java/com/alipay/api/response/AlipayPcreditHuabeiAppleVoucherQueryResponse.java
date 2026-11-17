@@ -16,7 +16,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayPcreditHuabeiAppleVoucherQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4567718288737546946L;
+	private static final long serialVersionUID = 2485922736376693979L;
 
 	/** 
 	 * 券额度，单位分

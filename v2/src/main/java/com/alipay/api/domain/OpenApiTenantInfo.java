@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class OpenApiTenantInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 2471263129474592777L;
+	private static final long serialVersionUID = 8489833686574798973L;
 
 	/**
 	 * 租户状态

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class EquityInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4792252576648571714L;
+	private static final long serialVersionUID = 1265185338985479483L;
 
 	/**
 	 * ‘杰克琼斯’

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class FinanceReceivableResultInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 8132985871442911393L;
+	private static final long serialVersionUID = 3628495683771968991L;
 
 	/**
 	 * 供应商确认接收上链交易hash

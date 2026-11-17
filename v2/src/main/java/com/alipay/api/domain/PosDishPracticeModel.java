@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PosDishPracticeModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3529389868458795561L;
+	private static final long serialVersionUID = 6238587134365212938L;
 
 	/**
 	 * 加价类型 add 加法

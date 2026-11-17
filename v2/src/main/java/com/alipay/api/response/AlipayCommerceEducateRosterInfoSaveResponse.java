@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.educate.roster.info.save response.
  * 
  * @author auto create
- * @since 1.0, 2025-09-04 16:07:38
+ * @since 1.0, 2026-11-12 14:57:58
  */
 public class AlipayCommerceEducateRosterInfoSaveResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8383373247893671287L;
+	private static final long serialVersionUID = 1773952321813817561L;
 
 	/** 
 	 * 花名册ID

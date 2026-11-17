@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayEcoPrinterStatusQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2656477194775676571L;
+	private static final long serialVersionUID = 2325424112436176441L;
 
 	/** 
 	 * 0离线 1在线 2缺纸

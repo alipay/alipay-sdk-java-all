@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class NotaryResultDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 7773843922895437397L;
+	private static final long serialVersionUID = 3582773748925951497L;
 
 	/**
 	 * 文本存证内容，仅文本存证上链有该值

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipaySecurityBayuQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5234169329877479389L;
+	private static final long serialVersionUID = 5658393184479161636L;
 
 	/**
 	 * 详细地址

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOfflineProviderEquipmentAuthRemoveResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5893766559259574489L;
+	private static final long serialVersionUID = 6349178485124847619L;
 
 	/** 
 	 * 被解绑的机具编号

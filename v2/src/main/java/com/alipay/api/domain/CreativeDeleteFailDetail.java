@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CreativeDeleteFailDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 3634624479599524547L;
+	private static final long serialVersionUID = 8885259341457316754L;
 
 	/**
 	 * 外部平台导入广告库，广告投放创意对应的外部资源ID

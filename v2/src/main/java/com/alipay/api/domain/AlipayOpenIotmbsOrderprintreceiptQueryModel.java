@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOpenIotmbsOrderprintreceiptQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2687355852393738673L;
+	private static final long serialVersionUID = 1526111943938453414L;
 
 	/**
 	 * 订单中心产生的32位指令id

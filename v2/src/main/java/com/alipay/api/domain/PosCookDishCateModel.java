@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PosCookDishCateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1396849394637289949L;
+	private static final long serialVersionUID = 4167163172548657576L;
 
 	/**
 	 * 菜类下的菜品数量

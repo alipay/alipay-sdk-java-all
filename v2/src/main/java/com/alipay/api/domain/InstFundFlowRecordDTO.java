@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class InstFundFlowRecordDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 2538241862317828975L;
+	private static final long serialVersionUID = 5677414137474239546L;
 
 	/**
 	 * 资金池ID

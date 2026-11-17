@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayFundAccountbookNotifyUnsubscribeModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1255884389286168683L;
+	private static final long serialVersionUID = 6437185386713199753L;
 
 	/**
 	 * 记账本ID

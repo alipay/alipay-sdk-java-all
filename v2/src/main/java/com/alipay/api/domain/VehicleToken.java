@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class VehicleToken extends AlipayObject {
 
-	private static final long serialVersionUID = 2429185888757147328L;
+	private static final long serialVersionUID = 2793782113468352744L;
 
 	/**
 	 * 令牌有效时间戳

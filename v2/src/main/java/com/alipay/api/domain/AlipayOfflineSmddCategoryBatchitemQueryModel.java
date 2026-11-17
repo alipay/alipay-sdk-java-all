@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayOfflineSmddCategoryBatchitemQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4121945775532267381L;
+	private static final long serialVersionUID = 1229694927533662654L;
 
 	/**
 	 * 买家唯一标识

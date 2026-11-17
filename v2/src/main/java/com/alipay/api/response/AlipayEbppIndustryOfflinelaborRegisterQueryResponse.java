@@ -1,6 +1,8 @@
 package com.alipay.api.response;
 
+import java.util.List;
 import com.alipay.api.internal.mapping.ApiField;
+import com.alipay.api.internal.mapping.ApiListField;
 import com.alipay.api.domain.OfflineLaborProjectRegistRecord;
 
 import com.alipay.api.AlipayResponse;
@@ -9,11 +11,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.ebpp.industry.offlinelabor.register.query response.
  * 
  * @author auto create
- * @since 1.0, 2026-07-17 14:32:50
+ * @since 1.0, 2026-11-11 09:48:01
  */
 public class AlipayEbppIndustryOfflinelaborRegisterQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5177239761121257167L;
+	private static final long serialVersionUID = 1483822289139696965L;
 
 	/** 
 	 * 页码（从 1 开始）
@@ -28,10 +30,11 @@ public class AlipayEbppIndustryOfflinelaborRegisterQueryResponse extends AlipayR
 	private Long pageSize;
 
 	/** 
-	 * 项目登记记录
+	 * null
 	 */
-	@ApiField("record_list")
-	private OfflineLaborProjectRegistRecord recordList;
+	@ApiListField("record_list")
+	@ApiField("offline_labor_project_regist_record")
+	private List<OfflineLaborProjectRegistRecord> recordList;
 
 	/** 
 	 * 匹配总记录数
@@ -59,10 +62,10 @@ public class AlipayEbppIndustryOfflinelaborRegisterQueryResponse extends AlipayR
 		return this.pageSize;
 	}
 
-	public void setRecordList(OfflineLaborProjectRegistRecord recordList) {
+	public void setRecordList(List<OfflineLaborProjectRegistRecord> recordList) {
 		this.recordList = recordList;
 	}
-	public OfflineLaborProjectRegistRecord getRecordList( ) {
+	public List<OfflineLaborProjectRegistRecord> getRecordList( ) {
 		return this.recordList;
 	}
 

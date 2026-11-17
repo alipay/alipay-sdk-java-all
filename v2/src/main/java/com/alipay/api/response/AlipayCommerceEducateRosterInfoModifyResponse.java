@@ -7,11 +7,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.educate.roster.info.modify response.
  * 
  * @author auto create
- * @since 1.0, 2025-09-04 16:22:38
+ * @since 1.0, 2026-11-12 14:57:58
  */
 public class AlipayCommerceEducateRosterInfoModifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7319751188632364782L;
+	private static final long serialVersionUID = 3149217889911168515L;
 
 	
 

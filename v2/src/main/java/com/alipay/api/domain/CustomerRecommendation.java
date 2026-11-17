@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class CustomerRecommendation extends AlipayObject {
 
-	private static final long serialVersionUID = 5216469458689783921L;
+	private static final long serialVersionUID = 6133724887911329988L;
 
 	/**
 	 * 被推荐企业CRN，最多64字符，用于点击卡片后定位目标企业详情，不可使用请求中的商家CRN代替。示例为Mock占位值，不可用于真实跳转。

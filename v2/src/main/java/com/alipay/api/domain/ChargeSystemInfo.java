@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class ChargeSystemInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1337275245914457363L;
+	private static final long serialVersionUID = 8289734589255437936L;
 
 	/**
 	 * 交流充电桩数量

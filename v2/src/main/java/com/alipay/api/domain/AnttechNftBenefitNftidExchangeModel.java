@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AnttechNftBenefitNftidExchangeModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5826398241295779561L;
+	private static final long serialVersionUID = 8861925346846259164L;
 
 	/**
 	 * nftId藏品的账号id

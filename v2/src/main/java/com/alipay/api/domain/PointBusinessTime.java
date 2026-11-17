@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PointBusinessTime extends AlipayObject {
 
-	private static final long serialVersionUID = 7652962785222679126L;
+	private static final long serialVersionUID = 2744618917959834877L;
 
 	/**
 	 * 关门时间 格式HH:mm

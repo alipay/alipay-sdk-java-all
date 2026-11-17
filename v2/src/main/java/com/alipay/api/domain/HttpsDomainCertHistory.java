@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class HttpsDomainCertHistory extends AlipayObject {
 
-	private static final long serialVersionUID = 1562148161393936376L;
+	private static final long serialVersionUID = 7387862297989825377L;
 
 	/**
 	 * acme日志

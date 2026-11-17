@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SyncVoiceVO extends AlipayObject {
 
-	private static final long serialVersionUID = 8656764828211177572L;
+	private static final long serialVersionUID = 4728724539226397759L;
 
 	/**
 	 * 播报的金额

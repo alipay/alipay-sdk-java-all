@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayDigitalmgmtAnticgovernanceRiskevaluationQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2194282467693575377L;
+	private static final long serialVersionUID = 5223543186988737911L;
 
 	/**
 	 * 风险咨询入参对象

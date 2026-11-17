@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DesignatedDrivingFeeDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 5861622374276879994L;
+	private static final long serialVersionUID = 3521128491762889692L;
 
 	/**
 	 * 费用金额

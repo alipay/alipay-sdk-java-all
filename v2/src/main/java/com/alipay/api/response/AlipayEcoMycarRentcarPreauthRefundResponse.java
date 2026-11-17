@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayEcoMycarRentcarPreauthRefundResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5716261765789385757L;
+	private static final long serialVersionUID = 1699743812563515951L;
 
 	
 

@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayInsCbddoctorStatusSyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1348733146447891249L;
+	private static final long serialVersionUID = 1155481974139459453L;
 
 	
 

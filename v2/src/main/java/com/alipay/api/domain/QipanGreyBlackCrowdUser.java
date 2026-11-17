@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class QipanGreyBlackCrowdUser extends AlipayObject {
 
-	private static final long serialVersionUID = 5362662866412774145L;
+	private static final long serialVersionUID = 3117738667859621422L;
 
 	/**
 	 * 用户的支付宝账号通过加密类型加密后的结果

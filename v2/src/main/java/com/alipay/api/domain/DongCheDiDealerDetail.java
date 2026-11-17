@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DongCheDiDealerDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 8145815794631598425L;
+	private static final long serialVersionUID = 8888276594421544257L;
 
 	/**
 	 * 地址

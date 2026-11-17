@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SceneTypeVO extends AlipayObject {
 
-	private static final long serialVersionUID = 3327698457135497456L;
+	private static final long serialVersionUID = 8631389731184924625L;
 
 	/**
 	 * 创建人域名

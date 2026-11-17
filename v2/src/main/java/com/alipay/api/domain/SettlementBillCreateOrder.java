@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SettlementBillCreateOrder extends AlipayObject {
 
-	private static final long serialVersionUID = 2354484291138281891L;
+	private static final long serialVersionUID = 1214217242112694144L;
 
 	/**
 	 * 合同编号

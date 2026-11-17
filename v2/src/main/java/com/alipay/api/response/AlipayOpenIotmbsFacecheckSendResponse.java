@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenIotmbsFacecheckSendResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5321414384575634547L;
+	private static final long serialVersionUID = 3644936525211867283L;
 
 	/** 
 	 * 成功true失败false

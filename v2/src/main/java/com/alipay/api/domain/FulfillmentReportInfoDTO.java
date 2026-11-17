@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * null
  *
  * @author auto create
- * @since 1.0, 2026-07-09 10:22:57
+ * @since 1.0, 2026-11-06 13:35:42
  */
 public class FulfillmentReportInfoDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 1412285152851937132L;
+	private static final long serialVersionUID = 3883636359184295921L;
 
 	/**
 	 * 文件流OSS上传接口返回的fileId

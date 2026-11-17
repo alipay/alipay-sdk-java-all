@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOpenSpNcoilopenOrderCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5469592959321925519L;
+	private static final long serialVersionUID = 1558558625688539312L;
 
 	/**
 	 * 快递发送方式，有普通快递和顺丰快递

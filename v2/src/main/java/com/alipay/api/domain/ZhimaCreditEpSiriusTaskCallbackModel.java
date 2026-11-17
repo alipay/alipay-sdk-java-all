@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ZhimaCreditEpSiriusTaskCallbackModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4898396744738599927L;
+	private static final long serialVersionUID = 6636763532846172231L;
 
 	/**
 	 * 天狼星业务id，通常是天狼星任务主键id

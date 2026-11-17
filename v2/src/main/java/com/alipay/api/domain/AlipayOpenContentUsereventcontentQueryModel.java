@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 用户事件内容查询
  *
  * @author auto create
- * @since 1.0, 2026-10-21 19:42:57
+ * @since 1.0, 2026-11-05 11:54:39
  */
 public class AlipayOpenContentUsereventcontentQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8777563532712791684L;
+	private static final long serialVersionUID = 6372989128453521591L;
 
 	/**
 	 * 请求唯一标识，用于全链路追踪，UUID 格式

@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class EcoRenthouseRoomInfoList extends AlipayObject {
 
-	private static final long serialVersionUID = 2477623737245726167L;
+	private static final long serialVersionUID = 5315732857486384499L;
 
 	/**
 	 * 房间参与免押金的到期日期YYYY-MM-dd

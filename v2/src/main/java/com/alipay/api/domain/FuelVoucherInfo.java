@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class FuelVoucherInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1773914349546275814L;
+	private static final long serialVersionUID = 1525587422192277527L;
 
 	/**
 	 * 券归属的活动编码

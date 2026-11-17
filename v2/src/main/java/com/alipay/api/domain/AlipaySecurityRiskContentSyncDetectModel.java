@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipaySecurityRiskContentSyncDetectModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2417589192193674583L;
+	private static final long serialVersionUID = 5519865489267766356L;
 
 	/**
 	 * 来源渠道，按照实际申请开通的产品权限相应传值：

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.commerce.medical.insurance.advancepay.sync request
  * 
  * @author auto create
- * @since 1.0, 2026-10-29 18:35:00
+ * @since 1.0, 2026-11-09 20:27:56
  */
 public class AlipayCommerceMedicalInsuranceAdvancepaySyncRequest implements AlipayRequest<AlipayCommerceMedicalInsuranceAdvancepaySyncResponse> {
 

@@ -7,14 +7,14 @@ import com.alipay.api.internal.mapping.ApiField;
  * 订单优惠信息
  *
  * @author auto create
- * @since 1.0, 2026-07-23 10:42:21
+ * @since 1.0, 2026-11-06 10:20:05
  */
 public class HealthDiscountInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4111557339114614342L;
+	private static final long serialVersionUID = 1191473498632523836L;
 
 	/**
-	 * 营销折扣
+	 * 营销折扣，例如：8，相当于 8 折
 	 */
 	@ApiField("discount")
 	private String discount;

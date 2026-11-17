@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOpenIotvspLogicgroupidQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1229944653237579282L;
+	private static final long serialVersionUID = 2253716992695549897L;
 
 	/**
 	 * ISV的PID

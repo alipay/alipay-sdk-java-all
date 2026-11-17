@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayUserCharityRecordexistQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8662584657654215233L;
+	private static final long serialVersionUID = 1182544852119524896L;
 
 	/**
 	 * 公益的业务类型(缺省是所有类型)

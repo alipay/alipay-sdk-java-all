@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class EtcInoviceRepeatTradeList extends AlipayObject {
 
-	private static final long serialVersionUID = 1264893399419271323L;
+	private static final long serialVersionUID = 2354272558581239443L;
 
 	/**
 	 * 税额（可抵扣金额）,单位:分

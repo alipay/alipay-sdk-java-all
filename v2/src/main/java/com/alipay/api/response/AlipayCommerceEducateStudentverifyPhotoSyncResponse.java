@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.educate.studentverify.photo.sync response.
  * 
  * @author auto create
- * @since 1.0, 2026-10-08 10:52:56
+ * @since 1.0, 2026-11-12 15:37:57
  */
 public class AlipayCommerceEducateStudentverifyPhotoSyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5327969168642222822L;
+	private static final long serialVersionUID = 3755299247665153543L;
 
 	/** 
 	 * 请求响应结果数据

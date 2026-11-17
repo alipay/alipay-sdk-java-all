@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class WatchAppInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 2467632953575161334L;
+	private static final long serialVersionUID = 4715356277183917295L;
 
 	/**
 	 * pocketMoney：手表零花钱

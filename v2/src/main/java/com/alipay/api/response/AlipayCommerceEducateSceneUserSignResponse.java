@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceEducateSceneUserSignResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3197558519394198942L;
+	private static final long serialVersionUID = 1759711398954718335L;
 
 	/** 
 	 * 支付宝为学生（教职工）生成的刷脸openId

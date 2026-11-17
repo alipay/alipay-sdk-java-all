@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class ZhimaCreditEpRiskInfoIdentifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6397467824795511671L;
+	private static final long serialVersionUID = 4317945919836462153L;
 
 	/** 
 	 * {

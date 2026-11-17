@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayMerchantPayforprivilegePromconfigureSetModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4194835519333453893L;
+	private static final long serialVersionUID = 4365964321539152456L;
 
 	/**
 	 * 支持的可核销门店列表

@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.security.prod.signature.task.cancel response.
  * 
  * @author auto create
- * @since 1.0, 2025-08-18 14:52:35
+ * @since 1.0, 2026-11-12 17:55:37
  */
 public class AlipaySecurityProdSignatureTaskCancelResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8338864476123726451L;
+	private static final long serialVersionUID = 5658759337724739864L;
 
 	/** 
 	 * 是否更新成功

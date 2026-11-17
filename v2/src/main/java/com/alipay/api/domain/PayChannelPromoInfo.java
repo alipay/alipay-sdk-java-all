@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class PayChannelPromoInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7298198264257989477L;
+	private static final long serialVersionUID = 1739738341376673137L;
 
 	/**
 	 * 渠道额度

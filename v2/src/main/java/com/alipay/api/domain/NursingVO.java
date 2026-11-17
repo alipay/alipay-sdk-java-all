@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 陪护对象
  *
  * @author auto create
- * @since 1.0, 2026-06-26 10:16:55
+ * @since 1.0, 2026-11-06 10:20:04
  */
 public class NursingVO extends AlipayObject {
 
-	private static final long serialVersionUID = 3214873112379424429L;
+	private static final long serialVersionUID = 3749145164526563889L;
 
 	/**
 	 * 履约单号

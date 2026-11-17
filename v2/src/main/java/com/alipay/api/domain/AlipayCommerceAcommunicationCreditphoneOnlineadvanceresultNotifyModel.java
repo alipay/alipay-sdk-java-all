@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceAcommunicationCreditphoneOnlineadvanceresultNotifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2163652634451787468L;
+	private static final long serialVersionUID = 6524897415596889142L;
 
 	/**
 	 * 支付宝在线提前结清测算单号

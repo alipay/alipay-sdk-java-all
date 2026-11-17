@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipaySocialBaseChatGmsgSendModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6791641919716789352L;
+	private static final long serialVersionUID = 4133569343523268495L;
 
 	/**
 	 * 消息简短描述，显示在会话列表上，必填

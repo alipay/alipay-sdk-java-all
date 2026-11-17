@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ServiceTagSyncFailInfoDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 2239828352285355587L;
+	private static final long serialVersionUID = 1856427766289745291L;
 
 	/**
 	 * 标签同步的失败描述信息

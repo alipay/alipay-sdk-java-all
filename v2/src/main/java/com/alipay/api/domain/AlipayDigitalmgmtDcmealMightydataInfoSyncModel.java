@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 同步工牌消费信息
  *
  * @author auto create
- * @since 1.0, 2026-04-08 13:47:16
+ * @since 1.0, 2026-11-05 22:17:45
  */
 public class AlipayDigitalmgmtDcmealMightydataInfoSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8436185275167513625L;
+	private static final long serialVersionUID = 1538751133636328131L;
 
 	/**
 	 * 交易时间毫秒级时间戳
@@ -73,16 +73,34 @@ public class AlipayDigitalmgmtDcmealMightydataInfoSyncModel extends AlipayObject
 	private String payType;
 
 	/**
+	 * 餐厅id
+	 */
+	@ApiField("restaurant_id")
+	private String restaurantId;
+
+	/**
 	 * 订单发生的餐厅名称
 	 */
 	@ApiField("restaurant_name")
 	private String restaurantName;
 
 	/**
+	 * 商户id
+	 */
+	@ApiField("shop_id")
+	private String shopId;
+
+	/**
 	 * 产生订单的档口名称
 	 */
 	@ApiField("shop_name")
 	private String shopName;
+
+	/**
+	 * 不传是雄伟，kuaie表示快鳄
+	 */
+	@ApiField("source")
+	private String source;
 
 	/**
 	 * 终端订单号
@@ -183,6 +201,13 @@ public class AlipayDigitalmgmtDcmealMightydataInfoSyncModel extends AlipayObject
 		this.payType = payType;
 	}
 
+	public String getRestaurantId() {
+		return this.restaurantId;
+	}
+	public void setRestaurantId(String restaurantId) {
+		this.restaurantId = restaurantId;
+	}
+
 	public String getRestaurantName() {
 		return this.restaurantName;
 	}
@@ -190,11 +215,25 @@ public class AlipayDigitalmgmtDcmealMightydataInfoSyncModel extends AlipayObject
 		this.restaurantName = restaurantName;
 	}
 
+	public String getShopId() {
+		return this.shopId;
+	}
+	public void setShopId(String shopId) {
+		this.shopId = shopId;
+	}
+
 	public String getShopName() {
 		return this.shopName;
 	}
 	public void setShopName(String shopName) {
 		this.shopName = shopName;
+	}
+
+	public String getSource() {
+		return this.source;
+	}
+	public void setSource(String source) {
+		this.source = source;
 	}
 
 	public String getTermDocumentId() {

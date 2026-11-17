@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceCityfacilitatorVoucherQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8341515727789418257L;
+	private static final long serialVersionUID = 4888396933626485423L;
 
 	/**
 	 * 城市标准码

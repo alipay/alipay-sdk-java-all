@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class DatadigitalAnttechWeatherHistoryforecastSubmitResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6254939226553364662L;
+	private static final long serialVersionUID = 4272231349617583239L;
 
 	/** 
 	 * 受理成功后原样返回客户请求ID。此时不等待数据读取或文件生成，请使用该ID调用结果查询接口。

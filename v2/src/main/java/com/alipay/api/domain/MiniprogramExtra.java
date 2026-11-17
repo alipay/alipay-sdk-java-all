@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MiniprogramExtra extends AlipayObject {
 
-	private static final long serialVersionUID = 8885765381376686166L;
+	private static final long serialVersionUID = 5416296194825385766L;
 
 	/**
 	 * 生活号佣金类型

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class YunTaskRankStatistic extends AlipayObject {
 
-	private static final long serialVersionUID = 7114255585591385154L;
+	private static final long serialVersionUID = 8452187719941278829L;
 
 	/**
 	 * 排名（数字越小，排名越前）

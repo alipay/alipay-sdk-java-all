@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ZhimaCreditEpAeprepayOrderRefundModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5581751864469811436L;
+	private static final long serialVersionUID = 1547826285116913364L;
 
 	/**
 	 * 退款垫付金额。币种最小单位，如人民币：分

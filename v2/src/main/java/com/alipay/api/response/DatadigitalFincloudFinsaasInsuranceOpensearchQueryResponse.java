@@ -16,7 +16,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class DatadigitalFincloudFinsaasInsuranceOpensearchQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2654479998492382727L;
+	private static final long serialVersionUID = 5651766813273168773L;
 
 	/** 
 	 * 调试信息

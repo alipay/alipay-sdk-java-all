@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.logistics.link.get response.
  * 
  * @author auto create
- * @since 1.0, 2026-11-02 17:25:10
+ * @since 1.0, 2026-11-12 11:37:58
  */
 public class AlipayCommerceLogisticsLinkGetResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6434628845371313582L;
+	private static final long serialVersionUID = 1134242678153652273L;
 
 	/** 
 	 * 根据请求logistics_wallet_open返回

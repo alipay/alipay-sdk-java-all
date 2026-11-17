@@ -11,7 +11,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.commerce.medical.insurance.tpawhiteuser.sync request
  * 
  * @author auto create
- * @since 1.0, 2026-09-04 18:22:55
+ * @since 1.0, 2026-11-09 20:27:56
  */
 public class AlipayCommerceMedicalInsuranceTpawhiteuserSyncRequest implements AlipayRequest<AlipayCommerceMedicalInsuranceTpawhiteuserSyncResponse> {
 

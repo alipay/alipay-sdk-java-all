@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayCommerceTransportIntelligentizeTimetableCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7353938691773497447L;
+	private static final long serialVersionUID = 7854546488557176239L;
 
 	/**
 	 * 城市代码

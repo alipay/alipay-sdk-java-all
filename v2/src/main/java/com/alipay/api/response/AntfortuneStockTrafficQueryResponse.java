@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AntfortuneStockTrafficQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3597555311652944192L;
+	private static final long serialVersionUID = 3456551673131771395L;
 
 	/** 
 	 * 流量模式，当为空时表示是全量人群模式

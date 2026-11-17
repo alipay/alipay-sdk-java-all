@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.digitalmgmt.embenefit.welfare.userinfo.query response.
  * 
  * @author auto create
- * @since 1.0, 2026-10-27 10:57:57
+ * @since 1.0, 2026-11-11 10:32:59
  */
 public class AlipayDigitalmgmtEmbenefitWelfareUserinfoQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5718731171424815399L;
+	private static final long serialVersionUID = 7348586853141854547L;
 
 	/** 
 	 * 登录人生日
@@ -55,6 +55,12 @@ public class AlipayDigitalmgmtEmbenefitWelfareUserinfoQueryResponse extends Alip
 	 */
 	@ApiField("name")
 	private String name;
+
+	/** 
+	 * 碰一碰的tagId
+	 */
+	@ApiField("tag_id")
+	private String tagId;
 
 	/** 
 	 * 租户编码
@@ -109,6 +115,13 @@ public class AlipayDigitalmgmtEmbenefitWelfareUserinfoQueryResponse extends Alip
 	}
 	public String getName( ) {
 		return this.name;
+	}
+
+	public void setTagId(String tagId) {
+		this.tagId = tagId;
+	}
+	public String getTagId( ) {
+		return this.tagId;
 	}
 
 	public void setTenantCode(String tenantCode) {

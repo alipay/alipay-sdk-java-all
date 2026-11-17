@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayInsSceneEmploymentGroupbatchQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1153113428943923618L;
+	private static final long serialVersionUID = 8828224683659918372L;
 
 	/**
 	 * 批次号

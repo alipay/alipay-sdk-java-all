@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 服务包物料海报
  *
  * @author auto create
- * @since 1.0, 2026-10-30 15:12:38
+ * @since 1.0, 2026-11-05 14:42:58
  */
 public class AlipayCommerceMedicalMedinqpPackagemateriaCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1211739674135468188L;
+	private static final long serialVersionUID = 8165429967782625276L;
 
 	/**
 	 * 医生科室

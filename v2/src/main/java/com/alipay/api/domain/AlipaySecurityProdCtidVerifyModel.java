@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipaySecurityProdCtidVerifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7378479317879491744L;
+	private static final long serialVersionUID = 1638579471669542476L;
 
 	/**
 	 * 身份证号码

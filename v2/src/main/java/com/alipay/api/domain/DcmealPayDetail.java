@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DcmealPayDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 3774271257534846716L;
+	private static final long serialVersionUID = 6888627793849443752L;
 
 	/**
 	 * 支付金额，单位元，保留两位小数

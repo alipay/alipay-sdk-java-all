@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RecycleBlackList extends AlipayObject {
 
-	private static final long serialVersionUID = 8382476363374929859L;
+	private static final long serialVersionUID = 4636929136798255826L;
 
 	/**
 	 * 地址黑名单

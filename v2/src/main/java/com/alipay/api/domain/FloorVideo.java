@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class FloorVideo extends AlipayObject {
 
-	private static final long serialVersionUID = 1647951272248687696L;
+	private static final long serialVersionUID = 7784751169185365383L;
 
 	/**
 	 * 货柜层号

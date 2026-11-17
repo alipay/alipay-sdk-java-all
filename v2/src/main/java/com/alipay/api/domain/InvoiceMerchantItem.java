@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * null
  *
  * @author auto create
- * @since 1.0, 2026-10-14 15:28:54
+ * @since 1.0, 2026-11-03 15:12:59
  */
 public class InvoiceMerchantItem extends AlipayObject {
 
-	private static final long serialVersionUID = 6371481862915861235L;
+	private static final long serialVersionUID = 2155663117481125591L;
 
 	/**
 	 * 发票行性质
@@ -78,6 +78,12 @@ public class InvoiceMerchantItem extends AlipayObject {
 	 */
 	@ApiField("item_unit_amount_without_tax")
 	private String itemUnitAmountWithoutTax;
+
+	/**
+	 * 成品油要素
+	 */
+	@ApiField("refined_oil_gas_station")
+	private InvoiceRefinedOilGasStationInfo refinedOilGasStation;
 
 	/**
 	 * 关联蓝票明细行序号，红冲时使用原始发票对应的明细行序号
@@ -172,6 +178,13 @@ public class InvoiceMerchantItem extends AlipayObject {
 	}
 	public void setItemUnitAmountWithoutTax(String itemUnitAmountWithoutTax) {
 		this.itemUnitAmountWithoutTax = itemUnitAmountWithoutTax;
+	}
+
+	public InvoiceRefinedOilGasStationInfo getRefinedOilGasStation() {
+		return this.refinedOilGasStation;
+	}
+	public void setRefinedOilGasStation(InvoiceRefinedOilGasStationInfo refinedOilGasStation) {
+		this.refinedOilGasStation = refinedOilGasStation;
 	}
 
 	public Long getRelatedBlueSerialNo() {

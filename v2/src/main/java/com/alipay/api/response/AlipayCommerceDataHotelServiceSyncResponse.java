@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceDataHotelServiceSyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7899554519539572922L;
+	private static final long serialVersionUID = 2442838788594999371L;
 
 	/** 
 	 * 服务提报失败原因

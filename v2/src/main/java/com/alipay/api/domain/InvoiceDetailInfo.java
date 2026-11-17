@@ -11,11 +11,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 发票详细信息，包含所有的发票信息字段
  *
  * @author auto create
- * @since 1.0, 2026-08-14 19:59:22
+ * @since 1.0, 2026-11-10 11:07:21
  */
 public class InvoiceDetailInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1231883165951639277L;
+	private static final long serialVersionUID = 4163542888594135319L;
 
 	/**
 	 * 发票购方信息
@@ -34,6 +34,18 @@ public class InvoiceDetailInfo extends AlipayObject {
 	 */
 	@ApiField("invoice_deliver_info")
 	private InvoiceDeliverInfo invoiceDeliverInfo;
+
+	/**
+	 * 开票失败原因
+	 */
+	@ApiField("invoice_fail_reason")
+	private String invoiceFailReason;
+
+	/**
+	 * 发票开通成功时间
+	 */
+	@ApiField("invoice_issuance_time")
+	private Date invoiceIssuanceTime;
 
 	/**
 	 * 发票开票人信息
@@ -65,6 +77,12 @@ public class InvoiceDetailInfo extends AlipayObject {
 	 */
 	@ApiField("invoice_modified_time")
 	private Date invoiceModifiedTime;
+
+	/**
+	 * 税局原始发票单号
+	 */
+	@ApiField("invoice_no")
+	private String invoiceNo;
 
 	/**
 	 * 发票备注与展示控制
@@ -130,6 +148,20 @@ public class InvoiceDetailInfo extends AlipayObject {
 		this.invoiceDeliverInfo = invoiceDeliverInfo;
 	}
 
+	public String getInvoiceFailReason() {
+		return this.invoiceFailReason;
+	}
+	public void setInvoiceFailReason(String invoiceFailReason) {
+		this.invoiceFailReason = invoiceFailReason;
+	}
+
+	public Date getInvoiceIssuanceTime() {
+		return this.invoiceIssuanceTime;
+	}
+	public void setInvoiceIssuanceTime(Date invoiceIssuanceTime) {
+		this.invoiceIssuanceTime = invoiceIssuanceTime;
+	}
+
 	public InvoiceIssuerInfo getInvoiceIssuerInfo() {
 		return this.invoiceIssuerInfo;
 	}
@@ -163,6 +195,13 @@ public class InvoiceDetailInfo extends AlipayObject {
 	}
 	public void setInvoiceModifiedTime(Date invoiceModifiedTime) {
 		this.invoiceModifiedTime = invoiceModifiedTime;
+	}
+
+	public String getInvoiceNo() {
+		return this.invoiceNo;
+	}
+	public void setInvoiceNo(String invoiceNo) {
+		this.invoiceNo = invoiceNo;
 	}
 
 	public InvoiceRemarkInfo getInvoiceRemarkInfo() {

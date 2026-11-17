@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DishonestyDetailInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1277411546689445957L;
+	private static final long serialVersionUID = 8324449497133923888L;
 
 	/**
 	 * 被执行人行为具体情况

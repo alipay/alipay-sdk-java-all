@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class InsSubOrderEmploymentDigest extends AlipayObject {
 
-	private static final long serialVersionUID = 7152614432635487566L;
+	private static final long serialVersionUID = 1882397791865748799L;
 
 	/**
 	 * 子订单关闭原因

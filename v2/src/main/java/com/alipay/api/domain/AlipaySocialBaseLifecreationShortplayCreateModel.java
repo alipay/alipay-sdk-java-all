@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 短剧创建接口
  *
  * @author auto create
- * @since 1.0, 2026-10-29 16:50:15
+ * @since 1.0, 2026-11-12 16:28:59
  */
 public class AlipaySocialBaseLifecreationShortplayCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7378886569889862747L;
+	private static final long serialVersionUID = 4159829215954481431L;
 
 	/**
 	 * 广电备案号。

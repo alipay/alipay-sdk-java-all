@@ -8,17 +8,30 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.medical.insurance.advancepay.sync response.
  * 
  * @author auto create
- * @since 1.0, 2026-10-29 18:35:00
+ * @since 1.0, 2026-11-09 20:27:56
  */
 public class AlipayCommerceMedicalInsuranceAdvancepaySyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5745818754278411647L;
+	private static final long serialVersionUID = 4496188734272762941L;
+
+	/** 
+	 * 蚂蚁垫付申请号
+	 */
+	@ApiField("ant_apply_no")
+	private String antApplyNo;
 
 	/** 
 	 * 同步返回值
 	 */
 	@ApiField("data")
 	private Boolean data;
+
+	public void setAntApplyNo(String antApplyNo) {
+		this.antApplyNo = antApplyNo;
+	}
+	public String getAntApplyNo( ) {
+		return this.antApplyNo;
+	}
 
 	public void setData(Boolean data) {
 		this.data = data;

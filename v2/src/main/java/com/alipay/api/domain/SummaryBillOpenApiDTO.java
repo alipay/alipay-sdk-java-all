@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 汇总账单信息openapi
  *
  * @author auto create
- * @since 1.0, 2022-11-03 16:34:44
+ * @since 1.0, 2026-11-06 17:18:22
  */
 public class SummaryBillOpenApiDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 8346234411962319149L;
+	private static final long serialVersionUID = 6572482595232771799L;
 
 	/**
 	 * 调账金额
@@ -65,6 +65,18 @@ CONFIRMED("confirmed", "账单已确认");
 	private String instId;
 
 	/**
+	 * 已开票金额
+	 */
+	@ApiField("invoiced_amt")
+	private MultiCurrencyMoneyOpenApi invoicedAmt;
+
+	/**
+	 * 开票中金额
+	 */
+	@ApiField("invoicing_amt")
+	private MultiCurrencyMoneyOpenApi invoicingAmt;
+
+	/**
 	 * 收款方pid
 	 */
 	@ApiField("payee_ip_role_id")
@@ -107,6 +119,60 @@ real、delayed
 	 */
 	@ApiField("source")
 	private String source;
+
+	/**
+	 * 汇总维度1
+	 */
+	@ApiField("summary_dmsn_1")
+	private String summaryDmsn1;
+
+	/**
+	 * 汇总维度2
+	 */
+	@ApiField("summary_dmsn_2")
+	private String summaryDmsn2;
+
+	/**
+	 * 汇总维度3
+	 */
+	@ApiField("summary_dmsn_3")
+	private String summaryDmsn3;
+
+	/**
+	 * 汇总维度4
+	 */
+	@ApiField("summary_dmsn_4")
+	private String summaryDmsn4;
+
+	/**
+	 * 汇总维度5
+	 */
+	@ApiField("summary_dmsn_5")
+	private String summaryDmsn5;
+
+	/**
+	 * 汇总维度6
+	 */
+	@ApiField("summary_dmsn_6")
+	private String summaryDmsn6;
+
+	/**
+	 * 汇总维度7
+	 */
+	@ApiField("summary_dmsn_7")
+	private String summaryDmsn7;
+
+	/**
+	 * 税率：0.06000000
+	 */
+	@ApiField("tax_rate")
+	private String taxRate;
+
+	/**
+	 * 未回票金额
+	 */
+	@ApiField("un_invoice_amt")
+	private MultiCurrencyMoneyOpenApi unInvoiceAmt;
 
 	public MultiCurrencyMoneyOpenApi getAdjustAmount() {
 		return this.adjustAmount;
@@ -164,6 +230,20 @@ real、delayed
 		this.instId = instId;
 	}
 
+	public MultiCurrencyMoneyOpenApi getInvoicedAmt() {
+		return this.invoicedAmt;
+	}
+	public void setInvoicedAmt(MultiCurrencyMoneyOpenApi invoicedAmt) {
+		this.invoicedAmt = invoicedAmt;
+	}
+
+	public MultiCurrencyMoneyOpenApi getInvoicingAmt() {
+		return this.invoicingAmt;
+	}
+	public void setInvoicingAmt(MultiCurrencyMoneyOpenApi invoicingAmt) {
+		this.invoicingAmt = invoicingAmt;
+	}
+
 	public String getPayeeIpRoleId() {
 		return this.payeeIpRoleId;
 	}
@@ -211,6 +291,69 @@ real、delayed
 	}
 	public void setSource(String source) {
 		this.source = source;
+	}
+
+	public String getSummaryDmsn1() {
+		return this.summaryDmsn1;
+	}
+	public void setSummaryDmsn1(String summaryDmsn1) {
+		this.summaryDmsn1 = summaryDmsn1;
+	}
+
+	public String getSummaryDmsn2() {
+		return this.summaryDmsn2;
+	}
+	public void setSummaryDmsn2(String summaryDmsn2) {
+		this.summaryDmsn2 = summaryDmsn2;
+	}
+
+	public String getSummaryDmsn3() {
+		return this.summaryDmsn3;
+	}
+	public void setSummaryDmsn3(String summaryDmsn3) {
+		this.summaryDmsn3 = summaryDmsn3;
+	}
+
+	public String getSummaryDmsn4() {
+		return this.summaryDmsn4;
+	}
+	public void setSummaryDmsn4(String summaryDmsn4) {
+		this.summaryDmsn4 = summaryDmsn4;
+	}
+
+	public String getSummaryDmsn5() {
+		return this.summaryDmsn5;
+	}
+	public void setSummaryDmsn5(String summaryDmsn5) {
+		this.summaryDmsn5 = summaryDmsn5;
+	}
+
+	public String getSummaryDmsn6() {
+		return this.summaryDmsn6;
+	}
+	public void setSummaryDmsn6(String summaryDmsn6) {
+		this.summaryDmsn6 = summaryDmsn6;
+	}
+
+	public String getSummaryDmsn7() {
+		return this.summaryDmsn7;
+	}
+	public void setSummaryDmsn7(String summaryDmsn7) {
+		this.summaryDmsn7 = summaryDmsn7;
+	}
+
+	public String getTaxRate() {
+		return this.taxRate;
+	}
+	public void setTaxRate(String taxRate) {
+		this.taxRate = taxRate;
+	}
+
+	public MultiCurrencyMoneyOpenApi getUnInvoiceAmt() {
+		return this.unInvoiceAmt;
+	}
+	public void setUnInvoiceAmt(MultiCurrencyMoneyOpenApi unInvoiceAmt) {
+		this.unInvoiceAmt = unInvoiceAmt;
 	}
 
 }

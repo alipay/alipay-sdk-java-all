@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AntfortuneStockPokerChipSendModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6684765312615152879L;
+	private static final long serialVersionUID = 5755616811983599996L;
 
 	/**
 	 * 筹码数值，单位个

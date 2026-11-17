@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class FaceExtInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 5116223883369348968L;
+	private static final long serialVersionUID = 6773665637121289423L;
 
 	/**
 	 * 年龄区间判断的上限，闭区间

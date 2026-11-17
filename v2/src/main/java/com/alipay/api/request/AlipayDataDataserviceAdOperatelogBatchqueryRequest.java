@@ -11,7 +11,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.data.dataservice.ad.operatelog.batchquery request
  * 
  * @author auto create
- * @since 1.0, 2026-11-02 10:12:58
+ * @since 1.0, 2026-11-03 09:58:01
  */
 public class AlipayDataDataserviceAdOperatelogBatchqueryRequest implements AlipayRequest<AlipayDataDataserviceAdOperatelogBatchqueryResponse> {
 

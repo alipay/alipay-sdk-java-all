@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayYebLqdDataResult extends AlipayObject {
 
-	private static final long serialVersionUID = 5134129136666762321L;
+	private static final long serialVersionUID = 2676827744627374568L;
 
 	/**
 	 * 申购预测，单位:元

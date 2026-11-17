@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayWeiboPucChargeResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8229271683111145142L;
+	private static final long serialVersionUID = 1125828425426537795L;
 
 	/** 
 	 * 返回页面内容

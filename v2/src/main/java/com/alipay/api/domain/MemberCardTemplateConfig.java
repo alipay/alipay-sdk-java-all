@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class MemberCardTemplateConfig extends AlipayObject {
 
-	private static final long serialVersionUID = 1348387539372568954L;
+	private static final long serialVersionUID = 4299437557242756751L;
 
 	/**
 	 * 附加项列表

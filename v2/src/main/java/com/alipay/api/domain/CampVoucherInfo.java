@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CampVoucherInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6137172229137788642L;
+	private static final long serialVersionUID = 7414961332932157336L;
 
 	/**
 	 * 活动id

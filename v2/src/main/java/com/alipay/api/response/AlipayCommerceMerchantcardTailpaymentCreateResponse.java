@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.merchantcard.tailpayment.create response.
  * 
  * @author auto create
- * @since 1.0, 2026-06-05 17:32:56
+ * @since 1.0, 2026-11-12 19:13:00
  */
 public class AlipayCommerceMerchantcardTailpaymentCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1225194632192741359L;
+	private static final long serialVersionUID = 7182558323743863464L;
 
 	/** 
 	 * 尾款id

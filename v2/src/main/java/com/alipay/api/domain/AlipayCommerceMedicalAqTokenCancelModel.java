@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceMedicalAqTokenCancelModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3851937724334825318L;
+	private static final long serialVersionUID = 1361357444144959581L;
 
 	/**
 	 * 支付宝openId

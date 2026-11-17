@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class InsuredVO extends AlipayObject {
 
-	private static final long serialVersionUID = 3749316336239129583L;
+	private static final long serialVersionUID = 4751738683453252245L;
 
 	/**
 	 * 被保人出生日期

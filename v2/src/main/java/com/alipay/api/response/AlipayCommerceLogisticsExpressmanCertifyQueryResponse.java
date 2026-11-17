@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceLogisticsExpressmanCertifyQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5441692434159892427L;
+	private static final long serialVersionUID = 4123895919482457836L;
 
 	/** 
 	 * true 开通快递员之家

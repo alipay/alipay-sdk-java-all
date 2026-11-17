@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RuleSyncStandardConditionInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 5147828598214569249L;
+	private static final long serialVersionUID = 2285412812915822735L;
 
 	/**
 	 * 规则因子

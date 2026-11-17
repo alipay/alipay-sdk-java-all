@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOpenNppdUserpointDeleteModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8674385335779878331L;
+	private static final long serialVersionUID = 1615664773548527955L;
 
 	/**
 	 * 积分核销ID

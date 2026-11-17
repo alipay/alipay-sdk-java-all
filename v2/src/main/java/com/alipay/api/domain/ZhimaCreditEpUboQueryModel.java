@@ -7,14 +7,14 @@ import com.alipay.api.internal.mapping.ApiField;
  * 受益所有人信息查询服务
  *
  * @author auto create
- * @since 1.0, 2026-10-28 11:07:58
+ * @since 1.0, 2026-11-04 12:38:00
  */
 public class ZhimaCreditEpUboQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8466344722669511873L;
+	private static final long serialVersionUID = 2781245276175559112L;
 
 	/**
-	 * 可以是统代、公司名称、注册号中的任一
+	 * 只支持传统一社会信用代码
 	 */
 	@ApiField("company_key")
 	private String companyKey;

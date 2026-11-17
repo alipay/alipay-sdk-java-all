@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * null
  *
  * @author auto create
- * @since 1.0, 2026-10-12 13:47:58
+ * @since 1.0, 2026-11-03 20:32:57
  */
 public class UnavailableCertificate extends AlipayObject {
 
-	private static final long serialVersionUID = 5225372927445946685L;
+	private static final long serialVersionUID = 6659845562688124624L;
 
 	/**
 	 * 凭证ID

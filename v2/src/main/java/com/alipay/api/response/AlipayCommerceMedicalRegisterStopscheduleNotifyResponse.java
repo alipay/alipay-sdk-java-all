@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceMedicalRegisterStopscheduleNotifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6853153445752189182L;
+	private static final long serialVersionUID = 1357152662214226261L;
 
 	/** 
 	 * 支持批量.registerIds 逗号分隔

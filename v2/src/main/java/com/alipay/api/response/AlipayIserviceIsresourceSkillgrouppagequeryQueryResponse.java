@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayIserviceIsresourceSkillgrouppagequeryQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4576572193364735745L;
+	private static final long serialVersionUID = 2346353627482271997L;
 
 	/** 
 	 * 技能组列表

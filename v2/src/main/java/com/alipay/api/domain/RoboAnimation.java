@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RoboAnimation extends AlipayObject {
 
-	private static final long serialVersionUID = 5771828673321659649L;
+	private static final long serialVersionUID = 6326593175329593638L;
 
 	/**
 	 * 动画id

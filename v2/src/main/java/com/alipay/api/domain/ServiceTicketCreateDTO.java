@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ServiceTicketCreateDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 5264176516794142575L;
+	private static final long serialVersionUID = 2628992335954587682L;
 
 	/**
 	 * 事件的动作

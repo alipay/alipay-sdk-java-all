@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class MiniOrderExtInfoDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 7262688577718578663L;
+	private static final long serialVersionUID = 8176418112656215851L;
 
 	/**
 	 * 二方接入交易组件用于返佣计算的特殊参数，单位为元

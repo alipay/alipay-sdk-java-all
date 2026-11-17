@@ -12,11 +12,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.trade.commercial.batchrefund.query response.
  * 
  * @author auto create
- * @since 1.0, 2026-09-11 13:12:55
+ * @since 1.0, 2026-11-11 09:33:01
  */
 public class AlipayTradeCommercialBatchrefundQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4589616325728232116L;
+	private static final long serialVersionUID = 7756996291381359239L;
 
 	/** 
 	 * 实际退款金额，已成功明细的退款金额之和，单位：元
@@ -54,6 +54,13 @@ public class AlipayTradeCommercialBatchrefundQueryResponse extends AlipayRespons
 	 */
 	@ApiField("refund_reason")
 	private String refundReason;
+
+	/** 
+	 * 退款场景，商户可据此字段判断退款
+来源并采取相应措施
+	 */
+	@ApiField("refund_scene")
+	private String refundScene;
 
 	/** 
 	 * 退款批次状态
@@ -119,6 +126,13 @@ public class AlipayTradeCommercialBatchrefundQueryResponse extends AlipayRespons
 	}
 	public String getRefundReason( ) {
 		return this.refundReason;
+	}
+
+	public void setRefundScene(String refundScene) {
+		this.refundScene = refundScene;
+	}
+	public String getRefundScene( ) {
+		return this.refundScene;
 	}
 
 	public void setStatus(String status) {

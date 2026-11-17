@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SpuStock extends AlipayObject {
 
-	private static final long serialVersionUID = 5577348922922293129L;
+	private static final long serialVersionUID = 7558835397543139788L;
 
 	/**
 	 * 对用户展示的实际可售卖库存数量。

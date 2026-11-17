@@ -11,11 +11,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 发票批量查询
  *
  * @author auto create
- * @since 1.0, 2026-08-14 20:02:48
+ * @since 1.0, 2026-11-10 18:17:58
  */
 public class AlipayTradeSaasInvoiceBatchqueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8444764384898595794L;
+	private static final long serialVersionUID = 7381483852589861634L;
 
 	/**
 	 * 创建时间终点

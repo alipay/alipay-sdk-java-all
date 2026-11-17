@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 手机厂商用户唯一标识
  *
  * @author auto create
- * @since 1.0, 2026-10-21 19:42:57
+ * @since 1.0, 2026-11-05 11:54:39
  */
 public class SmartphoneVendorsUserIdentity extends AlipayObject {
 
-	private static final long serialVersionUID = 1147473274725718642L;
+	private static final long serialVersionUID = 1675938174875827155L;
 
 	/**
 	 * 手机厂商用户标识

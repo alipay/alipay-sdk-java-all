@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 代扣签约信息
  *
  * @author auto create
- * @since 1.0, 2023-06-26 13:59:21
+ * @since 1.0, 2026-11-11 17:10:48
  */
 public class WithholdSignInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 3763594944113678346L;
+	private static final long serialVersionUID = 5564952827378974219L;
 
 	/**
 	 * 支付宝系统中用以唯一标识用户签约记录的编号
@@ -24,6 +24,12 @@ public class WithholdSignInfo extends AlipayObject {
 	 */
 	@ApiField("agreement_status")
 	private String agreementStatus;
+
+	/**
+	 * 商户签约协议号：商户系统内"同一商户、同一用户、同一产品码、同一签约场景"下唯一的签约号。
+	 */
+	@ApiField("external_agreement_no")
+	private String externalAgreementNo;
 
 	/**
 	 * 协议签约场景码,商户和支付宝签约时确定
@@ -55,6 +61,13 @@ public class WithholdSignInfo extends AlipayObject {
 	}
 	public void setAgreementStatus(String agreementStatus) {
 		this.agreementStatus = agreementStatus;
+	}
+
+	public String getExternalAgreementNo() {
+		return this.externalAgreementNo;
+	}
+	public void setExternalAgreementNo(String externalAgreementNo) {
+		this.externalAgreementNo = externalAgreementNo;
 	}
 
 	public String getSignScene() {

@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayDataTimeTongjiQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3427544241249548842L;
+	private static final long serialVersionUID = 6366855794364836576L;
 
 	
 

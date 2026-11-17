@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class FulfillmentItemPdfInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7611617189662691354L;
+	private static final long serialVersionUID = 8187783666824261935L;
 
 	/**
 	 * 文件id，文件流OSS上传接口返回的fileId

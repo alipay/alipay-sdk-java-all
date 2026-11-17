@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayUserAntarchiveCustrelationAddModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5839451338829123678L;
+	private static final long serialVersionUID = 1237275386292189286L;
 
 	/**
 	 * 待关联客户id

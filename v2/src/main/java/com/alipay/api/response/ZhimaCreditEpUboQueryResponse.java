@@ -9,11 +9,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: zhima.credit.ep.ubo.query response.
  * 
  * @author auto create
- * @since 1.0, 2026-10-28 11:07:58
+ * @since 1.0, 2026-11-04 12:38:00
  */
 public class ZhimaCreditEpUboQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5132498822875566741L;
+	private static final long serialVersionUID = 4167818763826116921L;
 
 	/** 
 	 * 数据明细

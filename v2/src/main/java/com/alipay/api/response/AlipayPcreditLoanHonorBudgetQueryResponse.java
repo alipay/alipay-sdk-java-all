@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayPcreditLoanHonorBudgetQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5799553179149979183L;
+	private static final long serialVersionUID = 3592875757341219124L;
 
 	/** 
 	 * 按期还，提前还款手续费率：4【即4%】

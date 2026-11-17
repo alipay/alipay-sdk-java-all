@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CommonQaDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 5819481434395367843L;
+	private static final long serialVersionUID = 5857849562536642537L;
 
 	/**
 	 * 城市code

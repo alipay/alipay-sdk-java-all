@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayCloudCloudpromoChatCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6869761133925943147L;
+	private static final long serialVersionUID = 4681942871443818412L;
 
 	/**
 	 * 要进行会话聊天的智能体ID。

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayPcreditHuabeiAffinitycardIdcardnoApplyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3656129977336696969L;
+	private static final long serialVersionUID = 8687362247272746977L;
 
 	/**
 	 * 业务场景，hellobike_hb_card-哈罗花呗联名卡

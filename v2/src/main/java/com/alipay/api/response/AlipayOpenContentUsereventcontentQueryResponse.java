@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.open.content.usereventcontent.query response.
  * 
  * @author auto create
- * @since 1.0, 2026-10-21 19:42:57
+ * @since 1.0, 2026-11-05 11:54:39
  */
 public class AlipayOpenContentUsereventcontentQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8691193946662162449L;
+	private static final long serialVersionUID = 4632216661461734685L;
 
 	/** 
 	 * 业务码

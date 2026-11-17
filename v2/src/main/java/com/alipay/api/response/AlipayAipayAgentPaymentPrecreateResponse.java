@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.aipay.agent.payment.precreate response.
  * 
  * @author auto create
- * @since 1.0, 2026-09-24 13:47:56
+ * @since 1.0, 2026-11-13 13:55:03
  */
 public class AlipayAipayAgentPaymentPrecreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2348432769778153712L;
+	private static final long serialVersionUID = 1239461159729321777L;
 
 	/** 
 	 * 按量付费预下单订单号，用于后续支付

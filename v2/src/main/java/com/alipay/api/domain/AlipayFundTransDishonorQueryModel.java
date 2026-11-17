@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayFundTransDishonorQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7669458742964683884L;
+	private static final long serialVersionUID = 1515522234939294867L;
 
 	/**
 	 * 查询退票起始时间:（大于等于），格式为yyyyMMdd。

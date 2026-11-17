@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class MonitorFilter extends AlipayObject {
 
-	private static final long serialVersionUID = 2575277719735699972L;
+	private static final long serialVersionUID = 4836866955364457479L;
 
 	/**
 	 * cdn加速域名列表

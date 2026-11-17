@@ -11,7 +11,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.security.aipay.apass.submit request
  * 
  * @author auto create
- * @since 1.0, 2026-10-17 11:42:59
+ * @since 1.0, 2026-11-03 19:42:56
  */
 public class AlipaySecurityAipayApassSubmitRequest implements AlipayRequest<AlipaySecurityAipayApassSubmitResponse> {
 

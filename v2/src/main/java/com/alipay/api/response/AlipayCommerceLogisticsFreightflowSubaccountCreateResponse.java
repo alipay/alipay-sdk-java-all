@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceLogisticsFreightflowSubaccountCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3429498542569722277L;
+	private static final long serialVersionUID = 4154877977823847398L;
 
 	/** 
 	 * mode为浦发银行且开户成功时返回,按余额出金时使用

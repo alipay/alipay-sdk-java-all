@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PrescReview extends AlipayObject {
 
-	private static final long serialVersionUID = 2696327835398479666L;
+	private static final long serialVersionUID = 8693481552617383567L;
 
 	/**
 	 * 商家审方药师姓名

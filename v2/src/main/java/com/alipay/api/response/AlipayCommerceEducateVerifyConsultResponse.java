@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.educate.verify.consult response.
  * 
  * @author auto create
- * @since 1.0, 2026-10-22 15:32:56
+ * @since 1.0, 2026-11-05 19:22:58
  */
 public class AlipayCommerceEducateVerifyConsultResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3442793652279182194L;
+	private static final long serialVersionUID = 3755379319587341272L;
 
 	/** 
 	 * 用于跳转验证的链接

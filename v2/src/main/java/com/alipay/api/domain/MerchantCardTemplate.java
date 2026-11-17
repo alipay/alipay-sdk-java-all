@@ -10,11 +10,17 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 商品
  *
  * @author auto create
- * @since 1.0, 2026-10-10 10:20:21
+ * @since 1.0, 2026-11-06 15:40:20
  */
 public class MerchantCardTemplate extends AlipayObject {
 
-	private static final long serialVersionUID = 5717924611366625884L;
+	private static final long serialVersionUID = 2596677533365868158L;
+
+	/**
+	 * 续充后是否自动延长有效期
+	 */
+	@ApiField("auto_extend")
+	private Boolean autoExtend;
 
 	/**
 	 * 不传时默认卡商品类型
@@ -168,6 +174,12 @@ public class MerchantCardTemplate extends AlipayObject {
 	private String itemVersion;
 
 	/**
+	 * 续充后卡余额上限，单位分。卡续充后总的卡余额上限不能超过该值。
+	 */
+	@ApiField("max_recharge_balance")
+	private Long maxRechargeBalance;
+
+	/**
 	 * 金额卡的必要参数。其他卡类型无需传入
 	 */
 	@ApiField("money_card_info")
@@ -205,6 +217,13 @@ public class MerchantCardTemplate extends AlipayObject {
 	private String outCardId;
 
 	/**
+	 * 续充档位。设置不同的续充档位，最多5个。
+	 */
+	@ApiListField("recharge_options")
+	@ApiField("merchant_card_recharge_option")
+	private List<MerchantCardRechargeOption> rechargeOptions;
+
+	/**
 	 * 驳回原因
 	 */
 	@ApiListField("reject_reasons")
@@ -231,6 +250,12 @@ public class MerchantCardTemplate extends AlipayObject {
 	private List<ItemSku> skuList;
 
 	/**
+	 * 是否支持续充功能。
+	 */
+	@ApiField("support_recharge")
+	private Boolean supportRecharge;
+
+	/**
 	 * 是否支持用户主动退卡
 	 */
 	@ApiField("support_withdraw")
@@ -247,6 +272,13 @@ public class MerchantCardTemplate extends AlipayObject {
 	 */
 	@ApiField("use_info")
 	private CardTemplateUse useInfo;
+
+	public Boolean getAutoExtend() {
+		return this.autoExtend;
+	}
+	public void setAutoExtend(Boolean autoExtend) {
+		this.autoExtend = autoExtend;
+	}
 
 	public String getAxItemType() {
 		return this.axItemType;
@@ -409,6 +441,13 @@ public class MerchantCardTemplate extends AlipayObject {
 		this.itemVersion = itemVersion;
 	}
 
+	public Long getMaxRechargeBalance() {
+		return this.maxRechargeBalance;
+	}
+	public void setMaxRechargeBalance(Long maxRechargeBalance) {
+		this.maxRechargeBalance = maxRechargeBalance;
+	}
+
 	public MoneyCardInfo getMoneyCardInfo() {
 		return this.moneyCardInfo;
 	}
@@ -451,6 +490,13 @@ public class MerchantCardTemplate extends AlipayObject {
 		this.outCardId = outCardId;
 	}
 
+	public List<MerchantCardRechargeOption> getRechargeOptions() {
+		return this.rechargeOptions;
+	}
+	public void setRechargeOptions(List<MerchantCardRechargeOption> rechargeOptions) {
+		this.rechargeOptions = rechargeOptions;
+	}
+
 	public List<CardRejectReasonInfo> getRejectReasons() {
 		return this.rejectReasons;
 	}
@@ -477,6 +523,13 @@ public class MerchantCardTemplate extends AlipayObject {
 	}
 	public void setSkuList(List<ItemSku> skuList) {
 		this.skuList = skuList;
+	}
+
+	public Boolean getSupportRecharge() {
+		return this.supportRecharge;
+	}
+	public void setSupportRecharge(Boolean supportRecharge) {
+		this.supportRecharge = supportRecharge;
 	}
 
 	public String getSupportWithdraw() {

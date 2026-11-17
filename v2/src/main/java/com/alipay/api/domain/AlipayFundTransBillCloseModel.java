@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayFundTransBillCloseModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8243275287773187973L;
+	private static final long serialVersionUID = 7272264681219492551L;
 
 	/**
 	 * 支付宝转账单据号

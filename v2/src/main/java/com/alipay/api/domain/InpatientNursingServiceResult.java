@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class InpatientNursingServiceResult extends AlipayObject {
 
-	private static final long serialVersionUID = 1512876899334718625L;
+	private static final long serialVersionUID = 2397924863488822414L;
 
 	/**
 	 * 服务小结图片URL

@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.medical.trade.direct.create response.
  * 
  * @author auto create
- * @since 1.0, 2026-09-15 16:38:23
+ * @since 1.0, 2026-11-09 17:39:53
  */
 public class AlipayCommerceMedicalTradeDirectCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5543197617224553158L;
+	private static final long serialVersionUID = 8127915859675471473L;
 
 	/** 
 	 * 支付宝交易hao

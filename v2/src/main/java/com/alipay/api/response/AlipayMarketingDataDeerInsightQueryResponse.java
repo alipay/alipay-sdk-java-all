@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayMarketingDataDeerInsightQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7825871561575766244L;
+	private static final long serialVersionUID = 4757759594173173541L;
 
 	/** 
 	 * 凤蝶洞察信息

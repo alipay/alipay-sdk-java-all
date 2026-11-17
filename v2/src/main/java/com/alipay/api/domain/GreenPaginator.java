@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class GreenPaginator extends AlipayObject {
 
-	private static final long serialVersionUID = 6445649753795357286L;
+	private static final long serialVersionUID = 7662399952382818999L;
 
 	/**
 	 * 页码

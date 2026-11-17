@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayMarketingCashlessitemvoucherTemplateCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1813439241737596232L;
+	private static final long serialVersionUID = 2338974476519831628L;
 
 	/**
 	 * 代金券面额。

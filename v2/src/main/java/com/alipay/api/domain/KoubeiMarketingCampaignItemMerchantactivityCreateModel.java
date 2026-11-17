@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class KoubeiMarketingCampaignItemMerchantactivityCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5414992347544161148L;
+	private static final long serialVersionUID = 2255558275276999838L;
 
 	/**
 	 * 活动优惠次数限制，必须设置。

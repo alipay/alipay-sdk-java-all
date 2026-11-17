@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 厂商触发事件信息
  *
  * @author auto create
- * @since 1.0, 2026-10-21 19:42:57
+ * @since 1.0, 2026-11-05 11:54:39
  */
 public class SmartphoneVendorsEventInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6111499423297557659L;
+	private static final long serialVersionUID = 1785956396529393343L;
 
 	/**
 	 * 事件码

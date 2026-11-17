@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEcoMycarParkingRefundorderSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1777492395515418184L;
+	private static final long serialVersionUID = 5119573113213421383L;
 
 	/**
 	 * 订单对应的车牌号

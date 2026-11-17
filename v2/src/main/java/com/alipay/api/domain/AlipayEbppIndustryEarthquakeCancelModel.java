@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayEbppIndustryEarthquakeCancelModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3819633598464796825L;
+	private static final long serialVersionUID = 8821237237882729575L;
 
 	/**
 	 * null

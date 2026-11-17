@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipaySocialBaseChatGmemberDeleteModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4213891196433749572L;
+	private static final long serialVersionUID = 3811969443366171286L;
 
 	/**
 	 * 群id

@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayCommerceLogisticsFreightflowPayerwhitelistModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5417884639751864785L;
+	private static final long serialVersionUID = 8615915818559897948L;
 
 	/**
 	 * null

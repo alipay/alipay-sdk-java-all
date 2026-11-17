@@ -17,7 +17,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AntMerchantExpandMembercardConfigModifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1719867316275812486L;
+	private static final long serialVersionUID = 5185135669191148761L;
 
 	/** 
 	 * 最新的卡模版配置

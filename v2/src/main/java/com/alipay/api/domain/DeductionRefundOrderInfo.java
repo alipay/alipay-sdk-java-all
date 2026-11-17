@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DeductionRefundOrderInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6363757364873845896L;
+	private static final long serialVersionUID = 5339431775375584683L;
 
 	/**
 	 * 业务时间

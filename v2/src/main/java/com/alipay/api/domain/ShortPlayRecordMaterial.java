@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 短剧备案材料信息。
  *
  * @author auto create
- * @since 1.0, 2026-10-29 16:50:14
+ * @since 1.0, 2026-11-12 16:28:01
  */
 public class ShortPlayRecordMaterial extends AlipayObject {
 
-	private static final long serialVersionUID = 6623163726661912736L;
+	private static final long serialVersionUID = 5669126574322193293L;
 
 	/**
 	 * 演员列表。
@@ -59,6 +59,12 @@ public class ShortPlayRecordMaterial extends AlipayObject {
 	 */
 	@ApiField("copyright_holder")
 	private String copyrightHolder;
+
+	/**
+	 * 成本分布图片资料aftsid
+	 */
+	@ApiField("cost_distribution")
+	private String costDistribution;
 
 	/**
 	 * 导演列表。
@@ -175,6 +181,13 @@ public class ShortPlayRecordMaterial extends AlipayObject {
 	}
 	public void setCopyrightHolder(String copyrightHolder) {
 		this.copyrightHolder = copyrightHolder;
+	}
+
+	public String getCostDistribution() {
+		return this.costDistribution;
+	}
+	public void setCostDistribution(String costDistribution) {
+		this.costDistribution = costDistribution;
 	}
 
 	public List<String> getDirector() {

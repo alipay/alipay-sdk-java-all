@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ParkingPaymentDiscountInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 5738191956214551147L;
+	private static final long serialVersionUID = 8436468941627685721L;
 
 	/**
 	 * 折扣金额；单位元；

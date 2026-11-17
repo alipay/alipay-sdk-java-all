@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 互联网医院医生服务数据同步
  *
  * @author auto create
- * @since 1.0, 2026-11-02 14:57:30
+ * @since 1.0, 2026-11-05 16:56:02
  */
 public class AlipayCommerceMedicalInquiryServiceSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1493754922567256214L;
+	private static final long serialVersionUID = 1716797538539389519L;
 
 	/**
 	 * 平均接诊时间，单位：分钟

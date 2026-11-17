@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class GeographyInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1352669957674457944L;
+	private static final long serialVersionUID = 7865499399978786914L;
 
 	/**
 	 * 省份城市区编码

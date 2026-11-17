@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEbppInvoiceEmailOriginalinfoUploadModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1399544897871727641L;
+	private static final long serialVersionUID = 3827657987138558569L;
 
 	/**
 	 * 用户邮箱地址

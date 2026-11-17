@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MorphoPaginator extends AlipayObject {
 
-	private static final long serialVersionUID = 5561616844129263121L;
+	private static final long serialVersionUID = 1485544837524743631L;
 
 	/**
 	 * 总页数

@@ -4,14 +4,14 @@ import com.alipay.api.AlipayObject;
 import com.alipay.api.internal.mapping.ApiField;
 
 /**
- * 安心登记卡项目登记记录查询
+ * 身份核验记录查询
  *
  * @author auto create
- * @since 1.0, 2026-07-17 14:32:50
+ * @since 1.0, 2026-11-11 09:48:01
  */
 public class AlipayEbppIndustryOfflinelaborRegisterQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4149732942851625178L;
+	private static final long serialVersionUID = 2362634614872784354L;
 
 	/**
 	 * 登记状态

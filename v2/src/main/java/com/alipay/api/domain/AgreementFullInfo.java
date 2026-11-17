@@ -10,17 +10,23 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 完整协议信息
  *
  * @author auto create
- * @since 1.0, 2025-09-18 15:56:04
+ * @since 1.0, 2026-11-04 11:50:48
  */
 public class AgreementFullInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 8768839469189891947L;
+	private static final long serialVersionUID = 4869922542358933496L;
 
 	/**
 	 * 星河侧唯一协议编号
 	 */
 	@ApiField("agreement_no")
 	private String agreementNo;
+
+	/**
+	 * 协议链接
+	 */
+	@ApiField("agreement_url")
+	private String agreementUrl;
 
 	/**
 	 * 版本，默认1.0
@@ -82,6 +88,13 @@ public class AgreementFullInfo extends AlipayObject {
 	}
 	public void setAgreementNo(String agreementNo) {
 		this.agreementNo = agreementNo;
+	}
+
+	public String getAgreementUrl() {
+		return this.agreementUrl;
+	}
+	public void setAgreementUrl(String agreementUrl) {
+		this.agreementUrl = agreementUrl;
 	}
 
 	public String getAgreementVersion() {

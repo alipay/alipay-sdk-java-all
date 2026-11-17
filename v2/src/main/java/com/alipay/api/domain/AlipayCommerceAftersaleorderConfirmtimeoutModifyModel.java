@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceAftersaleorderConfirmtimeoutModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1832499623191112817L;
+	private static final long serialVersionUID = 2157526581966287169L;
 
 	/**
 	 * 售后单id

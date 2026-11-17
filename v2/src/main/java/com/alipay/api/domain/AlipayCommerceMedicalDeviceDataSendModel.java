@@ -10,11 +10,17 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 设备厂商数据上报标准化接口
  *
  * @author auto create
- * @since 1.0, 2026-10-26 16:47:54
+ * @since 1.0, 2026-11-10 17:02:58
  */
 public class AlipayCommerceMedicalDeviceDataSendModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8393127246671324965L;
+	private static final long serialVersionUID = 2887126438556517985L;
+
+	/**
+	 * 阿福 OAuth 授权换码获取的用户标识，用于识别设备所属用户。
+	 */
+	@ApiField("aq_user_id")
+	private String aqUserId;
 
 	/**
 	 * null
@@ -47,6 +53,13 @@ public class AlipayCommerceMedicalDeviceDataSendModel extends AlipayObject {
 	@ApiListField("statistics")
 	@ApiField("statistic_v_o")
 	private List<StatisticVO> statistics;
+
+	public String getAqUserId() {
+		return this.aqUserId;
+	}
+	public void setAqUserId(String aqUserId) {
+		this.aqUserId = aqUserId;
+	}
 
 	public List<DetailVO> getDetails() {
 		return this.details;

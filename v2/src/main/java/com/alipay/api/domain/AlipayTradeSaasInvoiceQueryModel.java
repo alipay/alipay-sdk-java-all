@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 发票单次查询服务
  *
  * @author auto create
- * @since 1.0, 2026-08-26 11:42:49
+ * @since 1.0, 2026-11-10 18:17:58
  */
 public class AlipayTradeSaasInvoiceQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8568478425116425482L;
+	private static final long serialVersionUID = 8287972466495964925L;
 
 	/**
 	 * 开票时外部请求单号

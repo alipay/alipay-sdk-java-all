@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceGasTagSaveResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5622969664428243162L;
+	private static final long serialVersionUID = 7775913787229663993L;
 
 	
 

@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class FuelItemSkuCreateInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 3672567196147158966L;
+	private static final long serialVersionUID = 4674475138586337417L;
 
 	/**
 	 * 成本价，单位：分

@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 履约数据VO
  *
  * @author auto create
- * @since 1.0, 2026-07-17 11:22:51
+ * @since 1.0, 2026-11-06 10:20:05
  */
 public class FulfillmentBizVO extends AlipayObject {
 
-	private static final long serialVersionUID = 1421488982561625225L;
+	private static final long serialVersionUID = 4856559819867159297L;
 
 	/**
 	 * 履约单号

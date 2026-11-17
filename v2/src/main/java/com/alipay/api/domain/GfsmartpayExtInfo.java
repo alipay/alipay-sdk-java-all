@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class GfsmartpayExtInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 3554582248924229741L;
+	private static final long serialVersionUID = 5313671461442841824L;
 
 	/**
 	 * 用户参数的key

@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.rent.order.create response.
  * 
  * @author auto create
- * @since 1.0, 2026-10-26 11:42:57
+ * @since 1.0, 2026-11-04 23:52:57
  */
 public class AlipayCommerceRentOrderCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1824923883297715518L;
+	private static final long serialVersionUID = 4254392446689181946L;
 
 	/** 
 	 * 交易组件订单号

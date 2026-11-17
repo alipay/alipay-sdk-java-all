@@ -11,7 +11,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.trade.saas.invoice.batchquery request
  * 
  * @author auto create
- * @since 1.0, 2026-08-14 20:02:48
+ * @since 1.0, 2026-11-10 18:17:58
  */
 public class AlipayTradeSaasInvoiceBatchqueryRequest implements AlipayRequest<AlipayTradeSaasInvoiceBatchqueryResponse> {
 

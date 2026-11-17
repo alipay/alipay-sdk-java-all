@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class FcStarRobotSession extends AlipayObject {
 
-	private static final long serialVersionUID = 1236377257779958296L;
+	private static final long serialVersionUID = 1155159283216176412L;
 
 	/**
 	 * 会话结束时间戳（单位秒）

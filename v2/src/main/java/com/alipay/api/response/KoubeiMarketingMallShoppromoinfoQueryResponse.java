@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class KoubeiMarketingMallShoppromoinfoQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2638661873974246257L;
+	private static final long serialVersionUID = 4556941582647646431L;
 
 	/** 
 	 * 店铺营销信息详情

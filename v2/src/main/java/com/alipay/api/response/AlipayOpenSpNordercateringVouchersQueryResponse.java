@@ -11,11 +11,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.open.sp.nordercatering.vouchers.query response.
  * 
  * @author auto create
- * @since 1.0, 2026-10-12 13:45:14
+ * @since 1.0, 2026-11-03 20:32:57
  */
 public class AlipayOpenSpNordercateringVouchersQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6191971826959628149L;
+	private static final long serialVersionUID = 2662936699655473311L;
 
 	/** 
 	 * null

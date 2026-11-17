@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SportsRecordInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6488629321792423141L;
+	private static final long serialVersionUID = 5357987674121992325L;
 
 	/**
 	 * 加速度传感器步频，一分钟多少步

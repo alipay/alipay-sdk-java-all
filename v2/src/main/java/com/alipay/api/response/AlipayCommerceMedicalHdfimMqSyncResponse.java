@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceMedicalHdfimMqSyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3394592162573782179L;
+	private static final long serialVersionUID = 2748757858465746317L;
 
 	/** 
 	 * 实际转发的SOFAMQ tag

@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayCommerceLeaseEnrollSubmitModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7564655653928532514L;
+	private static final long serialVersionUID = 4825472356734313872L;
 
 	/**
 	 * 租赁计划id

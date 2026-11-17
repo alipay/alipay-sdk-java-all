@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DatadigitalAicsDevinClueModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2335356279756969131L;
+	private static final long serialVersionUID = 4439832133359113965L;
 
 	/**
 	 * 线索的客户名称，区分为个人线索和企业线索，个人线索传名称，企业线索传公司名称

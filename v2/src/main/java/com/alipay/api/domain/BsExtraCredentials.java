@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BsExtraCredentials extends AlipayObject {
 
-	private static final long serialVersionUID = 1168425755789152183L;
+	private static final long serialVersionUID = 8879238536342967134L;
 
 	/**
 	 * 饿了么品牌pid

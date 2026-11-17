@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayOverseasTravelBenefitbudgetQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8725967342198964362L;
+	private static final long serialVersionUID = 4146812725294814489L;
 
 	/**
 	 * 权益预算id列表

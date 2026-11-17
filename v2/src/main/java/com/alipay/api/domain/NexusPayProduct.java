@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class NexusPayProduct extends AlipayObject {
 
-	private static final long serialVersionUID = 1365414299828196543L;
+	private static final long serialVersionUID = 3419261562479684284L;
 
 	/**
 	 * 是否可用

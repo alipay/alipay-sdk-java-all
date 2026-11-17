@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AntfortuneQuotationResearchdataQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5611572594253744547L;
+	private static final long serialVersionUID = 1756714268369324786L;
 
 	/**
 	 * 需要获取数据的结束时间

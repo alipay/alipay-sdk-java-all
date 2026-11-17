@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class DtBankFirstBindCardGiftInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1841572134917997848L;
+	private static final long serialVersionUID = 8879841735248677633L;
 
 	/**
 	 * 是否允许拆分使用

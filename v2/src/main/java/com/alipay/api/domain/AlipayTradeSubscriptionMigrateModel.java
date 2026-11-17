@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayTradeSubscriptionMigrateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6573267746225377314L;
+	private static final long serialVersionUID = 6899422722244228839L;
 
 	/**
 	 * 支付宝系统中用以唯一标识用户签约记录的编号

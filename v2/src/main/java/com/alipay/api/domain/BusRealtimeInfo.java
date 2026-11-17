@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BusRealtimeInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4769337746971298511L;
+	private static final long serialVersionUID = 8119934817693317871L;
 
 	/**
 	 * 线路id，线路的唯一标志。

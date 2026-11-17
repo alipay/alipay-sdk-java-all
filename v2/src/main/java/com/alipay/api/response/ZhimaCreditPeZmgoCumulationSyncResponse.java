@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class ZhimaCreditPeZmgoCumulationSyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7845629896768442842L;
+	private static final long serialVersionUID = 8634845877487496289L;
 
 	/** 
 	 * 芝麻go协议号，唯一标识一个芝麻go协议。

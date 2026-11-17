@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayCommerceSportsRankSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5815595652674129777L;
+	private static final long serialVersionUID = 6732541494799614114L;
 
 	/**
 	 * 外部排行榜Id，用于区分不同场景下的排行榜信息

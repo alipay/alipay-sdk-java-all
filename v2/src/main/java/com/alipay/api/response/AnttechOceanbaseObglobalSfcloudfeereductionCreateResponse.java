@@ -9,11 +9,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: anttech.oceanbase.obglobal.sfcloudfeereduction.create response.
  * 
  * @author auto create
- * @since 1.0, 2026-10-20 14:52:58
+ * @since 1.0, 2026-11-10 17:53:00
  */
 public class AnttechOceanbaseObglobalSfcloudfeereductionCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2241655475857798364L;
+	private static final long serialVersionUID = 5883526495653796964L;
 
 	/** 
 	 * 结果对象

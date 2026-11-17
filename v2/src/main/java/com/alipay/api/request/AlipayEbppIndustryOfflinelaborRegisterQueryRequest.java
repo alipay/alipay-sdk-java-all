@@ -11,7 +11,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.ebpp.industry.offlinelabor.register.query request
  * 
  * @author auto create
- * @since 1.0, 2026-07-17 14:32:50
+ * @since 1.0, 2026-11-11 09:48:01
  */
 public class AlipayEbppIndustryOfflinelaborRegisterQueryRequest implements AlipayRequest<AlipayEbppIndustryOfflinelaborRegisterQueryResponse> {
 
@@ -19,7 +19,7 @@ public class AlipayEbppIndustryOfflinelaborRegisterQueryRequest implements Alipa
 	private String apiVersion="1.0";
 
 	/** 
-	* 用户在安心登记卡报名登记后，客户在自身系统或者在服务商侧系统，通过该接口查询用户登记记录信息
+	* 身份核验记录查询
 	 */
 	private String bizContent;
 

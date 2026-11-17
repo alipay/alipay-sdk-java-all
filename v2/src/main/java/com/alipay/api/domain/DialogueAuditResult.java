@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class DialogueAuditResult extends AlipayObject {
 
-	private static final long serialVersionUID = 2631998178416625392L;
+	private static final long serialVersionUID = 7768463346236361364L;
 
 	/**
 	 * 解语花内部对审核工单的唯一标识

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class OutletInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1397563911393648719L;
+	private static final long serialVersionUID = 4291716187346997419L;
 
 	/**
 	 * 是否支持商保直付

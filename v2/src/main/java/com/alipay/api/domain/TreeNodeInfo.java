@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class TreeNodeInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 8143382143776239518L;
+	private static final long serialVersionUID = 2879482945577437339L;
 
 	/**
 	 * 商家创建节点时需要携带的业务信息(比如地址)

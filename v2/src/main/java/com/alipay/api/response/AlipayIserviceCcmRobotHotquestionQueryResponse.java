@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayIserviceCcmRobotHotquestionQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7325831996199746891L;
+	private static final long serialVersionUID = 3642287667873351815L;
 
 	/** 
 	 * 聊天窗配置的热门问题

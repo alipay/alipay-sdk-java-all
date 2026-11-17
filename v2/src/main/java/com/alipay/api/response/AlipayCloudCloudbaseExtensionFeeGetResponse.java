@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCloudCloudbaseExtensionFeeGetResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4636735737993217528L;
+	private static final long serialVersionUID = 7632259957348449858L;
 
 	/** 
 	 * 各计费项单价

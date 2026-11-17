@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CardExpandOrderInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 5659598994165937367L;
+	private static final long serialVersionUID = 8493114175856227658L;
 
 	/**
 	 * 延期单id

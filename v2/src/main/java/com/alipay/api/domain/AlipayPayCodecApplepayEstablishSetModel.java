@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayPayCodecApplepayEstablishSetModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3572358428466643695L;
+	private static final long serialVersionUID = 7188645215543591677L;
 
 	/**
 	 * 数字签名。

@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.open.sp.nordermaterialsapply.materialsrecord.query response.
  * 
  * @author auto create
- * @since 1.0, 2026-07-09 14:02:55
+ * @since 1.0, 2026-11-11 17:45:28
  */
 public class AlipayOpenSpNordermaterialsapplyMaterialsrecordQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3379351554823962335L;
+	private static final long serialVersionUID = 5796957816478873721L;
 
 	/** 
 	 * 铺设记录ID

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class NextUrl extends AlipayObject {
 
-	private static final long serialVersionUID = 4644617985878951278L;
+	private static final long serialVersionUID = 8562511886234768782L;
 
 	/**
 	 * 小宝账户详情页跳转链接

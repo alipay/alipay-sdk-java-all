@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayBossProdAntlegalchainNotaryQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7526635694332828917L;
+	private static final long serialVersionUID = 6381643446372193126L;
 
 	/** 
 	 * 存证信息集合

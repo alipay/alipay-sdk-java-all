@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayAccountInstfundAllocationBatchqueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8474156728438156713L;
+	private static final long serialVersionUID = 8684737191191146272L;
 
 	/**
 	 * 最晚执行时间，单位秒

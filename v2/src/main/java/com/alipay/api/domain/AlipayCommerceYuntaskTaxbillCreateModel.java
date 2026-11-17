@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceYuntaskTaxbillCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6847648798224985436L;
+	private static final long serialVersionUID = 4137184252513647377L;
 
 	/**
 	 * 用于标记支付宝用户在应用下的唯一标识

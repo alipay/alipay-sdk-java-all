@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayBossBaseAntauthorizeRoleuserQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3675151635443942953L;
+	private static final long serialVersionUID = 3834676364629275475L;
 
 	/** 
 	 * 查询queryUserlist返回结果封装

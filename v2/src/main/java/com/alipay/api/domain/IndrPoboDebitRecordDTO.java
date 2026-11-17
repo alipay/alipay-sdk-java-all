@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class IndrPoboDebitRecordDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 5214744595526144546L;
+	private static final long serialVersionUID = 4195192727138977274L;
 
 	/**
 	 * 学校实际扣款金额

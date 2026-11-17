@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RentHeadLeaseExtInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1181672778677518778L;
+	private static final long serialVersionUID = 4828483899828897677L;
 
 	/**
 	 * 首租订单券后签约价，单位：元

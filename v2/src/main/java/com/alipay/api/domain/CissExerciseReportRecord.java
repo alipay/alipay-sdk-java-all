@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CissExerciseReportRecord extends AlipayObject {
 
-	private static final long serialVersionUID = 5651374993655879859L;
+	private static final long serialVersionUID = 4137934118469251374L;
 
 	/**
 	 * 测试项评估

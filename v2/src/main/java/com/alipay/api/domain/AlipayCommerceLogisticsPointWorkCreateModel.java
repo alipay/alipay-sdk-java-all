@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayCommerceLogisticsPointWorkCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2428414834543568837L;
+	private static final long serialVersionUID = 8843374794275226368L;
 
 	/**
 	 * 生成连接的有效期，允许为空。默认有效期1D。

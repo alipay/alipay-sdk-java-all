@@ -16,7 +16,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceEcRecyclinginvoiceScrappednaturaltaxQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2374812574639967457L;
+	private static final long serialVersionUID = 2817326362187495245L;
 
 	/** 
 	 * 当前年度乐企个税累计计税金额（元）

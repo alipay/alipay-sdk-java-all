@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayFundAccountbookCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7185948715423741275L;
+	private static final long serialVersionUID = 5334699256259731354L;
 
 	/** 
 	 * 开通的资金记账本id

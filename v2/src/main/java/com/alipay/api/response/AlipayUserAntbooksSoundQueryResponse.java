@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayUserAntbooksSoundQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1146979637916663557L;
+	private static final long serialVersionUID = 2331789653348887129L;
 
 	/** 
 	 * 当前页码

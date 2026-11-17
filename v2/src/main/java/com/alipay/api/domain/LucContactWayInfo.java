@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class LucContactWayInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 2858128422737515226L;
+	private static final long serialVersionUID = 8148887259557176352L;
 
 	/**
 	 * 联系方式类型

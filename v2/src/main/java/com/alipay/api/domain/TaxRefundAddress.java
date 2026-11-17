@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class TaxRefundAddress extends AlipayObject {
 
-	private static final long serialVersionUID = 7135446851541486921L;
+	private static final long serialVersionUID = 1144271541874714468L;
 
 	/**
 	 * 地址1

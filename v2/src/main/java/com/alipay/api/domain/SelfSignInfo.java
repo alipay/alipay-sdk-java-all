@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SelfSignInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6714917626757722912L;
+	private static final long serialVersionUID = 3411934437227766481L;
 
 	/**
 	 * 签名值

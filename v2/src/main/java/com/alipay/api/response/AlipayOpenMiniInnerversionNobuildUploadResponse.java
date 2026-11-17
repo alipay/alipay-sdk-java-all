@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenMiniInnerversionNobuildUploadResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5632953341529656462L;
+	private static final long serialVersionUID = 7795658277373995421L;
 
 	
 

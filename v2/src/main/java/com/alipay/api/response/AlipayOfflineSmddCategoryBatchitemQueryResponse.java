@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOfflineSmddCategoryBatchitemQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1117861896726639216L;
+	private static final long serialVersionUID = 8351646736737558113L;
 
 	/** 
 	 * 商品列表

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class OpenApiPersonSaDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 6462529712966418628L;
+	private static final long serialVersionUID = 3447245447185235484L;
 
 	/**
 	 * 花名

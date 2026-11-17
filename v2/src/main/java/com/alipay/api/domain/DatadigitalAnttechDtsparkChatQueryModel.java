@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DatadigitalAnttechDtsparkChatQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6485169936496836555L;
+	private static final long serialVersionUID = 2811542258777555616L;
 
 	/**
 	 * AI智库配置的智能会话助手唯一id

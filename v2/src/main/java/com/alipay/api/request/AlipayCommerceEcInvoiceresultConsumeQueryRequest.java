@@ -11,7 +11,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.commerce.ec.invoiceresult.consume.query request
  * 
  * @author auto create
- * @since 1.0, 2026-10-14 15:28:54
+ * @since 1.0, 2026-11-03 14:57:59
  */
 public class AlipayCommerceEcInvoiceresultConsumeQueryRequest implements AlipayRequest<AlipayCommerceEcInvoiceresultConsumeQueryResponse> {
 

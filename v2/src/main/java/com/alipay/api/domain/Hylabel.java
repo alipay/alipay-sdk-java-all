@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class Hylabel extends AlipayObject {
 
-	private static final long serialVersionUID = 2492446421479271122L;
+	private static final long serialVersionUID = 5883119412741368396L;
 
 	/**
 	 * 行业id

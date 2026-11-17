@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayUserAccountZavatarOwnedassetsQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6554945483195457179L;
+	private static final long serialVersionUID = 5379497811652736452L;
 
 	/** 
 	 * 数字人服装vo

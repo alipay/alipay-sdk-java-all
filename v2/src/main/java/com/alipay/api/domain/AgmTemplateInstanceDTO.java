@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AgmTemplateInstanceDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 6168988214528372281L;
+	private static final long serialVersionUID = 7148267232358529649L;
 
 	/**
 	 * 模板文件名称

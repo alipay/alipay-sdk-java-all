@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayVoyagerPaymentsCancelResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8778688691769717328L;
+	private static final long serialVersionUID = 3568291227416719163L;
 
 	/** 
 	 * 必填

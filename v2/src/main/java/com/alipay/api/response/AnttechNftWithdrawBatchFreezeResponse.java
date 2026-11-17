@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AnttechNftWithdrawBatchFreezeResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1756923943623456858L;
+	private static final long serialVersionUID = 2871822356368827386L;
 
 	
 

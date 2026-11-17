@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayAssetCardReturnRefundModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5376323138387344778L;
+	private static final long serialVersionUID = 5363186472331383118L;
 
 	/**
 	 * 资产id

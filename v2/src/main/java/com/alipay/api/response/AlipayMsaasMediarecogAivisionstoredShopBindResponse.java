@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.msaas.mediarecog.aivisionstored.shop.bind response.
  * 
  * @author auto create
- * @since 1.0, 2026-02-10 17:32:43
+ * @since 1.0, 2026-11-09 14:56:14
  */
 public class AlipayMsaasMediarecogAivisionstoredShopBindResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4412879492947742143L;
+	private static final long serialVersionUID = 3643872954172736784L;
 
 	/** 
 	 * AI激活状态

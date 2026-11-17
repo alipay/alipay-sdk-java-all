@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCloudCloudbaseCouponsAlterQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8517664962293939611L;
+	private static final long serialVersionUID = 8663847851671597667L;
 
 	/** 
 	 * 优惠券详情列表

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayBusinessItemTicketSyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1347251484877146947L;
+	private static final long serialVersionUID = 2518846212149799581L;
 
 	/** 
 	 * 支付宝门票商品id

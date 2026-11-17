@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SaaSInvoker extends AlipayObject {
 
-	private static final long serialVersionUID = 3227662865423276238L;
+	private static final long serialVersionUID = 2756818238162719963L;
 
 	/**
 	 * 阿里云用户ID

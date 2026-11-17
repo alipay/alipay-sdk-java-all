@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class XingheLendassistCarfinOrgexpressCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3798342656624933852L;
+	private static final long serialVersionUID = 6468631887133915686L;
 
 	/**
 	 * 预约上门时间

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MybankMarketingCampaignBkpromosceneorderPointQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5441787944889536336L;
+	private static final long serialVersionUID = 5356382211765384376L;
 
 	/**
 	 * 业务ID

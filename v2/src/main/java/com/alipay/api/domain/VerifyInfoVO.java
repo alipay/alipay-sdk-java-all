@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class VerifyInfoVO extends AlipayObject {
 
-	private static final long serialVersionUID = 7265352417695933599L;
+	private static final long serialVersionUID = 5442659679599355651L;
 
 	/**
 	 * 公司地址

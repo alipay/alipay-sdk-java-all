@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 报告文件上传
  *
  * @author auto create
- * @since 1.0, 2026-07-09 10:22:57
+ * @since 1.0, 2026-11-06 13:35:42
  */
 public class AlipayCommerceMedicalFulfillmentReportUploadModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2415165812744456893L;
+	private static final long serialVersionUID = 7356622597778194617L;
 
 	/**
 	 * 履约单ID

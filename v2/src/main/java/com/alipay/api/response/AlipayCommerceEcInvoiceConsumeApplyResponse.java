@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.ec.invoice.consume.apply response.
  * 
  * @author auto create
- * @since 1.0, 2026-10-14 11:04:32
+ * @since 1.0, 2026-11-03 15:12:59
  */
 public class AlipayCommerceEcInvoiceConsumeApplyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4157765792751565564L;
+	private static final long serialVersionUID = 8496338726782766951L;
 
 	/** 
 	 * 开票申请创建成功的开票申请id

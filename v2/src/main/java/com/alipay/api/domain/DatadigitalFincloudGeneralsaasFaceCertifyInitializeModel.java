@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DatadigitalFincloudGeneralsaasFaceCertifyInitializeModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7397439418988245471L;
+	private static final long serialVersionUID = 5479997318277745616L;
 
 	/**
 	 * H5人脸核身场景码。入参支持的场景码。

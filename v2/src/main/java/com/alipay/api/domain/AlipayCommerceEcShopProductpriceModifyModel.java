@@ -10,17 +10,24 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 门店商品单价批量维护
  *
  * @author auto create
- * @since 1.0, 2026-09-17 14:22:56
+ * @since 1.0, 2026-11-12 15:52:56
  */
 public class AlipayCommerceEcShopProductpriceModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6685532478536173143L;
+	private static final long serialVersionUID = 1633337731336595214L;
 
 	/**
-	 * 商家企业 ID，用于商家自调用时进行企业鉴权
+	 * 商家企业 ID，用于商家自调用时进行企业鉴权 当前字段已废弃(该字段已经不再适用该场景，切换到了商家PID)
 	 */
 	@ApiField("merchant_enterprise_id")
+	@Deprecated
 	private String merchantEnterpriseId;
+
+	/**
+	 * 商家支付宝 PID，用于商家自调用时进行企业鉴权
+	 */
+	@ApiField("merchant_pid")
+	private String merchantPid;
 
 	/**
 	 * 服务商 ID，用于标识代商家调用的服务商。
@@ -40,6 +47,13 @@ public class AlipayCommerceEcShopProductpriceModifyModel extends AlipayObject {
 	}
 	public void setMerchantEnterpriseId(String merchantEnterpriseId) {
 		this.merchantEnterpriseId = merchantEnterpriseId;
+	}
+
+	public String getMerchantPid() {
+		return this.merchantPid;
+	}
+	public void setMerchantPid(String merchantPid) {
+		this.merchantPid = merchantPid;
 	}
 
 	public String getServiceProviderId() {

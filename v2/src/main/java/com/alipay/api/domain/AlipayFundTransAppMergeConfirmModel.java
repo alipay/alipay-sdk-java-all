@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayFundTransAppMergeConfirmModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1244517921792798514L;
+	private static final long serialVersionUID = 3148718171256188465L;
 
 	/**
 	 * 业务场景。

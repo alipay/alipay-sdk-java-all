@@ -14,7 +14,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayDataZbdmLineageQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4832431189871875554L;
+	private static final long serialVersionUID = 4167785157399472863L;
 
 	/** 
 	 * 参数名：返回血缘探索的边集合

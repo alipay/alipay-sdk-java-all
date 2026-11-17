@@ -16,7 +16,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenAppGongyiTestQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6145729453399485396L;
+	private static final long serialVersionUID = 8752492812442496972L;
 
 	/** 
 	 * 日期

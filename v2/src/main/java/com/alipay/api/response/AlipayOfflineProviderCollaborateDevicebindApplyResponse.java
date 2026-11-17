@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.offline.provider.collaborate.devicebind.apply response.
  * 
  * @author auto create
- * @since 1.0, 2026-07-27 14:00:37
+ * @since 1.0, 2026-11-04 10:37:59
  */
 public class AlipayOfflineProviderCollaborateDevicebindApplyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5341783576924516977L;
+	private static final long serialVersionUID = 5863224552914741219L;
 
 	/** 
 	 * 商户签约链接，需要将该链接生成二维码让商户扫码签约，非白名单情况一定有
@@ -39,7 +39,7 @@ public class AlipayOfflineProviderCollaborateDevicebindApplyResponse extends Ali
 	private String deviceSn;
 
 	/** 
-	 * true-在白名单中，false-不在白名单中，如果在白名单中设备是直接绑定的，不在白名单中设备需要绑定卖进方案
+	 * true-在白名单中，false-不在白名单中，如果在白名单中设备是直接绑定的，不在白名单中设备需要绑定卖进方案，碰如意设备不需要激活卖进任务，不在白名单中也会跳过卖进方案激活
 	 */
 	@ApiField("in_white_list")
 	private Boolean inWhiteList;

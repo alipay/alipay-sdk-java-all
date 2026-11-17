@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceFundBindCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3788538199786847674L;
+	private static final long serialVersionUID = 2153721154823541463L;
 
 	/**
 	 * 用于指定绑定某一张银行卡进行绑定

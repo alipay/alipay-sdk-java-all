@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class MsgTemplateContentVO extends AlipayObject {
 
-	private static final long serialVersionUID = 7877188251442115585L;
+	private static final long serialVersionUID = 1399954888387812646L;
 
 	/**
 	 * 消息卡片跳转地址

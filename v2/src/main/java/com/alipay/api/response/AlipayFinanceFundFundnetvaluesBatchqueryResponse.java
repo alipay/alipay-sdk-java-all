@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayFinanceFundFundnetvaluesBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1245387643261885142L;
+	private static final long serialVersionUID = 8588933126947994615L;
 
 	/** 
 	 * 基金代码

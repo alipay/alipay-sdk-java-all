@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 门店提供AI能力
  *
  * @author auto create
- * @since 1.0, 2026-02-10 17:32:43
+ * @since 1.0, 2026-11-09 14:56:14
  */
 public class AlipayMsaasMediarecogAivisionstoredShopBindModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7464513987656765819L;
+	private static final long serialVersionUID = 5634799729279366655L;
 
 	/**
 	 * 设备sn

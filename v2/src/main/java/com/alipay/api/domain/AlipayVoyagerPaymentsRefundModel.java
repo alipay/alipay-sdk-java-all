@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayVoyagerPaymentsRefundModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5666847356126885666L;
+	private static final long serialVersionUID = 4799978477129719894L;
 
 	/**
 	 * 支付单ID

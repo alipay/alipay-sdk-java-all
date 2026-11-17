@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class IsvItemIdItemPriceSuccessDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 8397823335165146647L;
+	private static final long serialVersionUID = 3614497985472748483L;
 
 	/**
 	 * 外部疫苗商品ID

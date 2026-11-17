@@ -7,11 +7,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.open.iotbpaas.merchantorder.modify response.
  * 
  * @author auto create
- * @since 1.0, 2026-07-27 14:02:50
+ * @since 1.0, 2026-11-10 15:29:25
  */
 public class AlipayOpenIotbpaasMerchantorderModifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8339853225783729656L;
+	private static final long serialVersionUID = 8656935721719323961L;
 
 	
 

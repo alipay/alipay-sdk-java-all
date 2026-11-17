@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * null
  *
  * @author auto create
- * @since 1.0, 2026-09-21 16:27:53
+ * @since 1.0, 2026-11-09 11:43:02
  */
 public class SpecialtyDiseasePackage extends AlipayObject {
 
-	private static final long serialVersionUID = 2474646637499851968L;
+	private static final long serialVersionUID = 6586869621685156631L;
 
 	/**
 	 * 履约有效天数
@@ -40,6 +40,12 @@ public class SpecialtyDiseasePackage extends AlipayObject {
 	 */
 	@ApiField("order_status")
 	private Long orderStatus;
+
+	/**
+	 * 包信息
+	 */
+	@ApiField("pkg_info")
+	private String pkgInfo;
 
 	/**
 	 * 服务包描述
@@ -91,6 +97,13 @@ public class SpecialtyDiseasePackage extends AlipayObject {
 	}
 	public void setOrderStatus(Long orderStatus) {
 		this.orderStatus = orderStatus;
+	}
+
+	public String getPkgInfo() {
+		return this.pkgInfo;
+	}
+	public void setPkgInfo(String pkgInfo) {
+		this.pkgInfo = pkgInfo;
 	}
 
 	public String getServicePackageDesc() {

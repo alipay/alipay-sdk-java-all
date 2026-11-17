@@ -16,7 +16,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class RobbyOpenTaskStatusQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8581957411414772694L;
+	private static final long serialVersionUID = 7566137949476998899L;
 
 	/** 
 	 * 业务编号

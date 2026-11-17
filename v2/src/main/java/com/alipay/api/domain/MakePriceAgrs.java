@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MakePriceAgrs extends AlipayObject {
 
-	private static final long serialVersionUID = 8199341289851221139L;
+	private static final long serialVersionUID = 2259181193567744496L;
 
 	/**
 	 * 属性名称

@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 查询AR汇总账单信息
  *
  * @author auto create
- * @since 1.0, 2022-11-04 11:17:15
+ * @since 1.0, 2026-11-06 17:18:22
  */
 public class AlipayBossFncArsummarybillSummarybillBatchqueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1676192533785545377L;
+	private static final long serialVersionUID = 3427679818465742789L;
 
 	/**
 	 * 账单查询请求

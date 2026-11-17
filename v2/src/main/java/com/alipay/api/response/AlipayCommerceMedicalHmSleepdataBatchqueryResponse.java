@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceMedicalHmSleepdataBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7876119776392539886L;
+	private static final long serialVersionUID = 5745638256616641987L;
 
 	/** 
 	 * 是否已经绑定硬件设备 Y/N

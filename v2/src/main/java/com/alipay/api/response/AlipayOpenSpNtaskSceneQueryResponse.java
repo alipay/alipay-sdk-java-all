@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenSpNtaskSceneQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2636212819158175477L;
+	private static final long serialVersionUID = 1322494583957574192L;
 
 	/** 
 	 * 根据参数查询到的任务作业信息列表

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEcoCityserviceOpeneventAppCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5819147274888756993L;
+	private static final long serialVersionUID = 1412633233392942614L;
 
 	/**
 	 * 服务入驻所选择的行业编码

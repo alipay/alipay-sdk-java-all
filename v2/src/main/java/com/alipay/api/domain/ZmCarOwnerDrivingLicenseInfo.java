@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class ZmCarOwnerDrivingLicenseInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4191761288915568633L;
+	private static final long serialVersionUID = 5458273145722189132L;
 
 	/**
 	 * 驾驶证失效日期

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AntMerchantExpandIndirectBindQrcodecreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7488828311336143827L;
+	private static final long serialVersionUID = 4255961663532622723L;
 
 	/**
 	 * 动作类型，绑定bind/解除绑定un_bind

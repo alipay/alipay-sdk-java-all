@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AntlescenterProcessDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 5257186258465617326L;
+	private static final long serialVersionUID = 7254772827164437928L;
 
 	/**
 	 * 审批流其他信息

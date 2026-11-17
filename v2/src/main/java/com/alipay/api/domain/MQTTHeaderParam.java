@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MQTTHeaderParam extends AlipayObject {
 
-	private static final long serialVersionUID = 8469689817956662613L;
+	private static final long serialVersionUID = 1651517948458823121L;
 
 	/**
 	 * MQTT协议请求头参数名

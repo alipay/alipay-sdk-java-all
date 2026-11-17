@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayIserviceCcmRobotVoteSubmitResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7253164647699132315L;
+	private static final long serialVersionUID = 8584394656734469239L;
 
 	
 

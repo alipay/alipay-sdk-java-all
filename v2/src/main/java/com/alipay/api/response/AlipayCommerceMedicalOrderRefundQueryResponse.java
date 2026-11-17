@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceMedicalOrderRefundQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5191773392731721787L;
+	private static final long serialVersionUID = 1865186844554957124L;
 
 	/** 
 	 * 退款订单列表

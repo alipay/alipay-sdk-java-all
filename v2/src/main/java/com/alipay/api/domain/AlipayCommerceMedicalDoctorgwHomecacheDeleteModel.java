@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayCommerceMedicalDoctorgwHomecacheDeleteModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3715414176485631677L;
+	private static final long serialVersionUID = 3828547869952411697L;
 
 	/**
 	 * 是否删除全部模块缓存

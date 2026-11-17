@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceTransportCarsaleBtoborderSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6814483411182362284L;
+	private static final long serialVersionUID = 6231167257668851657L;
 
 	/**
 	 * 城市编码，买家城市编码

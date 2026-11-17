@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PosOrderDeviceInfoVO extends AlipayObject {
 
-	private static final long serialVersionUID = 2379943474256551793L;
+	private static final long serialVersionUID = 2658994146688915647L;
 
 	/**
 	 * 对应单个设备的金额，单位元，精确到小数点后两位

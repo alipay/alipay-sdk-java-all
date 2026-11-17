@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ToppingInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 8769778998965933121L;
+	private static final long serialVersionUID = 7698224624546817797L;
 
 	/**
 	 * 加料数量，单位为份

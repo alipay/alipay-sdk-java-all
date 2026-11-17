@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.iot.shopcode.query response.
  * 
  * @author auto create
- * @since 1.0, 2026-07-27 14:02:50
+ * @since 1.0, 2026-11-10 15:28:04
  */
 public class AlipayCommerceIotShopcodeQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4244484797821742754L;
+	private static final long serialVersionUID = 4536923182777595926L;
 
 	/** 
 	 * 投放状态，已投放（on），未投放（off）

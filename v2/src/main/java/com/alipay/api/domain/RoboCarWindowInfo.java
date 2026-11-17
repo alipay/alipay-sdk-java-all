@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RoboCarWindowInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4677644525846445268L;
+	private static final long serialVersionUID = 5656726143917247189L;
 
 	/**
 	 * 车窗开启状态：1关闭，2开启

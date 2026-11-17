@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class KoubeiMallScanpurchasePreorderCancelResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4518997137638896487L;
+	private static final long serialVersionUID = 2466456474414376245L;
 
 	
 

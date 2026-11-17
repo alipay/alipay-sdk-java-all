@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class InteligentBudgetInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 5792391553279818691L;
+	private static final long serialVersionUID = 8892556184318831118L;
 
 	/**
 	 * 预算数量

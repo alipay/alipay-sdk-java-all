@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * AI门店解绑接口
  *
  * @author auto create
- * @since 1.0, 2026-02-10 17:27:43
+ * @since 1.0, 2026-11-09 14:58:13
  */
 public class AlipayMsaasMediarecogAivisionstoredShopUnbindModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7228784313446958161L;
+	private static final long serialVersionUID = 7596644328536898691L;
 
 	/**
 	 * 门店设备的sn

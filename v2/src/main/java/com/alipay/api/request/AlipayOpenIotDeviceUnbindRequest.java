@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.open.iot.device.unbind request
  * 
  * @author auto create
- * @since 1.0, 2026-07-27 14:02:51
+ * @since 1.0, 2026-11-10 15:29:26
  */
 public class AlipayOpenIotDeviceUnbindRequest implements AlipayRequest<AlipayOpenIotDeviceUnbindResponse> {
 

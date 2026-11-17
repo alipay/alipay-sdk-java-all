@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayIserviceBillTaxConfirmModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2815929521841749386L;
+	private static final long serialVersionUID = 6257165847383186586L;
 
 	/**
 	 * 账单结束时间，格式：yyyyMMdd

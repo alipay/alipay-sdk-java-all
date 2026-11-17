@@ -11,11 +11,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.ebpp.invoice.enterprise.invoiceinfo.batchquery response.
  * 
  * @author auto create
- * @since 1.0, 2025-11-03 20:27:41
+ * @since 1.0, 2026-11-03 13:52:58
  */
 public class AlipayEbppInvoiceEnterpriseInvoiceinfoBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8125237941735274447L;
+	private static final long serialVersionUID = 7623741578852724882L;
 
 	/** 
 	 * 发票列表

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayMerchantGroupGroupinstanceinfoDisbandModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8514322244172893784L;
+	private static final long serialVersionUID = 1233186481419181517L;
 
 	/**
 	 * 群id

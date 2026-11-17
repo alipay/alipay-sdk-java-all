@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceReceiptInvalidModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6765184998317339837L;
+	private static final long serialVersionUID = 3331839493471218517L;
 
 	/**
 	 * 支付宝用户openid

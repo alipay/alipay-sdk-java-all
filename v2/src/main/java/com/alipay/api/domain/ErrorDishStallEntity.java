@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class ErrorDishStallEntity extends AlipayObject {
 
-	private static final long serialVersionUID = 3763291192551252794L;
+	private static final long serialVersionUID = 8494529876164733665L;
 
 	/**
 	 * 未关联档口菜品集合

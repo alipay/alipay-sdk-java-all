@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceMedicalMisetorderOrdernoBatchqueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7474129558888359437L;
+	private static final long serialVersionUID = 8178886339566226788L;
 
 	/**
 	 * 默认值为1

@@ -11,7 +11,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.commerce.merchantcard.tailpayment.create request
  * 
  * @author auto create
- * @since 1.0, 2026-06-05 17:32:56
+ * @since 1.0, 2026-11-12 19:13:00
  */
 public class AlipayCommerceMerchantcardTailpaymentCreateRequest implements AlipayRequest<AlipayCommerceMerchantcardTailpaymentCreateResponse> {
 

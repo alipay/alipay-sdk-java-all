@@ -7,11 +7,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.open.iot.device.unbind response.
  * 
  * @author auto create
- * @since 1.0, 2026-07-27 14:02:51
+ * @since 1.0, 2026-11-10 15:29:26
  */
 public class AlipayOpenIotDeviceUnbindResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6364232894784732167L;
+	private static final long serialVersionUID = 8796595278994453287L;
 
 	
 

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class KdsPrinterModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1148136561758747638L;
+	private static final long serialVersionUID = 7567417919547972996L;
 
 	/**
 	 * 打印机设备Id

@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipaySocialAntfarmDonationinfoQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1194872238684575234L;
+	private static final long serialVersionUID = 7379266359357649563L;
 
 	/** 
 	 * 当前用户捐赠爱心记录

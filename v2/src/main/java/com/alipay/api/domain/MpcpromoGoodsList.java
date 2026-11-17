@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class MpcpromoGoodsList extends AlipayObject {
 
-	private static final long serialVersionUID = 1893328359357181343L;
+	private static final long serialVersionUID = 2646382689844996213L;
 
 	/**
 	 * 商品可用的城市列表

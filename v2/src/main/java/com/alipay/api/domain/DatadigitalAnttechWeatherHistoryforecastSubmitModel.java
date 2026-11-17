@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class DatadigitalAnttechWeatherHistoryforecastSubmitModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7567663417628893325L;
+	private static final long serialVersionUID = 6868193283772939328L;
 
 	/**
 	 * 已签约天气产品的合约编码，须与当前调用应用匹配。

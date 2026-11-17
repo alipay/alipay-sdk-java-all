@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class ConsumerLoanLoanInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7543173116578911986L;
+	private static final long serialVersionUID = 4139142127831452526L;
 
 	/**
 	 * 剩余待还本金，单位为分，1000代表10.00元

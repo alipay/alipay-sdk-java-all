@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayMarketingToolFengdieSitesDeleteResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7882891439563245555L;
+	private static final long serialVersionUID = 5299375192728526879L;
 
 	/** 
 	 * 返回删除云凤蝶站点成功与失败的结果

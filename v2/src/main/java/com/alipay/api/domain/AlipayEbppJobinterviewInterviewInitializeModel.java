@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEbppJobinterviewInterviewInitializeModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7747432583361837295L;
+	private static final long serialVersionUID = 4377233582651114592L;
 
 	/**
 	 * 渠道归因码,透传用于面试链接渠道统计。

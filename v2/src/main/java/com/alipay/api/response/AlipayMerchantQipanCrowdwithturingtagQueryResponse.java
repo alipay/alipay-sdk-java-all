@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayMerchantQipanCrowdwithturingtagQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1293728848893865132L;
+	private static final long serialVersionUID = 7528474137891148827L;
 
 	/** 
 	 * 人群规模

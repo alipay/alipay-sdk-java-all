@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class GovOrgServiceDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 2576453235994438929L;
+	private static final long serialVersionUID = 8761893171157143649L;
 
 	/**
 	 * 服务的展示渠道

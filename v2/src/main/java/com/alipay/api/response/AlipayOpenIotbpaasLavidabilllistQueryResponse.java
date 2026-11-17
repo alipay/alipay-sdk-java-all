@@ -11,11 +11,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.open.iotbpaas.lavidabilllist.query response.
  * 
  * @author auto create
- * @since 1.0, 2026-07-27 14:02:50
+ * @since 1.0, 2026-11-10 15:29:25
  */
 public class AlipayOpenIotbpaasLavidabilllistQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6246737986654411776L;
+	private static final long serialVersionUID = 7169217986311362947L;
 
 	/** 
 	 * 账单数量

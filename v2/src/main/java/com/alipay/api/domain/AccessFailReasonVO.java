@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AccessFailReasonVO extends AlipayObject {
 
-	private static final long serialVersionUID = 4499157849121862919L;
+	private static final long serialVersionUID = 5552796471572672655L;
 
 	/**
 	 * 一般为引导商户修改账号配置的链接

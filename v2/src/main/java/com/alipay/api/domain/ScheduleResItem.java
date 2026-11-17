@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ScheduleResItem extends AlipayObject {
 
-	private static final long serialVersionUID = 6577693379744971954L;
+	private static final long serialVersionUID = 1297945884657646967L;
 
 	/**
 	 * 资源标志

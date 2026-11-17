@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BakingItemOperationData extends AlipayObject {
 
-	private static final long serialVersionUID = 5227975864259199978L;
+	private static final long serialVersionUID = 6135323444746728726L;
 
 	/**
 	 * 累计库存

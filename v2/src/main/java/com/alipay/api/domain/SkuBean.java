@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class SkuBean extends AlipayObject {
 
-	private static final long serialVersionUID = 8566423585219233874L;
+	private static final long serialVersionUID = 2174666386337367791L;
 
 	/**
 	 * 活动对象,购物车相关接口的活动视图

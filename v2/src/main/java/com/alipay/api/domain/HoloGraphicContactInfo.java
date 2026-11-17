@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class HoloGraphicContactInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7879715979364471398L;
+	private static final long serialVersionUID = 8815875797228771612L;
 
 	/**
 	 * 主叫通话频次

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceEducateParttimejobInfoCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7618273136388846228L;
+	private static final long serialVersionUID = 7243232835777676638L;
 
 	/**
 	 * 市

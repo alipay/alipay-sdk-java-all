@@ -12,7 +12,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SpecifiedSortChannelParam extends AlipayObject {
 
-	private static final long serialVersionUID = 7315852374187157929L;
+	private static final long serialVersionUID = 6677519391394389695L;
 
 	/**
 	 * 资产编码

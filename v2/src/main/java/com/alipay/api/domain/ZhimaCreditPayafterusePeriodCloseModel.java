@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ZhimaCreditPayafterusePeriodCloseModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1859819176364317391L;
+	private static final long serialVersionUID = 1391516436385786889L;
 
 	/**
 	 * 芝麻开通协议号

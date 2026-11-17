@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MessageTemplateKeyword extends AlipayObject {
 
-	private static final long serialVersionUID = 3374533166555617942L;
+	private static final long serialVersionUID = 6529271547886119658L;
 
 	/**
 	 * 颜色

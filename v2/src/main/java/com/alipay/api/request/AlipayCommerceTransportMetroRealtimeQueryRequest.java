@@ -11,7 +11,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.commerce.transport.metro.realtime.query request
  * 
  * @author auto create
- * @since 1.0, 2026-07-31 21:17:51
+ * @since 1.0, 2026-11-12 11:28:03
  */
 public class AlipayCommerceTransportMetroRealtimeQueryRequest implements AlipayRequest<AlipayCommerceTransportMetroRealtimeQueryResponse> {
 
