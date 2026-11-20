@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class BoxBusinessDistrictModule extends AlipayObject {
 
-	private static final long serialVersionUID = 2363158732451794274L;
+	private static final long serialVersionUID = 6585873359917845722L;
 
 	/**
 	 * 商圈选择

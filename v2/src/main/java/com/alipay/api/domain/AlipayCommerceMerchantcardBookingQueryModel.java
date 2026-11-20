@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayCommerceMerchantcardBookingQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2845725484994118457L;
+	private static final long serialVersionUID = 8352349895717335174L;
 
 	/**
 	 * 日期

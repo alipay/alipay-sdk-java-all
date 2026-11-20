@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class StudyAccountInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4249197117612634645L;
+	private static final long serialVersionUID = 8639287489518398474L;
 
 	/**
 	 * 校园卡ID

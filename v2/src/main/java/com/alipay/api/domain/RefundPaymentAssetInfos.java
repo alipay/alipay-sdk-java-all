@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RefundPaymentAssetInfos extends AlipayObject {
 
-	private static final long serialVersionUID = 1361781484665494957L;
+	private static final long serialVersionUID = 1145444313547882178L;
 
 	/**
 	 * 银行卡机构id

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayDigitalmgmtTreasuryPaymentCancelModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2617389833977437971L;
+	private static final long serialVersionUID = 1553652663274849542L;
 
 	/**
 	 * 操作人员，取消主动付款需要传

@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 检测详情
  *
  * @author auto create
- * @since 1.0, 2026-11-02 22:02:59
+ * @since 1.0, 2026-09-08 17:33:22
  */
 public class DetectionDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 7278183729842139456L;
+	private static final long serialVersionUID = 2135444892521393152L;
 
 	/**
 	 * AI 面试监考检测的业务结论，仅命中时返回、未命中为空（取值见枚举表，属报告内容数据）

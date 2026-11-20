@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BccEventDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 6829261892915137824L;
+	private static final long serialVersionUID = 7579919923421337361L;
 
 	/**
 	 * 活动id

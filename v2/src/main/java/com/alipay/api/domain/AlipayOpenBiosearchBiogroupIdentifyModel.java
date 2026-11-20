@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOpenBiosearchBiogroupIdentifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4571259946234783839L;
+	private static final long serialVersionUID = 5285776274654153592L;
 
 	/**
 	 * 随机数，用于排查定位每笔请求

@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOverseasTravelIntlBrandSyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3871541761659714991L;
+	private static final long serialVersionUID = 1617373196877474695L;
 
 	/** 
 	 * 结果

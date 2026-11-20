@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenLotteryRegionModifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3863945687993725458L;
+	private static final long serialVersionUID = 5466165558969395583L;
 
 	
 

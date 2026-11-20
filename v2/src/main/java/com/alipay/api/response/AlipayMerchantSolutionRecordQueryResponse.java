@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayMerchantSolutionRecordQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7645263186686425116L;
+	private static final long serialVersionUID = 3319483875883328763L;
 
 	/** 
 	 * smid不准入原因描述

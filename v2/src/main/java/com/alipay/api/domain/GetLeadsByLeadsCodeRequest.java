@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class GetLeadsByLeadsCodeRequest extends AlipayObject {
 
-	private static final long serialVersionUID = 1852139557437491567L;
+	private static final long serialVersionUID = 7766198234416394489L;
 
 	/**
 	 * 海图商机编码

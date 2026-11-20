@@ -11,11 +11,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.medical.medagent.pic.identify response.
  * 
  * @author auto create
- * @since 1.0, 2026-04-10 16:13:52
+ * @since 1.0, 2026-11-17 14:37:17
  */
 public class AlipayCommerceMedicalMedagentPicIdentifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2514822778288794825L;
+	private static final long serialVersionUID = 2397913917559699889L;
 
 	/** 
 	 * 图片内容坐标信息

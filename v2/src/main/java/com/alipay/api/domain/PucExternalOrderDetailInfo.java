@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PucExternalOrderDetailInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 2197794772985874141L;
+	private static final long serialVersionUID = 4378873642139339459L;
 
 	/**
 	 * 缴费收费账号, 由收费单位定义

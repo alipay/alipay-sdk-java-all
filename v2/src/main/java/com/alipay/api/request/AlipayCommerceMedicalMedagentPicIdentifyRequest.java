@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.commerce.medical.medagent.pic.identify request
  * 
  * @author auto create
- * @since 1.0, 2026-04-10 16:13:52
+ * @since 1.0, 2026-11-17 14:37:17
  */
 public class AlipayCommerceMedicalMedagentPicIdentifyRequest implements AlipayRequest<AlipayCommerceMedicalMedagentPicIdentifyResponse> {
 

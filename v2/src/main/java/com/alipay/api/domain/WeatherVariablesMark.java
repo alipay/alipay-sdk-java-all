@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class WeatherVariablesMark extends AlipayObject {
 
-	private static final long serialVersionUID = 5668839171796922856L;
+	private static final long serialVersionUID = 8688835516179432894L;
 
 	/**
 	 * 是否查询体感温度。true表示查询，false表示不查询，默认false。支持短期天气预测。

@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayDataAiserviceSmartpriceMerchanteffectQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8559111882594644445L;
+	private static final long serialVersionUID = 7429699933472517513L;
 
 	/** 
 	 * 商家效果展示列表返回值

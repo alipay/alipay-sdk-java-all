@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayTradeSettleEfundUnfreezeResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4794758748855523951L;
+	private static final long serialVersionUID = 4571616886728424912L;
 
 	/** 
 	 * 实际解冻金额，单位元

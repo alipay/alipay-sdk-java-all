@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ConsultRefuseResponse extends AlipayObject {
 
-	private static final long serialVersionUID = 7417833283391693721L;
+	private static final long serialVersionUID = 8462424381626126176L;
 
 	/**
 	 * 渠道

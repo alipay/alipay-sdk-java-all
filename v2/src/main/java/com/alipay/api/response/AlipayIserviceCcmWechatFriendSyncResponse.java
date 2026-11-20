@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayIserviceCcmWechatFriendSyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7165812273728183738L;
+	private static final long serialVersionUID = 1779824885933155497L;
 
 	
 

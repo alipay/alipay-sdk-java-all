@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class PortraitProvinceValue extends AlipayObject {
 
-	private static final long serialVersionUID = 5394615687246138615L;
+	private static final long serialVersionUID = 5826279268669761366L;
 
 	/**
 	 * 国标地区编码

@@ -14,7 +14,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayDataDataserviceAdcampaignPlanQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8896834914314159198L;
+	private static final long serialVersionUID = 1529923914321592256L;
 
 	/** 
 	 * 计划日预算。单位：元【人民币】不限日预算时此值为空

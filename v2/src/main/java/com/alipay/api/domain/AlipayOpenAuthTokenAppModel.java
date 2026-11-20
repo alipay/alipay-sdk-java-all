@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOpenAuthTokenAppModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7324886464396843615L;
+	private static final long serialVersionUID = 8293196461494178399L;
 
 	/**
 	 * 应用授权码，传入应用授权后得到的  app_auth_code。

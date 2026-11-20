@@ -11,11 +11,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.merchant.npromo.indirect.query response.
  * 
  * @author auto create
- * @since 1.0, 2026-08-21 14:10:55
+ * @since 1.0, 2026-11-17 17:20:36
  */
 public class AlipayMerchantNpromoIndirectQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2261213446947185891L;
+	private static final long serialVersionUID = 3587685268273466449L;
 
 	/** 
 	 * 协议描述文案

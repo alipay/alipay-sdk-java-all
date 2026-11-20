@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayBossProdAntlegalchainNotaryUploadResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6737162452867154226L;
+	private static final long serialVersionUID = 2138131421549993571L;
 
 	/** 
 	 * 文件上传返回的fileId，上传失败则无值

@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * null
  *
  * @author auto create
- * @since 1.0, 2026-11-06 17:44:44
+ * @since 1.0, 2026-11-18 17:32:57
  */
 public class FulfillmentInfoVO extends AlipayObject {
 
-	private static final long serialVersionUID = 2741497645532372244L;
+	private static final long serialVersionUID = 7632216854486196297L;
 
 	/**
 	 * 履约数据

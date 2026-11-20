@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenIotmbsHoteldeviceQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1616317342636585867L;
+	private static final long serialVersionUID = 4884193835757673824L;
 
 	/** 
 	 * 设备绑定的人脸数据列表

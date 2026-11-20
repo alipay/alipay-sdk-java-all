@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class SignInBonusStrategy extends AlipayObject {
 
-	private static final long serialVersionUID = 4698373439336144526L;
+	private static final long serialVersionUID = 6776843779684993424L;
 
 	/**
 	 * 次数上限（发奖的最大签到次数）

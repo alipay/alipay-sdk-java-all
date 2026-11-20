@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayBossFncSettleReceivableConfirmModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3745394612182584353L;
+	private static final long serialVersionUID = 4761529554416993821L;
 
 	/**
 	 * 批量应收确认请求列表

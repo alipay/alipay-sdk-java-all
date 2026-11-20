@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceEcTransOrderQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8755966421954692363L;
+	private static final long serialVersionUID = 4483355676725366283L;
 
 	/** 
 	 * 转账总金额，单位为元，精确到小数点后两位

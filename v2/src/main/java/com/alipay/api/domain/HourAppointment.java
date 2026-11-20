@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class HourAppointment extends AlipayObject {
 
-	private static final long serialVersionUID = 3543261938829259588L;
+	private static final long serialVersionUID = 8429427654349738963L;
 
 	/**
 	 * 结束时间

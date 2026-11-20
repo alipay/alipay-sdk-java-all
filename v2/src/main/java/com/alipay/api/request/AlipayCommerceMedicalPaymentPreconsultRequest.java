@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.commerce.medical.payment.preconsult request
  * 
  * @author auto create
- * @since 1.0, 2025-05-26 16:12:26
+ * @since 1.0, 2026-11-18 19:28:01
  */
 public class AlipayCommerceMedicalPaymentPreconsultRequest implements AlipayRequest<AlipayCommerceMedicalPaymentPreconsultResponse> {
 

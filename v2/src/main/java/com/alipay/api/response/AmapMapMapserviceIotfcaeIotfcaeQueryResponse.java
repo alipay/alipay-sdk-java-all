@@ -14,7 +14,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AmapMapMapserviceIotfcaeIotfcaeQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3692912527762982327L;
+	private static final long serialVersionUID = 4129379196713352745L;
 
 	/** 
 	 * 证件号

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SalesSolutionExt extends AlipayObject {
 
-	private static final long serialVersionUID = 2897338258547413291L;
+	private static final long serialVersionUID = 6895488758897121185L;
 
 	/**
 	 * 批量签约的数量（该字段只在先卖进后绑定模式下使用）

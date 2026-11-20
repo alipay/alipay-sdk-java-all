@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayUserFlexiblestaffingRiskconsultApplyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8535155959979623682L;
+	private static final long serialVersionUID = 1791331266339783712L;
 
 	/** 
 	 * 场景码

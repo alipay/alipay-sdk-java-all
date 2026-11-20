@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceEducateCampusSchoolcardSignResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2564143789687991532L;
+	private static final long serialVersionUID = 5712737611243424788L;
 
 	/** 
 	 * 开通成功，返回的schema

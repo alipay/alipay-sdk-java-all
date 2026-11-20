@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceTerminalPowerbankModifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2274798496138788723L;
+	private static final long serialVersionUID = 1232263122868871559L;
 
 	
 

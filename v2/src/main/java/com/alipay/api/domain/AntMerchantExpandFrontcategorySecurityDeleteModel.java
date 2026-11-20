@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AntMerchantExpandFrontcategorySecurityDeleteModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4542429951816384338L;
+	private static final long serialVersionUID = 6538344188794694926L;
 
 	/**
 	 * 前台类目ID

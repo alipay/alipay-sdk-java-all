@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DynamicAwardConfigDataDto extends AlipayObject {
 
-	private static final long serialVersionUID = 2454427267879757456L;
+	private static final long serialVersionUID = 5599163371337537966L;
 
 	/**
 	 * 计数限制

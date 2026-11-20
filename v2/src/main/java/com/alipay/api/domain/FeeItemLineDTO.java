@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class FeeItemLineDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 5564192892324587875L;
+	private static final long serialVersionUID = 4516161654374313313L;
 
 	/**
 	 * 金额总量 = price * quantity，单位：分，188898表示1888.98元

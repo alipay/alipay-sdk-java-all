@@ -16,7 +16,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayInsSceneInsassetprodPetprofileQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1623428947549183422L;
+	private static final long serialVersionUID = 3582147514611352189L;
 
 	/** 
 	 * 算法识别的宠物种类code编码

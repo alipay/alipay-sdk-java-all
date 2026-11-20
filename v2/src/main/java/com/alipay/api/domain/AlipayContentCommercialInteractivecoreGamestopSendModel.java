@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayContentCommercialInteractivecoreGamestopSendModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5353933888988916356L;
+	private static final long serialVersionUID = 7358634499664435362L;
 
 	/**
 	 * 玩法token

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MybankCreditLoantradeGuarletterBidwinNotifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3121366112465757554L;
+	private static final long serialVersionUID = 5736611532917791857L;
 
 	/**
 	 * 标的明细

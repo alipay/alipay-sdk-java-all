@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayIserviceCognitiveClassificationCategorySyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2718265454985231218L;
+	private static final long serialVersionUID = 1617852793686481454L;
 
 	/** 
 	 * 错误code

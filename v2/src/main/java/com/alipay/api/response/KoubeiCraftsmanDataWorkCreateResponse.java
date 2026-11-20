@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class KoubeiCraftsmanDataWorkCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1384362369119979775L;
+	private static final long serialVersionUID = 7557122285747673669L;
 
 	/** 
 	 * 作品id

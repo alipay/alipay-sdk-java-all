@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AnttechNftNfrBenefitQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6398231624724428497L;
+	private static final long serialVersionUID = 3478594327673856938L;
 
 	/** 
 	 * VALID（有效）/ INVALID_USED（无效-已使用）/ INVALID_EXPIRED（无效-已过期）

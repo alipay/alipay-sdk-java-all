@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class MybankPaymentTradeQrcodePayresultQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5819727233919213762L;
+	private static final long serialVersionUID = 5768277754197386645L;
 
 	/** 
 	 * 受理时间

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ItemBatchDeleteByIdSuccessInfoDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 6745469729116434289L;
+	private static final long serialVersionUID = 8581918546731146791L;
 
 	/**
 	 * 支付宝内部商品编码ID

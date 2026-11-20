@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayPayInstructCloudTriggerModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6679229918545787321L;
+	private static final long serialVersionUID = 6671923914887151431L;
 
 	/**
 	 * 本次收款金额，单位（元）

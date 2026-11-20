@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class OperaPersonVO extends AlipayObject {
 
-	private static final long serialVersionUID = 4664964138733871543L;
+	private static final long serialVersionUID = 2684453595489747698L;
 
 	/**
 	 * 员工姓名

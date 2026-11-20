@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceLogisticsVoiceEventTriggerResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7682516249962431473L;
+	private static final long serialVersionUID = 5476866688352487254L;
 
 	/** 
 	 * 本次事件触发的唯一标识

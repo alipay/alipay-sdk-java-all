@@ -14,7 +14,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayDataDataserviceBusinessReportQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7724114431942957137L;
+	private static final long serialVersionUID = 8679899263389335994L;
 
 	/** 
 	 * 商圈内品牌排行结果

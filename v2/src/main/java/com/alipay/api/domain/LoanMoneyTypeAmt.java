@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class LoanMoneyTypeAmt extends AlipayObject {
 
-	private static final long serialVersionUID = 3737172828963142437L;
+	private static final long serialVersionUID = 3811395416834816362L;
 
 	/**
 	 * 费用

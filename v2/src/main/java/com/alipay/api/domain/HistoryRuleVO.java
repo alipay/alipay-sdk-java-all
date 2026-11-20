@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class HistoryRuleVO extends AlipayObject {
 
-	private static final long serialVersionUID = 6559943177258933199L;
+	private static final long serialVersionUID = 5625546143734153682L;
 
 	/**
 	 * 修改时间

@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipaySecurityRiskHahaIsptestQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6765461369256747435L;
+	private static final long serialVersionUID = 8579834385636643913L;
 
 	/**
 	 * 简单复杂类型

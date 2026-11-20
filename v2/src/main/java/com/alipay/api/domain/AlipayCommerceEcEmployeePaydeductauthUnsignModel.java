@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayCommerceEcEmployeePaydeductauthUnsignModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4273758163141882856L;
+	private static final long serialVersionUID = 1818825928951869365L;
 
 	/**
 	 * 员工id

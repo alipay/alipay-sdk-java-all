@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BusinessPoint extends AlipayObject {
 
-	private static final long serialVersionUID = 2378452315492494948L;
+	private static final long serialVersionUID = 1435255526569594843L;
 
 	/**
 	 * 点位描述

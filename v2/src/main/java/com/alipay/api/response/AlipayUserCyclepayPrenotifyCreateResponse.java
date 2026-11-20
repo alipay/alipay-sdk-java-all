@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayUserCyclepayPrenotifyCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4852224628675451178L;
+	private static final long serialVersionUID = 6796538384569759238L;
 
 	/** 
 	 * 商户代扣扣款许可生效结束时间

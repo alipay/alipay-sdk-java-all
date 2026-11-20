@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ParkingLotServiceInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4423533378622675798L;
+	private static final long serialVersionUID = 7229427434252352298L;
 
 	/**
 	 * 在线缴费服务名称

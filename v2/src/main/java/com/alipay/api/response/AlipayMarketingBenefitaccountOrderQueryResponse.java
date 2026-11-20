@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.marketing.benefitaccount.order.query response.
  * 
  * @author auto create
- * @since 1.0, 2026-06-24 17:32:58
+ * @since 1.0, 2026-11-17 12:00:37
  */
 public class AlipayMarketingBenefitaccountOrderQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7743263956467674885L;
+	private static final long serialVersionUID = 4435471681687171335L;
 
 	/** 
 	 * 业务订单号

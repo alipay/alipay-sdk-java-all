@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.merchant.npromo.indirect.query request
  * 
  * @author auto create
- * @since 1.0, 2026-08-21 14:10:55
+ * @since 1.0, 2026-11-17 17:20:36
  */
 public class AlipayMerchantNpromoIndirectQueryRequest implements AlipayRequest<AlipayMerchantNpromoIndirectQueryResponse> {
 

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class OpenApiSkillGroupChannelInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4564266794599927491L;
+	private static final long serialVersionUID = 6299176816847156398L;
 
 	/**
 	 * Cc管理员的id

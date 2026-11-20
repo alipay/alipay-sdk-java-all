@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class FailCardReason extends AlipayObject {
 
-	private static final long serialVersionUID = 3827115367229514511L;
+	private static final long serialVersionUID = 6482374725745137527L;
 
 	/**
 	 * 卡id

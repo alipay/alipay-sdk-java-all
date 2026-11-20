@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SubRentRiskResult extends AlipayObject {
 
-	private static final long serialVersionUID = 3323498961477324628L;
+	private static final long serialVersionUID = 1712794856124572814L;
 
 	/**
 	 * 基础履约风险

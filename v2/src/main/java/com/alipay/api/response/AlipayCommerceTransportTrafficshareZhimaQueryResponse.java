@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.transport.trafficshare.zhima.query response.
  * 
  * @author auto create
- * @since 1.0, 2026-10-09 10:17:57
+ * @since 1.0, 2026-11-17 19:08:02
  */
 public class AlipayCommerceTransportTrafficshareZhimaQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7633623449645225529L;
+	private static final long serialVersionUID = 8326371967378774733L;
 
 	/** 
 	 * 开通/授权状态，VALID: 有效，INVALID: 无效
@@ -37,6 +37,12 @@ public class AlipayCommerceTransportTrafficshareZhimaQueryResponse extends Alipa
 	 */
 	@ApiField("deduct_agreement_id")
 	private String deductAgreementId;
+
+	/** 
+	 * 营销信息
+	 */
+	@ApiField("marketing_tips")
+	private String marketingTips;
 
 	/** 
 	 * 用户ID
@@ -88,6 +94,13 @@ public class AlipayCommerceTransportTrafficshareZhimaQueryResponse extends Alipa
 	}
 	public String getDeductAgreementId( ) {
 		return this.deductAgreementId;
+	}
+
+	public void setMarketingTips(String marketingTips) {
+		this.marketingTips = marketingTips;
+	}
+	public String getMarketingTips( ) {
+		return this.marketingTips;
 	}
 
 	public void setOpenId(String openId) {

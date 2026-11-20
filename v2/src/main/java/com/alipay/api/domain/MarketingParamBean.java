@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MarketingParamBean extends AlipayObject {
 
-	private static final long serialVersionUID = 4177582779465655669L;
+	private static final long serialVersionUID = 2385224785922323629L;
 
 	/**
 	 * 商品优惠sku

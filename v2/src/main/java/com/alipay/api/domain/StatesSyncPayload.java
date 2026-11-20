@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class StatesSyncPayload extends AlipayObject {
 
-	private static final long serialVersionUID = 3795592129768448156L;
+	private static final long serialVersionUID = 5898153735375228426L;
 
 	/**
 	 * 智能设备唯一ID

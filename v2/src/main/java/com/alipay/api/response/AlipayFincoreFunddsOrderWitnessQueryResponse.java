@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayFincoreFunddsOrderWitnessQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8383322316811626272L;
+	private static final long serialVersionUID = 2487998612783981219L;
 
 	/** 
 	 * fundds订单号

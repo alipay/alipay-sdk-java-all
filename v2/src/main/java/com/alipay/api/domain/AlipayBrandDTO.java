@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayBrandDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 6378461541938993368L;
+	private static final long serialVersionUID = 3598277668146859822L;
 
 	/**
 	 * 用于支付宝品牌心智中的支付成功logo

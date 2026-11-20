@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayTradePriceQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2496254954396762318L;
+	private static final long serialVersionUID = 6442193837824532768L;
 
 	/** 
 	 * 该价格实例是否可用

@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class ItemDirectModifySku extends AlipayObject {
 
-	private static final long serialVersionUID = 8466248337143343349L;
+	private static final long serialVersionUID = 1116834541218534165L;
 
 	/**
 	 * sku原价，分为单位。

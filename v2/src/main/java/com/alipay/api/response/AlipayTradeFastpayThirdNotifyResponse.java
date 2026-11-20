@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayTradeFastpayThirdNotifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8437588314273452764L;
+	private static final long serialVersionUID = 6493361149651525565L;
 
 	
 

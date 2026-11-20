@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class EduSemesterInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 5448385375351712173L;
+	private static final long serialVersionUID = 6557377263127539838L;
 
 	/**
 	 * 学期结束日期

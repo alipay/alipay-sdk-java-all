@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RentOrderDeliveryInfoDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 2462422967766919437L;
+	private static final long serialVersionUID = 5314737817673771283L;
 
 	/**
 	 * 配送结束时间

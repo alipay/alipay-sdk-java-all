@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class LogisticsAccountStatusDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 3292317135346196217L;
+	private static final long serialVersionUID = 1378864584966728555L;
 
 	/**
 	 * 商家在配送公司的账户的审核说明

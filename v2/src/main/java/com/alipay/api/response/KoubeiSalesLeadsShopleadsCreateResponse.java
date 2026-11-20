@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class KoubeiSalesLeadsShopleadsCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8767814575564996489L;
+	private static final long serialVersionUID = 3166321883188699517L;
 
 	/** 
 	 * 导入成功的LeadsId

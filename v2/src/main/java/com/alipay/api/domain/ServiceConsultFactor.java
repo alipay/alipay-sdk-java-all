@@ -12,7 +12,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ServiceConsultFactor extends AlipayObject {
 
-	private static final long serialVersionUID = 8882928682553448215L;
+	private static final long serialVersionUID = 2882554412446778568L;
 
 	/**
 	 * 咨询因子key，作为入参，用来查询机构。

@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEbppCommunityOwnercardmsgSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4881248491911542695L;
+	private static final long serialVersionUID = 3627281478771786226L;
 
 	/**
 	 * 产品类型：

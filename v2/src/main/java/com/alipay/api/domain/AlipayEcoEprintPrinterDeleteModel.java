@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEcoEprintPrinterDeleteModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2569343535715167265L;
+	private static final long serialVersionUID = 3884133113255533344L;
 
 	/**
 	 * 应用ID

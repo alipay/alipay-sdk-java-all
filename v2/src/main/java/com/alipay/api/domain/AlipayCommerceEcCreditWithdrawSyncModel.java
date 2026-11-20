@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceEcCreditWithdrawSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5256658884527537575L;
+	private static final long serialVersionUID = 3227911329187439886L;
 
 	/**
 	 * 支付宝交易号

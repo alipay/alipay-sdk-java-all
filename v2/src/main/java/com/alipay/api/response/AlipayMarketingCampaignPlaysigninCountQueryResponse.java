@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayMarketingCampaignPlaysigninCountQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6842676477591343723L;
+	private static final long serialVersionUID = 5621953481519154735L;
 
 	/** 
 	 * 连续签到次数

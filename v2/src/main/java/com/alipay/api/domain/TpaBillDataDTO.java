@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class TpaBillDataDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 5512114792461292971L;
+	private static final long serialVersionUID = 1332522731541879437L;
 
 	/**
 	 * 账单理赔状态 CREATED 创建 CANCLE 取消

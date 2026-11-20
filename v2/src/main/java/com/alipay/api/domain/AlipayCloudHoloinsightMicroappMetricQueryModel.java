@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayCloudHoloinsightMicroappMetricQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4595371292228578335L;
+	private static final long serialVersionUID = 8496717839289788951L;
 
 	/**
 	 * 聚合方式：平均值

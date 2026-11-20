@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class PosDishGroupModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7597113264819198651L;
+	private static final long serialVersionUID = 3268486676743583862L;
 
 	/**
 	 * 创建的用户名，请输入有效的用户ID，类型是新增时候，必填

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class LatestCommissionInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7733611219216258614L;
+	private static final long serialVersionUID = 5575616172288148462L;
 
 	/**
 	 * 最新比例，单位为百分比

@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class RuleLimitModifyParams extends AlipayObject {
 
-	private static final long serialVersionUID = 1293792694471558666L;
+	private static final long serialVersionUID = 3839837647938271881L;
 
 	/**
 	 * 规则内容集合

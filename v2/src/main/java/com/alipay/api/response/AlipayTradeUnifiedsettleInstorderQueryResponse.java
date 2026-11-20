@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayTradeUnifiedsettleInstorderQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8139259164185153331L;
+	private static final long serialVersionUID = 4827588234887237296L;
 
 	/** 
 	 * 返回true表示可以调整时间范围继续搜索更多数据

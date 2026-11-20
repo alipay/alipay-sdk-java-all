@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ShortPlayFrameFile extends AlipayObject {
 
-	private static final long serialVersionUID = 8157199415719788246L;
+	private static final long serialVersionUID = 7288224146189261729L;
 
 	/**
 	 * 第几季的第几集，例如第一季第15集记作1S_15

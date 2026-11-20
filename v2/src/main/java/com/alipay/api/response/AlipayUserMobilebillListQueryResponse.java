@@ -14,7 +14,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayUserMobilebillListQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4847714578985854262L;
+	private static final long serialVersionUID = 3883881518333446268L;
 
 	/** 
 	 * 账单列表查询为空时，返回nu l l

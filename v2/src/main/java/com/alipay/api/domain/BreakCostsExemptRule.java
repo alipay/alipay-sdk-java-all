@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BreakCostsExemptRule extends AlipayObject {
 
-	private static final long serialVersionUID = 7695264744926385636L;
+	private static final long serialVersionUID = 1859221954654813868L;
 
 	/**
 	 * 购卡7天内退卡不收违约金

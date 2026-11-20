@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceTransportOfflinepayUserblacklistQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3243325235965855585L;
+	private static final long serialVersionUID = 8116636932136921388L;
 
 	/**
 	 * 用户黑名单分页ID，1开始

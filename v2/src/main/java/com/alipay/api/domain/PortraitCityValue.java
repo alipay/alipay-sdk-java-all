@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PortraitCityValue extends AlipayObject {
 
-	private static final long serialVersionUID = 8891799961562235734L;
+	private static final long serialVersionUID = 4654395581536382269L;
 
 	/**
 	 * 城市地区编码，唯一，遵循国标

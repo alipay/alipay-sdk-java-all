@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayPayAppBainaOrderSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8729677675923433216L;
+	private static final long serialVersionUID = 7829275511179171812L;
 
 	/**
 	 * 该单金额，单位为元

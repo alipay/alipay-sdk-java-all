@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayTradeBatchRefundQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5442226721963632872L;
+	private static final long serialVersionUID = 7518336899815642146L;
 
 	/**
 	 * 商户请求批量退款时传递的批次号。

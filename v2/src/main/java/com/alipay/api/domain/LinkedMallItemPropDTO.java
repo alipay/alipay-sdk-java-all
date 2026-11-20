@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class LinkedMallItemPropDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 7292444992623296678L;
+	private static final long serialVersionUID = 3178233625765788429L;
 
 	/**
 	 * 商品属性名

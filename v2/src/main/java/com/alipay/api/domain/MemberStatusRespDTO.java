@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MemberStatusRespDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 3791245543748776989L;
+	private static final long serialVersionUID = 8731245384952266797L;
 
 	/**
 	 * 用户支付宝会员openid

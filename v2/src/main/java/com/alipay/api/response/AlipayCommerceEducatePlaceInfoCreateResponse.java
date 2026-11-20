@@ -14,7 +14,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceEducatePlaceInfoCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1232365127734643373L;
+	private static final long serialVersionUID = 8242926643355489926L;
 
 	/** 
 	 * 不在花名册中的学工号列表

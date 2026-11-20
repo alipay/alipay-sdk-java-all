@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceMedicalDeviceAuthorizationNotifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7593895551643394332L;
+	private static final long serialVersionUID = 7788529585928485494L;
 
 	/** 
 	 * 平台生成的绑定关系标识；授权成功返回，重复处理返回同值，取消授权返回所处理关系的标识。

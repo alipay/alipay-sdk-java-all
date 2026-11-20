@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class MallGoodsPrice extends AlipayObject {
 
-	private static final long serialVersionUID = 3154448822332813948L;
+	private static final long serialVersionUID = 6599262576496945642L;
 
 	/**
 	 * 商品报价对应sku的属性属性值信息

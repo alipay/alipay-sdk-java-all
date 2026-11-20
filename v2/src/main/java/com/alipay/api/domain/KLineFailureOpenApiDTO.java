@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class KLineFailureOpenApiDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 2716782815633777649L;
+	private static final long serialVersionUID = 1164971386472849378L;
 
 	/**
 	 * 批量查询中当前symbol对应的局部失败类型，非整次接口调用的错误码。SYMBOL_NOT_FOUND表示该标的不存在，不重试；UPSTREAM_ERROR表示该标的下游查询异常，可有限重试。未知值按可有限重试处理；旧响应可能不返回。请求级异常使用平台统一错误码。

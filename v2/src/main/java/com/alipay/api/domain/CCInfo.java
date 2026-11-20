@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CCInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 5621596659952398287L;
+	private static final long serialVersionUID = 2376854935797564986L;
 
 	/**
 	 * 收件人详细地址

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayDigitalmgmtHrcampuscoreEntrySyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2687823131975765385L;
+	private static final long serialVersionUID = 7151389716255426394L;
 
 	/**
 	 * 校招签约三方名称（校招传）

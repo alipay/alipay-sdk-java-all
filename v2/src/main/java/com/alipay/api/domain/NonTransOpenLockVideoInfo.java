@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class NonTransOpenLockVideoInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6722213137689181298L;
+	private static final long serialVersionUID = 2871973813534545855L;
 
 	/**
 	 * 失败原因

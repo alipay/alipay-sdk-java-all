@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PrescriptionVO extends AlipayObject {
 
-	private static final long serialVersionUID = 6465853317187887879L;
+	private static final long serialVersionUID = 4224525744384472573L;
 
 	/**
 	 * 创建处方的时间，即开方时间

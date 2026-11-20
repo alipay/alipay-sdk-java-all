@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BillRepayBudgetVO extends AlipayObject {
 
-	private static final long serialVersionUID = 4349164872275589214L;
+	private static final long serialVersionUID = 3518263734171696572L;
 
 	/**
 	 * 申请金额，和入参一致

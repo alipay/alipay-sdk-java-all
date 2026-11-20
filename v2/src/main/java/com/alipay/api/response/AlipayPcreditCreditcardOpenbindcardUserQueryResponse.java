@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayPcreditCreditcardOpenbindcardUserQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8828587186114767397L;
+	private static final long serialVersionUID = 4745723911597413914L;
 
 	/** 
 	 * 活动是否对查询用户准入

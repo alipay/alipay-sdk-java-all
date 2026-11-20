@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayOpenMiniMiniappBrandSubmitModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6464464835317646567L;
+	private static final long serialVersionUID = 8489915466845619689L;
 
 	/**
 	 * 申请的资质类型

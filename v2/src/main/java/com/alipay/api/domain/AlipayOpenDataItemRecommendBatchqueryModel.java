@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOpenDataItemRecommendBatchqueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4554846134585414827L;
+	private static final long serialVersionUID = 1298772833586773769L;
 
 	/**
 	 * 国家地区行政编码

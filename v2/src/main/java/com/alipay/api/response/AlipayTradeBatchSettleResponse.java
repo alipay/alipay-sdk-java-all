@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayTradeBatchSettleResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7419984726517315223L;
+	private static final long serialVersionUID = 1183492971219446867L;
 
 	/** 
 	 * 结算受理时间

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipaySecurityDataQingliangceshiCeshiceshiceshiQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3274337569795514899L;
+	private static final long serialVersionUID = 3761631796749783379L;
 
 	/** 
 	 * 获取签名后的业务数据

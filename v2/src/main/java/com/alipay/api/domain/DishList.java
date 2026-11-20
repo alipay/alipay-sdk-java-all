@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class DishList extends AlipayObject {
 
-	private static final long serialVersionUID = 4644471846477142856L;
+	private static final long serialVersionUID = 5778393531976289181L;
 
 	/**
 	 * 总价

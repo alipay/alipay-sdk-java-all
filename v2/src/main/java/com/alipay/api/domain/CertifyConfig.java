@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CertifyConfig extends AlipayObject {
 
-	private static final long serialVersionUID = 6653659215484976125L;
+	private static final long serialVersionUID = 8845732864195537356L;
 
 	/**
 	 * 核验模式，可选范围：【FACE : 人脸认证 ，

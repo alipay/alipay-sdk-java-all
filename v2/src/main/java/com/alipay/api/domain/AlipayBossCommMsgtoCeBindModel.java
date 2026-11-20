@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayBossCommMsgtoCeBindModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4495226436327577833L;
+	private static final long serialVersionUID = 7237453839172967125L;
 
 	/**
 	 * 特殊可选，Date类型

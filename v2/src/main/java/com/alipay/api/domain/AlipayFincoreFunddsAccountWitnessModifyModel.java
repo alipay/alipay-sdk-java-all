@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayFincoreFunddsAccountWitnessModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8764455995149964966L;
+	private static final long serialVersionUID = 3168919667588435361L;
 
 	/**
 	 * 必填。账号,即开户时返回的asttshipcore账号。

@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayOpenAppLocalitemCalendarstockSaveModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8647658161795852557L;
+	private static final long serialVersionUID = 6828342591414926123L;
 
 	/**
 	 * 日历库存列表（商品维度），库存设置的总天数不得大于60天

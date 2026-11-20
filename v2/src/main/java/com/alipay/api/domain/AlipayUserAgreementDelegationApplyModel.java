@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 支付宝个人委托代买任务申请接口
  *
  * @author auto create
- * @since 1.0, 2026-10-26 17:33:01
+ * @since 1.0, 2026-11-17 20:13:00
  */
 public class AlipayUserAgreementDelegationApplyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8475832316971339582L;
+	private static final long serialVersionUID = 3779577778162188892L;
 
 	/**
 	 * 【描述】请按当前接入的方式进行填充，且输入值必须为文档中的参数取值范围。

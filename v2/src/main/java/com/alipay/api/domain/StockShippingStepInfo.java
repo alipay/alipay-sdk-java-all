@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class StockShippingStepInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 8665733398223592849L;
+	private static final long serialVersionUID = 8854214823827515864L;
 
 	/**
 	 * 处理地点

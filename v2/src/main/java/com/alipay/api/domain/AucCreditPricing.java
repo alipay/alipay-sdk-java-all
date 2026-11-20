@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AucCreditPricing extends AlipayObject {
 
-	private static final long serialVersionUID = 6722439323218498169L;
+	private static final long serialVersionUID = 7272812591629156874L;
 
 	/**
 	 * 资金利率，如为12.3%，则为0.123

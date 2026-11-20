@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayBossBaseAntauthorizeMultiQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5563134978396737847L;
+	private static final long serialVersionUID = 2689489834168617855L;
 
 	/**
 	 * 基于多维度授权查询的参数

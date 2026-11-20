@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BenefitInfoDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 5393817132249465675L;
+	private static final long serialVersionUID = 2813939722299288151L;
 
 	/**
 	 * 商户侧权益描述

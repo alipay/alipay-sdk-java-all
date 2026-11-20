@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayDataMdaGreenagrealtimeQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4811776957813818754L;
+	private static final long serialVersionUID = 8338448772343933269L;
 
 	/** 
 	 * 今日完成公益任务人数

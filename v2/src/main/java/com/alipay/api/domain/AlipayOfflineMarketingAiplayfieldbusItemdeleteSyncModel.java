@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOfflineMarketingAiplayfieldbusItemdeleteSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7136236288483254987L;
+	private static final long serialVersionUID = 4131825381819711877L;
 
 	/**
 	 * 业务标识

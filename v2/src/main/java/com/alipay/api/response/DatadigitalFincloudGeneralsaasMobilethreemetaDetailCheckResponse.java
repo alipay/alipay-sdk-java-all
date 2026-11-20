@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class DatadigitalFincloudGeneralsaasMobilethreemetaDetailCheckResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4711591327257152326L;
+	private static final long serialVersionUID = 4648987853958873528L;
 
 	/** 
 	 * 认证单据号，用于认证问题排查

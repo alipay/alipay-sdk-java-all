@@ -14,7 +14,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayEbppIndustryBotQueryRecommendResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4699992426996718892L;
+	private static final long serialVersionUID = 2189571631411119523L;
 
 	/** 
 	 * 详细介绍下社保缴纳标准

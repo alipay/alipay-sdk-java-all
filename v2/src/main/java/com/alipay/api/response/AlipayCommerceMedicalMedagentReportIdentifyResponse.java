@@ -9,11 +9,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.medical.medagent.report.identify response.
  * 
  * @author auto create
- * @since 1.0, 2026-04-10 16:35:09
+ * @since 1.0, 2026-11-16 17:14:37
  */
 public class AlipayCommerceMedicalMedagentReportIdentifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7638982422843629354L;
+	private static final long serialVersionUID = 1653756855837345994L;
 
 	/** 
 	 * 报告识别结果

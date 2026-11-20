@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayMsaasMediarecogMmportalMerchantupcimgSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5516226968396842127L;
+	private static final long serialVersionUID = 4156863177962117353L;
 
 	/**
 	 * 行业同步的商家upc图片表结果入参

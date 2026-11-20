@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayTradeOverdraftReturnmoneyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1882118764912983696L;
+	private static final long serialVersionUID = 8219594738223623696L;
 
 	/**
 	 * 追款请求号

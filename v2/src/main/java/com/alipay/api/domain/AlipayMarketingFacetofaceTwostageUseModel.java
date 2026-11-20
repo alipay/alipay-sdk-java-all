@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayMarketingFacetofaceTwostageUseModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6626581461367391645L;
+	private static final long serialVersionUID = 4312452578184939125L;
 
 	/**
 	 * 业务场景码，外部商户在接入时需要进行分配

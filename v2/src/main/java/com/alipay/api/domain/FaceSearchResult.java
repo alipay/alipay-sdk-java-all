@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class FaceSearchResult extends AlipayObject {
 
-	private static final long serialVersionUID = 2587593367391165928L;
+	private static final long serialVersionUID = 6499575159497439897L;
 
 	/**
 	 * faceType

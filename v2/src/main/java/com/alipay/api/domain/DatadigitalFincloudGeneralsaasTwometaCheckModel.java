@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DatadigitalFincloudGeneralsaasTwometaCheckModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5663937322728971887L;
+	private static final long serialVersionUID = 6375199154677656825L;
 
 	/**
 	 * 身份证二要素核验具体类型

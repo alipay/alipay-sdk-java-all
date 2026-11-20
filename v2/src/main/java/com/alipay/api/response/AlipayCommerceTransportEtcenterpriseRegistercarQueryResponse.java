@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceTransportEtcenterpriseRegistercarQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8243967545745655798L;
+	private static final long serialVersionUID = 3699269764727281149L;
 
 	/** 
 	 * 备案车辆列表

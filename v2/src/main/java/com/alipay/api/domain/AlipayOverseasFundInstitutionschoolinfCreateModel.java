@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOverseasFundInstitutionschoolinfCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7422793589417667913L;
+	private static final long serialVersionUID = 5513921772381429773L;
 
 	/**
 	 * 必填，必须是行业属性代码表中存在的最细分类的记录。

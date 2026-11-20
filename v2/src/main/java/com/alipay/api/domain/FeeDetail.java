@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class FeeDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 7122748193576529828L;
+	private static final long serialVersionUID = 7674433156968891262L;
 
 	/**
 	 * 费用金额，单位：元

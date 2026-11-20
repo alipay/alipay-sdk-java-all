@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class QYBMapInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 8677182744549976194L;
+	private static final long serialVersionUID = 3261695855614532115L;
 
 	/**
 	 * map里的key值

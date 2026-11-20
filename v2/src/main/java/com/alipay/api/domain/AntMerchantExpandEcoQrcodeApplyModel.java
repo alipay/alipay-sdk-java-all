@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AntMerchantExpandEcoQrcodeApplyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2436735831924129656L;
+	private static final long serialVersionUID = 8433813477934667838L;
 
 	/**
 	 * 支付宝物料通码code

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayBossFncAntbudgetCancelModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6397177685369656216L;
+	private static final long serialVersionUID = 1772196938145846958L;
 
 	/**
 	 * 业务预算申请code

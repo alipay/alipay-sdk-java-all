@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class TrustedAddrInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1231454966266875836L;
+	private static final long serialVersionUID = 7893184477456335714L;
 
 	/**
 	 * 市级行政区划

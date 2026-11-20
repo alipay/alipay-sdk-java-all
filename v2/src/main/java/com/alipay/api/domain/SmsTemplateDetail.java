@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SmsTemplateDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 8613385553949161181L;
+	private static final long serialVersionUID = 4817377186838755226L;
 
 	/**
 	 * 模板审批状态。取值：

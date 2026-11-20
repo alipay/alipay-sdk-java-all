@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AnttechBlockchainFinanceFsupvTransferQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5138116959133867614L;
+	private static final long serialVersionUID = 7798235897568869363L;
 
 	/** 
 	 * 资金划拨受理后生产的流水

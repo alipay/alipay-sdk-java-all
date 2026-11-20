@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class QueryCustomerByEpCertNoRequest extends AlipayObject {
 
-	private static final long serialVersionUID = 3795971987421764745L;
+	private static final long serialVersionUID = 7578849886181322693L;
 
 	/**
 	 * null

@@ -16,7 +16,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceRegulargoDeliveryplanQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1666239411386127795L;
+	private static final long serialVersionUID = 4319671175724277251L;
 
 	/** 
 	 * 配送计划中的履约信息

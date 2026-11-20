@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 生活服务预约单查询
  *
  * @author auto create
- * @since 1.0, 2026-09-08 10:42:54
+ * @since 1.0, 2026-11-17 09:52:59
  */
 public class AlipayCommerceLifeserviceBookingQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7342862168667671295L;
+	private static final long serialVersionUID = 3693639576993515193L;
 
 	/**
 	 * 查询预约结束日期

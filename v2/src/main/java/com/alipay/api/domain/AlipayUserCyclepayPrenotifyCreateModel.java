@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayUserCyclepayPrenotifyCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7892933245544186675L;
+	private static final long serialVersionUID = 8457494691118385479L;
 
 	/**
 	 * 支付宝系统中用以唯一标识用户签约记录的编号（用户签约成功后的协议号 ）

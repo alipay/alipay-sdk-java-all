@@ -16,7 +16,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceTransportHotelMinpriceQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6193479924489813563L;
+	private static final long serialVersionUID = 7472694437446712615L;
 
 	/** 
 	 * 支付宝聚合酒店id

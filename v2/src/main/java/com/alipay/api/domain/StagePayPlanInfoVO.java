@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class StagePayPlanInfoVO extends AlipayObject {
 
-	private static final long serialVersionUID = 7448293479187391739L;
+	private static final long serialVersionUID = 5227617225361146438L;
 
 	/**
 	 * 阶段计划付款编号

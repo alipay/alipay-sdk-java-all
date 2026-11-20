@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 商家营销内容咨询接口
  *
  * @author auto create
- * @since 1.0, 2026-08-21 14:10:55
+ * @since 1.0, 2026-11-17 17:20:36
  */
 public class AlipayMerchantNpromoIndirectQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8614121918596328686L;
+	private static final long serialVersionUID = 6838195191921539379L;
 
 	/**
 	 * 当前登录用户对应的服务商商户号，可能有多个

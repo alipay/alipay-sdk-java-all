@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class IoTBPaaSDeviceApplyBindInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 3672669949581277262L;
+	private static final long serialVersionUID = 2751446583881846815L;
 
 	/**
 	 * 支付宝登录账号

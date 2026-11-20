@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PayInstEquitySendResult extends AlipayObject {
 
-	private static final long serialVersionUID = 1293523961642479563L;
+	private static final long serialVersionUID = 7654957879741125229L;
 
 	/**
 	 * 发放权益的活动ID

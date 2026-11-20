@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SellRankMonthConfig extends AlipayObject {
 
-	private static final long serialVersionUID = 8798186264696597161L;
+	private static final long serialVersionUID = 5736843389856756133L;
 
 	/**
 	 * 月份

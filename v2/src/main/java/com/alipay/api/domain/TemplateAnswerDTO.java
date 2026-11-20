@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class TemplateAnswerDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 6553731439778931173L;
+	private static final long serialVersionUID = 3157617188341298245L;
 
 	/**
 	 * 路径

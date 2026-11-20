@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOverseasTaxAdvancedStatusQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6769593971995611942L;
+	private static final long serialVersionUID = 6349654588899289752L;
 
 	/** 
 	 * 用付款码下单并冻结成功后会返回支付宝用户id

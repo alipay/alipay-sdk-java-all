@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceIotVoicePaystatusSendModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1673883613827385335L;
+	private static final long serialVersionUID = 1284221484895267567L;
 
 	/**
 	 * 设备id

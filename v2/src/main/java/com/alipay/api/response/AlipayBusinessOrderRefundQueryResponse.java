@@ -16,7 +16,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayBusinessOrderRefundQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5151317265253387345L;
+	private static final long serialVersionUID = 4261677734199869274L;
 
 	/** 
 	 * 退款时间。格式为：yyyy-MM-dd HH:mm:ss

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CashBackInfoDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 6232517786799227384L;
+	private static final long serialVersionUID = 7235844686849648195L;
 
 	/**
 	 * 返还金额

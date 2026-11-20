@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class ExpenseCtrRuleGroupInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 3345651176684597127L;
+	private static final long serialVersionUID = 3899167447667486696L;
 
 	/**
 	 * 费控条件列表

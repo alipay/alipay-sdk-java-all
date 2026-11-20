@@ -16,11 +16,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.ec.industryinvoice.invoiceapply.query response.
  * 
  * @author auto create
- * @since 1.0, 2026-10-30 19:07:58
+ * @since 1.0, 2026-11-17 09:51:57
  */
 public class AlipayCommerceEcIndustryinvoiceInvoiceapplyQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2435415569419515965L;
+	private static final long serialVersionUID = 1274851594636891412L;
 
 	/** 
 	 * 附加要素列表

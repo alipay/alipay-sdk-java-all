@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RecruitInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4263517343336445392L;
+	private static final long serialVersionUID = 2447867979338228544L;
 
 	/**
 	 * 招商结束时间

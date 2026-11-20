@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceTransportChargerCobrandcardactivityQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8166972553491921163L;
+	private static final long serialVersionUID = 8627728129172179876L;
 
 	/**
 	 * 用于标记支付宝用户在应用下的唯一标识

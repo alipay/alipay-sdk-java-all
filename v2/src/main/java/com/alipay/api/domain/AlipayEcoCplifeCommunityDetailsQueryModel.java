@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEcoCplifeCommunityDetailsQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2691411169664999686L;
+	private static final long serialVersionUID = 8147754862597345283L;
 
 	/**
 	 * 支付宝社区小区统一编号，必须在物业账号名下存在。

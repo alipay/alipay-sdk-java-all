@@ -11,11 +11,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.offline.provider.broadcast.query response.
  * 
  * @author auto create
- * @since 1.0, 2026-10-16 00:06:20
+ * @since 1.0, 2026-11-18 16:01:21
  */
 public class AlipayOfflineProviderBroadcastQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3863724651949557273L;
+	private static final long serialVersionUID = 2594345333934991589L;
 
 	/** 
 	 * 语音播报数据集合

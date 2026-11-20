@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ChatError extends AlipayObject {
 
-	private static final long serialVersionUID = 3265136126862733112L;
+	private static final long serialVersionUID = 8632838496365713686L;
 
 	/**
 	 * 流式回答应答码

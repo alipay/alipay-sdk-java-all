@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayPcreditHuabeiEnterpriseReimburseSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5182672878767166514L;
+	private static final long serialVersionUID = 7897654553134989313L;
 
 	/**
 	 * 企业单据id

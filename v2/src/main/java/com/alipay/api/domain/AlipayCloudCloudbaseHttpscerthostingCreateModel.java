@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayCloudCloudbaseHttpscerthostingCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7384663766313238846L;
+	private static final long serialVersionUID = 6828464859282858149L;
 
 	/**
 	 * acme需要的key列表

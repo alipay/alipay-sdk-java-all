@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class MybankMarketingCampaignPrizeListQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3265445778275334628L;
+	private static final long serialVersionUID = 7142547797587852183L;
 
 	/** 
 	 * 奖品列表

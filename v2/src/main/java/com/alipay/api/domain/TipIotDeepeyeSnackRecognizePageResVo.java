@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class TipIotDeepeyeSnackRecognizePageResVo extends AlipayObject {
 
-	private static final long serialVersionUID = 7718342669728743476L;
+	private static final long serialVersionUID = 1538914422587773731L;
 
 	/**
 	 * 人机一致率

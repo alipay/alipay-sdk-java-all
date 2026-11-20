@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AntfarmUserOrnament extends AlipayObject {
 
-	private static final long serialVersionUID = 1582787575616622633L;
+	private static final long serialVersionUID = 5769316774287816521L;
 
 	/**
 	 * 装扮名称

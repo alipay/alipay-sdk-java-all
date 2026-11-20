@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOpenMiniAmpeRecommendQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6658397135968267838L;
+	private static final long serialVersionUID = 5376329267633292966L;
 
 	/**
 	 * 业务场景，由支付宝统一分配，用于指定推荐的内容。

@@ -16,7 +16,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class DatadigitalAnttechDtsparkChatQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1426691156881368554L;
+	private static final long serialVersionUID = 1141645899618457623L;
 
 	/** 
 	 * 会话流式输出结果

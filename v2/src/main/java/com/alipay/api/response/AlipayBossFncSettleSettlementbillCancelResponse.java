@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayBossFncSettleSettlementbillCancelResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7849557392922332629L;
+	private static final long serialVersionUID = 7536132328484795576L;
 
 	
 

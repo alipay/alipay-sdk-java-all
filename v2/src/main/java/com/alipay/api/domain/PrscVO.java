@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class PrscVO extends AlipayObject {
 
-	private static final long serialVersionUID = 6787716397787949767L;
+	private static final long serialVersionUID = 1435435619621871974L;
 
 	/**
 	 * 订单渠道,类型有O2O、B2C

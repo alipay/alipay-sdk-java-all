@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEcoCplifeCommunityBatchqueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6751347479875929543L;
+	private static final long serialVersionUID = 7813842131898977181L;
 
 	/**
 	 * 分页查询的当前页码数，分页从1开始计数。

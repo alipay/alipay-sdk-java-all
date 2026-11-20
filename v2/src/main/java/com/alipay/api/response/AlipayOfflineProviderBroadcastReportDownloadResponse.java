@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.offline.provider.broadcast.report.download response.
  * 
  * @author auto create
- * @since 1.0, 2026-10-16 00:06:20
+ * @since 1.0, 2026-11-18 15:58:32
  */
 public class AlipayOfflineProviderBroadcastReportDownloadResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3318822831867235118L;
+	private static final long serialVersionUID = 8368685796426121316L;
 
 	/** 
 	 * 查询音响数据报表下载地址，当报表未生成时不会返回值

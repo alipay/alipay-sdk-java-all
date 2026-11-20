@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class MybankPaymentTradeBusinessOrderDisburseResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1881296454785152172L;
+	private static final long serialVersionUID = 7492574536187888679L;
 
 	/** 
 	 * 网商受理打款操作返回的流水号

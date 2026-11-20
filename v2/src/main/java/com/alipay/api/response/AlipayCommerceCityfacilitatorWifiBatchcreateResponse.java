@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceCityfacilitatorWifiBatchcreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2134881137436666282L;
+	private static final long serialVersionUID = 1556425528648294143L;
 
 	/** 
 	 * null

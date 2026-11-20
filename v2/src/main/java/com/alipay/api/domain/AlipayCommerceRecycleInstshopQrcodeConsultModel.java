@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceRecycleInstshopQrcodeConsultModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6851384239113323955L;
+	private static final long serialVersionUID = 1681359391684186355L;
 
 	/**
 	 * 标准蚂蚁门店ID

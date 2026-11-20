@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class CheckReportData extends AlipayObject {
 
-	private static final long serialVersionUID = 1876745744147242789L;
+	private static final long serialVersionUID = 4616117558425439869L;
 
 	/**
 	 * 是否支持回购认证， 90 天回购认证

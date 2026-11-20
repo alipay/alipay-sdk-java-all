@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceOperationPromoterRelationDeleteModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6431447715542135518L;
+	private static final long serialVersionUID = 2899984656137847824L;
 
 	/**
 	 * 需要解除的门店对映的pid

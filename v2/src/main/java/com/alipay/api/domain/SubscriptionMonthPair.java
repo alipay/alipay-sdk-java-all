@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SubscriptionMonthPair extends AlipayObject {
 
-	private static final long serialVersionUID = 7267647431368314894L;
+	private static final long serialVersionUID = 3124368667124131419L;
 
 	/**
 	 * 年月声明

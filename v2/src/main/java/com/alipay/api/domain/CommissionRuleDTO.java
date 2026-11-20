@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class CommissionRuleDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 8399537376771754245L;
+	private static final long serialVersionUID = 5587743791186737973L;
 
 	/**
 	 * 被抽佣支付宝登录号

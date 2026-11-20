@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 音响数据明细文件下载
  *
  * @author auto create
- * @since 1.0, 2026-09-21 16:03:18
+ * @since 1.0, 2026-11-18 15:58:32
  */
 public class AlipayOfflineProviderBroadcastReportDownloadModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3683579399483295528L;
+	private static final long serialVersionUID = 8786462549476622314L;
 
 	/**
 	 * 音响设备SN，输入后将仅导出对应音响设备的数据，同时输入smid和device_sn会取AND逻辑

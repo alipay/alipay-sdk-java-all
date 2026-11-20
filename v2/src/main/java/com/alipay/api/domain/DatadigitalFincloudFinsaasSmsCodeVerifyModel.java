@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DatadigitalFincloudFinsaasSmsCodeVerifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5647478568527369587L;
+	private static final long serialVersionUID = 2516443943735287952L;
 
 	/**
 	 * 手机号加密字段

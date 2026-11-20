@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class PosBillPayChannel extends AlipayObject {
 
-	private static final long serialVersionUID = 1794345267551426251L;
+	private static final long serialVersionUID = 4752738323876273442L;
 
 	/**
 	 * 支付渠道类型:

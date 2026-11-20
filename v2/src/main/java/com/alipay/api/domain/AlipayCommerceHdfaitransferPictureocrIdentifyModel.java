@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceHdfaitransferPictureocrIdentifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7435323275947576419L;
+	private static final long serialVersionUID = 5294778828176374622L;
 
 	/**
 	 * 图片URL

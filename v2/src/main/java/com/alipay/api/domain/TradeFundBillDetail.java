@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class TradeFundBillDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 2332487867165697399L;
+	private static final long serialVersionUID = 8747712837517499696L;
 
 	/**
 	 * 交易金额

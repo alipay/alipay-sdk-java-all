@@ -11,11 +11,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 间连商户动帐通知
  *
  * @author auto create
- * @since 1.0, 2026-08-21 14:06:55
+ * @since 1.0, 2026-11-17 17:23:14
  */
 public class AlipayMerchantTradeAccountNotifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6775883753259831975L;
+	private static final long serialVersionUID = 1483853373477572129L;
 
 	/**
 	 * 收银员ID，若收银员需要接收动账通知，需要传该字段。该字段值与商户信息查接口中的收银员ID一致

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RentCarSpuExpoInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4795661184943266741L;
+	private static final long serialVersionUID = 5677658763857772179L;
 
 	/**
 	 * 车型类型

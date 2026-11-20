@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayCommerceTransportAirticketOrderSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3239919453113918763L;
+	private static final long serialVersionUID = 5423443255363554266L;
 
 	/**
 	 * 订单总金额，币种：人民币，单位：元

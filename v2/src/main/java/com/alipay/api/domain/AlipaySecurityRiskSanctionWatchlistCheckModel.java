@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipaySecurityRiskSanctionWatchlistCheckModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7223155482439529185L;
+	private static final long serialVersionUID = 7657315439849564875L;
 
 	/**
 	 * null

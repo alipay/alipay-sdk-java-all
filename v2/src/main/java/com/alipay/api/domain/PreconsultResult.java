@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PreconsultResult extends AlipayObject {
 
-	private static final long serialVersionUID = 4228341622644967753L;
+	private static final long serialVersionUID = 5292768768372224979L;
 
 	/**
 	 * 渠道列表

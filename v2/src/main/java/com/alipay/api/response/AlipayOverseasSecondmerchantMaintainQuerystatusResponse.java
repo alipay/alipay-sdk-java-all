@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOverseasSecondmerchantMaintainQuerystatusResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1266449967375324442L;
+	private static final long serialVersionUID = 8487416741512528922L;
 
 	/** 
 	 * 联系人邮箱

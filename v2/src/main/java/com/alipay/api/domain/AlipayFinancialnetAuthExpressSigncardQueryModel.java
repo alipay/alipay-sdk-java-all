@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayFinancialnetAuthExpressSigncardQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8588366667971763981L;
+	private static final long serialVersionUID = 8383757589529782917L;
 
 	/**
 	 * 业务标识

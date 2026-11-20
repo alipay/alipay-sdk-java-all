@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ZMGORightConfig extends AlipayObject {
 
-	private static final long serialVersionUID = 2665415482282696253L;
+	private static final long serialVersionUID = 4192434851732558268L;
 
 	/**
 	 * 芝麻GO管理页已享优惠进度的重定向链接

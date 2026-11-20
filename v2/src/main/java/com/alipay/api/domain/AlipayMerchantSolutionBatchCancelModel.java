@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayMerchantSolutionBatchCancelModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8426652842885989874L;
+	private static final long serialVersionUID = 7133798649238422248L;
 
 	/**
 	 * 解决方案数据退出中，提报的文件信息

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class TradeAwardDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 8475446927124534376L;
+	private static final long serialVersionUID = 3543694614496612732L;
 
 	/**
 	 * 激励金额，单位：分

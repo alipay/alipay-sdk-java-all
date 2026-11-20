@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceEcEnterpriseRegisterinviteCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1537583561887739197L;
+	private static final long serialVersionUID = 6735111683476377311L;
 
 	/** 
 	 * 注册链接失效时间，有效期30天

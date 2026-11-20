@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class DatadigitalAnttechEnergyPredictionQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2495487181139298451L;
+	private static final long serialVersionUID = 8338231731496713413L;
 
 	/** 
 	 * null

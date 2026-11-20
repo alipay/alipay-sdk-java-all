@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PosStallModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2654564675728136284L;
+	private static final long serialVersionUID = 2747734921776286814L;
 
 	/**
 	 * 菜品下档口的排序号

@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MerchantIndirectCollectionListDataTradeRecord extends AlipayObject {
 
-	private static final long serialVersionUID = 5193294962814489236L;
+	private static final long serialVersionUID = 8837212461961581247L;
 
 	/**
 	 * 交易金额（小数点后两位，单位元）

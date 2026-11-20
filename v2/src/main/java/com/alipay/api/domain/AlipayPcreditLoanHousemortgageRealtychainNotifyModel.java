@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayPcreditLoanHousemortgageRealtychainNotifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1198391844236763715L;
+	private static final long serialVersionUID = 4318119895295343223L;
 
 	/**
 	 * 合同签署人-用户签约事件必传

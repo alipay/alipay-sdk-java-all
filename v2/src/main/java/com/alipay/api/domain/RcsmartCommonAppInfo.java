@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RcsmartCommonAppInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6633498766246644943L;
+	private static final long serialVersionUID = 8535557124623239151L;
 
 	/**
 	 * app_name为调用方系统名称(英文名称),与分配的app_token一起做调用系统合法性校验。

@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class CombinePrizeResult extends AlipayObject {
 
-	private static final long serialVersionUID = 6883711123684593858L;
+	private static final long serialVersionUID = 7847353913544558299L;
 
 	/**
 	 * 活动ID

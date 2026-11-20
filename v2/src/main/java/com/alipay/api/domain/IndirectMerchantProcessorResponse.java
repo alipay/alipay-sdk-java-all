@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class IndirectMerchantProcessorResponse extends AlipayObject {
 
-	private static final long serialVersionUID = 6798766734169894692L;
+	private static final long serialVersionUID = 2217314642366388737L;
 
 	/**
 	 * 商家审核状态

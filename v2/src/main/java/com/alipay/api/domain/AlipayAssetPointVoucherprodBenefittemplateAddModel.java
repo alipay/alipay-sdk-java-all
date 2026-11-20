@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayAssetPointVoucherprodBenefittemplateAddModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4697318926495635439L;
+	private static final long serialVersionUID = 6141958344827985899L;
 
 	/**
 	 * 追加金额，单位元

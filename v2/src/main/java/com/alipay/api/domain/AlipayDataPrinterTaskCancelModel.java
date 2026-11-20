@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayDataPrinterTaskCancelModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1845575696324417219L;
+	private static final long serialVersionUID = 3785926741539879123L;
 
 	/**
 	 * 应用token

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayUserCertifyVerificationQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8866299673762589453L;
+	private static final long serialVersionUID = 2226495522866595997L;
 
 	/**
 	 * 算法识别出来的年龄，double类型

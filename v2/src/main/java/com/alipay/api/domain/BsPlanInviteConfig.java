@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BsPlanInviteConfig extends AlipayObject {
 
-	private static final long serialVersionUID = 2612695292217992266L;
+	private static final long serialVersionUID = 4455847698996437335L;
 
 	/**
 	 * 计划报名、邀约结束时间

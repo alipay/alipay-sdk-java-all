@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MergeInfoE extends AlipayObject {
 
-	private static final long serialVersionUID = 5568846534352181456L;
+	private static final long serialVersionUID = 2128441798514273999L;
 
 	/**
 	 * 合并优惠金额，单位：元

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayPcreditHuabeiDiscountSolutionOnlineResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5499573118818894584L;
+	private static final long serialVersionUID = 7163238448522879925L;
 
 	/** 
 	 * 贴息方案实例id

@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AnttechBlockchainFinanceEnergyEntityCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4396419497475688211L;
+	private static final long serialVersionUID = 4337234674494546746L;
 
 	/**
 	 * 联系人

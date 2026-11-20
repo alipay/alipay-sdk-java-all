@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AntMerchantExpandIndirectZftorderQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1368429994759612446L;
+	private static final long serialVersionUID = 3193887373719746983L;
 
 	/**
 	 * 进件申请时的外部商户id，与order_id二选一必填

@@ -11,7 +11,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.commerce.transport.trafficshare.zhima.query request
  * 
  * @author auto create
- * @since 1.0, 2026-10-09 10:17:57
+ * @since 1.0, 2026-11-17 19:08:02
  */
 public class AlipayCommerceTransportTrafficshareZhimaQueryRequest implements AlipayRequest<AlipayCommerceTransportTrafficshareZhimaQueryResponse> {
 

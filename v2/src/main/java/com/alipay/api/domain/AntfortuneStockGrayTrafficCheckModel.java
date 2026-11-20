@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AntfortuneStockGrayTrafficCheckModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7235318243598216491L;
+	private static final long serialVersionUID = 3462918215389975774L;
 
 	/**
 	 * 实际发往灰度环境的组件/应用名清单，由发布单各组件所选发布环境推得

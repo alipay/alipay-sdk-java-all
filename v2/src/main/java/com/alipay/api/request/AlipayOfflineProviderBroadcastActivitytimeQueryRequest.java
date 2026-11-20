@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.offline.provider.broadcast.activitytime.query request
  * 
  * @author auto create
- * @since 1.0, 2026-10-16 00:06:20
+ * @since 1.0, 2026-11-18 16:00:47
  */
 public class AlipayOfflineProviderBroadcastActivitytimeQueryRequest implements AlipayRequest<AlipayOfflineProviderBroadcastActivitytimeQueryResponse> {
 

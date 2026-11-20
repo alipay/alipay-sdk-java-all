@@ -9,11 +9,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 语音播报报表查询
  *
  * @author auto create
- * @since 1.0, 2026-08-27 15:20:16
+ * @since 1.0, 2026-11-18 16:01:21
  */
 public class AlipayOfflineProviderBroadcastQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3878455843747665816L;
+	private static final long serialVersionUID = 8421825251458767259L;
 
 	/**
 	 * 设备绑定开始时间与设备绑定结束时间间隔不得超过6个月，并且要么同时为空或者同时不为空

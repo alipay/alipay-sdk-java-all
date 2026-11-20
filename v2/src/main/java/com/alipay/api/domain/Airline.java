@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class Airline extends AlipayObject {
 
-	private static final long serialVersionUID = 2163723924494352698L;
+	private static final long serialVersionUID = 4168245993195995289L;
 
 	/**
 	 * 票面航司二字码

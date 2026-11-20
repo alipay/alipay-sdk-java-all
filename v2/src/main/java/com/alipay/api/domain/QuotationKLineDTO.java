@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class QuotationKLineDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 7833231166168812122L;
+	private static final long serialVersionUID = 3267376277723242619L;
 
 	/**
 	 * 成交额：根据证券所属市场，A股单位为人民币元，港股单位为港币元；无数据时为空

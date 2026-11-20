@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class DeductionOrderDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 1269158449392212134L;
+	private static final long serialVersionUID = 4333853575127624618L;
 
 	/**
 	 * 实支付时间

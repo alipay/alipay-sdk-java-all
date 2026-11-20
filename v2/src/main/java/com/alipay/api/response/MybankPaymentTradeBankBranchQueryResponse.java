@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class MybankPaymentTradeBankBranchQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1613862381479619932L;
+	private static final long serialVersionUID = 7434154694343842355L;
 
 	/** 
 	 * Institution列表

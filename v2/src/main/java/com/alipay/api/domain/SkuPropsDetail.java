@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SkuPropsDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 4249982741883337534L;
+	private static final long serialVersionUID = 2594499488679217563L;
 
 	/**
 	 * 属性对于等图片

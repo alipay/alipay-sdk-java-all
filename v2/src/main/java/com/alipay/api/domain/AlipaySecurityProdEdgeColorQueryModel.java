@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipaySecurityProdEdgeColorQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5815846778967355456L;
+	private static final long serialVersionUID = 5231172842846234654L;
 
 	/**
 	 * 该参数为业务需要验签的报文的哈希值

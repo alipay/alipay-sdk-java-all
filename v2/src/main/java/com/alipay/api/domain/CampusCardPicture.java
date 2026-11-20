@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CampusCardPicture extends AlipayObject {
 
-	private static final long serialVersionUID = 7213233779633145499L;
+	private static final long serialVersionUID = 8159459789641793369L;
 
 	/**
 	 * 枚举类型：内页（1）、外页 （2）、录取通知书（3）

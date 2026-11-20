@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceEducateSportsWhiteDeleteResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6797237426913686855L;
+	private static final long serialVersionUID = 3493595882894298665L;
 
 	/** 
 	 * 白名单code

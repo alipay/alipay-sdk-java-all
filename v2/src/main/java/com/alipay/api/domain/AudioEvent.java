@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AudioEvent extends AlipayObject {
 
-	private static final long serialVersionUID = 2173234684992166832L;
+	private static final long serialVersionUID = 6179391393763676423L;
 
 	/**
 	 * 语音id, 也就是语音合成接口返回的audio_id

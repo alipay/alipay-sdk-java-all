@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class LudBusinessLicenseInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1761732525255317335L;
+	private static final long serialVersionUID = 6411537739295247822L;
 
 	/**
 	 * 营业执照图片OSS Key

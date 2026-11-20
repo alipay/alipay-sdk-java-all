@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipaySecurityRiskEmployeeGambleCheckResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4641819845834737539L;
+	private static final long serialVersionUID = 6338466772253235245L;
 
 	/** 
 	 * 核验token

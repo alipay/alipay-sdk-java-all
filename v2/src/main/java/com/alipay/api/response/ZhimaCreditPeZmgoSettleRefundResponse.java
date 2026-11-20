@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class ZhimaCreditPeZmgoSettleRefundResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6494486254288317361L;
+	private static final long serialVersionUID = 6147146567536843776L;
 
 	/** 
 	 * 退款操作错误原因描述

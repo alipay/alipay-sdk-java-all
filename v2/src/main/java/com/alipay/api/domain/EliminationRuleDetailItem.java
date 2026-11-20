@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 淘汰机制明细
  *
  * @author auto create
- * @since 1.0, 2026-11-02 22:02:59
+ * @since 1.0, 2026-11-16 13:58:01
  */
 public class EliminationRuleDetailItem extends AlipayObject {
 
-	private static final long serialVersionUID = 5725476163862595813L;
+	private static final long serialVersionUID = 5459297546288562832L;
 
 	/**
 	 * 业务标识(能力环节=题目ID,检测环节=检测项编码,收集环节=字段编码)

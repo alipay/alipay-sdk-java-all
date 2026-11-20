@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AntMerchantExpandIndirectActivityQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3347766135797317155L;
+	private static final long serialVersionUID = 4851295365454274779L;
 
 	/** 
 	 * 多活动申请返回结果

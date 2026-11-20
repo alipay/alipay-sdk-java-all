@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class MybankCreditLoantradePaySignCancelResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5541179392851129327L;
+	private static final long serialVersionUID = 4353728214123579689L;
 
 	
 

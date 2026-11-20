@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipaySocialBaseMcommentFootprintSendModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2839826676872475158L;
+	private static final long serialVersionUID = 5111245279676527583L;
 
 	/**
 	 * 足迹服务分配的业务码

@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * ISV履约单状态同步商品id与pdf关系字段
  *
  * @author auto create
- * @since 1.0, 2026-07-09 10:44:42
+ * @since 1.0, 2026-11-18 17:27:36
  */
 public class FulfillmentItemPdfInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 8187783666824261935L;
+	private static final long serialVersionUID = 5476798112321991893L;
 
 	/**
 	 * 文件id，文件流OSS上传接口返回的fileId
@@ -42,6 +42,12 @@ public class FulfillmentItemPdfInfo extends AlipayObject {
 	@ApiField("link")
 	private String link;
 
+	/**
+	 * 样本编码
+	 */
+	@ApiField("sample_code")
+	private String sampleCode;
+
 	public String getFileId() {
 		return this.fileId;
 	}
@@ -68,6 +74,13 @@ public class FulfillmentItemPdfInfo extends AlipayObject {
 	}
 	public void setLink(String link) {
 		this.link = link;
+	}
+
+	public String getSampleCode() {
+		return this.sampleCode;
+	}
+	public void setSampleCode(String sampleCode) {
+		this.sampleCode = sampleCode;
 	}
 
 }

@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class ShortPlayCopyrightMaterial extends AlipayObject {
 
-	private static final long serialVersionUID = 6628156628183761848L;
+	private static final long serialVersionUID = 8681871831135643157L;
 
 	/**
 	 * 承诺函及作品清单媒资ID

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BusinessLicenseCertFileds extends AlipayObject {
 
-	private static final long serialVersionUID = 6227821981745978154L;
+	private static final long serialVersionUID = 4225332824513164552L;
 
 	/**
 	 * 社会信用代码

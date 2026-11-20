@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 资金二级商户KYB代进件单查询接口
  *
  * @author auto create
- * @since 1.0, 2025-07-25 16:37:41
+ * @since 1.0, 2026-11-16 20:56:47
  */
 public class AlipayFundExpandindirectOrderQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2592616196611913768L;
+	private static final long serialVersionUID = 5664368143837766585L;
 
 	/**
 	 * 场景码

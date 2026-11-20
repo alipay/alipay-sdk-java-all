@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceTransportChargerIdlefeeCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1476525535853624698L;
+	private static final long serialVersionUID = 5455843246322881355L;
 
 	/**
 	 * 占位费计费规则或者单价

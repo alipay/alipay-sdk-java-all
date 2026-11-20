@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MrchCrmUserTagInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1314864321618654541L;
+	private static final long serialVersionUID = 8538386941447299196L;
 
 	/**
 	 * 标签code

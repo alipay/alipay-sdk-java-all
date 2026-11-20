@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenAppItemCalendarstockSaveResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8218741732559127437L;
+	private static final long serialVersionUID = 1465225187745464387L;
 
 	
 

@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class VehiclePromoResult extends AlipayObject {
 
-	private static final long serialVersionUID = 2674548142911842135L;
+	private static final long serialVersionUID = 2161711822298465389L;
 
 	/**
 	 * 业务发生时间，格式为yyyy-MM-dd hh:mm:ss

@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayEbppIndustryRecruitMessageSendModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4426637224875315542L;
+	private static final long serialVersionUID = 6166135324628731217L;
 
 	/**
 	 * 场景，上班打卡提醒=CLOCK_IN_REMINDER

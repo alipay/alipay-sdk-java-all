@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.ec.tcn.invoiceapply.upload response.
  * 
  * @author auto create
- * @since 1.0, 2026-09-18 19:17:52
+ * @since 1.0, 2026-11-18 10:48:01
  */
 public class AlipayCommerceEcTcnInvoiceapplyUploadResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1411125646584437295L;
+	private static final long serialVersionUID = 8124584588123864346L;
 
 	/** 
 	 * 申请ID

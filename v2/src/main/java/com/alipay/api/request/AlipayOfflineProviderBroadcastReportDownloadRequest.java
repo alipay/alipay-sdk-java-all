@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.offline.provider.broadcast.report.download request
  * 
  * @author auto create
- * @since 1.0, 2026-10-16 00:06:20
+ * @since 1.0, 2026-11-18 15:58:32
  */
 public class AlipayOfflineProviderBroadcastReportDownloadRequest implements AlipayRequest<AlipayOfflineProviderBroadcastReportDownloadResponse> {
 

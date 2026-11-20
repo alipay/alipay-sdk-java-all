@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * Lite音箱碰配件绑定接口
  *
  * @author auto create
- * @since 1.0, 2026-10-16 00:06:20
+ * @since 1.0, 2026-11-18 15:59:17
  */
 public class AlipayOfflineProviderBroadcastCoilBindModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5173819913734462252L;
+	private static final long serialVersionUID = 1693747329614851558L;
 
 	/**
 	 * 线圈NFCURL。服务商从线圈读取后原样传入。nfc_url和tag_sn必须传入至少一个值。

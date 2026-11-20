@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayInsSceneMobileScreenApplyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5647972451939812939L;
+	private static final long serialVersionUID = 2166298516745112182L;
 
 	/**
 	 * 投保人信息

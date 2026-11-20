@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOverseasTransferCancelResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7572688665349788278L;
+	private static final long serialVersionUID = 7498289184644893333L;
 
 	/** 
 	 * 透传信息

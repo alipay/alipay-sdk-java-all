@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class GiftTemplateAtmosphereBox extends AlipayObject {
 
-	private static final long serialVersionUID = 4554297762789236614L;
+	private static final long serialVersionUID = 2872456737464986883L;
 
 	/**
 	 * 封面氛围的gif资源

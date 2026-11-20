@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceTransportParkingExitinfoSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6162774494532387233L;
+	private static final long serialVersionUID = 3553898688938968486L;
 
 	/**
 	 * 车辆出场的出口通道名称；取实地通道名称；

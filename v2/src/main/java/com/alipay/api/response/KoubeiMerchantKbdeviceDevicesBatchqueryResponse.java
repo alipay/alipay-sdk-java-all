@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class KoubeiMerchantKbdeviceDevicesBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3295951969958847124L;
+	private static final long serialVersionUID = 2392749792586296549L;
 
 	/** 
 	 * 门店下设备列表

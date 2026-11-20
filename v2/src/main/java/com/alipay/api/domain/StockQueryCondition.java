@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class StockQueryCondition extends AlipayObject {
 
-	private static final long serialVersionUID = 3798826385227148787L;
+	private static final long serialVersionUID = 4425369154131626454L;
 
 	/**
 	 * 库存查询结束时间

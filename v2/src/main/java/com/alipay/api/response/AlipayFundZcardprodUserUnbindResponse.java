@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayFundZcardprodUserUnbindResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8873283616793311329L;
+	private static final long serialVersionUID = 3725124113474957456L;
 
 	
 

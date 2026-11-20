@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PointInstruction extends AlipayObject {
 
-	private static final long serialVersionUID = 3283245352466133662L;
+	private static final long serialVersionUID = 8657854566761547334L;
 
 	/**
 	 * 流水动作

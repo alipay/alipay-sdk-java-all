@@ -11,11 +11,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.trade.subscription.query response.
  * 
  * @author auto create
- * @since 1.0, 2026-10-21 21:27:53
+ * @since 1.0, 2026-11-18 13:17:58
  */
 public class AlipayTradeSubscriptionQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8513783563965173257L;
+	private static final long serialVersionUID = 1838753524646386564L;
 
 	/** 
 	 * null

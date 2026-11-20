@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayMarketingQualificationServiceSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3716927828677934817L;
+	private static final long serialVersionUID = 1191615652724485329L;
 
 	/**
 	 * 幂等号

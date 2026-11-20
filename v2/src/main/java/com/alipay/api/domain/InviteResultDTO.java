@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class InviteResultDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 8678148528871917128L;
+	private static final long serialVersionUID = 8499619587298499228L;
 
 	/**
 	 * （被邀请人）用户唯一标识<br>

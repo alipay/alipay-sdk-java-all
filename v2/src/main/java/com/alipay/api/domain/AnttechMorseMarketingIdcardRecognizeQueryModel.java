@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AnttechMorseMarketingIdcardRecognizeQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3437253488325163218L;
+	private static final long serialVersionUID = 6419166125298584545L;
 
 	/**
 	 * 质检请求唯一标识，与质检接口传入的 request_id 一致；(appId, request_id) 唯一定位一条识别记录。无强制长度校验，建议 ≤64 字符。

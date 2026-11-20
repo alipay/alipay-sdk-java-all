@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceTransportPromotionRecommendQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5251935243894189221L;
+	private static final long serialVersionUID = 7661717338652981363L;
 
 	/**
 	 * 金额，只支持两位小数点的正数

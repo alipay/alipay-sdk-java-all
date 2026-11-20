@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenIotbpaasMerchantorderRefreshResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8379338636315364978L;
+	private static final long serialVersionUID = 1491283415538488847L;
 
 	/** 
 	 * 订单列表

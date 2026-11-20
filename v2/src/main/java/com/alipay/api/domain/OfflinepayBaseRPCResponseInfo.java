@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class OfflinepayBaseRPCResponseInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 3887299935559931867L;
+	private static final long serialVersionUID = 8752976528532815195L;
 
 	/**
 	 * 错误指示器

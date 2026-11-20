@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class KoubeiCateringItemModifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5176171236869913141L;
+	private static final long serialVersionUID = 7784253286667348146L;
 
 	/** 
 	 * 口碑体系内部商品的唯一标识

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayUserAccountZavatarAvatarQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1851517137278346377L;
+	private static final long serialVersionUID = 8156144267356774453L;
 
 	/**
 	 * 数字人形象的版本参数

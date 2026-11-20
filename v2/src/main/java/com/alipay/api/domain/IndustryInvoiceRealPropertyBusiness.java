@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class IndustryInvoiceRealPropertyBusiness extends AlipayObject {
 
-	private static final long serialVersionUID = 4333189489388315271L;
+	private static final long serialVersionUID = 8589951677934529729L;
 
 	/**
 	 * 跨地（市）标志

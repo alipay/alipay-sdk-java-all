@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class KoubeiMarketingDataSceneTravelGetModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7593372962912878186L;
+	private static final long serialVersionUID = 8177287646312413998L;
 
 	/**
 	 * 出行营销场景业务参数

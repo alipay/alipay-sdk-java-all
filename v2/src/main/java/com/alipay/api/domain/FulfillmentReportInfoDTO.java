@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * null
  *
  * @author auto create
- * @since 1.0, 2026-11-06 13:35:42
+ * @since 1.0, 2026-11-18 18:38:00
  */
 public class FulfillmentReportInfoDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 3883636359184295921L;
+	private static final long serialVersionUID = 5184897625846974827L;
 
 	/**
 	 * 文件流OSS上传接口返回的fileId
@@ -35,6 +35,13 @@ public class FulfillmentReportInfoDTO extends AlipayObject {
 	@ApiField("patient_id")
 	private String patientId;
 
+	/**
+	 * 样本编码，
+样本编码和商品信息二选一必填
+	 */
+	@ApiField("sample_code")
+	private String sampleCode;
+
 	public String getFileId() {
 		return this.fileId;
 	}
@@ -54,6 +61,13 @@ public class FulfillmentReportInfoDTO extends AlipayObject {
 	}
 	public void setPatientId(String patientId) {
 		this.patientId = patientId;
+	}
+
+	public String getSampleCode() {
+		return this.sampleCode;
+	}
+	public void setSampleCode(String sampleCode) {
+		this.sampleCode = sampleCode;
 	}
 
 }

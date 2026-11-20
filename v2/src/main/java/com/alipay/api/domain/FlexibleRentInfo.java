@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class FlexibleRentInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6483998966161888212L;
+	private static final long serialVersionUID = 1646599882696173618L;
 
 	/**
 	 * 双周租金,单位:元

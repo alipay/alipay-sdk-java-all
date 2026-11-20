@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayInsSceneInshealthserviceprodMalllabelQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7564232225633481528L;
+	private static final long serialVersionUID = 8772581151145845811L;
 
 	/** 
 	 * 商品标签列表

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class KoubeiCateringPosDishgroupSyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7326641854836212693L;
+	private static final long serialVersionUID = 1663482144636336719L;
 
 	/** 
 	 * 返回对应的组合菜ID

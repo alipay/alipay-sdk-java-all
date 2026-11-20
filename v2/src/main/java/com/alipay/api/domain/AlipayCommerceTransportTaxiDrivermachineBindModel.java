@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceTransportTaxiDrivermachineBindModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3854737325545462241L;
+	private static final long serialVersionUID = 6216935846111319394L;
 
 	/**
 	 * 车牌号

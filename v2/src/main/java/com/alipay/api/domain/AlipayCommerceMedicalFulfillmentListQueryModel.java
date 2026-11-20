@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * SaaS履约单批量查询
  *
  * @author auto create
- * @since 1.0, 2026-11-06 17:44:44
+ * @since 1.0, 2026-11-18 17:32:57
  */
 public class AlipayCommerceMedicalFulfillmentListQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3455777934566975712L;
+	private static final long serialVersionUID = 1372691275371363787L;
 
 	/**
 	 * null

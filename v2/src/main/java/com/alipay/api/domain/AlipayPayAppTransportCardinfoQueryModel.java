@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayPayAppTransportCardinfoQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1547189353235316711L;
+	private static final long serialVersionUID = 7272428423889396583L;
 
 	/**
 	 * 具体查询的子命令

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class OpenFundInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6363847592466488423L;
+	private static final long serialVersionUID = 6568611423239941933L;
 
 	/**
 	 * 预算

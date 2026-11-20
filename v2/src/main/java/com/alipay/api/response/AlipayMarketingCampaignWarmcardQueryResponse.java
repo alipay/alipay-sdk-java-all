@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayMarketingCampaignWarmcardQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3826327376463558498L;
+	private static final long serialVersionUID = 4831533491128516824L;
 
 	/** 
 	 * 是否领过暖心卡

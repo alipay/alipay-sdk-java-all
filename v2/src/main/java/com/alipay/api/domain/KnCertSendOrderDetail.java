@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class KnCertSendOrderDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 5582992133987232257L;
+	private static final long serialVersionUID = 3782811529926494818L;
 
 	/**
 	 * 在此凭证单据下，用户还剩余的有效凭证点数

@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 资金二级商户KYB代进件单取消接口
  *
  * @author auto create
- * @since 1.0, 2025-07-31 17:25:39
+ * @since 1.0, 2026-11-16 20:57:15
  */
 public class AlipayFundExpandindirectOrderCancelModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3167231357116353157L;
+	private static final long serialVersionUID = 2266817289263314491L;
 
 	/**
 	 * 场景码

@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 共享出行行业查询用户芝麻先享签约状态
  *
  * @author auto create
- * @since 1.0, 2026-10-09 10:17:57
+ * @since 1.0, 2026-11-17 19:08:02
  */
 public class AlipayCommerceTransportTrafficshareZhimaQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3399264459481857576L;
+	private static final long serialVersionUID = 8177483576895166246L;
 
 	/**
 	 * 用户设备ID

@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCloudCloudpromoAichatHistoryQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4526719396463679757L;
+	private static final long serialVersionUID = 1112241691348612251L;
 
 	/** 
 	 * 历史对话详情

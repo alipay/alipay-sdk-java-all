@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayMicropayOrderFreezepayurlGetResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3418456859698633459L;
+	private static final long serialVersionUID = 1785158883129153952L;
 
 	/** 
 	 * 支付冻结金的地址

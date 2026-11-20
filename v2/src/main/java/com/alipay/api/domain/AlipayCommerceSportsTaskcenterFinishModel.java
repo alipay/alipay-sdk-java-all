@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceSportsTaskcenterFinishModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4721978414127172622L;
+	private static final long serialVersionUID = 6528211347428994951L;
 
 	/**
 	 * 用户在支付宝APP或服务商小程序选择的城市code

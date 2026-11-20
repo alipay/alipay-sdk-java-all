@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayFundAccountBalanceremindModifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6316993216372135287L;
+	private static final long serialVersionUID = 1479796275148982587L;
 
 	/** 
 	 * 计划版本

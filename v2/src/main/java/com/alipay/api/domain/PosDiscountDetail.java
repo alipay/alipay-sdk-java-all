@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PosDiscountDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 5499551696996257654L;
+	private static final long serialVersionUID = 6717121593182233346L;
 
 	/**
 	 * 活动id

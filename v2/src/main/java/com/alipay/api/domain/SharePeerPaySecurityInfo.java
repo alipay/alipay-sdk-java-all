@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SharePeerPaySecurityInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 8137821651865283587L;
+	private static final long serialVersionUID = 5653644619222631598L;
 
 	/**
 	 * 来源应用

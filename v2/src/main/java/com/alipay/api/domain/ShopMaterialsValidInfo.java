@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ShopMaterialsValidInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 5488375293119985111L;
+	private static final long serialVersionUID = 3675763381162238725L;
 
 	/**
 	 * 物料的nfc芯片id

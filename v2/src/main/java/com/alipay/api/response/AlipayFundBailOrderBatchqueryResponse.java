@@ -16,7 +16,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayFundBailOrderBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3732892924414176431L;
+	private static final long serialVersionUID = 3386672555788184785L;
 
 	/** 
 	 * 入参uid下查询到的保证金主单列表

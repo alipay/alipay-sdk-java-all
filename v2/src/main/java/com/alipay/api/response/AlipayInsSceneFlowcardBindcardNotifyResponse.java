@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayInsSceneFlowcardBindcardNotifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7358972142235426791L;
+	private static final long serialVersionUID = 3446339981886411637L;
 
 	/** 
 	 * 申请单号

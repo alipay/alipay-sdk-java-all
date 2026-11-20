@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class WeightFloor extends AlipayObject {
 
-	private static final long serialVersionUID = 8191719871419572817L;
+	private static final long serialVersionUID = 1177615984374971526L;
 
 	/**
 	 * 层号

@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCloudCloudpromoContractFormInitializeResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7291582653665297937L;
+	private static final long serialVersionUID = 2139282273386489577L;
 
 	/** 
 	 * 最早起租时间(单位 天)

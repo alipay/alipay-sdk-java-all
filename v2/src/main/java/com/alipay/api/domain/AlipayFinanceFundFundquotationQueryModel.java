@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayFinanceFundFundquotationQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5729428218568331647L;
+	private static final long serialVersionUID = 1536553887487386363L;
 
 	/**
 	 * 基金编号：基金产品编号

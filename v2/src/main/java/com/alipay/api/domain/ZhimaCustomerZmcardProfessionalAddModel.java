@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class ZhimaCustomerZmcardProfessionalAddModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7542768472747881735L;
+	private static final long serialVersionUID = 8233514112785951472L;
 
 	/**
 	 * 真实姓名

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCloudCloudbaseDatabaseTaskCancelResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3793825975668393648L;
+	private static final long serialVersionUID = 2529922238698861721L;
 
 	/** 
 	 * 取消任务执行结果

@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class KoubeiAdvertCommissionChannelDeleteModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2438366969812614282L;
+	private static final long serialVersionUID = 6737454898791176456L;
 
 	/**
 	 * 需要删除的渠道ID列表

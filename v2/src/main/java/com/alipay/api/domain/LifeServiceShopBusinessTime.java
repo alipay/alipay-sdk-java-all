@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class LifeServiceShopBusinessTime extends AlipayObject {
 
-	private static final long serialVersionUID = 7861286736393584949L;
+	private static final long serialVersionUID = 4865283598157994468L;
 
 	/**
 	 * 是否24小时营业

@@ -11,7 +11,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: anttech.oceanbase.obglobal.sfleads.modify request
  * 
  * @author auto create
- * @since 1.0, 2026-10-14 18:17:59
+ * @since 1.0, 2026-11-17 12:23:46
  */
 public class AnttechOceanbaseObglobalSfleadsModifyRequest implements AlipayRequest<AnttechOceanbaseObglobalSfleadsModifyResponse> {
 

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CarfinSignInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6113411777123822668L;
+	private static final long serialVersionUID = 3853163733231368782L;
 
 	/**
 	 * 数字签名签名位置

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class LucStoreAddressInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 3394741888683583718L;
+	private static final long serialVersionUID = 5778398278376555162L;
 
 	/**
 	 * 城市编码

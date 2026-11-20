@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class OpenCertifyMetaInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6376988396872949383L;
+	private static final long serialVersionUID = 6356298558345134777L;
 
 	/**
 	 * 设备操作系统类型

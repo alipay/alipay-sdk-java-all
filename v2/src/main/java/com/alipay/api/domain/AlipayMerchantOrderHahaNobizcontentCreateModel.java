@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayMerchantOrderHahaNobizcontentCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1667747621476915185L;
+	private static final long serialVersionUID = 7731136427999975162L;
 
 	/**
 	 * delete

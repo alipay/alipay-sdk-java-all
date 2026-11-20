@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class Liability extends AlipayObject {
 
-	private static final long serialVersionUID = 2569749741128891197L;
+	private static final long serialVersionUID = 8168559535282988525L;
 
 	/**
 	 * 是否投保不计免赔，0-否，1-是

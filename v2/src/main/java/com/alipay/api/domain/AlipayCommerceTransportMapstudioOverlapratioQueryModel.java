@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceTransportMapstudioOverlapratioQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7549584815152193698L;
+	private static final long serialVersionUID = 3811316366953214612L;
 
 	/**
 	 * 城市区域编码，例如南京：320100

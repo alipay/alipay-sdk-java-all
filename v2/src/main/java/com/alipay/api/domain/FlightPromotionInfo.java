@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class FlightPromotionInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6891473851772475435L;
+	private static final long serialVersionUID = 6192773692955331418L;
 
 	/**
 	 * 币种代码

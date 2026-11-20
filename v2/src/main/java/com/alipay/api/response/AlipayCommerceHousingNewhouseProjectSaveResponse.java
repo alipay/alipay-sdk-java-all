@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceHousingNewhouseProjectSaveResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2593539491957539272L;
+	private static final long serialVersionUID = 1787784111311544881L;
 
 	/** 
 	 * 楼盘id

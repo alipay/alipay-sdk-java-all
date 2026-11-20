@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayVoyagerPaymentsCancelModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7222164827381364153L;
+	private static final long serialVersionUID = 6134124448373461296L;
 
 	/**
 	 * voyager授权返回的openId

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceCareerOpenbaseEsignConsultModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2294937746454846485L;
+	private static final long serialVersionUID = 4386371897881444439L;
 
 	/**
 	 * 电子签服务商与晓叶平台约定的能力编码

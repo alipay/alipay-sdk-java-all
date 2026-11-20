@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BkAgentReqInfoDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 7511651875954925422L;
+	private static final long serialVersionUID = 6488475688347119747L;
 
 	/**
 	 * 收单机构在清算组织登记或分配的机构代码

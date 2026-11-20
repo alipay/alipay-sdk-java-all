@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class DtbankActivityAlertConfigInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 8549853888925555492L;
+	private static final long serialVersionUID = 2141926366274284439L;
 
 	/**
 	 * 总剩余预算预警值，单位：分

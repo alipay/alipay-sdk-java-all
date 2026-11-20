@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class TrafficProductInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 5671252631583999841L;
+	private static final long serialVersionUID = 4266156894753164926L;
 
 	/**
 	 * 出发地名称，对于BUS类型该字段必填。

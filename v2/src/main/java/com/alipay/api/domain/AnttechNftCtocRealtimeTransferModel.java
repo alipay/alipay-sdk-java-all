@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AnttechNftCtocRealtimeTransferModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4624976883793586678L;
+	private static final long serialVersionUID = 5587333873956433668L;
 
 	/**
 	 * 藏品上架时间

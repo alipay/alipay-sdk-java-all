@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayPayAppBainaPrizePreconsultResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6263789978184983425L;
+	private static final long serialVersionUID = 8695998779385341326L;
 
 	/** 
 	 * 该字段表示用户是否可下单，true=可以下单，false=不能下单

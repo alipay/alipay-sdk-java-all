@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayInsAutoPointReceiveQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1818638644278228439L;
+	private static final long serialVersionUID = 8512666449527389455L;
 
 	/**
 	 * 车险活动类型编码。

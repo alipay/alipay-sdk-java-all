@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PunishBreakInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 3742546864254535888L;
+	private static final long serialVersionUID = 8851396868431381955L;
 
 	/**
 	 * 法定代表人或负责人姓名

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class OneStepSignDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 8895269395295575892L;
+	private static final long serialVersionUID = 2845365623131417436L;
 
 	/**
 	 * 业务单据唯一回执单号

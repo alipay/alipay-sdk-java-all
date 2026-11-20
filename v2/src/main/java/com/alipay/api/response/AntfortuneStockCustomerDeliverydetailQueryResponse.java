@@ -16,7 +16,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AntfortuneStockCustomerDeliverydetailQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1389545599337947654L;
+	private static final long serialVersionUID = 7341151337696192612L;
 
 	/** 
 	 * 签约协议号（uid在某个机构处的唯一标识）

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayAssetPointVoucherprodBenefittemplateQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2126298899494389379L;
+	private static final long serialVersionUID = 3435853768545729841L;
 
 	/**
 	 * 资产id，即权益模板id，创建权益模板时返回的id

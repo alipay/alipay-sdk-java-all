@@ -7,17 +7,17 @@ import com.alipay.api.internal.mapping.ApiField;
 import com.alipay.api.internal.mapping.ApiListField;
 
 /**
- * 综合评估
+ * 综合评估信息
  *
  * @author auto create
- * @since 1.0, 2026-11-02 22:02:59
+ * @since 1.0, 2026-09-08 17:33:22
  */
 public class ComprehensiveEvaluation extends AlipayObject {
 
-	private static final long serialVersionUID = 3799541252153961617L;
+	private static final long serialVersionUID = 7582285211351143577L;
 
 	/**
-	 * null
+	 * 面试过程行为观察项汇总标签，逗号连接，取值来自检测明细（报告内容数据）
 	 */
 	@ApiListField("abnormal_tags")
 	@ApiField("string")

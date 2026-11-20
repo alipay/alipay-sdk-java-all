@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RequireBean extends AlipayObject {
 
-	private static final long serialVersionUID = 7154694984332646392L;
+	private static final long serialVersionUID = 3466628793586574766L;
 
 	/**
 	 * 提示内容

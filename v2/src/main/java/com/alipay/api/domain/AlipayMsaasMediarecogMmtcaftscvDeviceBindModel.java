@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayMsaasMediarecogMmtcaftscvDeviceBindModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4477475288392153928L;
+	private static final long serialVersionUID = 2663432945633643433L;
 
 	/**
 	 * 柜门类型

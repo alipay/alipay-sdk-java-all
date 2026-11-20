@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceMedicalInsuranceFulfillmenttransitCancelModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4199684981262321519L;
+	private static final long serialVersionUID = 1654466726291919839L;
 
 	/**
 	 * 渠道

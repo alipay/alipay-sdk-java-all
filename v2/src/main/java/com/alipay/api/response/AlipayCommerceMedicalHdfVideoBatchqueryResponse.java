@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceMedicalHdfVideoBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5125728434673137784L;
+	private static final long serialVersionUID = 5647338381113388952L;
 
 	/** 
 	 * null

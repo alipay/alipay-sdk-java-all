@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class MerchantCardTemplatePriceWeekRuleVO extends AlipayObject {
 
-	private static final long serialVersionUID = 3144247918192627449L;
+	private static final long serialVersionUID = 5566783268353696887L;
 
 	/**
 	 * null

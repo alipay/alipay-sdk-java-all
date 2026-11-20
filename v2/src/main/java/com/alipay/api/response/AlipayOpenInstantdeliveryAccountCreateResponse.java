@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenInstantdeliveryAccountCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1438738453832475824L;
+	private static final long serialVersionUID = 1825461832347688396L;
 
 	/** 
 	 * 配送公司账户创建结果列表

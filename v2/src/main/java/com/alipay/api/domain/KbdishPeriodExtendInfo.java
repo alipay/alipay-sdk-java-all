@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class KbdishPeriodExtendInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6691324671938573978L;
+	private static final long serialVersionUID = 7115614336853671232L;
 
 	/**
 	 * 结束日期

@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayUserFlexiblestaffingRiskconsultApplyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4414265966769529435L;
+	private static final long serialVersionUID = 3726622961519989726L;
 
 	/**
 	 * 场景码

@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class ExtractItemScoreInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 5644821442517827865L;
+	private static final long serialVersionUID = 2411351665596235927L;
 
 	/**
 	 * [{"code":"234","score":"99"}]

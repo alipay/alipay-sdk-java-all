@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceNfcmarketingCashbackQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4594251695385982999L;
+	private static final long serialVersionUID = 1553992691241258341L;
 
 	/** 
 	 * 待提现金额允许转为可提现的日期

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class LoanCostDisclosureInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 5379515625488543335L;
+	private static final long serialVersionUID = 6684198753296291669L;
 
 	/**
 	 * 综合服务费率是否有盖帽

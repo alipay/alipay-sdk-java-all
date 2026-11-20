@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayCommerceTransportIntelligentizeOdpredictionCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2394826174282969321L;
+	private static final long serialVersionUID = 7472983292583497726L;
 
 	/**
 	 * 城市码

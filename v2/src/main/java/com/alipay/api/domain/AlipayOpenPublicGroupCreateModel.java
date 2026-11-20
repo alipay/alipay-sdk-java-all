@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayOpenPublicGroupCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8518239827996681269L;
+	private static final long serialVersionUID = 3321572952923461871L;
 
 	/**
 	 * 标签规则，满足该规则的粉丝将被圈定，标签id不能重复

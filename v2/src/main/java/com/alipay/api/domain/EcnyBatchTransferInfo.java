@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class EcnyBatchTransferInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 8654559439159419497L;
+	private static final long serialVersionUID = 1276844526483856996L;
 
 	/**
 	 * 金额，单位：元，精确到小数点后两位

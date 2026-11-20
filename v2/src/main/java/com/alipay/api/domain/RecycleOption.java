@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RecycleOption extends AlipayObject {
 
-	private static final long serialVersionUID = 6466318883312971291L;
+	private static final long serialVersionUID = 4341487443468365639L;
 
 	/**
 	 * 选项code

@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class McBenefitInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1345176829269189375L;
+	private static final long serialVersionUID = 4885786336949788815L;
 
 	/**
 	 * 权益code

@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class MyxiaojinFinanceBudgetApplyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3839465865941355791L;
+	private static final long serialVersionUID = 8721111918476264168L;
 
 	/**
 	 * 申请参数列表

@@ -7,11 +7,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.medical.fulfillment.nurse.sync response.
  * 
  * @author auto create
- * @since 1.0, 2026-11-10 14:12:15
+ * @since 1.0, 2026-11-18 18:02:57
  */
 public class AlipayCommerceMedicalFulfillmentNurseSyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3194383144664485277L;
+	private static final long serialVersionUID = 7683364677848293486L;
 
 	
 

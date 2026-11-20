@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayInsCooperationProductOfflineBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1629338224944323276L;
+	private static final long serialVersionUID = 4552428326529455681L;
 
 	/** 
 	 * 返回给机构的线下产品信息列表

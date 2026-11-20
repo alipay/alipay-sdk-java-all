@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayIserviceCognitiveOcrCarvinQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3678147136556276784L;
+	private static final long serialVersionUID = 6673573123266327861L;
 
 	/**
 	 * 汽车VIN 图片base64 encode内容

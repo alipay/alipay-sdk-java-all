@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayPcreditHuabeiMerchantPsiteCancelModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3268862698197786563L;
+	private static final long serialVersionUID = 5497646422696655725L;
 
 	/**
 	 * 外部请求号

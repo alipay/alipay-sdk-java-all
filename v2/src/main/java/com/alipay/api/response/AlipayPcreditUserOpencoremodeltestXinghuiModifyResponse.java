@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayPcreditUserOpencoremodeltestXinghuiModifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8623473256596528698L;
+	private static final long serialVersionUID = 2778666965165987634L;
 
 	/** 
 	 * 12

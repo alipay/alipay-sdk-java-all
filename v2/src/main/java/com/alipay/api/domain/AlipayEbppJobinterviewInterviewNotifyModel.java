@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEbppJobinterviewInterviewNotifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4163418835317524964L;
+	private static final long serialVersionUID = 6411715287262231889L;
 
 	/**
 	 * 人工审核 AI 面试结果原因，自由文本，不传为空

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayTerminalEdgecloudSimcardNetflowmonitorSyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2822714721547642561L;
+	private static final long serialVersionUID = 2156431929922913888L;
 
 	/** 
 	 * 同步文件所属日期。yyyymmdd或yyyymm

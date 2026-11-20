@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ExpenseConsumeInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 2326312473245352768L;
+	private static final long serialVersionUID = 5735922143986838648L;
 
 	/**
 	 * 企业ID

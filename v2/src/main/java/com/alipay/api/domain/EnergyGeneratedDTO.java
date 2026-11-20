@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class EnergyGeneratedDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 6579171817241458184L;
+	private static final long serialVersionUID = 5316442177981973536L;
 
 	/**
 	 * 能量g数

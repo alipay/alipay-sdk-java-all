@@ -14,7 +14,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayIserviceMindvJobsbyuserQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7747536843176596642L;
+	private static final long serialVersionUID = 2833541754667951779L;
 
 	/** 
 	 * 用户填写的任务id列表

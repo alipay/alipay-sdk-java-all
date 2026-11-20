@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DamagesConsultInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1443957776918729438L;
+	private static final long serialVersionUID = 8823866266239722748L;
 
 	/**
 	 * 是否可以退卡

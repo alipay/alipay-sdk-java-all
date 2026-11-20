@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayMerchantServiceconsultFeedbackSubmitModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4799358624338937244L;
+	private static final long serialVersionUID = 2329441648353536962L;
 
 	/**
 	 * 支付宝侧服务咨询工单号

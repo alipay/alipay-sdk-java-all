@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RentPlanCancelInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4632148143295554464L;
+	private static final long serialVersionUID = 4553329115684334326L;
 
 	/**
 	 * 取消当前分期以及之后的所有分期

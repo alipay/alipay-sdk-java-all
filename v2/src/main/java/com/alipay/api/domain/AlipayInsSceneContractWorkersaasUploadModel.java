@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayInsSceneContractWorkersaasUploadModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7263278331994233826L;
+	private static final long serialVersionUID = 4639148337596525651L;
 
 	/**
 	 * 灵工协议文件列表。

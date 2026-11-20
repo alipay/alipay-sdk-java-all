@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOpenPaysaasTradeeventSendModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2529498677292959481L;
+	private static final long serialVersionUID = 3288572485251743446L;
 
 	/**
 	 * 单位为分，最大值为100000000分

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class WelfareEcoStoreInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1542626113299438323L;
+	private static final long serialVersionUID = 4112838769569463238L;
 
 	/**
 	 * 门店具体位置（中文）

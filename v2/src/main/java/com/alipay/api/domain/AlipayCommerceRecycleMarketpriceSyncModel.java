@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayCommerceRecycleMarketpriceSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5865675224658162773L;
+	private static final long serialVersionUID = 4188788474435194735L;
 
 	/**
 	 * null

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayUserElectronicidMerchantbarcodeCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6876542547133938842L;
+	private static final long serialVersionUID = 1282237913159675583L;
 
 	/** 
 	 * 二维码码串

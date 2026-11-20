@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOpenPublicMenuDataBatchqueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2269483249591199766L;
+	private static final long serialVersionUID = 5514242147387728385L;
 
 	/**
 	 * 数据开始日期，时间格式为 "yyyyMMdd" 。

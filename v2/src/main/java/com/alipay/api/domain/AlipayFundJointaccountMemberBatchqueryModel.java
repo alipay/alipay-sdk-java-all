@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayFundJointaccountMemberBatchqueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2171793411857716436L;
+	private static final long serialVersionUID = 4639489147831519749L;
 
 	/**
 	 * 共同账户ID

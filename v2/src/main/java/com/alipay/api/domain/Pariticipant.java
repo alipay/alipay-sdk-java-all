@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class Pariticipant extends AlipayObject {
 
-	private static final long serialVersionUID = 4661729582624637356L;
+	private static final long serialVersionUID = 3872437237848861835L;
 
 	/**
 	 * 风控主体标识

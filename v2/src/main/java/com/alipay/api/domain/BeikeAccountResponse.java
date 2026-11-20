@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BeikeAccountResponse extends AlipayObject {
 
-	private static final long serialVersionUID = 7347261971164453258L;
+	private static final long serialVersionUID = 3485765923157438652L;
 
 	/**
 	 * 当前操作变化值

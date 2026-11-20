@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCloudCloudrunObjectstorageCacheruleDeleteModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5245547125798265916L;
+	private static final long serialVersionUID = 1864835799135576681L;
 
 	/**
 	 * 内部使用 uiam角色扮演token

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class FundBill extends AlipayObject {
 
-	private static final long serialVersionUID = 2617179227284134141L;
+	private static final long serialVersionUID = 4684243769349193985L;
 
 	/**
 	 * 该支付工具类型所使用的金额

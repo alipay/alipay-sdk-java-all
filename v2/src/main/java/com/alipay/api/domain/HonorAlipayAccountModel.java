@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class HonorAlipayAccountModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1612224295711374588L;
+	private static final long serialVersionUID = 4316582517139979349L;
 
 	/**
 	 * 账号 (掩码)

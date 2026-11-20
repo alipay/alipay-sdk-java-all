@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class RobbyOpenTaskCancelResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7323116717728954776L;
+	private static final long serialVersionUID = 8754412527969733973L;
 
 	
 

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CardQuickServiceDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 5159536892955534111L;
+	private static final long serialVersionUID = 3193649566831184597L;
 
 	/**
 	 * title：卡快捷服务名称

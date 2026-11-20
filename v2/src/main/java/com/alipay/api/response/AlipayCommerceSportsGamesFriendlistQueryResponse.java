@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceSportsGamesFriendlistQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2633329933447651567L;
+	private static final long serialVersionUID = 8481554892994714893L;
 
 	/** 
 	 * 好友信息集合

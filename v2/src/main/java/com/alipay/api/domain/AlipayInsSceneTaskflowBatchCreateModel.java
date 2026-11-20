@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayInsSceneTaskflowBatchCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8751899542758393196L;
+	private static final long serialVersionUID = 2167964951262447123L;
 
 	/**
 	 * 数量

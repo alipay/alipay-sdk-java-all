@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayFundMbpcardGencardQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7282793996211139832L;
+	private static final long serialVersionUID = 4545242888199972883L;
 
 	/**
 	 * 支付宝会员号

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SideloanInstitution extends AlipayObject {
 
-	private static final long serialVersionUID = 3189637377758524684L;
+	private static final long serialVersionUID = 1195885144457822645L;
 
 	/**
 	 * 机构编码

@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 答题环节详情
  *
  * @author auto create
- * @since 1.0, 2026-11-02 22:02:59
+ * @since 1.0, 2026-09-08 17:33:22
  */
 public class QuestionDetails extends AlipayObject {
 
-	private static final long serialVersionUID = 1556772854566518448L;
+	private static final long serialVersionUID = 2228868726985247744L;
 
 	/**
 	 * AI 点评
@@ -23,7 +23,7 @@ public class QuestionDetails extends AlipayObject {
 	private String aiComment;
 
 	/**
-	 * null
+	 * 关联考察维度
 	 */
 	@ApiListField("competency_dimensions")
 	@ApiField("string")
@@ -42,14 +42,14 @@ public class QuestionDetails extends AlipayObject {
 	private String eliminationRuleResult;
 
 	/**
-	 * null
+	 * 追问列表
 	 */
 	@ApiListField("follow_questions")
 	@ApiField("follow_questions")
 	private List<FollowQuestions> followQuestions;
 
 	/**
-	 * null
+	 * 选项列表
 	 */
 	@ApiListField("options")
 	@ApiField("options")

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class ZolozIdentificationCustomerEnrollCancelResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2773335883656444362L;
+	private static final long serialVersionUID = 4837596137231728212L;
 
 	/** 
 	 * 与入参值保持一致

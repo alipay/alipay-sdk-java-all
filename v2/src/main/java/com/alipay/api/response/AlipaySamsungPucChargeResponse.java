@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipaySamsungPucChargeResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2459875917812663232L;
+	private static final long serialVersionUID = 3756722534863456758L;
 
 	/** 
 	 * zhijiefanhui yemian

@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayOpenMiniOrderAnxinitemdeliverBatchqueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2434713983998645568L;
+	private static final long serialVersionUID = 1326957249952181746L;
 
 	/**
 	 * 安心付金额卡卡号

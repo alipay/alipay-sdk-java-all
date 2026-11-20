@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class LoanAccountQueryDetailDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 6456655526491278824L;
+	private static final long serialVersionUID = 3317519167147597645L;
 
 	/**
 	 * 本次操作金额,单位:元

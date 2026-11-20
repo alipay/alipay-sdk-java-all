@@ -9,11 +9,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 语音播报设备激活时间分页查询
  *
  * @author auto create
- * @since 1.0, 2026-09-23 14:33:32
+ * @since 1.0, 2026-11-18 16:00:47
  */
 public class AlipayOfflineProviderBroadcastActivitytimeQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1518977837352157553L;
+	private static final long serialVersionUID = 6121349449728517966L;
 
 	/**
 	 * 设备绑定开始时间与设备绑定结束时间间隔不得超过6个月，并且要么同时为空或者同时不为空

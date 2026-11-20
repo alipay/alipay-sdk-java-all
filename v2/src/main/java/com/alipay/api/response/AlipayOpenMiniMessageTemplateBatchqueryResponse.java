@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenMiniMessageTemplateBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7491712753935219125L;
+	private static final long serialVersionUID = 3522448258688366158L;
 
 	/** 
 	 * 分页页码

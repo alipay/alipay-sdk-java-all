@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AnttechOceanbaseObglobalListcalldetailsBatchqueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3699642536567558278L;
+	private static final long serialVersionUID = 1253129195222782727L;
 
 	/**
 	 * 查询呼叫记录详情列表请求体

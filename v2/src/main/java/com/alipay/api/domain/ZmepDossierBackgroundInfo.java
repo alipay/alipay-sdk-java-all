@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class ZmepDossierBackgroundInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6284431671524268494L;
+	private static final long serialVersionUID = 6488952243411529792L;
 
 	/**
 	 * 企业背景标签

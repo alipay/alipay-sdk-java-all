@@ -16,7 +16,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.commerce.ec.tcn.invoiceapply.upload request
  * 
  * @author auto create
- * @since 1.0, 2026-09-18 19:17:52
+ * @since 1.0, 2026-11-18 10:48:01
  */
 public class AlipayCommerceEcTcnInvoiceapplyUploadRequest implements AlipayUploadRequest<AlipayCommerceEcTcnInvoiceapplyUploadResponse> {
 

@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class PrizeCustomDisplayInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 5364337527483646176L;
+	private static final long serialVersionUID = 5472127941756331373L;
 
 	/**
 	 * 面额单位

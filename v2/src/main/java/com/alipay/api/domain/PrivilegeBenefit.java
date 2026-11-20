@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class PrivilegeBenefit extends AlipayObject {
 
-	private static final long serialVersionUID = 7679173994224668264L;
+	private static final long serialVersionUID = 7368864137156794792L;
 
 	/**
 	 * 权益内容，KV形式

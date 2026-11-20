@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class OcpCloudSqlDumpTaskRes extends AlipayObject {
 
-	private static final long serialVersionUID = 7283223743249579626L;
+	private static final long serialVersionUID = 7145853128392289153L;
 
 	/**
 	 * 实例arn

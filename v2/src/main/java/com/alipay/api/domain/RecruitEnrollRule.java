@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RecruitEnrollRule extends AlipayObject {
 
-	private static final long serialVersionUID = 4124459134662966998L;
+	private static final long serialVersionUID = 4778127577747998665L;
 
 	/**
 	 * 最大数量

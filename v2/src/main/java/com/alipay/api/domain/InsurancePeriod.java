@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class InsurancePeriod extends AlipayObject {
 
-	private static final long serialVersionUID = 1251448936147726221L;
+	private static final long serialVersionUID = 6422586532596687188L;
 
 	/**
 	 * 保障期限，正整数

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MakePriceCards extends AlipayObject {
 
-	private static final long serialVersionUID = 4734271488973688619L;
+	private static final long serialVersionUID = 5522254567743279599L;
 
 	/**
 	 * 定价对象原价

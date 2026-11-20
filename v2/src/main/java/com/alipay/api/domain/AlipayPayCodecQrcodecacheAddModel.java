@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayPayCodecQrcodecacheAddModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5384597729518415641L;
+	private static final long serialVersionUID = 3199128743598829392L;
 
 	/**
 	 * 是否需要gzip压缩

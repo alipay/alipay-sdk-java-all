@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class WaybillInvoice extends AlipayObject {
 
-	private static final long serialVersionUID = 5816617531745186597L;
+	private static final long serialVersionUID = 5555387446518925583L;
 
 	/**
 	 * 即时配送运单金额

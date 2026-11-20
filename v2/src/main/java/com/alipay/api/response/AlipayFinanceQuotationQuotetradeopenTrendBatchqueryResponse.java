@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayFinanceQuotationQuotetradeopenTrendBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1627344322659666722L;
+	private static final long serialVersionUID = 7131781653193674668L;
 
 	/** 
 	 * 个股分时信息

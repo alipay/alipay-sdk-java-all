@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CreditPayTermVO extends AlipayObject {
 
-	private static final long serialVersionUID = 5345881433425654244L;
+	private static final long serialVersionUID = 6331141892388896857L;
 
 	/**
 	 * 期限结束日期

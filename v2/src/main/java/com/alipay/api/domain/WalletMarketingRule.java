@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class WalletMarketingRule extends AlipayObject {
 
-	private static final long serialVersionUID = 6254322151176749166L;
+	private static final long serialVersionUID = 3197363812123747512L;
 
 	/**
 	 * 营销类型

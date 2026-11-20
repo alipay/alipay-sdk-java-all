@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceTransportTaxiDrivercertQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5296865182715192912L;
+	private static final long serialVersionUID = 4214515879294892981L;
 
 	/**
 	 * 认证类型

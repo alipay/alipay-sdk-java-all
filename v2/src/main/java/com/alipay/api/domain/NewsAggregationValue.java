@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class NewsAggregationValue extends AlipayObject {
 
-	private static final long serialVersionUID = 8229456862784681298L;
+	private static final long serialVersionUID = 1763727334797783715L;
 
 	/**
 	 * 聚合结果数量

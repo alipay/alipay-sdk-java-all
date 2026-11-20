@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AntfortuneYebAssetTradeUnfreezeResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5256729246569336185L;
+	private static final long serialVersionUID = 6368795515448926359L;
 
 	/** 
 	 * 订单号

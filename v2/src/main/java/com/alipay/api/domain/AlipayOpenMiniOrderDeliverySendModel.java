@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 订单发货
  *
  * @author auto create
- * @since 1.0, 2025-04-28 11:38:56
+ * @since 1.0, 2026-11-16 20:42:23
  */
 public class AlipayOpenMiniOrderDeliverySendModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7282886968333827813L;
+	private static final long serialVersionUID = 1792643424972438637L;
 
 	/**
 	 * 物流信息列表，由商品类型决定，目前电商购物场景最多传5个，虚拟商品不需要传入
@@ -58,6 +58,12 @@ public class AlipayOpenMiniOrderDeliverySendModel extends AlipayObject {
 	 */
 	@ApiField("user_id")
 	private String userId;
+
+	/**
+	 * 虚拟履约信息
+	 */
+	@ApiField("virtual_info")
+	private VirtualInfoDTO virtualInfo;
 
 	public List<DeliveryInfoDTO> getDeliveryList() {
 		return this.deliveryList;
@@ -106,6 +112,13 @@ public class AlipayOpenMiniOrderDeliverySendModel extends AlipayObject {
 	}
 	public void setUserId(String userId) {
 		this.userId = userId;
+	}
+
+	public VirtualInfoDTO getVirtualInfo() {
+		return this.virtualInfo;
+	}
+	public void setVirtualInfo(VirtualInfoDTO virtualInfo) {
+		this.virtualInfo = virtualInfo;
 	}
 
 }

@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AntMerchantExpandMccQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3124213582826529613L;
+	private static final long serialVersionUID = 3747553619344654426L;
 
 	/** 
 	 * mcc查询信息结果列表

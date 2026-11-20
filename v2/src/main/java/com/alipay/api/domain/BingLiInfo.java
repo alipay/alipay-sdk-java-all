@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BingLiInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 2153386452643473497L;
+	private static final long serialVersionUID = 5584616219267317169L;
 
 	/**
 	 * 病历中患者年龄，如23岁、2个月、23天等

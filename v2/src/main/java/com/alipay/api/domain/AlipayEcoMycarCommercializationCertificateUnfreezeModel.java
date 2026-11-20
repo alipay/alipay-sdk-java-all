@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayEcoMycarCommercializationCertificateUnfreezeModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4356269911556146773L;
+	private static final long serialVersionUID = 3278462192972685685L;
 
 	/**
 	 * 履约门店ID，和锁定的履约门店ID保持一致

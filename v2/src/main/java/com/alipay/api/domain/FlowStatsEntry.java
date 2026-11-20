@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class FlowStatsEntry extends AlipayObject {
 
-	private static final long serialVersionUID = 3265249272726676185L;
+	private static final long serialVersionUID = 1299391931945839824L;
 
 	/**
 	 * 访问量

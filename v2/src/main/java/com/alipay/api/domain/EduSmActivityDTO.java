@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class EduSmActivityDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 4827637633451376112L;
+	private static final long serialVersionUID = 7875559422344295667L;
 
 	/**
 	 * 活动码

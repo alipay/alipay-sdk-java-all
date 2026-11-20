@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayAipayNowpayPurchaseConsultResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5647917596149432376L;
+	private static final long serialVersionUID = 6654279629949233621L;
 
 	/** 
 	 * 收费能力状态

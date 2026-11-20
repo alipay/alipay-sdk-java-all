@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class BoothContentInfoModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5127773121896196594L;
+	private static final long serialVersionUID = 2183693417815828434L;
 
 	/**
 	 * 展台名称

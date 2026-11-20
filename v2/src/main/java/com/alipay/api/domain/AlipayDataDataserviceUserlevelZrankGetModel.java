@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayDataDataserviceUserlevelZrankGetModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3767641994563772729L;
+	private static final long serialVersionUID = 6233834118895611587L;
 
 	/**
 	 * type对应的账号：如手机号-13815869530

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RecomPlan extends AlipayObject {
 
-	private static final long serialVersionUID = 6113517251556854127L;
+	private static final long serialVersionUID = 5851934233881599674L;
 
 	/**
 	 * 投保key关键字

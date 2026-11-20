@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RecycleSendContactInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1583811884268724132L;
+	private static final long serialVersionUID = 2327513999656229144L;
 
 	/**
 	 * 工程师联系方式

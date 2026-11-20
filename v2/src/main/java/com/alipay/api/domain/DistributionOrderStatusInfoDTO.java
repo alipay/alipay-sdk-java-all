@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DistributionOrderStatusInfoDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 3386456984451652986L;
+	private static final long serialVersionUID = 5569267473396182812L;
 
 	/**
 	 * 订单关闭原因

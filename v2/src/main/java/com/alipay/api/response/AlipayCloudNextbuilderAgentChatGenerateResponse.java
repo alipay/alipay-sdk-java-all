@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCloudNextbuilderAgentChatGenerateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7451471318891586443L;
+	private static final long serialVersionUID = 4561632412838242248L;
 
 	/** 
 	 * 返回结果消息体内的具体内容

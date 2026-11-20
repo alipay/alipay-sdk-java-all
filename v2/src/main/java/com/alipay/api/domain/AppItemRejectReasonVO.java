@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AppItemRejectReasonVO extends AlipayObject {
 
-	private static final long serialVersionUID = 3173212182221326176L;
+	private static final long serialVersionUID = 5274113226415869977L;
 
 	/**
 	 * 示例图片url

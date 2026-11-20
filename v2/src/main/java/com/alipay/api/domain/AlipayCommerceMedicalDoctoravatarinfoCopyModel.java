@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceMedicalDoctoravatarinfoCopyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5431554597566935367L;
+	private static final long serialVersionUID = 8486999989932665482L;
 
 	/**
 	 * 智能体id

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.merchant.trade.account.notify request
  * 
  * @author auto create
- * @since 1.0, 2026-08-21 14:06:55
+ * @since 1.0, 2026-11-17 17:23:14
  */
 public class AlipayMerchantTradeAccountNotifyRequest implements AlipayRequest<AlipayMerchantTradeAccountNotifyResponse> {
 

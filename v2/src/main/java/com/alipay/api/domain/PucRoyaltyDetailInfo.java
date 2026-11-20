@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PucRoyaltyDetailInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1781319113131981494L;
+	private static final long serialVersionUID = 7663343658748162825L;
 
 	/**
 	 * 分账金额，单位元

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceMedicalRegisterStopclinicNotifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5389462133123843692L;
+	private static final long serialVersionUID = 4421785679711676722L;
 
 	/**
 	 * 停诊日期，格式: yyyy-MM-dd

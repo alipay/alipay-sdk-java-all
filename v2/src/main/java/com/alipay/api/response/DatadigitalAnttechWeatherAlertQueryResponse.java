@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class DatadigitalAnttechWeatherAlertQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8226774383918877931L;
+	private static final long serialVersionUID = 6486719959874911449L;
 
 	/** 
 	 * null

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class HdfCompletionChunk extends AlipayObject {
 
-	private static final long serialVersionUID = 5214471856111321625L;
+	private static final long serialVersionUID = 1126555143371285621L;
 
 	/**
 	 * 载荷的具体内容结构，JSON。

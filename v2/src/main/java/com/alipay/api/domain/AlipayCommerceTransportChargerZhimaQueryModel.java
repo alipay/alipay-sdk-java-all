@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 查询新能源充电芝麻先享签约状态
  *
  * @author auto create
- * @since 1.0, 2026-09-28 10:57:55
+ * @since 1.0, 2026-11-16 17:27:02
  */
 public class AlipayCommerceTransportChargerZhimaQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3366961628326257465L;
+	private static final long serialVersionUID = 2186599289237312365L;
 
 	/**
 	 * 用户设备ID

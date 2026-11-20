@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOpenAuthOperatorPasswordModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5195362563542399743L;
+	private static final long serialVersionUID = 2484286934151962228L;
 
 	/**
 	 * 新的密码

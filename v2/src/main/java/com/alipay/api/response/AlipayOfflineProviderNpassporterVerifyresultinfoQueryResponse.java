@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOfflineProviderNpassporterVerifyresultinfoQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1279238885248582246L;
+	private static final long serialVersionUID = 5329533148493511123L;
 
 	/** 
 	 * null

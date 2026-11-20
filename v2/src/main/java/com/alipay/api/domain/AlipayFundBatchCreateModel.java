@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 批次下单接口
  *
  * @author auto create
- * @since 1.0, 2026-08-03 17:09:42
+ * @since 1.0, 2026-11-16 21:12:40
  */
 public class AlipayFundBatchCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3648375417255155517L;
+	private static final long serialVersionUID = 4172917172441677534L;
 
 	/**
 	 * 业务场景。不同场景值不同，具体值联系支付宝确认

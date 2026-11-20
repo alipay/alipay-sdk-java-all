@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceOperationTaskbenefitcenterPointModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5469679874117457424L;
+	private static final long serialVersionUID = 4326365584586368331L;
 
 	/**
 	 * 变动积分，以积分为单位

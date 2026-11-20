@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenMiniMarketReceivedConsultResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5624813994995358784L;
+	private static final long serialVersionUID = 7246915787487137618L;
 
 	/** 
 	 * true为已经领过券，false为未领取

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class HotelPromotionDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 4796741661774654449L;
+	private static final long serialVersionUID = 3469655372225878698L;
 
 	/**
 	 * 酒店优惠活动金额

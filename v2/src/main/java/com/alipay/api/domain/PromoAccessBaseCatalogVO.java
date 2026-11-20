@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PromoAccessBaseCatalogVO extends AlipayObject {
 
-	private static final long serialVersionUID = 2186418181373637465L;
+	private static final long serialVersionUID = 7112422225851391617L;
 
 	/**
 	 * 类目节点描述

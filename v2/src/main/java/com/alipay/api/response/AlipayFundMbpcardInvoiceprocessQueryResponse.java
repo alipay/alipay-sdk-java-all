@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayFundMbpcardInvoiceprocessQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6594768848718291361L;
+	private static final long serialVersionUID = 5754517748717685477L;
 
 	/** 
 	 * 发票审核列表

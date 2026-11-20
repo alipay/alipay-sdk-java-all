@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class StudentInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7656226268312295245L;
+	private static final long serialVersionUID = 7522386663198894299L;
 
 	/**
 	 * 学校所在行政区域编码

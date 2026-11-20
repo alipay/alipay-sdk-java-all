@@ -7,11 +7,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.merchant.trade.account.notify response.
  * 
  * @author auto create
- * @since 1.0, 2026-08-21 14:06:55
+ * @since 1.0, 2026-11-17 17:23:14
  */
 public class AlipayMerchantTradeAccountNotifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8831445219874998956L;
+	private static final long serialVersionUID = 1752499497211865199L;
 
 	
 

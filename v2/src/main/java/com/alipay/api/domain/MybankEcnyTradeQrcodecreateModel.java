@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MybankEcnyTradeQrcodecreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7769392452296277521L;
+	private static final long serialVersionUID = 3173641414228468557L;
 
 	/**
 	 * 未设置为不带金额的收款码，设置为带金额的收款码

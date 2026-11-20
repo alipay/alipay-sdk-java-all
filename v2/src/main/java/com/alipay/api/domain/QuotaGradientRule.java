@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class QuotaGradientRule extends AlipayObject {
 
-	private static final long serialVersionUID = 4625798852921272738L;
+	private static final long serialVersionUID = 6767226872567588717L;
 
 	/**
 	 * 芝麻分350-400限额

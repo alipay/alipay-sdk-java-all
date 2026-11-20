@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayContentLiveAnchorResourceAuditModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4648291799361873424L;
+	private static final long serialVersionUID = 5825831742718182865L;
 
 	/**
 	 * 鉴权token

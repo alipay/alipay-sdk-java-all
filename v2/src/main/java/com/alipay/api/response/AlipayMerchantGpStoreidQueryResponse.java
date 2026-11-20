@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayMerchantGpStoreidQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3659644574176463623L;
+	private static final long serialVersionUID = 2389578384775697636L;
 
 	/** 
 	 * 商家店铺id，用于调用神券的业务接口

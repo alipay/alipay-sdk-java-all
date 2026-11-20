@@ -8,11 +8,17 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.trade.saas.order.query response.
  * 
  * @author auto create
- * @since 1.0, 2026-11-13 14:29:11
+ * @since 1.0, 2026-11-18 19:52:59
  */
 public class AlipayTradeSaasOrderQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5227446462274457848L;
+	private static final long serialVersionUID = 1283382469952737472L;
+
+	/** 
+	 * 业务场景，用于多业务同时接入SaaS支付时区分场景，商户可按需使用.
+	 */
+	@ApiField("biz_scene")
+	private String bizScene;
 
 	/** 
 	 * 银行转账实际付款账号。仅在银行转账支付成功且渠道返回该信息时返回。
@@ -115,6 +121,13 @@ public class AlipayTradeSaasOrderQueryResponse extends AlipayResponse {
 	 */
 	@ApiField("trade_status")
 	private String tradeStatus;
+
+	public void setBizScene(String bizScene) {
+		this.bizScene = bizScene;
+	}
+	public String getBizScene( ) {
+		return this.bizScene;
+	}
 
 	public void setBuyerBankAccount(String buyerBankAccount) {
 		this.buyerBankAccount = buyerBankAccount;

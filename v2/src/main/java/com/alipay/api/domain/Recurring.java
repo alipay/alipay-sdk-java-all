@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class Recurring extends AlipayObject {
 
-	private static final long serialVersionUID = 7484716493437156416L;
+	private static final long serialVersionUID = 5242659281673139668L;
 
 	/**
 	 * 订阅周期类型，目前支持DAY跟MONTH

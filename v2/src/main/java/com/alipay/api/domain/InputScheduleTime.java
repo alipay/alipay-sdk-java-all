@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class InputScheduleTime extends AlipayObject {
 
-	private static final long serialVersionUID = 4335883397245342758L;
+	private static final long serialVersionUID = 3117345365584988464L;
 
 	/**
 	 * 车容量

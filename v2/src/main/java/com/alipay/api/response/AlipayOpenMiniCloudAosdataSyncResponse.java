@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenMiniCloudAosdataSyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6227968222111996587L;
+	private static final long serialVersionUID = 3291799178135718957L;
 
 	/** 
 	 * 请求链路标识，用于排查问题

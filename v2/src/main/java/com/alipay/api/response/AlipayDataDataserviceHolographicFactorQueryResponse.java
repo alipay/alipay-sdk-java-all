@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayDataDataserviceHolographicFactorQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5618813184543546595L;
+	private static final long serialVersionUID = 5148761724851689937L;
 
 	/** 
 	 * 参数中文名称:身份证号

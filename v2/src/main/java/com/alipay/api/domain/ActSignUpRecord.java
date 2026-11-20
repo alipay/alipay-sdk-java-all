@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ActSignUpRecord extends AlipayObject {
 
-	private static final long serialVersionUID = 2458498236734476434L;
+	private static final long serialVersionUID = 6166275641941218326L;
 
 	/**
 	 * 活动唯一编码

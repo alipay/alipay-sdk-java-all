@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SubAccountBalanceFreezeOrder extends AlipayObject {
 
-	private static final long serialVersionUID = 8239368232652319943L;
+	private static final long serialVersionUID = 6689396999764619893L;
 
 	/**
 	 * 需要冻结金额，如果可用余额大于冻结金额则冻结

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ChannelPutPlanCrowdDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 2145746824538217919L;
+	private static final long serialVersionUID = 5225522386174593722L;
 
 	/**
 	 * 外部人群码

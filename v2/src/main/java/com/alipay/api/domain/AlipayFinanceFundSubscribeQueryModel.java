@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayFinanceFundSubscribeQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2259526284148411448L;
+	private static final long serialVersionUID = 5747974152592875143L;
 
 	/**
 	 * 查询股票、基金编码

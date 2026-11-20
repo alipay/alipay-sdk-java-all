@@ -14,7 +14,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayMarketingVoucherStockMatchResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4187294625645827284L;
+	private static final long serialVersionUID = 1341224898755239118L;
 
 	/** 
 	 * 已存在券码列表, 已通过创建接口上传的列表

@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 企业码账单开放模型
  *
  * @author auto create
- * @since 1.0, 2025-12-15 16:07:53
+ * @since 1.0, 2026-11-16 14:08:31
  */
 public class EcConsumeInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 3758673556772952242L;
+	private static final long serialVersionUID = 1788334124225977312L;
 
 	/**
 	 * 共同账户ID
@@ -136,7 +136,7 @@ public class EcConsumeInfo extends AlipayObject {
 	private String expenseTypeSubCategory;
 
 	/**
-	 * 账单扩展信息，JsonMap格式，以下信息可组合返回，"SUMMARY_INFO"表示"账单汇总信息"，"MERCHANT_EXTEND_INFO"表示"商户信息"，"TERMINAL_INFO"表示"终端设备信息"，"BENEFIT_INFO"表示"员工优惠信息"，"CONSUMPTION_LOCATION"表示"消费上报位置"，"THIRD_PARTY_PAYMENT_INFO"表示"代收款详情"，"REIMBURSEMENT_INFO"表示"审批单信息"
+	 * 账单扩展信息，JsonMap格式，以下信息可组合返回，"SUMMARY_INFO"表示"账单汇总信息"，"MERCHANT_EXTEND_INFO"表示"商户信息"，"TERMINAL_INFO"表示"终端设备信息"，"BENEFIT_INFO"表示"员工优惠信息"，"CONSUMPTION_LOCATION"表示"消费上报位置"，"THIRD_PARTY_PAYMENT_INFO"表示"代收款详情"，"REIMBURSEMENT_INFO"表示"审批单信息,，"INVOICE_INFO"表示"发票相关信息"
 	 */
 	@ApiField("ext_infos")
 	private String extInfos;

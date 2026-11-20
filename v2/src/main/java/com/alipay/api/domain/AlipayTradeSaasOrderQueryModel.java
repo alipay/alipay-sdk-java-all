@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * saas订单查询
  *
  * @author auto create
- * @since 1.0, 2026-11-13 14:29:11
+ * @since 1.0, 2026-11-18 19:52:59
  */
 public class AlipayTradeSaasOrderQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7631911124859472619L;
+	private static final long serialVersionUID = 2541725637625685461L;
 
 	/**
 	 * SaaS客户ID。传入时用于增强订单归属校验。

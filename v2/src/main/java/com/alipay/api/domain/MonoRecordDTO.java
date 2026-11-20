@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MonoRecordDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 8626431498873826966L;
+	private static final long serialVersionUID = 6264423348741671673L;
 
 	/**
 	 * 通话录音文件名

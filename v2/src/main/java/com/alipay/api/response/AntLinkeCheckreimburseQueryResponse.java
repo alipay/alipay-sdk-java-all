@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AntLinkeCheckreimburseQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5846747885484913878L;
+	private static final long serialVersionUID = 4877286594384885927L;
 
 	/** 
 	 * null

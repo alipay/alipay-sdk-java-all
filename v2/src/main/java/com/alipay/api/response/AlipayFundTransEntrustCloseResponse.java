@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayFundTransEntrustCloseResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3553421618711438235L;
+	private static final long serialVersionUID = 8841127632261627158L;
 
 	/** 
 	 * 该笔委托支付在支付宝系统内部的单据ID

@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceTransportMapstudioOverlapratioTriggerResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4372135491954983397L;
+	private static final long serialVersionUID = 2674372936253195551L;
 
 	
 

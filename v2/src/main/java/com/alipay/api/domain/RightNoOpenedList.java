@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RightNoOpenedList extends AlipayObject {
 
-	private static final long serialVersionUID = 4319543459881471355L;
+	private static final long serialVersionUID = 5127774854468746641L;
 
 	/**
 	 * 赠险标志

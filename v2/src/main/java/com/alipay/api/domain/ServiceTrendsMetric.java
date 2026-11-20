@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ServiceTrendsMetric extends AlipayObject {
 
-	private static final long serialVersionUID = 7488318219632487512L;
+	private static final long serialVersionUID = 7639577441333328477L;
 
 	/**
 	 * 趋势类型

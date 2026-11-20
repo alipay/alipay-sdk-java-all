@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipaySecurityRiskGuardrailsAnswerDetectModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4419621315843528389L;
+	private static final long serialVersionUID = 1253892757628783426L;
 
 	/**
 	 * 当前回答内容，默认最大长度10000个字符。特殊场景20000字符

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCreditAutofinanceVidGetModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7311965469747211817L;
+	private static final long serialVersionUID = 5774777467534376617L;
 
 	/**
 	 * 机构编号

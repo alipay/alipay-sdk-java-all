@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SCardQueryVO extends AlipayObject {
 
-	private static final long serialVersionUID = 4222282892145295917L;
+	private static final long serialVersionUID = 4724741431741171127L;
 
 	/**
 	 * 背景图

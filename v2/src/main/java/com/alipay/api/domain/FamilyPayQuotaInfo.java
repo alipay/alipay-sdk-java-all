@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class FamilyPayQuotaInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4884635985966749483L;
+	private static final long serialVersionUID = 4241797253486772688L;
 
 	/**
 	 * 额度周期：

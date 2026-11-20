@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class MerchantCardTemplateRegionPrice extends AlipayObject {
 
-	private static final long serialVersionUID = 5556166554343314733L;
+	private static final long serialVersionUID = 7337598724473891283L;
 
 	/**
 	 * 市级行政区划码，与省、区编码三选一。

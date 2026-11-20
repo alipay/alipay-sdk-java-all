@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SourceVO extends AlipayObject {
 
-	private static final long serialVersionUID = 1174621554826511942L;
+	private static final long serialVersionUID = 5717624486333995929L;
 
 	/**
 	 * 每小时一个时间段，按该字段分组筛选号源

@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class ZXZExpertFrameworkList extends AlipayObject {
 
-	private static final long serialVersionUID = 4165154676798839715L;
+	private static final long serialVersionUID = 8187317868853588885L;
 
 	/**
 	 * 专家框架列表

@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceTransportTaxiHeatmapQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4322899175833519741L;
+	private static final long serialVersionUID = 5371265797266593759L;
 
 	/** 
 	 * 热力图数据	参见HeatMapData

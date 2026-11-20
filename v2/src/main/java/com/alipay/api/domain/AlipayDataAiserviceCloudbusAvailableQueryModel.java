@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayDataAiserviceCloudbusAvailableQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8787728788568171247L;
+	private static final long serialVersionUID = 8638517555251923927L;
 
 	/**
 	 * 内部服务接口版本号

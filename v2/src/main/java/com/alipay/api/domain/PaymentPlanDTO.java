@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class PaymentPlanDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 3223543553954514476L;
+	private static final long serialVersionUID = 1321123744713655938L;
 
 	/**
 	 * 是否按比例支付

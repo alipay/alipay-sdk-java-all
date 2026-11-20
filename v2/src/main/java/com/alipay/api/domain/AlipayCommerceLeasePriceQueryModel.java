@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceLeasePriceQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3234255555713134954L;
+	private static final long serialVersionUID = 5435973667972928787L;
 
 	/**
 	 * 支付宝平台侧商品ID，是支付宝平台侧商品的唯一标识，后续与平台交互，需要使用该 ID，建议持久化。

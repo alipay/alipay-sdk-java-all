@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RentOrderReceiverAddressInfoDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 7819635449177717865L;
+	private static final long serialVersionUID = 7852477328924195926L;
 
 	/**
 	 * 收货地址信息

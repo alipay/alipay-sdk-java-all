@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceRetailCashbackproductSyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7287958654792966152L;
+	private static final long serialVersionUID = 3694169996554597378L;
 
 	/** 
 	 * 分众返现活动根据product_type和product_id在分众服务侧生成的shan唯一主键

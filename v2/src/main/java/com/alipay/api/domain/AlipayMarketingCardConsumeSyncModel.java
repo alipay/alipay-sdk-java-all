@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayMarketingCardConsumeSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7167549239174983171L;
+	private static final long serialVersionUID = 8217983339999845463L;
 
 	/**
 	 * 用户实际付的现金金额

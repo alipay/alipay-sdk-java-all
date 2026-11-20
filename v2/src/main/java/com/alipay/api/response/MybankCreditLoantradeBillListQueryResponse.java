@@ -14,7 +14,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class MybankCreditLoantradeBillListQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1681837548759969478L;
+	private static final long serialVersionUID = 8437284397571287579L;
 
 	/** 
 	 * 账单详细信息

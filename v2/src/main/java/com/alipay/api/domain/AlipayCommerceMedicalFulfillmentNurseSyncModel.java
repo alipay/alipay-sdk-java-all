@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * ISV同步护士信息给SAAS
  *
  * @author auto create
- * @since 1.0, 2026-11-10 14:12:15
+ * @since 1.0, 2026-11-18 18:02:57
  */
 public class AlipayCommerceMedicalFulfillmentNurseSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8438481615186818384L;
+	private static final long serialVersionUID = 1759952726965673476L;
 
 	/**
 	 * 预计出报告结束时间，示例：2026-06-25 12:30
@@ -36,6 +36,12 @@ public class AlipayCommerceMedicalFulfillmentNurseSyncModel extends AlipayObject
 	 */
 	@ApiField("gender")
 	private String gender;
+
+	/**
+	 * 服务者定位
+	 */
+	@ApiField("location_info")
+	private LocationInfoDTO locationInfo;
 
 	/**
 	 * 护士ID
@@ -72,6 +78,14 @@ public class AlipayCommerceMedicalFulfillmentNurseSyncModel extends AlipayObject
 	 */
 	@ApiField("out_biz_no")
 	private String outBizNo;
+
+	/**
+	 * 1:护士
+2:骑手
+默认为：1
+	 */
+	@ApiField("server_type")
+	private String serverType;
 
 	/**
 	 * SAAS订单ID
@@ -119,6 +133,13 @@ public class AlipayCommerceMedicalFulfillmentNurseSyncModel extends AlipayObject
 		this.gender = gender;
 	}
 
+	public LocationInfoDTO getLocationInfo() {
+		return this.locationInfo;
+	}
+	public void setLocationInfo(LocationInfoDTO locationInfo) {
+		this.locationInfo = locationInfo;
+	}
+
 	public String getNurseId() {
 		return this.nurseId;
 	}
@@ -159,6 +180,13 @@ public class AlipayCommerceMedicalFulfillmentNurseSyncModel extends AlipayObject
 	}
 	public void setOutBizNo(String outBizNo) {
 		this.outBizNo = outBizNo;
+	}
+
+	public String getServerType() {
+		return this.serverType;
+	}
+	public void setServerType(String serverType) {
+		this.serverType = serverType;
 	}
 
 	public String getTradeOrderId() {

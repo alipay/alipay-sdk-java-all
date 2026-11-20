@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BankAuthUserInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7468838661166553247L;
+	private static final long serialVersionUID = 3187627679727219936L;
 
 	/**
 	 * 授权用户的支付宝账号

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayTradeSolutionprodMerchantupgradeApplyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6731927746558782956L;
+	private static final long serialVersionUID = 8484826786639459474L;
 
 	/** 
 	 * 用于直接跳转至用户升级确认页面

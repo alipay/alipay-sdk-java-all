@@ -7,11 +7,17 @@ import com.alipay.api.internal.mapping.ApiField;
  * AI付代买委托信息
  *
  * @author auto create
- * @since 1.0, 2026-10-26 17:33:01
+ * @since 1.0, 2026-11-17 20:13:00
  */
 public class DelegationParams extends AlipayObject {
 
-	private static final long serialVersionUID = 8419244937921596931L;
+	private static final long serialVersionUID = 1234797737565691433L;
+
+	/**
+	 * 千问云机id
+	 */
+	@ApiField("acpid")
+	private String acpid;
 
 	/**
 	 * 对AI付代买委托意图做描述
@@ -56,6 +62,18 @@ public class DelegationParams extends AlipayObject {
 	private String firstDeductTime;
 
 	/**
+	 * 商品图片链接
+	 */
+	@ApiField("goods_logo")
+	private String goodsLogo;
+
+	/**
+	 * 商品名称
+	 */
+	@ApiField("goods_name")
+	private String goodsName;
+
+	/**
 	 * 商品 SKU 信息
 	 */
 	@ApiField("goods_sku_info")
@@ -68,10 +86,28 @@ public class DelegationParams extends AlipayObject {
 	private String maxTotalAmount;
 
 	/**
+	 * 商户名称
+	 */
+	@ApiField("merchant_name")
+	private String merchantName;
+
+	/**
+	 * 应用包名，用于查询对应应用名称
+	 */
+	@ApiField("package_name")
+	private String packageName;
+
+	/**
 	 * A付委托代码运营信息
 	 */
 	@ApiField("pay_operation_info")
 	private String payOperationInfo;
+
+	/**
+	 * 商品数量
+	 */
+	@ApiField("quantity")
+	private Long quantity;
 
 	/**
 	 * AI委托授权单次限额，币种为人民币，金额为元
@@ -103,6 +139,13 @@ public class DelegationParams extends AlipayObject {
 	 */
 	@ApiField("validity_start_time")
 	private String validityStartTime;
+
+	public String getAcpid() {
+		return this.acpid;
+	}
+	public void setAcpid(String acpid) {
+		this.acpid = acpid;
+	}
 
 	public String getDelegationDesc() {
 		return this.delegationDesc;
@@ -153,6 +196,20 @@ public class DelegationParams extends AlipayObject {
 		this.firstDeductTime = firstDeductTime;
 	}
 
+	public String getGoodsLogo() {
+		return this.goodsLogo;
+	}
+	public void setGoodsLogo(String goodsLogo) {
+		this.goodsLogo = goodsLogo;
+	}
+
+	public String getGoodsName() {
+		return this.goodsName;
+	}
+	public void setGoodsName(String goodsName) {
+		this.goodsName = goodsName;
+	}
+
 	public String getGoodsSkuInfo() {
 		return this.goodsSkuInfo;
 	}
@@ -167,11 +224,32 @@ public class DelegationParams extends AlipayObject {
 		this.maxTotalAmount = maxTotalAmount;
 	}
 
+	public String getMerchantName() {
+		return this.merchantName;
+	}
+	public void setMerchantName(String merchantName) {
+		this.merchantName = merchantName;
+	}
+
+	public String getPackageName() {
+		return this.packageName;
+	}
+	public void setPackageName(String packageName) {
+		this.packageName = packageName;
+	}
+
 	public String getPayOperationInfo() {
 		return this.payOperationInfo;
 	}
 	public void setPayOperationInfo(String payOperationInfo) {
 		this.payOperationInfo = payOperationInfo;
+	}
+
+	public Long getQuantity() {
+		return this.quantity;
+	}
+	public void setQuantity(Long quantity) {
+		this.quantity = quantity;
 	}
 
 	public String getQuotaAmount() {

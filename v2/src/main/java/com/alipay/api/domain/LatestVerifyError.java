@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class LatestVerifyError extends AlipayObject {
 
-	private static final long serialVersionUID = 4446662524936492636L;
+	private static final long serialVersionUID = 8569344548936482978L;
 
 	/**
 	 * 支付宝账号未实名认证

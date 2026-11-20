@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ZMGOObligationConfig extends AlipayObject {
 
-	private static final long serialVersionUID = 4218419127149382256L;
+	private static final long serialVersionUID = 2445547194972417746L;
 
 	/**
 	 * 芝麻GO管理页做任务按钮对应链接

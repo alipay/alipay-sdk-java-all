@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class MybankCreditSceneprodPrepaymentApplyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3886164475479853875L;
+	private static final long serialVersionUID = 1692428994242956563L;
 
 	/** 
 	 * 是否可以提前还款

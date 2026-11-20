@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class KbExtItemInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 2185581983469789648L;
+	private static final long serialVersionUID = 2568647348274262691L;
 
 	/**
 	 * 品牌信息（目前支持3级品牌）

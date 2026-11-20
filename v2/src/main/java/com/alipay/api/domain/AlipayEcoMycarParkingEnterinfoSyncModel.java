@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEcoMycarParkingEnterinfoSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1837245437322667662L;
+	private static final long serialVersionUID = 1343791158739149719L;
 
 	/**
 	 * 是否启用车牌代扣状态查询功能，true为启用，false为停用

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CloudbusTransitItem extends AlipayObject {
 
-	private static final long serialVersionUID = 5376885755182937425L;
+	private static final long serialVersionUID = 4196629919657147297L;
 
 	/**
 	 * 月份

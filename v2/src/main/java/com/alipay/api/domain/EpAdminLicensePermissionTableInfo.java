@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class EpAdminLicensePermissionTableInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 8361254684147178326L;
+	private static final long serialVersionUID = 4192684492575871958L;
 
 	/**
 	 * 审批类别

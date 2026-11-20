@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOpenIotmbsFacedbDeleteModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2387174643972975426L;
+	private static final long serialVersionUID = 8413476349757892354L;
 
 	/**
 	 * 人脸ID

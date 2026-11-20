@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCloudCloudbaseHttpaccessDomainCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1533985628628737968L;
+	private static final long serialVersionUID = 4279481194422852678L;
 
 	/**
 	 * 小程序id

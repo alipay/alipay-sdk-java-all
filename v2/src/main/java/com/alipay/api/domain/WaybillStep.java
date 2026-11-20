@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class WaybillStep extends AlipayObject {
 
-	private static final long serialVersionUID = 3876974122353461328L;
+	private static final long serialVersionUID = 3244729391972955576L;
 
 	/**
 	 * 城市

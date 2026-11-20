@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayInsAutoAutoinsprodPolicyApplyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7771275699693952871L;
+	private static final long serialVersionUID = 3699248323155222289L;
 
 	/** 
 	 * 车险询价申请号

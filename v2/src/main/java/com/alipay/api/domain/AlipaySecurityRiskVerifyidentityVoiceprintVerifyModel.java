@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipaySecurityRiskVerifyidentityVoiceprintVerifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6454559265481632494L;
+	private static final long serialVersionUID = 3438998461978641351L;
 
 	/**
 	 * base64加密后的语音数据字符串

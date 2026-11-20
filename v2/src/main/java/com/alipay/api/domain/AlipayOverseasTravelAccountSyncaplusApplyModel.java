@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayOverseasTravelAccountSyncaplusApplyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3241147135451191432L;
+	private static final long serialVersionUID = 1449169138773415859L;
 
 	/**
 	 * AplusOwner的邮箱

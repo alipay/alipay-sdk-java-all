@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class LimitDayInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 5656785258964798154L;
+	private static final long serialVersionUID = 2385781265664465328L;
 
 	/**
 	 * 周一到周日可用列表。设置卡的可用时间段，按周维度设置

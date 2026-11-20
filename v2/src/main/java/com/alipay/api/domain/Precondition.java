@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class Precondition extends AlipayObject {
 
-	private static final long serialVersionUID = 8758824357462574291L;
+	private static final long serialVersionUID = 6613161533264818869L;
 
 	/**
 	 * 等价关系

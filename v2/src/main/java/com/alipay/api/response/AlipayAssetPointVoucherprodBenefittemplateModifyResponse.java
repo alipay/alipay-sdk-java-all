@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayAssetPointVoucherprodBenefittemplateModifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1413458397376162799L;
+	private static final long serialVersionUID = 6264354427161213614L;
 
 	/** 
 	 * 修改后模版的过期时间

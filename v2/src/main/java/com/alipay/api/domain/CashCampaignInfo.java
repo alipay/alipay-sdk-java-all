@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CashCampaignInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 2135878556999531123L;
+	private static final long serialVersionUID = 8514685577662235719L;
 
 	/**
 	 * 活动状态

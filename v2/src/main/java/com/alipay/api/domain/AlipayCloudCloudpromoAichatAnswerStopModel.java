@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCloudCloudpromoAichatAnswerStopModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8353384281881391781L;
+	private static final long serialVersionUID = 3214332864912933418L;
 
 	/**
 	 * 请求唯一标识，该字段由问答接口返回

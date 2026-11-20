@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * saleforce更新商机接口
  *
  * @author auto create
- * @since 1.0, 2026-10-14 18:17:59
+ * @since 1.0, 2026-11-17 12:23:46
  */
 public class AnttechOceanbaseObglobalSfleadsModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2392716419663137256L;
+	private static final long serialVersionUID = 7833996923287157422L;
 
 	/**
 	 * 提供给saleforce更新商机接口的入参

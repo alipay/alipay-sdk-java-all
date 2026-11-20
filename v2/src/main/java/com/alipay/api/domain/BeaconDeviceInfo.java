@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BeaconDeviceInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 3877482526431361161L;
+	private static final long serialVersionUID = 3179745452511858785L;
 
 	/**
 	 * 设备类型

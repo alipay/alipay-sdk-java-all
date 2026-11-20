@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class IsvCommissionInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 3266313887739253796L;
+	private static final long serialVersionUID = 5782518152495953933L;
 
 	/**
 	 * 合作伙伴(一级角色)抽佣信息

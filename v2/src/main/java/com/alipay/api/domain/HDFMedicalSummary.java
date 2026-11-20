@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class HDFMedicalSummary extends AlipayObject {
 
-	private static final long serialVersionUID = 1347111281433664858L;
+	private static final long serialVersionUID = 3116145223832376799L;
 
 	/**
 	 * diacrisis初步诊断

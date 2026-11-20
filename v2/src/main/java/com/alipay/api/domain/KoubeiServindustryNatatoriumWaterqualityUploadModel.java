@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class KoubeiServindustryNatatoriumWaterqualityUploadModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7419775123319225153L;
+	private static final long serialVersionUID = 3776814724414213311L;
 
 	/**
 	 * ISV的插件ID

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceRecycleInstshopQrcodeConsultResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1383374851786646947L;
+	private static final long serialVersionUID = 6823386817781241564L;
 
 	/** 
 	 * 支付宝线下门店扫码创单承接页URL

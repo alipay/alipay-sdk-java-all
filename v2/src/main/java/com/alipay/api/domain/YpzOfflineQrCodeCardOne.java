@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class YpzOfflineQrCodeCardOne extends AlipayObject {
 
-	private static final long serialVersionUID = 3333818159313913962L;
+	private static final long serialVersionUID = 3262543498574423314L;
 
 	/**
 	 * 图片URL

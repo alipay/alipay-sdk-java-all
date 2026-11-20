@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class FraudData extends AlipayObject {
 
-	private static final long serialVersionUID = 8498838693645956955L;
+	private static final long serialVersionUID = 3392539177458919319L;
 
 	/**
 	 * 设备id

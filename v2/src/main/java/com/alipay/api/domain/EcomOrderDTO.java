@@ -11,11 +11,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 场景开放平台电商订单模型
  *
  * @author auto create
- * @since 1.0, 2025-03-19 16:08:56
+ * @since 1.0, 2026-11-18 11:10:01
  */
 public class EcomOrderDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 6447278671543577492L;
+	private static final long serialVersionUID = 6617744951263974759L;
 
 	/**
 	 * 实际支付金额，单位：分
@@ -125,6 +125,13 @@ public class EcomOrderDTO extends AlipayObject {
 	 */
 	@ApiField("itineraries")
 	private InsTransportItineraryDTO itineraries;
+
+	/**
+	 * 行程列表(原有的itineraries字段,openapi定义的是object类型,当前openapi会对类型进行强校验,新增接口无法通过，因此新增list类型字段)
+	 */
+	@ApiListField("itinerary_list")
+	@ApiField("ins_transport_itinerary_d_t_o")
+	private List<InsTransportItineraryDTO> itineraryList;
 
 	/**
 	 * 出租人
@@ -360,6 +367,13 @@ public class EcomOrderDTO extends AlipayObject {
 	}
 	public void setItineraries(InsTransportItineraryDTO itineraries) {
 		this.itineraries = itineraries;
+	}
+
+	public List<InsTransportItineraryDTO> getItineraryList() {
+		return this.itineraryList;
+	}
+	public void setItineraryList(List<InsTransportItineraryDTO> itineraryList) {
+		this.itineraryList = itineraryList;
 	}
 
 	public InsOpenUserDTO getLeaser() {

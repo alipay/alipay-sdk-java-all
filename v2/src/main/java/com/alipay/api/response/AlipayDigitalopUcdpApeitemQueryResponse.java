@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayDigitalopUcdpApeitemQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8732781624542412358L;
+	private static final long serialVersionUID = 1874815146529172269L;
 
 	/** 
 	 * 可推荐的商品总数

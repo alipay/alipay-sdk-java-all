@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 医保支付预咨询接口
  *
  * @author auto create
- * @since 1.0, 2025-05-26 16:08:30
+ * @since 1.0, 2026-11-18 19:27:24
  */
 public class AlipayCommerceMedicalPaymentPreconsultModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6491161474686411838L;
+	private static final long serialVersionUID = 2769919219955911489L;
 
 	/**
 	 * 支付金额,单位：元，精确到分。商保支付场景必选
@@ -56,7 +56,7 @@ public class AlipayCommerceMedicalPaymentPreconsultModel extends AlipayObject {
 	private String userCertNo;
 
 	/**
-	 * 当传入了证件号时，用来判断证件号类型，本期只支持身份证号
+	 * 当传入了证件号时，用来判断证件号类型，本人支持身份证号、港澳台居民通行证、港澳台居民居住证、外国人永久居留证，亲情支付只支持身份证号
 	 */
 	@ApiField("user_cert_type")
 	private String userCertType;

@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MemberWalletBalanceDetailVO extends AlipayObject {
 
-	private static final long serialVersionUID = 2618974157241218777L;
+	private static final long serialVersionUID = 5564176319376563687L;
 
 	/**
 	 * 权益金变更金额（单位：元）

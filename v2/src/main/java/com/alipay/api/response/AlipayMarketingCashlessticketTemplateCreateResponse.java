@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayMarketingCashlessticketTemplateCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4669772333119659124L;
+	private static final long serialVersionUID = 4478494197926542452L;
 
 	/** 
 	 * 票模板id

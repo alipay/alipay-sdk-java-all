@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CreativeStyle extends AlipayObject {
 
-	private static final long serialVersionUID = 3669711877612433485L;
+	private static final long serialVersionUID = 7292878969341564714L;
 
 	/**
 	 * 查询出的风格id

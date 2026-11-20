@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceMedicalHealthcaPrescriptionpicApproveResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8566267399894838756L;
+	private static final long serialVersionUID = 3431629711347125224L;
 
 	/** 
 	 * 加签完成的图片的AFTS的fileId

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PBCScanParam extends AlipayObject {
 
-	private static final long serialVersionUID = 7896854424958592714L;
+	private static final long serialVersionUID = 1854564626132969359L;
 
 	/**
 	 * 证件信息

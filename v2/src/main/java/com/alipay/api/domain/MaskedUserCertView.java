@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MaskedUserCertView extends AlipayObject {
 
-	private static final long serialVersionUID = 2561299728384972311L;
+	private static final long serialVersionUID = 7329862343745226742L;
 
 	/**
 	 * 是否通过实名认证， 是 - T； 否 - F

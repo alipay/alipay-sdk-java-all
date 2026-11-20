@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 交易订单查询计收费接口
  *
  * @author auto create
- * @since 1.0, 2022-03-30 10:15:29
+ * @since 1.0, 2026-11-16 21:00:42
  */
 public class AlipayEcoCityserviceExtOrdercompleteQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1325718151429841135L;
+	private static final long serialVersionUID = 1368469122346524671L;
 
 	/**
 	 * order_type，必填字段，枚举可数。枚举值 '1' 代表正向收费订单，'2' 代表逆向退费订单，由调用方根据业务数据填写。

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceGasOrderSyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7144644753414196254L;
+	private static final long serialVersionUID = 8544543449858694318L;
 
 	/** 
 	 * 同步成功或失败

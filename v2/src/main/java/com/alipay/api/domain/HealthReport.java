@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class HealthReport extends AlipayObject {
 
-	private static final long serialVersionUID = 1263339241576492967L;
+	private static final long serialVersionUID = 7468213247385876485L;
 
 	/**
 	 * 年龄

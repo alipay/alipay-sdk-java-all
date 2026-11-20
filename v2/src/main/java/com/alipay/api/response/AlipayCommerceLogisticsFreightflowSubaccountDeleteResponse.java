@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceLogisticsFreightflowSubaccountDeleteResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3135857581169334257L;
+	private static final long serialVersionUID = 4425218444124569128L;
 
 	/** 
 	 * 销户是否完成

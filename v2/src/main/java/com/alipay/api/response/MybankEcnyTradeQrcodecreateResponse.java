@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class MybankEcnyTradeQrcodecreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2234968646679226668L;
+	private static final long serialVersionUID = 3537485999466269865L;
 
 	/** 
 	 * 商户ID

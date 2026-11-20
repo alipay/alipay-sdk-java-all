@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RegressionPrivate extends AlipayObject {
 
-	private static final long serialVersionUID = 2216557322188423868L;
+	private static final long serialVersionUID = 4638764263462754329L;
 
 	/**
 	 * 1

@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayCommerceMerchantcardTailpaymentModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6684929485241534422L;
+	private static final long serialVersionUID = 3289681767454262521L;
 
 	/**
 	 * 二维码有效时间.单位：小时

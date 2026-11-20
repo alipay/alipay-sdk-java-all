@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AxfCardBindInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4137737775119548666L;
+	private static final long serialVersionUID = 2361692215648657494L;
 
 	/**
 	 * 绑卡状态

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayDigitalmgmtLandcoreLandcoretpspCbbpmSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6253622759474462655L;
+	private static final long serialVersionUID = 6164585545585335949L;
 
 	/**
 	 * 流程唯一标识

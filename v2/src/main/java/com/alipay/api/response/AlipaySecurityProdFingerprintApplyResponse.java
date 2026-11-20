@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipaySecurityProdFingerprintApplyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7682461757634186853L;
+	private static final long serialVersionUID = 3878762191891891245L;
 
 	/** 
 	 * IFAA标准中的校验类型，目前1为指纹

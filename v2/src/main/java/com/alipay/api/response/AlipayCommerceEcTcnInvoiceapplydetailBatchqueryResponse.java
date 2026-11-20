@@ -9,11 +9,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.ec.tcn.invoiceapplydetail.batchquery response.
  * 
  * @author auto create
- * @since 1.0, 2026-09-18 17:37:54
+ * @since 1.0, 2026-11-18 10:48:00
  */
 public class AlipayCommerceEcTcnInvoiceapplydetailBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4457877218418882634L;
+	private static final long serialVersionUID = 3836944511154452363L;
 
 	/** 
 	 * 开票申请明细

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DatadigitalFincloudGeneralsaasFaceVerificationQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4256424932748477232L;
+	private static final long serialVersionUID = 4414385245131333171L;
 
 	/**
 	 * 填入人脸核身初始化阶段获取到的certify_id

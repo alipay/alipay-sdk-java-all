@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MenuBean extends AlipayObject {
 
-	private static final long serialVersionUID = 1872269218874646495L;
+	private static final long serialVersionUID = 5567931157395217423L;
 
 	/**
 	 * 类目ID

@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 直付通场景传入的二级商户信息
  *
  * @author auto create
- * @since 1.0, 2026-11-09 17:39:53
+ * @since 1.0, 2026-11-16 17:32:58
  */
 public class SubMerchantInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4471134653813375987L;
+	private static final long serialVersionUID = 5277592724299825858L;
 
 	/**
 	 * 二级商户进件的smid信息,取自支付宝开放平台进件中的二级商户对应信息

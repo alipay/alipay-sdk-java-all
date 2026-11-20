@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayDataAntsycmCrowserviceQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6686798685355397341L;
+	private static final long serialVersionUID = 3579281117592311313L;
 
 	/** 
 	 * is_exist_in_crowd:查询用户是否存在于人群中 

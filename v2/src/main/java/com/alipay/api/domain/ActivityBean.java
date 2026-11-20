@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ActivityBean extends AlipayObject {
 
-	private static final long serialVersionUID = 4745243289846486843L;
+	private static final long serialVersionUID = 1571284231116856595L;
 
 	/**
 	 * 活动ID

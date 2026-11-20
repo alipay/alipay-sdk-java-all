@@ -9,11 +9,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 医疗移动支付场景创单
  *
  * @author auto create
- * @since 1.0, 2026-11-09 17:39:53
+ * @since 1.0, 2026-11-16 17:32:58
  */
 public class AlipayCommerceMedicalTradeDirectCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5419421111387391175L;
+	private static final long serialVersionUID = 4313555479726295787L;
 
 	/**
 	 * 蚂蚁健康用户的openId
@@ -38,6 +38,12 @@ public class AlipayCommerceMedicalTradeDirectCreateModel extends AlipayObject {
 	 */
 	@ApiField("channel_code")
 	private String channelCode;
+
+	/**
+	 * 创单扩展字段
+	 */
+	@ApiField("ext_info")
+	private CreateOrderExtInfo extInfo;
 
 	/**
 	 * 发起创单时间
@@ -137,6 +143,13 @@ public class AlipayCommerceMedicalTradeDirectCreateModel extends AlipayObject {
 	}
 	public void setChannelCode(String channelCode) {
 		this.channelCode = channelCode;
+	}
+
+	public CreateOrderExtInfo getExtInfo() {
+		return this.extInfo;
+	}
+	public void setExtInfo(CreateOrderExtInfo extInfo) {
+		this.extInfo = extInfo;
 	}
 
 	public Date getGmtOutCreate() {

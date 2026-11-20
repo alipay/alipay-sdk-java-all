@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SecondaryPartnerInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7669976597343363432L;
+	private static final long serialVersionUID = 2352188635355534583L;
 
 	/**
 	 * 参与方的唯一标识

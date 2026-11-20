@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayFundCouponOperationQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6825188283455829726L;
+	private static final long serialVersionUID = 2375985757133331342L;
 
 	/** 
 	 * 该支付宝操作流水操作金额，单位为：元（人民币）

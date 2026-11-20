@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SchoolCard extends AlipayObject {
 
-	private static final long serialVersionUID = 2756531362925116838L;
+	private static final long serialVersionUID = 6356952784863686869L;
 
 	/**
 	 * 学生姓名

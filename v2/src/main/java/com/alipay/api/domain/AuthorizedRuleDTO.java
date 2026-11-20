@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AuthorizedRuleDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 5546459232473756479L;
+	private static final long serialVersionUID = 2761315918472176454L;
 
 	/**
 	 * 授权商户列表

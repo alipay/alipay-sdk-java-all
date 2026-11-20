@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayBossProdAntlegalchainMultipartyModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7614523114921197861L;
+	private static final long serialVersionUID = 6596915692586996169L;
 
 	/**
 	 * 发起签约接口返回的baseDataId

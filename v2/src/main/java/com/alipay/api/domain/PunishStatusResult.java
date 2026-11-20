@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PunishStatusResult extends AlipayObject {
 
-	private static final long serialVersionUID = 4438851779334679742L;
+	private static final long serialVersionUID = 5287966727769658564L;
 
 	/**
 	 * 需求code

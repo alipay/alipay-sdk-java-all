@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOfflineProviderCollaborateTaskPullModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6748955897443358591L;
+	private static final long serialVersionUID = 1666414972998732662L;
 
 	/**
 	 * 单次拉取查询的任务数量，默认 100。

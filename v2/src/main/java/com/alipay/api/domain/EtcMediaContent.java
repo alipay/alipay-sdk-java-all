@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class EtcMediaContent extends AlipayObject {
 
-	private static final long serialVersionUID = 7785266635284377371L;
+	private static final long serialVersionUID = 8128422244277374153L;
 
 	/**
 	 * "VIO_IDCARD_FRONT":"车主身份证正面照"

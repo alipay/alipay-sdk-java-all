@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class KoubeiRetailWmsInboundorderConfirmModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1235464899877328782L;
+	private static final long serialVersionUID = 2845714742376985338L;
 
 	/**
 	 * 入库通知单号

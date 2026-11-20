@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class EpOperationAbnormalInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 2361743256687879664L;
+	private static final long serialVersionUID = 1823189237132778937L;
 
 	/**
 	 * 作出决定机关列入

@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class ZhimaOpenAppHylabeltwoQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7485555669784336262L;
+	private static final long serialVersionUID = 6892636234243227612L;
 
 	/** 
 	 * 行业分类概率列表

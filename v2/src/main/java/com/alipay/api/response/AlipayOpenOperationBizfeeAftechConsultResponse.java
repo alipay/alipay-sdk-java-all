@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenOperationBizfeeAftechConsultResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7837732412686516343L;
+	private static final long serialVersionUID = 6796671418921169185L;
 
 	/** 
 	 * 收费项计价结果列表（List<POJO>的JSON对象）

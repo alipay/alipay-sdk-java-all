@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class NewsfeedLabelInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 3713151646638787892L;
+	private static final long serialVersionUID = 7322929983595546273L;
 
 	/**
 	 * 根据主谓宾的格式生成动态的标题，此字段为谓语

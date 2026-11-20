@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class InterTradeApprovalWorkflowOperateLogVO extends AlipayObject {
 
-	private static final long serialVersionUID = 4648233273357183243L;
+	private static final long serialVersionUID = 7833152823413884159L;
 
 	/**
 	 * 节点业务类型

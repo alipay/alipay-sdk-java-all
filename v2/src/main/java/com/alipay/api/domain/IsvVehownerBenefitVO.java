@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class IsvVehownerBenefitVO extends AlipayObject {
 
-	private static final long serialVersionUID = 4363114895111781357L;
+	private static final long serialVersionUID = 3141724282228573755L;
 
 	/**
 	 * 副标题

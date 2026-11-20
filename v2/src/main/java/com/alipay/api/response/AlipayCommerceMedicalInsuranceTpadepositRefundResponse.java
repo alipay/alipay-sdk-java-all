@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceMedicalInsuranceTpadepositRefundResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1628138873798492987L;
+	private static final long serialVersionUID = 6331532449819549251L;
 
 	
 

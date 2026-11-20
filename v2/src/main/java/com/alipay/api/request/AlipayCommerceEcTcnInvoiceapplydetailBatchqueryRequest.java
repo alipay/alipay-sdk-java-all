@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.commerce.ec.tcn.invoiceapplydetail.batchquery request
  * 
  * @author auto create
- * @since 1.0, 2026-09-18 17:37:54
+ * @since 1.0, 2026-11-18 10:48:00
  */
 public class AlipayCommerceEcTcnInvoiceapplydetailBatchqueryRequest implements AlipayRequest<AlipayCommerceEcTcnInvoiceapplydetailBatchqueryResponse> {
 

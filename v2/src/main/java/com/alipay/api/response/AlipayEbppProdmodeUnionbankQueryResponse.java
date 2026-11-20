@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayEbppProdmodeUnionbankQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8759722415564275113L;
+	private static final long serialVersionUID = 5384186789281458146L;
 
 	/** 
 	 * 银联编号

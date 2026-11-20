@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayVoyagerMarketingConsultModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3557353146822289794L;
+	private static final long serialVersionUID = 1877913637658155429L;
 
 	/**
 	 * 下单时间

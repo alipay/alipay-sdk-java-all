@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipaySocialBaseBcGroupQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1695426385794421865L;
+	private static final long serialVersionUID = 8422413269539451562L;
 
 	/**
 	 * 支付宝商家聊天群的群id

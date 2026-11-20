@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AgentStatisticDataItemOpenVO extends AlipayObject {
 
-	private static final long serialVersionUID = 3726239649134343356L;
+	private static final long serialVersionUID = 8724641542828893215L;
 
 	/**
 	 * 统计数量结果

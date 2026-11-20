@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CareerOpenBaseIntentionLadarDetailResult extends AlipayObject {
 
-	private static final long serialVersionUID = 4196189542491669821L;
+	private static final long serialVersionUID = 6312149634117632672L;
 
 	/**
 	 * 业务描述信息

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOfflineSmddOcrImageIdentifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6357922649498884526L;
+	private static final long serialVersionUID = 7393956672287951854L;
 
 	/** 
 	 * 解析结果

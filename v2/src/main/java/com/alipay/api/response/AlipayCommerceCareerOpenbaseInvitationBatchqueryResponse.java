@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceCareerOpenbaseInvitationBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6423481895548179364L;
+	private static final long serialVersionUID = 5114992972233427234L;
 
 	/** 
 	 * null

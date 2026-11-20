@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AppleVoucherQueryItem extends AlipayObject {
 
-	private static final long serialVersionUID = 7768848269728717953L;
+	private static final long serialVersionUID = 8547636333276666242L;
 
 	/**
 	 * 券额度，单位分

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceMedicalHdfCommentSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5669245515585161952L;
+	private static final long serialVersionUID = 2413743966763167477L;
 
 	/**
 	 * tab3侧的直播间id（加密后）

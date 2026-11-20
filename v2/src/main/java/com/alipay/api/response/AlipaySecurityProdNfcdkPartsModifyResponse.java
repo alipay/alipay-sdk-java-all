@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipaySecurityProdNfcdkPartsModifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5151561736547667569L;
+	private static final long serialVersionUID = 8861682523383885419L;
 
 	
 

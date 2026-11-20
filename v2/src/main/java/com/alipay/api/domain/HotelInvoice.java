@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class HotelInvoice extends AlipayObject {
 
-	private static final long serialVersionUID = 4135563283925861613L;
+	private static final long serialVersionUID = 3125164559895458255L;
 
 	/**
 	 * 发票模式

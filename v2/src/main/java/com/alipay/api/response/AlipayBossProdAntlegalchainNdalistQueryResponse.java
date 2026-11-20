@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayBossProdAntlegalchainNdalistQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4652858281962946136L;
+	private static final long serialVersionUID = 2551991691341982922L;
 
 	/** 
 	 * 每页条数

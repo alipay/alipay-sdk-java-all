@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class PaidOuterCardCycleSellConfDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 3279481225338725684L;
+	private static final long serialVersionUID = 2287675677882537691L;
 
 	/**
 	 * 用户开通连续购买地址

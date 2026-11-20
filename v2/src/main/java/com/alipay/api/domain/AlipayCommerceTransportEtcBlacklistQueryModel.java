@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceTransportEtcBlacklistQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5645592927946389359L;
+	private static final long serialVersionUID = 3356991985738473713L;
 
 	/**
 	 * ETC平台协议号

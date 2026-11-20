@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceAcommunicationFlowCommissionSubmitModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8571953797617864926L;
+	private static final long serialVersionUID = 4283626436421167587L;
 
 	/**
 	 * 分佣单价，商品理论佣金单价，单位：元

@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayCommerceMedicalDoctorinfoBatchqueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3897512819893976426L;
+	private static final long serialVersionUID = 2579719881738551594L;
 
 	/**
 	 * null

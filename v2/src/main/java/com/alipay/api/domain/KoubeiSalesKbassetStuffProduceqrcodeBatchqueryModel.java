@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class KoubeiSalesKbassetStuffProduceqrcodeBatchqueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5158759577696433529L;
+	private static final long serialVersionUID = 4657798179353895215L;
 
 	/**
 	 * 口碑批次号

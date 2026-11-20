@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceTransportAdStocktaskBatchqueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7393495432148299793L;
+	private static final long serialVersionUID = 5185474367764928947L;
 
 	/**
 	 * 用户id+根据用户id批量查询该用户提交的库存查询任务

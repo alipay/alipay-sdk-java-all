@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 查询企业付账单详情
  *
  * @author auto create
- * @since 1.0, 2025-12-15 16:07:53
+ * @since 1.0, 2026-11-16 14:08:31
  */
 public class AlipayCommerceEcConsumeDetailQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6772693626838516258L;
+	private static final long serialVersionUID = 3421573953411955925L;
 
 	/**
 	 * 共同账户ID 当前字段已废弃(该字段将废弃，不建议使用，可用enterprise_id字段替换)
@@ -41,6 +41,14 @@ public class AlipayCommerceEcConsumeDetailQueryModel extends AlipayObject {
 	 */
 	@ApiField("enterprise_id")
 	private String enterpriseId;
+
+	/**
+	 * 商户角色ID
+商家维度查询过滤条件
+必选条件： 商家维度调用时必传；与 ant_shop_id、enterprise_id互斥，混传返回参数错误
+	 */
+	@ApiField("merchant_role_id")
+	private String merchantRoleId;
 
 	/**
 	 * 支付宝账单号
@@ -81,6 +89,13 @@ public class AlipayCommerceEcConsumeDetailQueryModel extends AlipayObject {
 	}
 	public void setEnterpriseId(String enterpriseId) {
 		this.enterpriseId = enterpriseId;
+	}
+
+	public String getMerchantRoleId() {
+		return this.merchantRoleId;
+	}
+	public void setMerchantRoleId(String merchantRoleId) {
+		this.merchantRoleId = merchantRoleId;
 	}
 
 	public String getPayNo() {

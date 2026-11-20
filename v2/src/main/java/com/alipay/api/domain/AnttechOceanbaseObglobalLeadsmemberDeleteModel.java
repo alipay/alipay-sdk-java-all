@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AnttechOceanbaseObglobalLeadsmemberDeleteModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1851429622971569916L;
+	private static final long serialVersionUID = 8545347588962319747L;
 
 	/**
 	 * 提供给分享逍客的删除商机成员的接口的参数

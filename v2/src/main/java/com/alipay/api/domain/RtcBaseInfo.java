@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RtcBaseInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 5859532812582816414L;
+	private static final long serialVersionUID = 4386894746463325681L;
 
 	/**
 	 * 频道ID

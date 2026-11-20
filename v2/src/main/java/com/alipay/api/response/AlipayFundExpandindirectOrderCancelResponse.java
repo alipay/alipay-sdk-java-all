@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.fund.expandindirect.order.cancel response.
  * 
  * @author auto create
- * @since 1.0, 2026-09-18 00:05:21
+ * @since 1.0, 2026-11-17 19:08:00
  */
 public class AlipayFundExpandindirectOrderCancelResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5178338171871819145L;
+	private static final long serialVersionUID = 6174995466852975911L;
 
 	/** 
 	 * 进件单id

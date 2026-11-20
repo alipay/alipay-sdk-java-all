@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class OpenXlightCrowdChildLevelTwo extends AlipayObject {
 
-	private static final long serialVersionUID = 3315953641318984394L;
+	private static final long serialVersionUID = 2316624994694579599L;
 
 	/**
 	 * 人群类目第三层级子类目

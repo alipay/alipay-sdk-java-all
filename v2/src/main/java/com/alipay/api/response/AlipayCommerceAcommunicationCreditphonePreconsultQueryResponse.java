@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceAcommunicationCreditphonePreconsultQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4363794527377358934L;
+	private static final long serialVersionUID = 1816675277779686442L;
 
 	/** 
 	 * 预咨询状态

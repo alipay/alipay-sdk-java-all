@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class WorkflowLogDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 8139628964655776898L;
+	private static final long serialVersionUID = 5762564226171773499L;
 
 	/**
 	 * 审批角色

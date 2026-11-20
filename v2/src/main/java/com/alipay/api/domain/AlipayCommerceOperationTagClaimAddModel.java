@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayCommerceOperationTagClaimAddModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2115548247596645318L;
+	private static final long serialVersionUID = 2292362425861155212L;
 
 	/**
 	 * 商户支付宝账号，一般是手机号或邮箱

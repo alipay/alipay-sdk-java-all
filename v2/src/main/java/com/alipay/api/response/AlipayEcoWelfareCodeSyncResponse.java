@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayEcoWelfareCodeSyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3711527391919248474L;
+	private static final long serialVersionUID = 3515583251378426581L;
 
 	
 

@@ -11,11 +11,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 提供给saleforce更新商机接口的入参
  *
  * @author auto create
- * @since 1.0, 2026-10-14 18:17:59
+ * @since 1.0, 2026-11-17 12:23:46
  */
 public class SaleForceUpdateLeadsParams extends AlipayObject {
 
-	private static final long serialVersionUID = 6767145126677446519L;
+	private static final long serialVersionUID = 2755695641715945875L;
 
 	/**
 	 * 实际主导方

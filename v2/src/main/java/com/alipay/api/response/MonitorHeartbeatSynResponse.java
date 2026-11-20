@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class MonitorHeartbeatSynResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2285416398281223644L;
+	private static final long serialVersionUID = 2426939884962157275L;
 
 	/** 
 	 * 商户pid

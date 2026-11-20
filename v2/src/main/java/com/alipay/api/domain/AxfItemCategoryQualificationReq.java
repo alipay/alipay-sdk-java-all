@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AxfItemCategoryQualificationReq extends AlipayObject {
 
-	private static final long serialVersionUID = 1581565617561852419L;
+	private static final long serialVersionUID = 2518352152539213455L;
 
 	/**
 	 * null

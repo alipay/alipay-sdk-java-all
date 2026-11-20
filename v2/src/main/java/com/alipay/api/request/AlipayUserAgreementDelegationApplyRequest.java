@@ -11,7 +11,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.user.agreement.delegation.apply request
  * 
  * @author auto create
- * @since 1.0, 2026-10-26 17:33:01
+ * @since 1.0, 2026-11-17 20:13:00
  */
 public class AlipayUserAgreementDelegationApplyRequest implements AlipayRequest<AlipayUserAgreementDelegationApplyResponse> {
 

@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.open.mini.version.audit.apply response.
  * 
  * @author auto create
- * @since 1.0, 2026-11-10 13:13:01
+ * @since 1.0, 2026-11-16 20:33:01
  */
 public class AlipayOpenMiniVersionAuditApplyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7484165251172383137L;
+	private static final long serialVersionUID = 6778823926711582838L;
 
 	/** 
 	 * 是否加速审核

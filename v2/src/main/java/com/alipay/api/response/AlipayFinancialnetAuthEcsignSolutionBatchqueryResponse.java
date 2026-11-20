@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayFinancialnetAuthEcsignSolutionBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2766621785162287987L;
+	private static final long serialVersionUID = 8747691242523635218L;
 
 	/** 
 	 * 页，默认1，必须要大于0。

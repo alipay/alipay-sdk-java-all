@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class SignApproveOpenApiDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 3197475484189339179L;
+	private static final long serialVersionUID = 4771538757746738384L;
 
 	/**
 	 * 审批流id列表

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOpenBpaasServiceBindModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3321273541216666984L;
+	private static final long serialVersionUID = 7533869354572423236L;
 
 	/**
 	 * bpaas应用id

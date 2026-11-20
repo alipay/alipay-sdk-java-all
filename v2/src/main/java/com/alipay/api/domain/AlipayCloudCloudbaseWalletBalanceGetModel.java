@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCloudCloudbaseWalletBalanceGetModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4739184317386944695L;
+	private static final long serialVersionUID = 1264113377476214287L;
 
 	/**
 	 * 小程序id

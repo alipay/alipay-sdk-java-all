@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class Environmental extends AlipayObject {
 
-	private static final long serialVersionUID = 8497573562568828968L;
+	private static final long serialVersionUID = 8696934668899185241L;
 
 	/**
 	 * 对应环保类型，可以发放的能量数

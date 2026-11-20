@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayEcoCplifeBillModifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7759738869167954582L;
+	private static final long serialVersionUID = 8635298445557464139L;
 
 	/** 
 	 * 不允许修改（支付中或者支付完成）的账单明细条目列表

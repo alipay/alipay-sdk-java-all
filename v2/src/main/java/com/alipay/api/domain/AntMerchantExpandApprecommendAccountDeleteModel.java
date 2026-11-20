@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AntMerchantExpandApprecommendAccountDeleteModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8434669677686648929L;
+	private static final long serialVersionUID = 6596964244486337294L;
 
 	/**
 	 * 待解绑账号PID

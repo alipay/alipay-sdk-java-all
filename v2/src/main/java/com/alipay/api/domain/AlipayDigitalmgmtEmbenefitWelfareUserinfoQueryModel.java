@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayDigitalmgmtEmbenefitWelfareUserinfoQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8833736824983537498L;
+	private static final long serialVersionUID = 7767133739427619182L;
 
 	/**
 	 * token信息

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceIotDeviceAddressQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7383621814558378834L;
+	private static final long serialVersionUID = 6455287476223175599L;
 
 	/** 
 	 * 城市名称

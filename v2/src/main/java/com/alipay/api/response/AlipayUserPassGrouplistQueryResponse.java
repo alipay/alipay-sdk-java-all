@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayUserPassGrouplistQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2638111749231299277L;
+	private static final long serialVersionUID = 8497644361125515943L;
 
 	/** 
 	 * 券信息列表

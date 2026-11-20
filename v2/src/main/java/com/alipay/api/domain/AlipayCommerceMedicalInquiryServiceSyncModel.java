@@ -7,11 +7,17 @@ import com.alipay.api.internal.mapping.ApiField;
  * 互联网医院医生服务数据同步
  *
  * @author auto create
- * @since 1.0, 2026-11-05 16:56:02
+ * @since 1.0, 2026-11-19 10:19:24
  */
 public class AlipayCommerceMedicalInquiryServiceSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1716797538539389519L;
+	private static final long serialVersionUID = 8631549283311483577L;
+
+	/**
+	 * 所有服务信息
+	 */
+	@ApiField("all_service_id")
+	private String allServiceId;
 
 	/**
 	 * 平均接诊时间，单位：分钟
@@ -24,6 +30,12 @@ public class AlipayCommerceMedicalInquiryServiceSyncModel extends AlipayObject {
 	 */
 	@ApiField("data_version")
 	private String dataVersion;
+
+	/**
+	 * 服务描述
+	 */
+	@ApiField("description")
+	private String description;
 
 	/**
 	 * 三方医生编码
@@ -92,10 +104,29 @@ public class AlipayCommerceMedicalInquiryServiceSyncModel extends AlipayObject {
 	private String serviceId;
 
 	/**
+	 * 服务名称
+	 */
+	@ApiField("service_name")
+	private String serviceName;
+
+	/**
+	 * SPU商品类型
+	 */
+	@ApiField("spu_type")
+	private String spuType;
+
+	/**
 	 * 问诊服务状态(ONLINE/OFFLINE)
 	 */
 	@ApiField("status")
 	private String status;
+
+	public String getAllServiceId() {
+		return this.allServiceId;
+	}
+	public void setAllServiceId(String allServiceId) {
+		this.allServiceId = allServiceId;
+	}
 
 	public String getAverageTime() {
 		return this.averageTime;
@@ -109,6 +140,13 @@ public class AlipayCommerceMedicalInquiryServiceSyncModel extends AlipayObject {
 	}
 	public void setDataVersion(String dataVersion) {
 		this.dataVersion = dataVersion;
+	}
+
+	public String getDescription() {
+		return this.description;
+	}
+	public void setDescription(String description) {
+		this.description = description;
 	}
 
 	public String getDoctorId() {
@@ -186,6 +224,20 @@ public class AlipayCommerceMedicalInquiryServiceSyncModel extends AlipayObject {
 	}
 	public void setServiceId(String serviceId) {
 		this.serviceId = serviceId;
+	}
+
+	public String getServiceName() {
+		return this.serviceName;
+	}
+	public void setServiceName(String serviceName) {
+		this.serviceName = serviceName;
+	}
+
+	public String getSpuType() {
+		return this.spuType;
+	}
+	public void setSpuType(String spuType) {
+		this.spuType = spuType;
 	}
 
 	public String getStatus() {

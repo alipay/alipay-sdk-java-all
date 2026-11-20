@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class NewsConcernedLabel extends AlipayObject {
 
-	private static final long serialVersionUID = 4855447257997649623L;
+	private static final long serialVersionUID = 4847235372179353948L;
 
 	/**
 	 * 标签定义编号

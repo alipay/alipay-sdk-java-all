@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayMerchantMrchsurplmitemCannotsellSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7277367765464342171L;
+	private static final long serialVersionUID = 3674753254579366629L;
 
 	/**
 	 * 业务ID

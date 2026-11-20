@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayDigitalmgmtPunchoutPrCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4412942414666411924L;
+	private static final long serialVersionUID = 3633585554534124275L;
 
 	/**
 	 * pur_req,用于下pr单

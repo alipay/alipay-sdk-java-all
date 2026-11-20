@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class GroupFundBill extends AlipayObject {
 
-	private static final long serialVersionUID = 4745836522273314877L;
+	private static final long serialVersionUID = 4568464153872722998L;
 
 	/**
 	 * 实际待收待付金额，两位小数点的整数，单位元

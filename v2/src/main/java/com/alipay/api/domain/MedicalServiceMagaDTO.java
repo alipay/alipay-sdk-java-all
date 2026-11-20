@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class MedicalServiceMagaDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 4561744183635525575L;
+	private static final long serialVersionUID = 5526668227578418496L;
 
 	/**
 	 * 数据区块列表

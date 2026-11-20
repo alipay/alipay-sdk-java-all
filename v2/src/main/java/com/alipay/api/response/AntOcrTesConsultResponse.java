@@ -14,7 +14,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AntOcrTesConsultResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3349595716317232892L;
+	private static final long serialVersionUID = 4832461487434262758L;
 
 	/** 
 	 * q

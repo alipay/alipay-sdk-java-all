@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOfflineSmddShopWechatApplyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1564853855953169816L;
+	private static final long serialVersionUID = 7484857168361668495L;
 
 	
 

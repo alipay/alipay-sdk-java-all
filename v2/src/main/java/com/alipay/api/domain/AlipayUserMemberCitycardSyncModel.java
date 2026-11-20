@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayUserMemberCitycardSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7524215859739716946L;
+	private static final long serialVersionUID = 7437396598436328737L;
 
 	/**
 	 * 支付宝用户的openid

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SubPrizeResult extends AlipayObject {
 
-	private static final long serialVersionUID = 6212446556847648698L;
+	private static final long serialVersionUID = 6661738786623945141L;
 
 	/**
 	 * 以分为单位，比如599，代表5.99元的面额

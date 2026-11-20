@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class TagUrlModifyInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 3553664597385263476L;
+	private static final long serialVersionUID = 4445992819212328848L;
 
 	/**
 	 * 链接地址

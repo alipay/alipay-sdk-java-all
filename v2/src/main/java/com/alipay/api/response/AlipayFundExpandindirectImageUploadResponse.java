@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.fund.expandindirect.image.upload response.
  * 
  * @author auto create
- * @since 1.0, 2025-07-29 15:57:37
+ * @since 1.0, 2026-11-17 19:08:00
  */
 public class AlipayFundExpandindirectImageUploadResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8851719244185393233L;
+	private static final long serialVersionUID = 6356122428726223418L;
 
 	/** 
 	 * 文件在平台上传的标识，比如oss的key

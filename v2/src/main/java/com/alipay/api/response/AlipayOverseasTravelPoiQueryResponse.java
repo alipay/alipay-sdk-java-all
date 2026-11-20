@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOverseasTravelPoiQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4122569954724674592L;
+	private static final long serialVersionUID = 5353891695718746448L;
 
 	/** 
 	 * 支付宝poi查询结果

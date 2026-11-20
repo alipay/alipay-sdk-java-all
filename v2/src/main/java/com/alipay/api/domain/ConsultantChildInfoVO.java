@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ConsultantChildInfoVO extends AlipayObject {
 
-	private static final long serialVersionUID = 2134617757541613857L;
+	private static final long serialVersionUID = 2664595514684953698L;
 
 	/**
 	 * 出生日期，格式：yyyy-MM-dd

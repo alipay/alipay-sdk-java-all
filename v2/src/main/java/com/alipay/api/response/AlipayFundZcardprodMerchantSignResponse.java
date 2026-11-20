@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayFundZcardprodMerchantSignResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1679371868518356613L;
+	private static final long serialVersionUID = 8729339144836212471L;
 
 	/** 
 	 * 账户id

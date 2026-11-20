@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class CommunityPicInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6878641187795554342L;
+	private static final long serialVersionUID = 2885284247558699199L;
 
 	/**
 	 * 小区的活动娱乐设施图片

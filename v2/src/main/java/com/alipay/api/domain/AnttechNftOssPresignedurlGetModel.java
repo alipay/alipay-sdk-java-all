@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AnttechNftOssPresignedurlGetModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1358698131335225879L;
+	private static final long serialVersionUID = 3636753759877829818L;
 
 	/**
 	 * 上传文件数据的业务日期

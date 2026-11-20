@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DeductionOrderOnceInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 3812675259183565729L;
+	private static final long serialVersionUID = 8736244786922342832L;
 
 	/**
 	 * 凭证序列号

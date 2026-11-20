@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.marketing.benefitaccount.order.query request
  * 
  * @author auto create
- * @since 1.0, 2026-06-24 17:32:58
+ * @since 1.0, 2026-11-17 12:00:37
  */
 public class AlipayMarketingBenefitaccountOrderQueryRequest implements AlipayRequest<AlipayMarketingBenefitaccountOrderQueryResponse> {
 

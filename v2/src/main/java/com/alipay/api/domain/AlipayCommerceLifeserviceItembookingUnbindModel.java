@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayCommerceLifeserviceItembookingUnbindModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7824171328347443612L;
+	private static final long serialVersionUID = 6287935918517271756L;
 
 	/**
 	 * 商品编码

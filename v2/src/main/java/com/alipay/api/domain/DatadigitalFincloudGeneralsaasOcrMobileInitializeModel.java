@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DatadigitalFincloudGeneralsaasOcrMobileInitializeModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2822197927795269478L;
+	private static final long serialVersionUID = 5844879585436655824L;
 
 	/**
 	 * bizCode，代表当前使用的能力类型。

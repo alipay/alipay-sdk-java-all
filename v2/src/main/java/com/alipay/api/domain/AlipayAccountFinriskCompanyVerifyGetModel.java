@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayAccountFinriskCompanyVerifyGetModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4323251796225568565L;
+	private static final long serialVersionUID = 8347953921242854918L;
 
 	/**
 	 * 请求系统

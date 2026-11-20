@@ -7,11 +7,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.merchant.trade.file.upload response.
  * 
  * @author auto create
- * @since 1.0, 2026-08-21 14:07:43
+ * @since 1.0, 2026-11-17 17:23:30
  */
 public class AlipayMerchantTradeFileUploadResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5247258653792215917L;
+	private static final long serialVersionUID = 6521882716237248897L;
 
 	
 

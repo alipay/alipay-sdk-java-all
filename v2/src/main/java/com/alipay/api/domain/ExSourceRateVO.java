@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ExSourceRateVO extends AlipayObject {
 
-	private static final long serialVersionUID = 7791242576297244619L;
+	private static final long serialVersionUID = 6292129914279422742L;
 
 	/**
 	 * 买入价

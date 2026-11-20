@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class MybankEcnyWalletUnbindResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5114398543811458896L;
+	private static final long serialVersionUID = 1266359339594445686L;
 
 	
 

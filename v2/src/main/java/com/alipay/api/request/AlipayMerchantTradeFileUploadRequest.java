@@ -14,7 +14,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.merchant.trade.file.upload request
  * 
  * @author auto create
- * @since 1.0, 2026-08-21 14:07:43
+ * @since 1.0, 2026-11-17 17:23:30
  */
 public class AlipayMerchantTradeFileUploadRequest implements AlipayUploadRequest<AlipayMerchantTradeFileUploadResponse> {
 

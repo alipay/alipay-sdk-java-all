@@ -7,11 +7,17 @@ import com.alipay.api.internal.mapping.ApiField;
  * 业务扩展参数
  *
  * @author auto create
- * @since 1.0, 2026-09-21 15:38:41
+ * @since 1.0, 2026-11-16 20:06:37
  */
 public class ExtendParams extends AlipayObject {
 
-	private static final long serialVersionUID = 4346821361974299874L;
+	private static final long serialVersionUID = 4433561719784857115L;
+
+	/**
+	 * 周期交易签约并支付，在仅支付的时候，使用备用订单标题和金额
+	 */
+	@ApiField("alternate_order_info")
+	private String alternateOrderInfo;
 
 	/**
 	 * 卡类型
@@ -91,6 +97,13 @@ public class ExtendParams extends AlipayObject {
 	 */
 	@ApiField("trade_component_order_id")
 	private String tradeComponentOrderId;
+
+	public String getAlternateOrderInfo() {
+		return this.alternateOrderInfo;
+	}
+	public void setAlternateOrderInfo(String alternateOrderInfo) {
+		this.alternateOrderInfo = alternateOrderInfo;
+	}
 
 	public String getCardType() {
 		return this.cardType;

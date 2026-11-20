@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ContinuousPlan extends AlipayObject {
 
-	private static final long serialVersionUID = 4138784623127261778L;
+	private static final long serialVersionUID = 5434614432888717776L;
 
 	/**
 	 * 缴费完成时间

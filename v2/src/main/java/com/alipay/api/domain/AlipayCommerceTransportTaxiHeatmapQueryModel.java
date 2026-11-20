@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceTransportTaxiHeatmapQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8637678953423197457L;
+	private static final long serialVersionUID = 8498129983541311764L;
 
 	/**
 	 * 城市代码

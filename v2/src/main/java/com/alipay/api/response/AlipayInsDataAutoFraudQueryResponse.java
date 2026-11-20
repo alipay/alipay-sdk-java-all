@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayInsDataAutoFraudQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6235182419141338961L;
+	private static final long serialVersionUID = 5666286323475774619L;
 
 	/** 
 	 * 案件欺诈名单类型：

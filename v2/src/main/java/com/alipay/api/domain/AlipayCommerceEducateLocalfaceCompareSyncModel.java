@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceEducateLocalfaceCompareSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7299348336562688533L;
+	private static final long serialVersionUID = 3871528114661974716L;
 
 	/**
 	 * 客户端BehaviourLog-> aesCypher 参数

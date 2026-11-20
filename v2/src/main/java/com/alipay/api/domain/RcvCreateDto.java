@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class RcvCreateDto extends AlipayObject {
 
-	private static final long serialVersionUID = 7259268168459625734L;
+	private static final long serialVersionUID = 6391677229332364717L;
 
 	/**
 	 * 审批流需要去重的人员

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayMarketingCampaignCashStatusModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8337815717912636778L;
+	private static final long serialVersionUID = 6123887571671592392L;
 
 	/**
 	 * 金活动修改后的状态。支持修改为：

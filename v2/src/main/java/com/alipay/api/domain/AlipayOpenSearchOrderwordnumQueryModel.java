@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOpenSearchOrderwordnumQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5166646765668356861L;
+	private static final long serialVersionUID = 5496872814854325248L;
 
 	/**
 	 * 搜索关键词可配置数量入参

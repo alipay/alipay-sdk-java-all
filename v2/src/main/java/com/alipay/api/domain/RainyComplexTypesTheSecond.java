@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RainyComplexTypesTheSecond extends AlipayObject {
 
-	private static final long serialVersionUID = 7792259987871722499L;
+	private static final long serialVersionUID = 6559916181644477865L;
 
 	/**
 	 * boolean

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceEducateSmartcampusGeopointsQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1483268759447214563L;
+	private static final long serialVersionUID = 3379791872581223518L;
 
 	/** 
 	 * 运动轨迹压缩信息

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayEbppInstserviceCpataskQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7629539958467894911L;
+	private static final long serialVersionUID = 7686337952839914555L;
 
 	/** 
 	 * 该值是CPA任务投放全链路进行唯一归因的标记，广告主侧后续广告数据回传也需要携带该字段进行任务定位。

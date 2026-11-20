@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ShippingTimeLimitVO extends AlipayObject {
 
-	private static final long serialVersionUID = 7713172645536539269L;
+	private static final long serialVersionUID = 4595742635619474913L;
 
 	/**
 	 * 物流发货时效

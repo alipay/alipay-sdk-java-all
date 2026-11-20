@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayPayDeviceNlinkPaycodeSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5588149361154477242L;
+	private static final long serialVersionUID = 5147764537862251692L;
 
 	/**
 	 * 用户的userId。

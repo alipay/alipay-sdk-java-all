@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ActivityUserUsageLimitInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6193131353653483185L;
+	private static final long serialVersionUID = 1734565976622267939L;
 
 	/**
 	 * 限制活动的可用次数

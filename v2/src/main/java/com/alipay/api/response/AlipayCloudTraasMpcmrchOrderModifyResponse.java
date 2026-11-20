@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCloudTraasMpcmrchOrderModifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2639391464714967526L;
+	private static final long serialVersionUID = 7535961375449866525L;
 
 	
 

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class VoucherView extends AlipayObject {
 
-	private static final long serialVersionUID = 7215991626965493641L;
+	private static final long serialVersionUID = 8666777184163172936L;
 
 	/**
 	 * 满减券优惠面额（元）

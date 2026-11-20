@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AmapMapYierlingsanQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2186812282657443215L;
+	private static final long serialVersionUID = 3198372144163918359L;
 
 	
 

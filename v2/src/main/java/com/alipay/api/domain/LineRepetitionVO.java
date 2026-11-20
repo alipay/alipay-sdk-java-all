@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class LineRepetitionVO extends AlipayObject {
 
-	private static final long serialVersionUID = 8685247737957879867L;
+	private static final long serialVersionUID = 4821137664638992451L;
 
 	/**
 	 * 城市编码

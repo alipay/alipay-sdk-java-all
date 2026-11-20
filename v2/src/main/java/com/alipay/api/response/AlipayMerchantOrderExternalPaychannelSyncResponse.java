@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayMerchantOrderExternalPaychannelSyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6477273134637122439L;
+	private static final long serialVersionUID = 3231585837452748443L;
 
 	
 

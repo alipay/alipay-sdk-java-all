@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOpenSpCanteenOpenQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8329463966283291964L;
+	private static final long serialVersionUID = 8656337728141129167L;
 
 	/**
 	 * 用于标记支付宝用户在应用下的唯一标识

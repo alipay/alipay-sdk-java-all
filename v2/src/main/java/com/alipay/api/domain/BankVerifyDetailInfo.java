@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BankVerifyDetailInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 2482964938847566356L;
+	private static final long serialVersionUID = 8447447828744235273L;
 
 	/**
 	 * 对公账户户名

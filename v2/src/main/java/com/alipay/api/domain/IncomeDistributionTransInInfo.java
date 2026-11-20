@@ -12,7 +12,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class IncomeDistributionTransInInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 8415514426776599565L;
+	private static final long serialVersionUID = 2846864874746841897L;
 
 	/**
 	 * 收益分配的百分比数值，支持2位小数

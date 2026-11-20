@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayVoyagerMarketingBatchconsultModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8648544965147393572L;
+	private static final long serialVersionUID = 8429797591543539931L;
 
 	/**
 	 * AGENT / GUI，为空默认 GUI

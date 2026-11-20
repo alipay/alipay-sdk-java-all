@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class TargetPoint extends AlipayObject {
 
-	private static final long serialVersionUID = 3318958886945866758L;
+	private static final long serialVersionUID = 1493686961954315613L;
 
 	/**
 	 * 目标点编号，如图层类型编号

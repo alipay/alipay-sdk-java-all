@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayPcreditHuabeiGoodsCategoryQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5266982254722865413L;
+	private static final long serialVersionUID = 7696344521629495941L;
 
 	/** 
 	 * 类目详情信息

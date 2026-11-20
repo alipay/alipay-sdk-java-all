@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class OpenChatContent extends AlipayObject {
 
-	private static final long serialVersionUID = 5773117734352487687L;
+	private static final long serialVersionUID = 4724337776751338357L;
 
 	/**
 	 * 响应包的次序号

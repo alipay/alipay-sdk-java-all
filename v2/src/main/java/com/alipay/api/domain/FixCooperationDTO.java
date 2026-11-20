@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class FixCooperationDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 3111919148837892368L;
+	private static final long serialVersionUID = 6756836266368324679L;
 
 	/**
 	 * 协作任务的处理结论

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class YpzMedAccompanyCardOne extends AlipayObject {
 
-	private static final long serialVersionUID = 6363677885393798899L;
+	private static final long serialVersionUID = 6392868949974489428L;
 
 	/**
 	 * 陪诊师名字

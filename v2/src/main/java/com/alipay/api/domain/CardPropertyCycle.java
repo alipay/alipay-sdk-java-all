@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CardPropertyCycle extends AlipayObject {
 
-	private static final long serialVersionUID = 3649812511658196866L;
+	private static final long serialVersionUID = 7842818886821772664L;
 
 	/**
 	 * 指定周期付首期扣款的方式

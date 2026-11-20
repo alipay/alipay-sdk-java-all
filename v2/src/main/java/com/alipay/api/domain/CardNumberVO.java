@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CardNumberVO extends AlipayObject {
 
-	private static final long serialVersionUID = 2317686232721422942L;
+	private static final long serialVersionUID = 5529286414358134929L;
 
 	/**
 	 * 福卡模板ID，即福卡类型

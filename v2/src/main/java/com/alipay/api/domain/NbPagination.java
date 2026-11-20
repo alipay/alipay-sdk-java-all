@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class NbPagination extends AlipayObject {
 
-	private static final long serialVersionUID = 8774667537241861489L;
+	private static final long serialVersionUID = 4898932992176485234L;
 
 	/**
 	 * 每页数量

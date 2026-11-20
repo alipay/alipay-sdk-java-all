@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceMedicalMemberTokenInvalidModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6266892743721145936L;
+	private static final long serialVersionUID = 4798729327991778414L;
 
 	/**
 	 * token值

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOpenSpInteopBrandchainCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4224795433311135849L;
+	private static final long serialVersionUID = 8894982694299646671L;
 
 	/**
 	 * 银行卡信息

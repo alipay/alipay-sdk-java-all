@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class QuotaControlMetric extends AlipayObject {
 
-	private static final long serialVersionUID = 5873786847345592876L;
+	private static final long serialVersionUID = 6734931537767573714L;
 
 	/**
 	 * 额度指标

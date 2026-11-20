@@ -16,7 +16,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayTradeAdvanceConsultResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7694526134169546129L;
+	private static final long serialVersionUID = 6596586494663925431L;
 
 	/** 
 	 * true 代表当前时间点，用户允许垫资

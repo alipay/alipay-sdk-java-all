@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayEbppIndustryTrafficFacecertifyresultQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8561681762466169144L;
+	private static final long serialVersionUID = 1668994362217724119L;
 
 	/** 
 	 * 扫脸校验是否通过。true:通过， false:未通过

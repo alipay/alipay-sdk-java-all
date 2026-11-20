@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ScoreDetailInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7811911417611656885L;
+	private static final long serialVersionUID = 7525112255446338675L;
 
 	/**
 	 * 子维度分数

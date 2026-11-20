@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SaleForceLeadsMemberDeleteDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 7129156363636188578L;
+	private static final long serialVersionUID = 5368796751334999258L;
 
 	/**
 	 * 商机ID

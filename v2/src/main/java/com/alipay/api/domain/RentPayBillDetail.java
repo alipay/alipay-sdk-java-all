@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RentPayBillDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 5382264878535673868L;
+	private static final long serialVersionUID = 6865886625391384261L;
 
 	/**
 	 * 租房账单时间

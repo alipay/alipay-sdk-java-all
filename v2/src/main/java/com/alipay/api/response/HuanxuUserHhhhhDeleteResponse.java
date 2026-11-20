@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class HuanxuUserHhhhhDeleteResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1249284437874461665L;
+	private static final long serialVersionUID = 2412525469159858638L;
 
 	/** 
 	 * fsdfsdfsd

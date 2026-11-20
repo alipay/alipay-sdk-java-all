@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PropertyFileDetectionVO extends AlipayObject {
 
-	private static final long serialVersionUID = 1832876412835732542L;
+	private static final long serialVersionUID = 5847683779973625978L;
 
 	/**
 	 * 唯一编码标识

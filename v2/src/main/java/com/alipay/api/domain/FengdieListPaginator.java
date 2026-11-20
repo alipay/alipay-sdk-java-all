@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class FengdieListPaginator extends AlipayObject {
 
-	private static final long serialVersionUID = 3357872813267673952L;
+	private static final long serialVersionUID = 2234112588584724486L;
 
 	/**
 	 * 总页数

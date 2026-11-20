@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEbppEbppTaskElectricityCancelModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7623887824572155356L;
+	private static final long serialVersionUID = 7788763638133564991L;
 
 	/**
 	 * 取消原因

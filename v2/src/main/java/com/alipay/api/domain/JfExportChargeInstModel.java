@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class JfExportChargeInstModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5355988887842236125L;
+	private static final long serialVersionUID = 6232427696252772248L;
 
 	/**
 	 * 出账机构英文简称

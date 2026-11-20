@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MiniItemInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1897266891128771985L;
+	private static final long serialVersionUID = 5817286366459126842L;
 
 	/**
 	 * 商品头图

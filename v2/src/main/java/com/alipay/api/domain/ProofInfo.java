@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class ProofInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 8545134191446244546L;
+	private static final long serialVersionUID = 3259155355542141197L;
 
 	/**
 	 * 资金证明材料url列表

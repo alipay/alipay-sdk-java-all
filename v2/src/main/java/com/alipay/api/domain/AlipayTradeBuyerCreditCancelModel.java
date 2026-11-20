@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayTradeBuyerCreditCancelModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6167564572923225347L;
+	private static final long serialVersionUID = 4117723246311898587L;
 
 	/**
 	 * 卖家授信拆分给买家的额度

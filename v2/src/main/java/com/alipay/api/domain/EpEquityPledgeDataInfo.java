@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class EpEquityPledgeDataInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 2763882736666474944L;
+	private static final long serialVersionUID = 2648986632224676442L;
 
 	/**
 	 * 企业股权出质明细查询列表

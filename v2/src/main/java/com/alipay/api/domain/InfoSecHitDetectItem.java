@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class InfoSecHitDetectItem extends AlipayObject {
 
-	private static final long serialVersionUID = 1849215385315894741L;
+	private static final long serialVersionUID = 8486938164497667774L;
 
 	/**
 	 * 级别

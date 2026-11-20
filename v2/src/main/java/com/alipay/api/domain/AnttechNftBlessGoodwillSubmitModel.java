@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AnttechNftBlessGoodwillSubmitModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5872734995442162655L;
+	private static final long serialVersionUID = 8767846966142849885L;
 
 	/**
 	 * 用户授权令牌

@@ -14,7 +14,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayInsUnderwriteMutualPolicyBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7253541816745122619L;
+	private static final long serialVersionUID = 1764611255489799251L;
 
 	/** 
 	 * 宝贝计划ID

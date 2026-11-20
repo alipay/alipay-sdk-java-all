@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class TicketCodeQueryResponse extends AlipayObject {
 
-	private static final long serialVersionUID = 1773418187314264717L;
+	private static final long serialVersionUID = 1431295313436983868L;
 
 	/**
 	 * 当前可用份数

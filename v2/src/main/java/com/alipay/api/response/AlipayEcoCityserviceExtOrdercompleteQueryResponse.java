@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.eco.cityservice.ext.ordercomplete.query response.
  * 
  * @author auto create
- * @since 1.0, 2026-05-06 10:22:45
+ * @since 1.0, 2026-11-16 21:08:01
  */
 public class AlipayEcoCityserviceExtOrdercompleteQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3133686635633719687L;
+	private static final long serialVersionUID = 1425132171754475325L;
 
 	/** 
 	 * 交易订单是否完成计费 收费字段。 

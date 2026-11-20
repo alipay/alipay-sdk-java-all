@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCloudCloudbaseHttpaccessDomainModifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6313132978169288276L;
+	private static final long serialVersionUID = 7733571244969619394L;
 
 	/** 
 	 * 是否修改成功

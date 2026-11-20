@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class MybankFinanceYulibaoPriceQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7383294685432243311L;
+	private static final long serialVersionUID = 6582552287986167369L;
 
 	/** 
 	 * 余利宝行情信息列表

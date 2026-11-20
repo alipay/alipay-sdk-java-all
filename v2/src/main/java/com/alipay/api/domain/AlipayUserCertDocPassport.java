@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayUserCertDocPassport extends AlipayObject {
 
-	private static final long serialVersionUID = 7511424416585372152L;
+	private static final long serialVersionUID = 3481356332131688838L;
 
 	/**
 	 * base64编码后的主页照片

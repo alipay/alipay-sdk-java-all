@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class XingheLendassistPromoVoucherNotifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1769953478379829816L;
+	private static final long serialVersionUID = 2719918672238444792L;
 
 	/** 
 	 * 业务是否成功：

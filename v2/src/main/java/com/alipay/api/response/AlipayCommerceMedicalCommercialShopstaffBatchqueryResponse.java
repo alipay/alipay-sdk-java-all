@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceMedicalCommercialShopstaffBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6352577947745958631L;
+	private static final long serialVersionUID = 7817354576925741575L;
 
 	/** 
 	 * 门店店员列表

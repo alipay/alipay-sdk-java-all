@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class TechriskInnovateMpcpromoDataSyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1484964538491785233L;
+	private static final long serialVersionUID = 4448379691234398597L;
 
 	/** 
 	 * 校验信息列表

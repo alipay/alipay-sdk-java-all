@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceEducateSignTokenQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6672166446545662176L;
+	private static final long serialVersionUID = 5329275519814556328L;
 
 	/**
 	 * 加密TOKEN

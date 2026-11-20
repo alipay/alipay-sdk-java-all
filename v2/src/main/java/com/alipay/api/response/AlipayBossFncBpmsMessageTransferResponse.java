@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayBossFncBpmsMessageTransferResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4112979594991917775L;
+	private static final long serialVersionUID = 1759657312285155982L;
 
 	
 

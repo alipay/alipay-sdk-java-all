@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class IdTypeTestComplexParam extends AlipayObject {
 
-	private static final long serialVersionUID = 6816498192285828669L;
+	private static final long serialVersionUID = 1654986255142799623L;
 
 	/**
 	 * idType

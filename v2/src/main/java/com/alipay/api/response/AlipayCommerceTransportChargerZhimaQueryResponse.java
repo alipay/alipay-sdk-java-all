@@ -9,11 +9,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.transport.charger.zhima.query response.
  * 
  * @author auto create
- * @since 1.0, 2026-09-28 10:57:55
+ * @since 1.0, 2026-11-16 17:27:02
  */
 public class AlipayCommerceTransportChargerZhimaQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2815365128468453512L;
+	private static final long serialVersionUID = 5392231334627416738L;
 
 	/** 
 	 * 开通/授权状态，VALID: 有效，INVALID: 无效

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RecycleDeliveryVO extends AlipayObject {
 
-	private static final long serialVersionUID = 2429935392463184565L;
+	private static final long serialVersionUID = 2724694291355698272L;
 
 	/**
 	 * 实际取件时间

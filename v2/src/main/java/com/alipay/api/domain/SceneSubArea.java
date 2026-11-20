@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SceneSubArea extends AlipayObject {
 
-	private static final long serialVersionUID = 6667322763786418878L;
+	private static final long serialVersionUID = 7192136184538499499L;
 
 	/**
 	 * 区域id

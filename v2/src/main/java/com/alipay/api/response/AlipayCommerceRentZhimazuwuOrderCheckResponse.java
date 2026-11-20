@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceRentZhimazuwuOrderCheckResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4244177436626362645L;
+	private static final long serialVersionUID = 8727798471231854447L;
 
 	/** 
 	 * 是否是放心发订单

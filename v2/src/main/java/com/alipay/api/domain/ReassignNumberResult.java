@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ReassignNumberResult extends AlipayObject {
 
-	private static final long serialVersionUID = 7869959263471883954L;
+	private static final long serialVersionUID = 2671837667154358289L;
 
 	/**
 	 * 根据入参返回查询到的商户pid

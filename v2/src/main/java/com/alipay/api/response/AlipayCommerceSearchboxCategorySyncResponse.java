@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceSearchboxCategorySyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2134727116619185682L;
+	private static final long serialVersionUID = 5344731459483177974L;
 
 	
 

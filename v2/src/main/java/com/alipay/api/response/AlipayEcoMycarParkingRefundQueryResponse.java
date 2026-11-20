@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayEcoMycarParkingRefundQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3494179229995864229L;
+	private static final long serialVersionUID = 7742367282424182448L;
 
 	/** 
 	 * 业务失败详细错误码

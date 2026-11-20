@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class ApeSearchContext extends AlipayObject {
 
-	private static final long serialVersionUID = 7319737855842417971L;
+	private static final long serialVersionUID = 4844998576168254789L;
 
 	/**
 	 * 用户当前城市编码

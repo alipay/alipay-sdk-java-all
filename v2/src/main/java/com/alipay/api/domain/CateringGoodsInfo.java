@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class CateringGoodsInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 5842677942951882459L;
+	private static final long serialVersionUID = 2472432933356141531L;
 
 	/**
 	 * 商品扩展字段，商品信息扩展，key：good_ classification，value：drink

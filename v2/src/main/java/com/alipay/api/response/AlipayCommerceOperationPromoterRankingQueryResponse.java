@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceOperationPromoterRankingQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1153976252365572744L;
+	private static final long serialVersionUID = 1334353894241957347L;
 
 	/** 
 	 * 排名信息

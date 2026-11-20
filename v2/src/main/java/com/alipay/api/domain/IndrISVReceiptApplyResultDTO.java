@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class IndrISVReceiptApplyResultDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 8698564343564166527L;
+	private static final long serialVersionUID = 4373368154685524978L;
 
 	/**
 	 * SUCCESS: 申请成功

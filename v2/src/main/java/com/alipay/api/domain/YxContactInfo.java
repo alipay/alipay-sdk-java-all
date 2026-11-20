@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class YxContactInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 8723522758822595796L;
+	private static final long serialVersionUID = 4439572758462795218L;
 
 	/**
 	 * 联系人姓名

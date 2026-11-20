@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceEcRecyclinginvoiceTaxcategoryBatchqueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4552185143235863773L;
+	private static final long serialVersionUID = 6532815277216877112L;
 
 	/**
 	 * 根据企业所开通的产品查询该产品ID
