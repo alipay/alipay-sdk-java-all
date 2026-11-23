@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class InvoiceReimburseInfoOpenApiOrder extends AlipayObject {
 
-	private static final long serialVersionUID = 2689425785986988532L;
+	private static final long serialVersionUID = 7349375123967288637L;
 
 	/**
 	 * 费用明细

@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class CityVo extends AlipayObject {
 
-	private static final long serialVersionUID = 2251283843979527759L;
+	private static final long serialVersionUID = 7476428686367741676L;
 
 	/**
 	 * 城市编码

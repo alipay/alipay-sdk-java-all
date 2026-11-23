@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenAppOpenidBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8797994624353368189L;
+	private static final long serialVersionUID = 4687111858326897296L;
 
 	/** 
 	 * 非法的用户userid参数，涉及两种情况：

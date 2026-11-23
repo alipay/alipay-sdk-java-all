@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayEcoMycarRentcarQuotefilterQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1494626685232136472L;
+	private static final long serialVersionUID = 8119827199371775888L;
 
 	/** 
 	 * 被过滤的报价信息

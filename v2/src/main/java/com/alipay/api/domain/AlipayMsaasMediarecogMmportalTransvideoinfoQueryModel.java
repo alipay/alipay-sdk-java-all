@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayMsaasMediarecogMmportalTransvideoinfoQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4241211131294719766L;
+	private static final long serialVersionUID = 5341615367371923976L;
 
 	/**
 	 * 交易id

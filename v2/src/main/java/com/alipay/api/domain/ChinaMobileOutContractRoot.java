@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ChinaMobileOutContractRoot extends AlipayObject {
 
-	private static final long serialVersionUID = 4786519213467438882L;
+	private static final long serialVersionUID = 5288875356974541695L;
 
 	/**
 	 * 移动核销出参Body

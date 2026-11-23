@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class OpenApiEventReportItemVO extends AlipayObject {
 
-	private static final long serialVersionUID = 5847641627987445316L;
+	private static final long serialVersionUID = 3625115726755536138L;
 
 	/**
 	 * 业务日期

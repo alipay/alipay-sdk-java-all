@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipaySocialBaseLifecreationShortplayModifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3469951744816373411L;
+	private static final long serialVersionUID = 4372163624259537242L;
 
 	/** 
 	 * 短剧唯一标识（剧库ID）

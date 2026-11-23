@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayMerchantSolcreditserviceprodProductCreateormodifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8847175756327454477L;
+	private static final long serialVersionUID = 1651612179451883513L;
 
 	/**
 	 * 纯免押: DEPOSIT_FREE;

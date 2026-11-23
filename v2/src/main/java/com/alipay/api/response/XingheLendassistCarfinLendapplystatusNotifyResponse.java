@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class XingheLendassistCarfinLendapplystatusNotifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7333438478925517777L;
+	private static final long serialVersionUID = 7273143772958981194L;
 
 	
 

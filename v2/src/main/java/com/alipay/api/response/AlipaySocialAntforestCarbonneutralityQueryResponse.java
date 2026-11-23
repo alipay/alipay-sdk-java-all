@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipaySocialAntforestCarbonneutralityQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6815949769882222477L;
+	private static final long serialVersionUID = 1248245859456278186L;
 
 	/** 
 	 * 人人1kg预计碳中和排放量

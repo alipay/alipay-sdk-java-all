@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceAftersaleorderConfirmtimeoutModifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6232328775228751836L;
+	private static final long serialVersionUID = 7498755693966879181L;
 
 	/** 
 	 * 售后单id

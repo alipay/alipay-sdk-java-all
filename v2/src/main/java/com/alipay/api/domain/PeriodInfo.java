@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PeriodInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1236286232899846953L;
+	private static final long serialVersionUID = 2329896447388234842L;
 
 	/**
 	 * 单位

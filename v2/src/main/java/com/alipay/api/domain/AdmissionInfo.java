@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AdmissionInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6381884583388633368L;
+	private static final long serialVersionUID = 1865677378386972632L;
 
 	/**
 	 * 病人主诉

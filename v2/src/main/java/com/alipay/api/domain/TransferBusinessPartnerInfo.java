@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class TransferBusinessPartnerInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 3247469548678478411L;
+	private static final long serialVersionUID = 2335216935323451264L;
 
 	/**
 	 * 企业本地名称

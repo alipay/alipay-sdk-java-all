@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayInsDataDsbEstimateQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1143987444648928893L;
+	private static final long serialVersionUID = 5214195495891621962L;
 
 	/**
 	 * 定损单号

@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceLotteryTypelistQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7529477349529875288L;
+	private static final long serialVersionUID = 4295317317459334162L;
 
 	/** 
 	 * 彩票系统支持的可用于赠送的彩种类型列表

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AnttechMorseMarketingPayinstCouponSendModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7692957255461535898L;
+	private static final long serialVersionUID = 2384664323415556898L;
 
 	/**
 	 * 发券活动的活动id，对应要发放的权益红包

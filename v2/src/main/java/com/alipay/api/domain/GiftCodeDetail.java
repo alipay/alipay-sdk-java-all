@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class GiftCodeDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 7216357995875868868L;
+	private static final long serialVersionUID = 4842881997166726147L;
 
 	/**
 	 * 二维码所属码组的ID

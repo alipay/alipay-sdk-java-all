@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class TasteMethod extends AlipayObject {
 
-	private static final long serialVersionUID = 5666993365856948935L;
+	private static final long serialVersionUID = 4658625251183919551L;
 
 	/**
 	 * 1

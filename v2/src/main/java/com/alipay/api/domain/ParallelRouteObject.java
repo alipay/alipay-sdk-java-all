@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ParallelRouteObject extends AlipayObject {
 
-	private static final long serialVersionUID = 7191248155645441441L;
+	private static final long serialVersionUID = 6614263496911841434L;
 
 	/**
 	 * 公交线路名称

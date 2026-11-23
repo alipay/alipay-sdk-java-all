@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CertBillDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 6697967793398945355L;
+	private static final long serialVersionUID = 8894893168287352547L;
 
 	/**
 	 * 平台接收商家核销请求后的核销处理时间

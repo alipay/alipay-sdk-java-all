@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayInsSceneEmploymentBatchpreorderSubmitModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6672466274865892553L;
+	private static final long serialVersionUID = 2574633229938927836L;
 
 	/**
 	 * 被保人信息

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCloudCloudbaseQuotacontrolRuleQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5877876563789667922L;
+	private static final long serialVersionUID = 6459175634256499413L;
 
 	/**
 	 * 小程序id

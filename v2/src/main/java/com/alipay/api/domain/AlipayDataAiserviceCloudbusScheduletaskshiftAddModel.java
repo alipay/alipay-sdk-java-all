@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayDataAiserviceCloudbusScheduletaskshiftAddModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4158991369965623745L;
+	private static final long serialVersionUID = 6242797983223114139L;
 
 	/**
 	 * 接口版本号

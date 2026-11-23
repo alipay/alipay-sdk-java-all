@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceEducatePlaceInfoBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2577324694189177912L;
+	private static final long serialVersionUID = 7326736566179343879L;
 
 	/** 
 	 * 位置信息列表

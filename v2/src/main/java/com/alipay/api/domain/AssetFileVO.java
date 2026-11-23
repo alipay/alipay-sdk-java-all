@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 资产附件列表
  *
  * @author auto create
- * @since 1.0, 2026-10-30 14:27:58
+ * @since 1.0, 2026-11-19 15:14:33
  */
 public class AssetFileVO extends AlipayObject {
 
-	private static final long serialVersionUID = 6419393121317378354L;
+	private static final long serialVersionUID = 4656394612851911427L;
 
 	/**
 	 * OSS桶名称
@@ -30,6 +30,12 @@ public class AssetFileVO extends AlipayObject {
 	 */
 	@ApiField("file_md_5")
 	private String fileMd5;
+
+	/**
+	 * 四性检测需要
+	 */
+	@ApiField("file_sha_256")
+	private String fileSha256;
 
 	/**
 	 * 文件大小（byte）
@@ -56,9 +62,10 @@ public class AssetFileVO extends AlipayObject {
 	private String name;
 
 	/**
-	 * 四性检测里面需要
+	 * 四性检测里面需要 当前字段已废弃(更名为file_sha_256)
 	 */
 	@ApiField("sha_256")
+	@Deprecated
 	private String sha256;
 
 	/**
@@ -86,6 +93,13 @@ public class AssetFileVO extends AlipayObject {
 	}
 	public void setFileMd5(String fileMd5) {
 		this.fileMd5 = fileMd5;
+	}
+
+	public String getFileSha256() {
+		return this.fileSha256;
+	}
+	public void setFileSha256(String fileSha256) {
+		this.fileSha256 = fileSha256;
 	}
 
 	public String getFileSize() {

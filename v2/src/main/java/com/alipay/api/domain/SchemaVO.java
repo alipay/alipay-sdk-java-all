@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class SchemaVO extends AlipayObject {
 
-	private static final long serialVersionUID = 4743637437527338739L;
+	private static final long serialVersionUID = 4247371349475641855L;
 
 	/**
 	 * 风险日利率

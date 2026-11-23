@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class StageSceneryVO extends AlipayObject {
 
-	private static final long serialVersionUID = 8846995617165958963L;
+	private static final long serialVersionUID = 8193315126986737469L;
 
 	/**
 	 * 布景预览图信息

@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayEbppInvoiceApplyStatusNotifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1288356648543889599L;
+	private static final long serialVersionUID = 5587193335974158414L;
 
 	/**
 	 * 发票申请ID，由阿里发票平台生成。字母或数字组成。

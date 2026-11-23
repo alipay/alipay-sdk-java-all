@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class DeliveryFatigueInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6588599528199633514L;
+	private static final long serialVersionUID = 2728584421214546363L;
 
 	/**
 	 * 内容疲劳度

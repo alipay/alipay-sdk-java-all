@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.open.sp.skill.info.modify response.
  * 
  * @author auto create
- * @since 1.0, 2026-09-20 11:07:24
+ * @since 1.0, 2026-11-20 13:42:55
  */
 public class AlipayOpenSpSkillInfoModifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5797664854318177965L;
+	private static final long serialVersionUID = 8688921152514499532L;
 
 	/** 
 	 * SKILL能力编码code

@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayCommercePropertyVideocallRoomCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4142272419913223295L;
+	private static final long serialVersionUID = 2656363492856579348L;
 
 	/**
 	 * 如果typeList有天猫精灵，则deviceId必传

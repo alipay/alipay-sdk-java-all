@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class NfcFWJCommonResult extends AlipayObject {
 
-	private static final long serialVersionUID = 7292835384615698912L;
+	private static final long serialVersionUID = 3455386338886448884L;
 
 	/**
 	 * NFC烧录URL

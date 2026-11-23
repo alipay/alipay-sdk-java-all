@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayFincoreComplianceTemplateInstanceDownloadModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4391448164358176411L;
+	private static final long serialVersionUID = 6316515552172982753L;
 
 	/**
 	 * 链接持续时间（分钟）

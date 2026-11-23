@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class EpCreditLinkCreateQueryDataInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 8683881977742239379L;
+	private static final long serialVersionUID = 8566695828291789662L;
 
 	/**
 	 * 信用等级结果

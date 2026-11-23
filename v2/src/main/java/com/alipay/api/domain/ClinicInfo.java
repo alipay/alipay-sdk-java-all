@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class ClinicInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7598682353623523984L;
+	private static final long serialVersionUID = 5532743322916345222L;
 
 	/**
 	 * 期望就诊结束时间

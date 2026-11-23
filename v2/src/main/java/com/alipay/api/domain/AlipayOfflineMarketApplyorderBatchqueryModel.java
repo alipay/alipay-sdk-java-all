@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayOfflineMarketApplyorderBatchqueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6885469246661863383L;
+	private static final long serialVersionUID = 6392387566291286583L;
 
 	/**
 	 * 操作动作

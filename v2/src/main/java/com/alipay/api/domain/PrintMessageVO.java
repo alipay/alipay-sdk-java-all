@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PrintMessageVO extends AlipayObject {
 
-	private static final long serialVersionUID = 6729752573492348365L;
+	private static final long serialVersionUID = 4885323514513469632L;
 
 	/**
 	 * 打印指令类型

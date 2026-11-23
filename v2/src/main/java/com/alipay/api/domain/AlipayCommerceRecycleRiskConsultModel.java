@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceRecycleRiskConsultModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5662674911495217183L;
+	private static final long serialVersionUID = 2661266238627444885L;
 
 	/**
 	 * 完整地址含省市区

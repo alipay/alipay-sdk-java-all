@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOpenSpBlueseaactivityCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6825245442751621614L;
+	private static final long serialVersionUID = 8198188946462122697L;
 
 	/**
 	 * 详细地址。

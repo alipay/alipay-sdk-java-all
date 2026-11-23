@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class MybankEcnyFundRepaymentQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3246393214654655974L;
+	private static final long serialVersionUID = 8767688591171111947L;
 
 	/** 
 	 * null

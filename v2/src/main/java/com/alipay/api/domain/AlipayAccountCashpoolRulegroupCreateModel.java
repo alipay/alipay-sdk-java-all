@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayAccountCashpoolRulegroupCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6885543316911655364L;
+	private static final long serialVersionUID = 4622332688155241219L;
 
 	/**
 	 * 资金池唯一标识

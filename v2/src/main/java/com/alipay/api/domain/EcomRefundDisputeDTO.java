@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class EcomRefundDisputeDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 6154368227276168898L;
+	private static final long serialVersionUID = 7331249342964484957L;
 
 	/**
 	 * 事故发生地址

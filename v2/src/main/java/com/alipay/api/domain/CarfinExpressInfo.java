@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CarfinExpressInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 2779614949831216623L;
+	private static final long serialVersionUID = 3758583995131911965L;
 
 	/**
 	 * 快递员姓名

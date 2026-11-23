@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class VoyagerOrderRebookInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1182837533794415739L;
+	private static final long serialVersionUID = 5492623111196751872L;
 
 	/**
 	 * 改签后人航段信息集合

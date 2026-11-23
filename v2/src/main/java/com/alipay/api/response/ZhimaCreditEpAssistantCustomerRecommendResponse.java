@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class ZhimaCreditEpAssistantCustomerRecommendResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1185875432548939692L;
+	private static final long serialVersionUID = 6868526316551552359L;
 
 	/** 
 	 * 可核实的数据口径截止日期，格式为yyyy-MM-dd。多源数据无法确定统一截止日期时为null，不使用推荐生成日期代替。示例仅说明日期格式，不代表实际数据截止日期。 无值时字段可省略或返回null；调用方统一按未知处理，不补0或空字符串。

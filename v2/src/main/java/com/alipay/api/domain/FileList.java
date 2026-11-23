@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class FileList extends AlipayObject {
 
-	private static final long serialVersionUID = 1527584343481828427L;
+	private static final long serialVersionUID = 1141367961139612371L;
 
 	/**
 	 * 文件基于SHA_256计算出的哈希值

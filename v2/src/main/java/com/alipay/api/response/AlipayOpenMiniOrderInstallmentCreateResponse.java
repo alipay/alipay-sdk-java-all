@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenMiniOrderInstallmentCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5824698749777676168L;
+	private static final long serialVersionUID = 4716788869193369913L;
 
 	/** 
 	 * 分期单号。在代扣等场景下使用

@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RechargeConfigTuitionDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 7265293339397669951L;
+	private static final long serialVersionUID = 4432122735858734911L;
 
 	/**
 	 * 外部传入扩展字段，系统不管控该字段内容

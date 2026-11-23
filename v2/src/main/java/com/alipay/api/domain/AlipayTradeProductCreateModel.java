@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 商品创建
  *
  * @author auto create
- * @since 1.0, 2026-10-21 11:23:00
+ * @since 1.0, 2026-11-20 12:01:04
  */
 public class AlipayTradeProductCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5855943189791627272L;
+	private static final long serialVersionUID = 5699775718939658794L;
 
 	/**
 	 * 商品描述

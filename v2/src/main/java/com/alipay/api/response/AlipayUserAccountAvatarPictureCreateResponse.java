@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayUserAccountAvatarPictureCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7673112429616627737L;
+	private static final long serialVersionUID = 2445958546296298648L;
 
 	/** 
 	 * 云渲染生成图片url

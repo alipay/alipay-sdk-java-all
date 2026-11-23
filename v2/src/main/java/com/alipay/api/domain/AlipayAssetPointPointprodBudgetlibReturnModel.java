@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayAssetPointPointprodBudgetlibReturnModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1543253824584745218L;
+	private static final long serialVersionUID = 7389147257161383399L;
 
 	/**
 	 * 预算回收数

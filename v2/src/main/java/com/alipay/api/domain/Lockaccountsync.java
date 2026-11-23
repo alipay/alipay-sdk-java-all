@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class Lockaccountsync extends AlipayObject {
 
-	private static final long serialVersionUID = 1189139783724322298L;
+	private static final long serialVersionUID = 1641285244359132734L;
 
 	/**
 	 * 亚马逊offerid

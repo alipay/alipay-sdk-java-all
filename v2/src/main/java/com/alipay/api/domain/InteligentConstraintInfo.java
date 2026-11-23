@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class InteligentConstraintInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4617425381862745855L;
+	private static final long serialVersionUID = 1629125399935942291L;
 
 	/**
 	 * 人群组id，目前只支持返回时带出。

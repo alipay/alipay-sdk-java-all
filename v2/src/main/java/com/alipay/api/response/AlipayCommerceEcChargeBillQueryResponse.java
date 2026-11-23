@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceEcChargeBillQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6414668519424774778L;
+	private static final long serialVersionUID = 7429751553663547441L;
 
 	/** 
 	 * 服务费信息列表

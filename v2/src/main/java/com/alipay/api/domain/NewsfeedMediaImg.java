@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class NewsfeedMediaImg extends AlipayObject {
 
-	private static final long serialVersionUID = 7713182981599488384L;
+	private static final long serialVersionUID = 1553147151112693972L;
 
 	/**
 	 * 图片高度

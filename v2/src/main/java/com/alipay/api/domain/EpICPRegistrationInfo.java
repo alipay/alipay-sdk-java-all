@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class EpICPRegistrationInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 2547111459448981369L;
+	private static final long serialVersionUID = 3557853186726275869L;
 
 	/**
 	 * 网站域名

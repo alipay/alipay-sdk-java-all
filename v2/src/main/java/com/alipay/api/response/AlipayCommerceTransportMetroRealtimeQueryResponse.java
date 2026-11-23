@@ -16,7 +16,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceTransportMetroRealtimeQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6541742399226571345L;
+	private static final long serialVersionUID = 1698564738366244779L;
 
 	/** 
 	 * 经纬度信息

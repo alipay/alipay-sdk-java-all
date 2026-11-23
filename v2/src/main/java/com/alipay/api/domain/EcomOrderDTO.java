@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class EcomOrderDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 6617744951263974759L;
+	private static final long serialVersionUID = 6342685891719755472L;
 
 	/**
 	 * 实际支付金额，单位：分

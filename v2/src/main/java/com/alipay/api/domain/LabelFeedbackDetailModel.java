@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class LabelFeedbackDetailModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4716845381959511338L;
+	private static final long serialVersionUID = 6838635914514535777L;
 
 	/**
 	 * 曝光实力标内容代码列表

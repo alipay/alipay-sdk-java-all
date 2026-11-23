@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class FinancialHolidayDayDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 1629226364624375984L;
+	private static final long serialVersionUID = 2587135554931597352L;
 
 	/**
 	 * 日

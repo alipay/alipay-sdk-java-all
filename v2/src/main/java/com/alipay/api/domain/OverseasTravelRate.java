@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class OverseasTravelRate extends AlipayObject {
 
-	private static final long serialVersionUID = 6879712934764293462L;
+	private static final long serialVersionUID = 8634551295761122124L;
 
 	/**
 	 * 货币代码，ISO标准alpha- 3币种代码

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceMedicalTradeRefundModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2828742124461475554L;
+	private static final long serialVersionUID = 2632782919323332442L;
 
 	/**
 	 * 和trade_no不能同时为空，如果都传以trade_no优先

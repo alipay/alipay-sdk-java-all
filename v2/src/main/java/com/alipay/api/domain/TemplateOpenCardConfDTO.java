@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class TemplateOpenCardConfDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 1893483614344928513L;
+	private static final long serialVersionUID = 4382295652125942956L;
 
 	/**
 	 * 领卡权益信息

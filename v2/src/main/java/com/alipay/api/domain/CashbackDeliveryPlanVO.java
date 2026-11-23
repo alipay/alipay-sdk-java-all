@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CashbackDeliveryPlanVO extends AlipayObject {
 
-	private static final long serialVersionUID = 1249682996615395944L;
+	private static final long serialVersionUID = 6581355736519724337L;
 
 	/**
 	 * banner主图链接

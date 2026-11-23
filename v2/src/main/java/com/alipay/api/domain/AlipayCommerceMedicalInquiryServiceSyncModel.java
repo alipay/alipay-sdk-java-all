@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 互联网医院医生服务数据同步
  *
  * @author auto create
- * @since 1.0, 2026-11-19 10:19:24
+ * @since 1.0, 2026-11-20 13:38:00
  */
 public class AlipayCommerceMedicalInquiryServiceSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8631549283311483577L;
+	private static final long serialVersionUID = 7243527717268668583L;
 
 	/**
 	 * 所有服务信息
@@ -42,6 +42,12 @@ public class AlipayCommerceMedicalInquiryServiceSyncModel extends AlipayObject {
 	 */
 	@ApiField("doctor_id")
 	private String doctorId;
+
+	/**
+	 * 医生平台状态，下线时代表医生服务数据全部下架
+	 */
+	@ApiField("doctor_platform_status")
+	private String doctorPlatformStatus;
 
 	/**
 	 * 医生评价分数
@@ -154,6 +160,13 @@ public class AlipayCommerceMedicalInquiryServiceSyncModel extends AlipayObject {
 	}
 	public void setDoctorId(String doctorId) {
 		this.doctorId = doctorId;
+	}
+
+	public String getDoctorPlatformStatus() {
+		return this.doctorPlatformStatus;
+	}
+	public void setDoctorPlatformStatus(String doctorPlatformStatus) {
+		this.doctorPlatformStatus = doctorPlatformStatus;
 	}
 
 	public String getEvaluationScore() {

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayFinancialnetAuthCardinfoCheckModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4175293726655532815L;
+	private static final long serialVersionUID = 3597732167547397854L;
 
 	/**
 	 * 是否校验卡bin

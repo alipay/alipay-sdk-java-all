@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class KbdishVirtualShopSimplifyInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6816562758151422118L;
+	private static final long serialVersionUID = 1348288426263769844L;
 
 	/**
 	 * 门店下虚拟类目信息

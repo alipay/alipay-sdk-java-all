@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOpenMiniResourceDeleteModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2757323783571245696L;
+	private static final long serialVersionUID = 4712533482264236215L;
 
 	/**
 	 * 流量位id，只能删除属于自己的流量位id

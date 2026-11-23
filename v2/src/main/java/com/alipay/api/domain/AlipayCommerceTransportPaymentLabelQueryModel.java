@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceTransportPaymentLabelQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3126162794992245891L;
+	private static final long serialVersionUID = 8546574179773552554L;
 
 	/**
 	 * 标签类型枚举,本期固定 LOW_PAYMENT(低支付力人群)

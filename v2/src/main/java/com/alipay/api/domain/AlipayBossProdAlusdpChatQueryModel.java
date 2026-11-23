@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayBossProdAlusdpChatQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3112482633631132317L;
+	private static final long serialVersionUID = 1192729479156158112L;
 
 	/**
 	 * 模型beamwidth参数，非必填

@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.medical.isv.inquiryorder.create response.
  * 
  * @author auto create
- * @since 1.0, 2026-11-04 14:13:18
+ * @since 1.0, 2026-11-20 22:42:54
  */
 public class AlipayCommerceMedicalIsvInquiryorderCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3314476825915224674L;
+	private static final long serialVersionUID = 3789755892885167917L;
 
 	/** 
 	 * 阿福互医订单号

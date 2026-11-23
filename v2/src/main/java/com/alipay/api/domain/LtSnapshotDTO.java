@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class LtSnapshotDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 6599585518681183849L;
+	private static final long serialVersionUID = 7744754791687161764L;
 
 	/**
 	 * 盘后竞价成交额

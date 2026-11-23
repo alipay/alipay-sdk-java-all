@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class OpenApiTransferSkillGroupInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6868817335875432748L;
+	private static final long serialVersionUID = 7468632654365935714L;
 
 	/**
 	 * 旧平台技能组id

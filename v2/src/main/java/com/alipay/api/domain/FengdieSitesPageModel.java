@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class FengdieSitesPageModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6276751453453566811L;
+	private static final long serialVersionUID = 2323998414539944527L;
 
 	/**
 	 * 站点页面别名

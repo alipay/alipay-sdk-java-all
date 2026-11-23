@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AntMerchantExpandIndirectZftDeleteModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1147782714728623381L;
+	private static final long serialVersionUID = 3126812116236782499L;
 
 	/**
 	 * 二级商户smid

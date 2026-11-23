@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class KoubeiRetailWmsGoodssafetyinventoryModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1643871276892236262L;
+	private static final long serialVersionUID = 4566316243927374442L;
 
 	/**
 	 * 货品安全库存

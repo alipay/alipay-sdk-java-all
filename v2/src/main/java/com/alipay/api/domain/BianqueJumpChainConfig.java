@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BianqueJumpChainConfig extends AlipayObject {
 
-	private static final long serialVersionUID = 3324133943969418122L;
+	private static final long serialVersionUID = 8511437488746936267L;
 
 	/**
 	 * 应用key

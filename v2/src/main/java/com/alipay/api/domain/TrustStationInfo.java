@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class TrustStationInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7556844651139999654L;
+	private static final long serialVersionUID = 7572593599565416137L;
 
 	/**
 	 * 站点所在场所属性

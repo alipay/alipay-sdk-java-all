@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class FeatureVO extends AlipayObject {
 
-	private static final long serialVersionUID = 8158168658472142774L;
+	private static final long serialVersionUID = 8299451782269216391L;
 
 	/**
 	 * 是否支持拥挤度。枚举：Y=支持，N=不支持。

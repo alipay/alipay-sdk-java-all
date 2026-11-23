@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceRecycleQcmetadataUploadResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2232823735218266581L;
+	private static final long serialVersionUID = 2125725138679325382L;
 
 	
 

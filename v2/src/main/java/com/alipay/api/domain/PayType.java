@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PayType extends AlipayObject {
 
-	private static final long serialVersionUID = 8575841142913426377L;
+	private static final long serialVersionUID = 4253965278778216532L;
 
 	/**
 	 * 如果是微信渠道，传bank_type字段

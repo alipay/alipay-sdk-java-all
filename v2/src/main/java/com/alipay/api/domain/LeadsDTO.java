@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class LeadsDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 4269772315737355962L;
+	private static final long serialVersionUID = 5597213481999825668L;
 
 	/**
 	 * BD团队名称

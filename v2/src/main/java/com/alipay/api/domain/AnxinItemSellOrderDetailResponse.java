@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AnxinItemSellOrderDetailResponse extends AlipayObject {
 
-	private static final long serialVersionUID = 1284175269729815545L;
+	private static final long serialVersionUID = 3289912121316716435L;
 
 	/**
 	 * 买家openid

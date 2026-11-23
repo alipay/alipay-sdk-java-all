@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SyncStatusItemInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7355971786222372774L;
+	private static final long serialVersionUID = 4536653154375516931L;
 
 	/**
 	 * 预约截止时间

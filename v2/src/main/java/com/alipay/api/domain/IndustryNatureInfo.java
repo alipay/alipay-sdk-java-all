@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class IndustryNatureInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6844493254225256972L;
+	private static final long serialVersionUID = 4324532573242725976L;
 
 	/**
 	 * 行业性质有效期结束时间（为空表示永久有效）

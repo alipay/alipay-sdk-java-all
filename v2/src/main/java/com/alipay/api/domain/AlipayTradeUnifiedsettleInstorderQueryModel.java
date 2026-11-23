@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayTradeUnifiedsettleInstorderQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2521379524141744751L;
+	private static final long serialVersionUID = 5877858342142861859L;
 
 	/**
 	 * 金额筛选上限，币种为人民币

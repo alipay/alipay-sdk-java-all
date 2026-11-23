@@ -4,7 +4,7 @@
     <groupId>com.alipay.sdk</groupId>
     <artifactId>alipay-sdk-java</artifactId>
     <packaging>jar</packaging>
-    <version>4.40.1084.ALL</version>
+    <version>4.40.1085.ALL</version>
     <name>alipay-sdk-java</name>
 
     <url>https://open.alipay.com</url>
@@ -175,7 +175,6 @@
                     <minmemory>3072m</minmemory>
                     <maxmemory>3072m</maxmemory>
                     <excludePackageNames>com.alipay.api.request,com.alipay.api.response,com.alipay.api.domain</excludePackageNames>
-                    <javadocExecutable>/Users/liyunze/Library/Java/JavaVirtualMachines/azul-1.8.0_462/Contents/Home/bin/javadoc</javadocExecutable>
                 </configuration>
                 <executions>
                     <execution>

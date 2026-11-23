@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PsychologicalVO extends AlipayObject {
 
-	private static final long serialVersionUID = 8763879199274222618L;
+	private static final long serialVersionUID = 8536685375116477417L;
 
 	/**
 	 * 履约单号

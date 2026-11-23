@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class OpenApiFamilyInfoVO extends AlipayObject {
 
-	private static final long serialVersionUID = 1158288365312864393L;
+	private static final long serialVersionUID = 5475491359988727346L;
 
 	/**
 	 * 全家福已收集皮肤数量

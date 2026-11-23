@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class IcpProvinceAreaItemList extends AlipayObject {
 
-	private static final long serialVersionUID = 2815729786447725672L;
+	private static final long serialVersionUID = 4241638118376514535L;
 
 	/**
 	 * 城市列表信息

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RefundUnfreezeResult extends AlipayObject {
 
-	private static final long serialVersionUID = 6778336625316413256L;
+	private static final long serialVersionUID = 4788973238654637115L;
 
 	/**
 	 * 冻结单号

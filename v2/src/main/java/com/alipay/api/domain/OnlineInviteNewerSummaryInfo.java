@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class OnlineInviteNewerSummaryInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6786954193474486233L;
+	private static final long serialVersionUID = 2137435149829617766L;
 
 	/**
 	 * 返佣的扩展字段

@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AntLinkeDevopsMobiledeviceReturnResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3612986777719296254L;
+	private static final long serialVersionUID = 2368279747576727999L;
 
 	
 

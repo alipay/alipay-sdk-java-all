@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class ZhimaCreditPeUserSceneConsultResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2584115425619544692L;
+	private static final long serialVersionUID = 5743531483296695119L;
 
 	/** 
 	 * 展示给C看的文案，json格式字符串

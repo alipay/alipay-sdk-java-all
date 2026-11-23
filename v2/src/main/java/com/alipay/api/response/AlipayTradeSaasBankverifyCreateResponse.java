@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayTradeSaasBankverifyCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8249698119228946455L;
+	private static final long serialVersionUID = 7829586854485977728L;
 
 	/** 
 	 * 平台认证单号

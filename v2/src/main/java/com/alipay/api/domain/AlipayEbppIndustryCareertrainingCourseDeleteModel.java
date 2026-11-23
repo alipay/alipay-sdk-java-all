@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEbppIndustryCareertrainingCourseDeleteModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8598728967361227545L;
+	private static final long serialVersionUID = 7662812981527196248L;
 
 	/**
 	 * 课程id，与out_course_id至少传一个

@@ -10,7 +10,7 @@ import com.alipay.api.AlipayObject;
  */
 public class AlipayDataKbmallKbmallModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6298517546549322521L;
+	private static final long serialVersionUID = 6859962956311429653L;
 
 	
 

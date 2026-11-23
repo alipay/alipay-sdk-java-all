@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOpenMiniAmpeTracerSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5659116734536741797L;
+	private static final long serialVersionUID = 6256261668235997736L;
 
 	/**
 	 * 智能设备在AMPE平台注册的设备ID

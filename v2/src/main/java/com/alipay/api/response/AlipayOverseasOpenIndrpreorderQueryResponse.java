@@ -16,7 +16,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOverseasOpenIndrpreorderQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5682172325112565188L;
+	private static final long serialVersionUID = 2511415426157419862L;
 
 	/** 
 	 * 付款金额

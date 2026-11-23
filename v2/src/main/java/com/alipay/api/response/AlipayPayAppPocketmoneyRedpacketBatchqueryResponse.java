@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayPayAppPocketmoneyRedpacketBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4563514472399449625L;
+	private static final long serialVersionUID = 1331381232267789716L;
 
 	/** 
 	 * 红包详情list

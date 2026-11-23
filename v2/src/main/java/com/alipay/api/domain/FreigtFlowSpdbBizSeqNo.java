@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class FreigtFlowSpdbBizSeqNo extends AlipayObject {
 
-	private static final long serialVersionUID = 2828619966273768948L;
+	private static final long serialVersionUID = 7558651528725384142L;
 
 	/**
 	 * 渠道流水号，与交易流水号2选1填入即可

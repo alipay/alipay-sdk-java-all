@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenMiniCloudFilelistQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8583676273892335478L;
+	private static final long serialVersionUID = 7736657523754861736L;
 
 	/** 
 	 * 文件列表

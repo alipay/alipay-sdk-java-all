@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class LogisticsWaybill extends AlipayObject {
 
-	private static final long serialVersionUID = 3639785863284576154L;
+	private static final long serialVersionUID = 4371563868764178231L;
 
 	/**
 	 * 用户自行寄件退货时填写的补充描述

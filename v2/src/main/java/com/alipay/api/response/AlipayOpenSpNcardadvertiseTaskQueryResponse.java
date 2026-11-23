@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenSpNcardadvertiseTaskQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6625334518884462649L;
+	private static final long serialVersionUID = 2695342123533895128L;
 
 	/** 
 	 * 线圈作业单列表

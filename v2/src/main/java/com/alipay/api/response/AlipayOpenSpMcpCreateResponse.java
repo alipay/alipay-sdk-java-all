@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.open.sp.mcp.create response.
  * 
  * @author auto create
- * @since 1.0, 2026-09-18 22:32:55
+ * @since 1.0, 2026-11-20 13:42:55
  */
 public class AlipayOpenSpMcpCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4314336454648667391L;
+	private static final long serialVersionUID = 7237548561518915837L;
 
 	/** 
 	 * 申请单号

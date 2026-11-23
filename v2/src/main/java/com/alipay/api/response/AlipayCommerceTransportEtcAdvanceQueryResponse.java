@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceTransportEtcAdvanceQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3215746762764969425L;
+	private static final long serialVersionUID = 2662635241685231984L;
 
 	/** 
 	 * 行程垫资未还列表

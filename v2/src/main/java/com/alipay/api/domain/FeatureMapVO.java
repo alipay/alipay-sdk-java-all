@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class FeatureMapVO extends AlipayObject {
 
-	private static final long serialVersionUID = 5211913657213651645L;
+	private static final long serialVersionUID = 4618336931459792144L;
 
 	/**
 	 * 1：属性为营养成分属性 其他：非营养成分属性

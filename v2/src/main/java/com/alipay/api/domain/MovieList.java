@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MovieList extends AlipayObject {
 
-	private static final long serialVersionUID = 4896374786214799628L;
+	private static final long serialVersionUID = 6583368783996532874L;
 
 	/**
 	 * 演员阵容

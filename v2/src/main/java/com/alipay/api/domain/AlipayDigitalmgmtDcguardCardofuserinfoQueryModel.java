@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayDigitalmgmtDcguardCardofuserinfoQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7352287677759583724L;
+	private static final long serialVersionUID = 7154246121722313769L;
 
 	/**
 	 * 主卡号

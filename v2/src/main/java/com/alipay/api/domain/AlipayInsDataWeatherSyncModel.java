@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayInsDataWeatherSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6812776341791987384L;
+	private static final long serialVersionUID = 5819554565584157615L;
 
 	/**
 	 * 天气信息描述信息

@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 商品查询
  *
  * @author auto create
- * @since 1.0, 2026-07-15 17:27:52
+ * @since 1.0, 2026-11-20 11:59:11
  */
 public class AlipayTradeProductQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1619782885196778141L;
+	private static final long serialVersionUID = 6638319717777874522L;
 
 	/**
 	 * 商品id，通过创建接口获取

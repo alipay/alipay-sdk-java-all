@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayFincoreComplianceTemplateMatchQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7549171216482316882L;
+	private static final long serialVersionUID = 6594316453764562921L;
 
 	/** 
 	 * 模版编码列表

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayAipayNowpayChargeQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3394344388472824787L;
+	private static final long serialVersionUID = 4867462885114845143L;
 
 	/**
 	 * 商品所有者标识

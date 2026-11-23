@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SubAccountBalanceOpenApiDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 2846347573478823455L;
+	private static final long serialVersionUID = 8278276483543623628L;
 
 	/**
 	 * 可用余额

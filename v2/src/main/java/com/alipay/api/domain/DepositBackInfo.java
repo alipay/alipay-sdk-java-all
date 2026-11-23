@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DepositBackInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 2427346965173813267L;
+	private static final long serialVersionUID = 7772169349779929761L;
 
 	/**
 	 * 银行响应时间，格式为yyyy-MM-dd HH:mm:ss

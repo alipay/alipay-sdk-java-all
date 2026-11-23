@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayUserSportshealthAccountRollbackModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5891542671195784313L;
+	private static final long serialVersionUID = 8274161674238533739L;
 
 	/**
 	 * 账户流水明细描述，会展示在用户运动币明细列表中

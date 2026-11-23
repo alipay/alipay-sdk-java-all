@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceEcInvoiceProductQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4283796214218652218L;
+	private static final long serialVersionUID = 5879597378969992553L;
 
 	/**
 	 * 发票产品类型

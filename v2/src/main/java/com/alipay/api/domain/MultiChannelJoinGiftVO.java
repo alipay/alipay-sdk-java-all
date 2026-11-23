@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class MultiChannelJoinGiftVO extends AlipayObject {
 
-	private static final long serialVersionUID = 2829455183951934931L;
+	private static final long serialVersionUID = 5796312585599244814L;
 
 	/**
 	 * 群组id，表里唯一键，创建群组自动生成

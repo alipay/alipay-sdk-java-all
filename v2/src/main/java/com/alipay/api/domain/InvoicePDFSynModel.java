@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class InvoicePDFSynModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8153386499358248238L;
+	private static final long serialVersionUID = 3754769336448721581L;
 
 	/**
 	 * 支付宝开票申请id

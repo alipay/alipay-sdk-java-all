@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class DatadigitalFincloudFinsaasTagDistQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2591574914882476486L;
+	private static final long serialVersionUID = 7411485188392414186L;
 
 	/** 
 	 * 标签取值列表

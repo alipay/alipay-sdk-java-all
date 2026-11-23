@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceEducateAuthenticateCampuscardModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3666465562927878357L;
+	private static final long serialVersionUID = 7289411262165493995L;
 
 	/**
 	 * 校区

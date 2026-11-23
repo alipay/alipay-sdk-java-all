@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOpenIotbpaasLavidabillsumQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4135679783269642576L;
+	private static final long serialVersionUID = 7538735744488379458L;
 
 	/**
 	 * 查询日期

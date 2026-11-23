@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class ZhimaOpenAppModelpredictQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4461419657268946712L;
+	private static final long serialVersionUID = 7787455961814224594L;
 
 	/** 
 	 * 模型预测的结果

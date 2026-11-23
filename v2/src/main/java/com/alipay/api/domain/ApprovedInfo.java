@@ -14,7 +14,7 @@ EVOA approve infos.
  */
 public class ApprovedInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1488659447348375382L;
+	private static final long serialVersionUID = 7733287961397755513L;
 
 	/**
 	 * 用户申请订单号回传。

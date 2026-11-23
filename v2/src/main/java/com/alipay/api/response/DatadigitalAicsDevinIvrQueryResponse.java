@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class DatadigitalAicsDevinIvrQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3815248924141557398L;
+	private static final long serialVersionUID = 5333469262834519987L;
 
 	/** 
 	 * null

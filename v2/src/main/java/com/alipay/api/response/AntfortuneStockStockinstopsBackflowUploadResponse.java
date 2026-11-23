@@ -7,11 +7,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: antfortune.stock.stockinstops.backflow.upload response.
  * 
  * @author auto create
- * @since 1.0, 2026-10-30 11:22:58
+ * @since 1.0, 2026-11-20 15:02:57
  */
 public class AntfortuneStockStockinstopsBackflowUploadResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6251151789937111316L;
+	private static final long serialVersionUID = 1339989321888689384L;
 
 	
 

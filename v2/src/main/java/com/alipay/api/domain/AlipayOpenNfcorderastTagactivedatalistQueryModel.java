@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOpenNfcorderastTagactivedatalistQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8774185453663588835L;
+	private static final long serialVersionUID = 8686385956789848699L;
 
 	/**
 	 * 查询此日期的数据，格式为：yyyyMMdd

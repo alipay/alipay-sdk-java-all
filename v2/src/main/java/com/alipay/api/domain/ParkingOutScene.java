@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ParkingOutScene extends AlipayObject {
 
-	private static final long serialVersionUID = 4752554998297718648L;
+	private static final long serialVersionUID = 8731162353781787411L;
 
 	/**
 	 * 车牌号

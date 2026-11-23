@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayCommerceEcActivityGrayModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2584426867327873848L;
+	private static final long serialVersionUID = 5736917898864137476L;
 
 	/**
 	 * 员工价活动id，用于指定需要修改灰度策略的活动；通过 alipay.commerce.ec.activity.discount.create 创建活动

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class EduAssessmentScore extends AlipayObject {
 
-	private static final long serialVersionUID = 8422413267471769144L;
+	private static final long serialVersionUID = 2659156147699773292L;
 
 	/**
 	 * 评分维度

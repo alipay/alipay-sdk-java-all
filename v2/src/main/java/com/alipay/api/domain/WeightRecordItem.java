@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class WeightRecordItem extends AlipayObject {
 
-	private static final long serialVersionUID = 7145446527268938855L;
+	private static final long serialVersionUID = 5358578688948126267L;
 
 	/**
 	 * 记录日期 yyyy-MM-dd

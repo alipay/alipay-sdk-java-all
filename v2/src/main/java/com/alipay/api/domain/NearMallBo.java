@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class NearMallBo extends AlipayObject {
 
-	private static final long serialVersionUID = 6676754247273123814L;
+	private static final long serialVersionUID = 5394844895233688366L;
 
 	/**
 	 * json字符串表示额外信息

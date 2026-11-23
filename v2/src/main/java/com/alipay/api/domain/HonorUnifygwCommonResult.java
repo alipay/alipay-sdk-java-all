@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class HonorUnifygwCommonResult extends AlipayObject {
 
-	private static final long serialVersionUID = 1585599463215926937L;
+	private static final long serialVersionUID = 5732497559375975381L;
 
 	/**
 	 * 失败原因码

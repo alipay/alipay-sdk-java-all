@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DatadigitalFincloudGeneralsaasFaceFeeChargeModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7626622979457828347L;
+	private static final long serialVersionUID = 2122329499416538444L;
 
 	/**
 	 * 云上人脸服务生成的单据号

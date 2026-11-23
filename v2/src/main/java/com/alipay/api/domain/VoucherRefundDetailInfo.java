@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class VoucherRefundDetailInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 2778757479513693682L;
+	private static final long serialVersionUID = 7171967439851215748L;
 
 	/**
 	 * 取消核销优惠金额, 单位:元

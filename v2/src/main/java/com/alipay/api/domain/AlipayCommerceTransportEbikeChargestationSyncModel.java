@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayCommerceTransportEbikeChargestationSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6293888671551818941L;
+	private static final long serialVersionUID = 4663691131822119478L;
 
 	/**
 	 * 充电桩设备详细地址

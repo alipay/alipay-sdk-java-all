@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceFhyeduLearnplanSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2497338426265142676L;
+	private static final long serialVersionUID = 1859576161538183838L;
 
 	/**
 	 * 布置时间

@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class LineStationRealTimeVO extends AlipayObject {
 
-	private static final long serialVersionUID = 8781944755312374435L;
+	private static final long serialVersionUID = 4552341731193213189L;
 
 	/**
 	 * 线路主题色色值（十六进制色码）。

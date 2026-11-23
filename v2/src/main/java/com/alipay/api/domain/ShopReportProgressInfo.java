@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ShopReportProgressInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4574759735725162615L;
+	private static final long serialVersionUID = 8416444618185483543L;
 
 	/**
 	 * 当前上报进度阶段

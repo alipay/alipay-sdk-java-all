@@ -11,7 +11,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: datadigital.anttech.energy.prediction.query request
  * 
  * @author auto create
- * @since 1.0, 2026-11-10 17:52:17
+ * @since 1.0, 2026-11-23 10:28:03
  */
 public class DatadigitalAnttechEnergyPredictionQueryRequest implements AlipayRequest<DatadigitalAnttechEnergyPredictionQueryResponse> {
 

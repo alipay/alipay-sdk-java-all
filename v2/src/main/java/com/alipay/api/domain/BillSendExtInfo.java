@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BillSendExtInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 2525737966624629458L;
+	private static final long serialVersionUID = 4573216839993252542L;
 
 	/**
 	 * 学校外标编号

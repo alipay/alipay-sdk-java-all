@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayIserviceIsportalPermissioncheckQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3895272268968355678L;
+	private static final long serialVersionUID = 1864226351818162735L;
 
 	/**
 	 * 星云对应的buservice的ID

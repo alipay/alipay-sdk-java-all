@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceRentGovernanceQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5177652293721795736L;
+	private static final long serialVersionUID = 1559892969258734155L;
 
 	/**
 	 * 如果传了target_id则只返回匹配的记录

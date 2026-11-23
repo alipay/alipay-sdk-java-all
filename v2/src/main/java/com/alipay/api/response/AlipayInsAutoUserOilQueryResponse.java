@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayInsAutoUserOilQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7689429399982885425L;
+	private static final long serialVersionUID = 1146866657614159742L;
 
 	/** 
 	 * 累计攒油量（不包含未收取油量）

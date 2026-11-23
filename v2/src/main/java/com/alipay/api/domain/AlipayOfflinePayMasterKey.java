@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOfflinePayMasterKey extends AlipayObject {
 
-	private static final long serialVersionUID = 1729919488411732565L;
+	private static final long serialVersionUID = 3786421921122948958L;
 
 	/**
 	 * 秘钥id

@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class GiftBatchInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1466241921398224162L;
+	private static final long serialVersionUID = 2785876396989932616L;
 
 	/**
 	 * 成组列表

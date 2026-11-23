@@ -14,7 +14,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceMedicalAgentwhitelistGetResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8497342577294957592L;
+	private static final long serialVersionUID = 4861433293275444865L;
 
 	/** 
 	 * null

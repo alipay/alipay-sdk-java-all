@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayMarketingPartnershipsStopModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4494273368633379244L;
+	private static final long serialVersionUID = 6419495689265593766L;
 
 	/**
 	 * 本次终止授权给合作方的营销资源。

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ZhimaCustomerJobworthPositionAddModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6379182942996644219L;
+	private static final long serialVersionUID = 5621557965753686556L;
 
 	/**
 	 * 职位信息

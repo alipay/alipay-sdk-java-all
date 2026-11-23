@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class MybankPaymentTradeQrcodeCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6543277569932852954L;
+	private static final long serialVersionUID = 6582431724945593991L;
 
 	/** 
 	 * 加密的token

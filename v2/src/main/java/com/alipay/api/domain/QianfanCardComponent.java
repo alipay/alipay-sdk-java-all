@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class QianfanCardComponent extends AlipayObject {
 
-	private static final long serialVersionUID = 6595896336432516288L;
+	private static final long serialVersionUID = 7437264949948394941L;
 
 	/**
 	 * 参数映射

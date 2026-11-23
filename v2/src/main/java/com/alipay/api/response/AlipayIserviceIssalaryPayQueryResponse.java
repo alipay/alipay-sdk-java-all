@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayIserviceIssalaryPayQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3264251572414695613L;
+	private static final long serialVersionUID = 3723448477982462782L;
 
 	/** 
 	 * 小二发薪结果列表

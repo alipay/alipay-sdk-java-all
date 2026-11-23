@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipaySocialAntforestCarbondayQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7758814649147555773L;
+	private static final long serialVersionUID = 5658474794943491199L;
 
 	/**
 	 * 碳账户绿色场景类型，类型为字符串数组。

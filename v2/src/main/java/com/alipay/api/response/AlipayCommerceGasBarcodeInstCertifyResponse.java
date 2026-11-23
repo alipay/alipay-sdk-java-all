@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceGasBarcodeInstCertifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4334859187455474863L;
+	private static final long serialVersionUID = 3897738516927566191L;
 
 	/** 
 	 * 机构支付验证动态码

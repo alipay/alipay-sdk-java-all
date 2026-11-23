@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RateCurrency extends AlipayObject {
 
-	private static final long serialVersionUID = 4495953552164523865L;
+	private static final long serialVersionUID = 2282642219618132823L;
 
 	/**
 	 * 货币编码，ISO标准alpha-3币种编码

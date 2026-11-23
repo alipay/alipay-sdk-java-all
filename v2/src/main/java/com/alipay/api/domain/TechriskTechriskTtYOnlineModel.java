@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class TechriskTechriskTtYOnlineModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1798757979616952918L;
+	private static final long serialVersionUID = 6539911252538971888L;
 
 	/**
 	 * 2

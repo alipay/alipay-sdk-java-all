@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceCityfacilitatorNlinkUrlsecurityVerifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5834325682214234953L;
+	private static final long serialVersionUID = 4193364136932811145L;
 
 	/**
 	 * 设备生成的签名

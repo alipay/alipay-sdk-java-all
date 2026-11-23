@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CheckItemData extends AlipayObject {
 
-	private static final long serialVersionUID = 1552116562317515476L;
+	private static final long serialVersionUID = 1743883175644369551L;
 
 	/**
 	 * 就检状态：TO_CHECK：项目待就检；CHECKED：项目已就检

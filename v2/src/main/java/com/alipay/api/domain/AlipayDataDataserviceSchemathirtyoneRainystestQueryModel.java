@@ -10,7 +10,7 @@ import com.alipay.api.AlipayObject;
  */
 public class AlipayDataDataserviceSchemathirtyoneRainystestQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5194989286129192587L;
+	private static final long serialVersionUID = 1415953826492419928L;
 
 	
 

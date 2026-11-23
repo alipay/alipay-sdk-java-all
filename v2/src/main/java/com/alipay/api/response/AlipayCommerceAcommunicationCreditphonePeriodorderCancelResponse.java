@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.acommunication.creditphone.periodorder.cancel response.
  * 
  * @author auto create
- * @since 1.0, 2026-10-23 13:57:58
+ * @since 1.0, 2026-11-23 10:28:03
  */
 public class AlipayCommerceAcommunicationCreditphonePeriodorderCancelResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8159532767235927637L;
+	private static final long serialVersionUID = 6642134132342194395L;
 
 	/** 
 	 * 当期支付宝订单号

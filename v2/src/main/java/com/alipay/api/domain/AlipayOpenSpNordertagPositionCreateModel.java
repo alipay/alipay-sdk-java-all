@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOpenSpNordertagPositionCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1182218411379461215L;
+	private static final long serialVersionUID = 4787213211812337429L;
 
 	/**
 	 * 详细地址，如果省市区为空，则这里必须带有省市区信息

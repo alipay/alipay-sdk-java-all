@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class TaskPointRankInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 5867855173481116881L;
+	private static final long serialVersionUID = 5648447696968578611L;
 
 	/**
 	 * 距离前一名积分差距，单位为名，100代表相差100名

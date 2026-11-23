@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class KoubeiRetailWmsInboundorderConfirmResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4754226896296191691L;
+	private static final long serialVersionUID = 8563689619115534765L;
 
 	
 

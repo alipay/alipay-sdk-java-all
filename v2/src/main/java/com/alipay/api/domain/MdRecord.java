@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class MdRecord extends AlipayObject {
 
-	private static final long serialVersionUID = 5851192254916152694L;
+	private static final long serialVersionUID = 2277697417364746695L;
 
 	/**
 	 * 主数据的结构类型

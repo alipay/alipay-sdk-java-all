@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 能源数据预测结果查询
  *
  * @author auto create
- * @since 1.0, 2026-11-10 17:52:17
+ * @since 1.0, 2026-11-23 10:28:03
  */
 public class DatadigitalAnttechEnergyPredictionQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6176873339853312363L;
+	private static final long serialVersionUID = 6756929887154757632L;
 
 	/**
 	 * 蚂蚁数科服务产品码，找蚂蚁数科运营同学获取
@@ -48,6 +48,12 @@ public class DatadigitalAnttechEnergyPredictionQueryModel extends AlipayObject {
 	 */
 	@ApiField("start_date")
 	private String startDate;
+
+	/**
+	 * 目标客户的对外编码。省略时查询调用方自身数据；跨客户查询时填写已授权客户编码。
+	 */
+	@ApiField("target_customer_code")
+	private String targetCustomerCode;
 
 	public String getAgreementCode() {
 		return this.agreementCode;
@@ -89,6 +95,13 @@ public class DatadigitalAnttechEnergyPredictionQueryModel extends AlipayObject {
 	}
 	public void setStartDate(String startDate) {
 		this.startDate = startDate;
+	}
+
+	public String getTargetCustomerCode() {
+		return this.targetCustomerCode;
+	}
+	public void setTargetCustomerCode(String targetCustomerCode) {
+		this.targetCustomerCode = targetCustomerCode;
 	}
 
 }

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class YpzSdkEventDetailDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 6696225526973557454L;
+	private static final long serialVersionUID = 7457114613226127721L;
 
 	/**
 	 * 事件编码

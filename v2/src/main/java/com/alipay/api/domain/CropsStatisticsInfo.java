@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class CropsStatisticsInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6621523952177692519L;
+	private static final long serialVersionUID = 5297417323186194855L;
 
 	/**
 	 * 附加信息

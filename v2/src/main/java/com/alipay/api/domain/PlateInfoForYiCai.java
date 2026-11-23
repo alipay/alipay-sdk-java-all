@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class PlateInfoForYiCai extends AlipayObject {
 
-	private static final long serialVersionUID = 5617759139397128742L;
+	private static final long serialVersionUID = 5747364193724929845L;
 
 	/**
 	 * 板块所属类型

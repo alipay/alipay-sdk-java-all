@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class FoodDispenserCellInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1663658864861268649L;
+	private static final long serialVersionUID = 5425154515824567134L;
 
 	/**
 	 * 业务状态

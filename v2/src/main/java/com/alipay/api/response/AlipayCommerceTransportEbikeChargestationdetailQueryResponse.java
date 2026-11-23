@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceTransportEbikeChargestationdetailQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3643438696469525882L;
+	private static final long serialVersionUID = 8557347779463626411L;
 
 	/** 
 	 * 两轮充电桩详情

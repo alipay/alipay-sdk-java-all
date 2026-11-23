@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayEbppJfInstcodeQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1411247691938936499L;
+	private static final long serialVersionUID = 7581712195818145696L;
 
 	/** 
 	 * 返回的机构信息列表

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BankChargeDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 7158966638624596147L;
+	private static final long serialVersionUID = 5553486669778191167L;
 
 	/**
 	 * 境外手续费金额（外币计价）

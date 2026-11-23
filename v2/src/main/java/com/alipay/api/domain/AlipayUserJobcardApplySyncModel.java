@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayUserJobcardApplySyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6723112351277559917L;
+	private static final long serialVersionUID = 3264892773937368289L;
 
 	/**
 	 * 待同步状态的申请状态

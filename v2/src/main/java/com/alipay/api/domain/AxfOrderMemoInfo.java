@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AxfOrderMemoInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1331279524376121182L;
+	private static final long serialVersionUID = 4658833991773954624L;
 
 	/**
 	 * 销售人员姓名

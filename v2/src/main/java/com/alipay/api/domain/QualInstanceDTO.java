@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class QualInstanceDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 3449233434544777469L;
+	private static final long serialVersionUID = 4227397516324592149L;
 
 	/**
 	 * 资格实例生效时间

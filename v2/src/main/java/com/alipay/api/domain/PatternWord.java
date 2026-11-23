@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PatternWord extends AlipayObject {
 
-	private static final long serialVersionUID = 1135724652236922562L;
+	private static final long serialVersionUID = 1754376138743581857L;
 
 	/**
 	 * 跳转链接

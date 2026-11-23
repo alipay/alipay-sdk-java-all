@@ -7,14 +7,14 @@ import com.alipay.api.internal.mapping.ApiField;
 import com.alipay.api.internal.mapping.ApiListField;
 
 /**
- * 待推送资产List<AssetPushItem>
+ * null
  *
  * @author auto create
- * @since 1.0, 2026-11-11 17:56:52
+ * @since 1.0, 2026-11-19 15:18:00
  */
 public class AssetPushItem extends AlipayObject {
 
-	private static final long serialVersionUID = 3486459519926123667L;
+	private static final long serialVersionUID = 2264536657355833127L;
 
 	/**
 	 * null

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MultiStepTransOrderDetailRequest extends AlipayObject {
 
-	private static final long serialVersionUID = 7684663693858892151L;
+	private static final long serialVersionUID = 7723333138151323156L;
 
 	/**
 	 * 传递业务参数，具体业务参数取值请以接入文档示例为准！

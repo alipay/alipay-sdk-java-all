@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCreditCreditriskDataPutResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7231259541791332573L;
+	private static final long serialVersionUID = 2555184979175771957L;
 
 	/** 
 	 * 返回该条数据在网商的唯一ID

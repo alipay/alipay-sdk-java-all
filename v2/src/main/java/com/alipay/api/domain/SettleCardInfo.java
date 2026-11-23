@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SettleCardInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6592621165184794943L;
+	private static final long serialVersionUID = 1251164372578199826L;
 
 	/**
 	 * 开户支行名

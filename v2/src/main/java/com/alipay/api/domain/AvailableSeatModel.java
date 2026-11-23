@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AvailableSeatModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8742735938468831584L;
+	private static final long serialVersionUID = 6486999164937354843L;
 
 	/**
 	 * 用户uid

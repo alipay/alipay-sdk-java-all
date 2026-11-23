@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RecommendGoods extends AlipayObject {
 
-	private static final long serialVersionUID = 7614415474232259147L;
+	private static final long serialVersionUID = 2153639595931327363L;
 
 	/**
 	 * 商品barcode

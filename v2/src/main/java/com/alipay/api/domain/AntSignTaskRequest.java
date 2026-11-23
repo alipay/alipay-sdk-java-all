@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AntSignTaskRequest extends AlipayObject {
 
-	private static final long serialVersionUID = 7692171864948785565L;
+	private static final long serialVersionUID = 2467624915597914323L;
 
 	/**
 	 * 待签署文件列表

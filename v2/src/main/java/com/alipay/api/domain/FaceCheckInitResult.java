@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class FaceCheckInitResult extends AlipayObject {
 
-	private static final long serialVersionUID = 6592235117511362124L;
+	private static final long serialVersionUID = 8763133318214849627L;
 
 	/**
 	 * 校验单据号

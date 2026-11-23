@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AntMerchantEscrowApplyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5584229361847915598L;
+	private static final long serialVersionUID = 4349332345317815696L;
 
 	/**
 	 * 经营信息

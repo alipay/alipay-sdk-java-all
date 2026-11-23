@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DischargeInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1618273653945331952L;
+	private static final long serialVersionUID = 7787291983876242376L;
 
 	/**
 	 * 病人主诉

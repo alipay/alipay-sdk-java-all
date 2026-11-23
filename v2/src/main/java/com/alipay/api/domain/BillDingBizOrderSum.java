@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BillDingBizOrderSum extends AlipayObject {
 
-	private static final long serialVersionUID = 6296697483348842474L;
+	private static final long serialVersionUID = 3416365898281787489L;
 
 	/**
 	 * 日期展示, 月份2018-07,日期2018-07-10

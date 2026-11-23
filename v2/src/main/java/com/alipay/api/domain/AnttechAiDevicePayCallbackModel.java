@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AnttechAiDevicePayCallbackModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5431446255175195672L;
+	private static final long serialVersionUID = 1219351922949418123L;
 
 	/**
 	 * 求签业务上下文数据，与当前支付记录一一对应的业务属性

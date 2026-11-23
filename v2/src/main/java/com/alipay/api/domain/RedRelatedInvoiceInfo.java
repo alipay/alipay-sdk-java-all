@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RedRelatedInvoiceInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7447377432154424581L;
+	private static final long serialVersionUID = 2512816933174852317L;
 
 	/**
 	 * 原蓝票发票种类；红票可由原票快照补齐

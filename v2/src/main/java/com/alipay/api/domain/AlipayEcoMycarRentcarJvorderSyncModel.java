@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEcoMycarRentcarJvorderSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5816657717851653716L;
+	private static final long serialVersionUID = 1285964491491828225L;
 
 	/**
 	 * 实际取车时间，即为完单时间

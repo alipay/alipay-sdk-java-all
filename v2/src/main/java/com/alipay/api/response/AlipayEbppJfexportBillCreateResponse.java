@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayEbppJfexportBillCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4321499675222313454L;
+	private static final long serialVersionUID = 2664458695897147731L;
 
 	/** 
 	 * 支付金额,单位为：RMB 元。

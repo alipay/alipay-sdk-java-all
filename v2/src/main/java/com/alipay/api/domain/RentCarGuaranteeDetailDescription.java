@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class RentCarGuaranteeDetailDescription extends AlipayObject {
 
-	private static final long serialVersionUID = 4897937534411524283L;
+	private static final long serialVersionUID = 6857484534939382746L;
 
 	/**
 	 * 是否包含该服务

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceEcCreditIsvwithdrawQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5447164862514721365L;
+	private static final long serialVersionUID = 7197579679252655335L;
 
 	/**
 	 * 请款时传入的支付宝支付流水号

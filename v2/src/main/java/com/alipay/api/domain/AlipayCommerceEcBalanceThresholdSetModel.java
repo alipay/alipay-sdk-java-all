@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceEcBalanceThresholdSetModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6428951868476953874L;
+	private static final long serialVersionUID = 6335959426328493149L;
 
 	/**
 	 * 企业码企业ID

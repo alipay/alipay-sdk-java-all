@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class OrderVoucherRealShopFailInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 2336727876423484949L;
+	private static final long serialVersionUID = 8825699282883755331L;
 
 	/**
 	 * 请求失败提示信息。

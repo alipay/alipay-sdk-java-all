@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class HotelTag extends AlipayObject {
 
-	private static final long serialVersionUID = 8451336539548412276L;
+	private static final long serialVersionUID = 1783651393118898955L;
 
 	/**
 	 * 是否支持早餐

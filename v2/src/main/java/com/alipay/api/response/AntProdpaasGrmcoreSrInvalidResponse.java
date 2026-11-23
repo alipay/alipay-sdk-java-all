@@ -14,7 +14,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AntProdpaasGrmcoreSrInvalidResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4591211728796689279L;
+	private static final long serialVersionUID = 6194193478212558951L;
 
 	/** 
 	 * 是否同意维护或作废

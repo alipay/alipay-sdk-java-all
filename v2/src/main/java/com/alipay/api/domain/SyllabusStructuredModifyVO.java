@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class SyllabusStructuredModifyVO extends AlipayObject {
 
-	private static final long serialVersionUID = 1249611163193585255L;
+	private static final long serialVersionUID = 2849763745531923455L;
 
 	/**
 	 * 章节

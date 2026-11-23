@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class RentRoomApartmentInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7527584945723559495L;
+	private static final long serialVersionUID = 1261958313233676291L;
 
 	/**
 	 * 公寓的设施列表

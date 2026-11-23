@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayAipayDelegationPaytokenCancelResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1658785168542276355L;
+	private static final long serialVersionUID = 8778622419691779284L;
 
 	/** 
 	 * 本次取消的委托支付凭证，与请求中的pay_token一致。

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOpenLotteryCampBatchqueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3884912277561721365L;
+	private static final long serialVersionUID = 8694939148368264658L;
 
 	/**
 	 * 环境

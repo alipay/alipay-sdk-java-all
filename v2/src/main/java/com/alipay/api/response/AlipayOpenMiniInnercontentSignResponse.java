@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenMiniInnercontentSignResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3485542916862498738L;
+	private static final long serialVersionUID = 7438924361125643295L;
 
 	/** 
 	 * 加签后cert.json内容

@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class KoubeiMarketingDataDishdiagnoseBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1173768637583984683L;
+	private static final long serialVersionUID = 4896773353716343857L;
 
 	/** 
 	 * 查询返回的详情数据

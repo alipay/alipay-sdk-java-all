@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayUserDigitalidentityIdcodeinfoQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5779916111546389919L;
+	private static final long serialVersionUID = 4799533972889427747L;
 
 	/**
 	 * 扫码用户二维码后解析出的码串值

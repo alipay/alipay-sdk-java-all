@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceGasTagSaveModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8463229752973183339L;
+	private static final long serialVersionUID = 1137228112222413692L;
 
 	/**
 	 * 加油业务标签的key

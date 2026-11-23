@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class GroupDeliveryRecordVO extends AlipayObject {
 
-	private static final long serialVersionUID = 4359125784631937162L;
+	private static final long serialVersionUID = 2772545877468121693L;
 
 	/**
 	 * 审核状态

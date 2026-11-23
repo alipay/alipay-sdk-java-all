@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AssetApplyOrderCancelInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6612659759715663989L;
+	private static final long serialVersionUID = 2346233989982596887L;
 
 	/**
 	 * AO单号

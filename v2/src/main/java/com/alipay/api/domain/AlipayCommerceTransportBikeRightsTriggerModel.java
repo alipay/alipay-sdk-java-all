@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceTransportBikeRightsTriggerModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7447785952935176798L;
+	private static final long serialVersionUID = 5796638388721594764L;
 
 	/**
 	 * 活动id

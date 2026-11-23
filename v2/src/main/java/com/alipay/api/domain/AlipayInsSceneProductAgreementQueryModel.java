@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayInsSceneProductAgreementQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2417183993618213181L;
+	private static final long serialVersionUID = 1225294216253313497L;
 
 	/**
 	 * 签约协议类型，参见InsSignTypeEnum

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class KLineDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 5384644635167216819L;
+	private static final long serialVersionUID = 7188731789638345386L;
 
 	/**
 	 * 成交额，单元为元

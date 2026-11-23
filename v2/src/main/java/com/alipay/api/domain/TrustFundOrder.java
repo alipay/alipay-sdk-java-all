@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class TrustFundOrder extends AlipayObject {
 
-	private static final long serialVersionUID = 5188157611538586772L;
+	private static final long serialVersionUID = 2224878139838548775L;
 
 	/**
 	 * 划拨金额，单位元

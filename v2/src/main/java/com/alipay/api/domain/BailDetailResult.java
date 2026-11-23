@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BailDetailResult extends AlipayObject {
 
-	private static final long serialVersionUID = 3638951884244166779L;
+	private static final long serialVersionUID = 4164895479557241818L;
 
 	/**
 	 * 保证金收支金额

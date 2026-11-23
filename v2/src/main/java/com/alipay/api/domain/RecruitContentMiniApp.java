@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class RecruitContentMiniApp extends AlipayObject {
 
-	private static final long serialVersionUID = 7743213727386347345L;
+	private static final long serialVersionUID = 4789273642815544342L;
 
 	/**
 	 * 小程序配置信息列表。

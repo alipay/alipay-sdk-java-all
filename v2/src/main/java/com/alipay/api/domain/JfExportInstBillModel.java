@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class JfExportInstBillModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4849682482229312526L;
+	private static final long serialVersionUID = 2842147565132643693L;
 
 	/**
 	 * 账单金额，单位为：RMB元。

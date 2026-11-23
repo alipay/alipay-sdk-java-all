@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 价格创建
  *
  * @author auto create
- * @since 1.0, 2026-10-21 11:18:00
+ * @since 1.0, 2026-11-20 12:00:39
  */
 public class AlipayTradePriceCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4173898484554824772L;
+	private static final long serialVersionUID = 2433685425317376762L;
 
 	/**
 	 * 自定义单价，当 unit_amount 为空时必选

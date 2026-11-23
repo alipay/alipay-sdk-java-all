@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CareertrainingsaasCategoryVO extends AlipayObject {
 
-	private static final long serialVersionUID = 5527173646426885389L;
+	private static final long serialVersionUID = 8811852553516177194L;
 
 	/**
 	 * 类目id

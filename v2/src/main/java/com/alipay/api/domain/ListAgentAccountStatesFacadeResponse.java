@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class ListAgentAccountStatesFacadeResponse extends AlipayObject {
 
-	private static final long serialVersionUID = 3583875936216918285L;
+	private static final long serialVersionUID = 5653877552199492867L;
 
 	/**
 	 * 当前页

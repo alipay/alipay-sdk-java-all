@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class EpAssistantServiceSubtitleStyle extends AlipayObject {
 
-	private static final long serialVersionUID = 7694353239591368429L;
+	private static final long serialVersionUID = 1194154847161892759L;
 
 	/**
 	 * 副标题文本颜色编码

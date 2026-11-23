@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenLotteryCampresultQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8333258968122433857L;
+	private static final long serialVersionUID = 2356351324294757848L;
 
 	/** 
 	 * 中奖结果名单

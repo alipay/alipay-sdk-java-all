@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class FailVoucherCodeDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 5416227118428816487L;
+	private static final long serialVersionUID = 6143295638468459445L;
 
 	/**
 	 * 券码导入失败错误码

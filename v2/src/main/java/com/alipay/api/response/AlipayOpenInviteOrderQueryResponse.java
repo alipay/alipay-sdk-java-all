@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenInviteOrderQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1864115594326333586L;
+	private static final long serialVersionUID = 6187431953864596675L;
 
 	/** 
 	 * 商家支付宝账号对应的ID，2088开头

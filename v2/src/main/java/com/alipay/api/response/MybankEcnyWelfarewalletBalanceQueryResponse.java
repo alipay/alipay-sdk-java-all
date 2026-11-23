@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class MybankEcnyWelfarewalletBalanceQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4662958861321655793L;
+	private static final long serialVersionUID = 3297277376242792438L;
 
 	/** 
 	 * 福利子钱包资产余额列表

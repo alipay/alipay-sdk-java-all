@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class RobbyOpenDeviceStatusQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1829595357539242723L;
+	private static final long serialVersionUID = 3399258546736597769L;
 
 	/**
 	 * null

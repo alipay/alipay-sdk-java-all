@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ContributeDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 2365683732847536956L;
+	private static final long serialVersionUID = 5813171451276261822L;
 
 	/**
 	 * 出资方金额

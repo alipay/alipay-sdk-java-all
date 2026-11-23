@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class KoubeiMerchantDeviceCrashinfoUploadModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1368612187868352651L;
+	private static final long serialVersionUID = 5752582492912967691L;
 
 	/**
 	 * Crash事件发生时间

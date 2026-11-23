@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class HbGoodsTradeRule extends AlipayObject {
 
-	private static final long serialVersionUID = 5561132985987928264L;
+	private static final long serialVersionUID = 5861937249427886219L;
 
 	/**
 	 * 最大购买次数

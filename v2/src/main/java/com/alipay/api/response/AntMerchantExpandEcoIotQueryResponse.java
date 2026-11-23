@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AntMerchantExpandEcoIotQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4661238621367639852L;
+	private static final long serialVersionUID = 2596675974139636865L;
 
 	/** 
 	 * 生态供应商音箱订单信息

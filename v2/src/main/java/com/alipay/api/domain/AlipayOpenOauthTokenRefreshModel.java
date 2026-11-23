@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOpenOauthTokenRefreshModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7154656626271697758L;
+	private static final long serialVersionUID = 2674777613826279135L;
 
 	/**
 	 * 智能体调用场景，此字段必填，并严格匹配与刷新令牌（refresh_token）的归属关系

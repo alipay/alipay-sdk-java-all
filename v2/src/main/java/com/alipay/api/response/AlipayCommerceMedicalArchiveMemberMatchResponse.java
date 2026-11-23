@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceMedicalArchiveMemberMatchResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2314879162233682993L;
+	private static final long serialVersionUID = 1584776985872494381L;
 
 	/** 
 	 * true-匹配到的档案成员为本人；

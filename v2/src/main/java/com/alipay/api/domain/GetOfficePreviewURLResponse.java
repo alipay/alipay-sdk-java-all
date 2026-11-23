@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class GetOfficePreviewURLResponse extends AlipayObject {
 
-	private static final long serialVersionUID = 8491752142745725183L;
+	private static final long serialVersionUID = 3425319596553839589L;
 
 	/**
 	 * ak

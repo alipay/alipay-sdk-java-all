@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayFinancialnetAuthEcsignTemplateSaveModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4436593936961533449L;
+	private static final long serialVersionUID = 1556835376541464667L;
 
 	/**
 	 * 企业印章类型矩形框组件可选。

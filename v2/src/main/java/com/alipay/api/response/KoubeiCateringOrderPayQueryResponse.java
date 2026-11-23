@@ -16,7 +16,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class KoubeiCateringOrderPayQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8381247669872142959L;
+	private static final long serialVersionUID = 4579223766392487419L;
 
 	/** 
 	 * 优惠明细列表

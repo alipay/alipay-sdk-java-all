@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayFundFlexiblestaffingEmployeehomeQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5815997688576189364L;
+	private static final long serialVersionUID = 4339597519357981292L;
 
 	/** 
 	 * 授权状态

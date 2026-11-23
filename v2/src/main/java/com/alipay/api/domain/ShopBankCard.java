@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ShopBankCard extends AlipayObject {
 
-	private static final long serialVersionUID = 7615533774754857349L;
+	private static final long serialVersionUID = 6261939557578758147L;
 
 	/**
 	 * 开户支行名

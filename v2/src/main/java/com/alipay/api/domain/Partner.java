@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class Partner extends AlipayObject {
 
-	private static final long serialVersionUID = 3628685181569837377L;
+	private static final long serialVersionUID = 6846973576586691368L;
 
 	/**
 	 * 是否用印主题

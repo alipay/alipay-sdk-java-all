@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayDataDataexchangeTreetotestapiRainystestSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4679449283493257556L;
+	private static final long serialVersionUID = 2639665688494184987L;
 
 	/**
 	 * 支付宝用户的demo。

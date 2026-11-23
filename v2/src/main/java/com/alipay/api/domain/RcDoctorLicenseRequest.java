@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class RcDoctorLicenseRequest extends AlipayObject {
 
-	private static final long serialVersionUID = 4868911819966876737L;
+	private static final long serialVersionUID = 8399745546742449658L;
 
 	/**
 	 * 医生唯一id，关联到传入方医生信息

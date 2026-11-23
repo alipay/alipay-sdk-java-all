@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 服务商代商户SKILL信息修改
  *
  * @author auto create
- * @since 1.0, 2026-09-20 11:07:24
+ * @since 1.0, 2026-11-20 13:42:55
  */
 public class AlipayOpenSpSkillInfoModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7129529332111344836L;
+	private static final long serialVersionUID = 1543623391741745592L;
 
 	/**
 	 * SKILL能力编码code
@@ -23,7 +23,21 @@ public class AlipayOpenSpSkillInfoModifyModel extends AlipayObject {
 	private String abilityCode;
 
 	/**
-	 * SKILL中文名称
+	 * null
+	 */
+	@ApiListField("config_param_list")
+	@ApiField("config_param")
+	private List<ConfigParam> configParamList;
+
+	/**
+	 * null
+	 */
+	@ApiListField("mcp_rel_list")
+	@ApiField("mcp_rel")
+	private List<McpRel> mcpRelList;
+
+	/**
+	 * SKILL中文名称，仅支持中文、英文、数字、下划线、连字符
 	 */
 	@ApiField("skill_chinese_name")
 	private String skillChineseName;
@@ -53,11 +67,37 @@ public class AlipayOpenSpSkillInfoModifyModel extends AlipayObject {
 	@ApiField("string")
 	private List<String> supportMerchantTypeList;
 
+	/**
+	 * 模板 code
+	 */
+	@ApiField("template_code")
+	private String templateCode;
+
+	/**
+	 * 模版版本
+	 */
+	@ApiField("template_version")
+	private String templateVersion;
+
 	public String getAbilityCode() {
 		return this.abilityCode;
 	}
 	public void setAbilityCode(String abilityCode) {
 		this.abilityCode = abilityCode;
+	}
+
+	public List<ConfigParam> getConfigParamList() {
+		return this.configParamList;
+	}
+	public void setConfigParamList(List<ConfigParam> configParamList) {
+		this.configParamList = configParamList;
+	}
+
+	public List<McpRel> getMcpRelList() {
+		return this.mcpRelList;
+	}
+	public void setMcpRelList(List<McpRel> mcpRelList) {
+		this.mcpRelList = mcpRelList;
 	}
 
 	public String getSkillChineseName() {
@@ -93,6 +133,20 @@ public class AlipayOpenSpSkillInfoModifyModel extends AlipayObject {
 	}
 	public void setSupportMerchantTypeList(List<String> supportMerchantTypeList) {
 		this.supportMerchantTypeList = supportMerchantTypeList;
+	}
+
+	public String getTemplateCode() {
+		return this.templateCode;
+	}
+	public void setTemplateCode(String templateCode) {
+		this.templateCode = templateCode;
+	}
+
+	public String getTemplateVersion() {
+		return this.templateVersion;
+	}
+	public void setTemplateVersion(String templateVersion) {
+		this.templateVersion = templateVersion;
 	}
 
 }

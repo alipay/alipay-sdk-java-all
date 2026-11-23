@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.open.sp.skill.create response.
  * 
  * @author auto create
- * @since 1.0, 2026-09-20 10:03:58
+ * @since 1.0, 2026-11-20 13:42:55
  */
 public class AlipayOpenSpSkillCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2298617632846763268L;
+	private static final long serialVersionUID = 1594845292611889317L;
 
 	/** 
 	 * 申请单号

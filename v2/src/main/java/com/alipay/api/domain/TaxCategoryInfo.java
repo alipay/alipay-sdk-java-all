@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class TaxCategoryInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 3883455273231967948L;
+	private static final long serialVersionUID = 3453953361655655563L;
 
 	/**
 	 * 参考征收率信息

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayMarketingToolFengdieSitesDeleteModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7633433428691915882L;
+	private static final long serialVersionUID = 2546463571879725669L;
 
 	/**
 	 * 待删除的站点 ID

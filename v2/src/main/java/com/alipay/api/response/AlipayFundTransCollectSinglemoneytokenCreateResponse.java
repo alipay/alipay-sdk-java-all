@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayFundTransCollectSinglemoneytokenCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7185194282571372691L;
+	private static final long serialVersionUID = 3338756187359943793L;
 
 	/** 
 	 * 其他扩展属性

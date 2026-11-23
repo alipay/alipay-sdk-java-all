@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class ZhimaMerchantZmgoCumulateQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4452321658738983924L;
+	private static final long serialVersionUID = 1598895117997764184L;
 
 	/** 
 	 * 总共累计金额

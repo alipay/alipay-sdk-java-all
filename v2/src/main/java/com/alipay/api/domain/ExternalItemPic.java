@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ExternalItemPic extends AlipayObject {
 
-	private static final long serialVersionUID = 2119635476337196167L;
+	private static final long serialVersionUID = 8295928521847258519L;
 
 	/**
 	 * 图片说明

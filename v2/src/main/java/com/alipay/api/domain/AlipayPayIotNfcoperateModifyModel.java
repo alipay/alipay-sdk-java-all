@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayPayIotNfcoperateModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1635215999193535473L;
+	private static final long serialVersionUID = 1186391289593379459L;
 
 	/**
 	 * 活动投放结束时间

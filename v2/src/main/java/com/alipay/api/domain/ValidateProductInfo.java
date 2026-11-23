@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ValidateProductInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6829354637759323934L;
+	private static final long serialVersionUID = 8377333246537258499L;
 
 	/**
 	 * 人脸、法人人脸产品成功时必返，人脸比对分数；取值范围和精度以产品约定为准

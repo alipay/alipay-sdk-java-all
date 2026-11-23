@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class TBMiniShopBo extends AlipayObject {
 
-	private static final long serialVersionUID = 3488799353748154657L;
+	private static final long serialVersionUID = 3287222846588734447L;
 
 	/**
 	 * 门店地址

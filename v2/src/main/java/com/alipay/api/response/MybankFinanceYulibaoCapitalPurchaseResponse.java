@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class MybankFinanceYulibaoCapitalPurchaseResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6139552918495141514L;
+	private static final long serialVersionUID = 1833863618755394695L;
 
 	/** 
 	 * 余利宝内部的交易流水号。

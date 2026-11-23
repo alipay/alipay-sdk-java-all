@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlbumSoundInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 3681512966984724923L;
+	private static final long serialVersionUID = 6276421839693953137L;
 
 	/**
 	 * 该声音完整播放时长，单位秒

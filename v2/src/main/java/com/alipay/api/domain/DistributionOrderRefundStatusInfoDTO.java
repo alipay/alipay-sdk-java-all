@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DistributionOrderRefundStatusInfoDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 8814345756167788541L;
+	private static final long serialVersionUID = 2864513153518261247L;
 
 	/**
 	 * 退款单状态

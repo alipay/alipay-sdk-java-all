@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayIserviceCognitiveOcrBankcardQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5566952156182741834L;
+	private static final long serialVersionUID = 7625471232252661544L;
 
 	/** 
 	 * 银行卡号

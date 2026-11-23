@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class LifeServiceBookingTechnicianInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6491161428289476182L;
+	private static final long serialVersionUID = 5317594837236931168L;
 
 	/**
 	 * 手艺人名称

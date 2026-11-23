@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceIotMdeviceprodWhitelistQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3891468753833366288L;
+	private static final long serialVersionUID = 8175321318219883582L;
 
 	/** 
 	 * 白名单所属应用的appID

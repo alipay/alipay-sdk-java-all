@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceTransportEbikerentalDiscountPreconsultModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5735922761823341636L;
+	private static final long serialVersionUID = 7625457391966838442L;
 
 	/**
 	 * 业务请求时间

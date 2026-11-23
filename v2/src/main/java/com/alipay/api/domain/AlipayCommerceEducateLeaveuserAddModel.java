@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceEducateLeaveuserAddModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7278668335568493453L;
+	private static final long serialVersionUID = 4293357995579899187L;
 
 	/**
 	 * 请假结束时间，格式yyyy-MM-dd HH:mm

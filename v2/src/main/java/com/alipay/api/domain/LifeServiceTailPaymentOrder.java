@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class LifeServiceTailPaymentOrder extends AlipayObject {
 
-	private static final long serialVersionUID = 5126374363928344428L;
+	private static final long serialVersionUID = 8357179557768623597L;
 
 	/**
 	 * 取消原因

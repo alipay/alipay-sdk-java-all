@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEcoCplifeBillBatchqueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6127819397852725991L;
+	private static final long serialVersionUID = 1815757712971415566L;
 
 	/**
 	 * 查询过滤条件之一：

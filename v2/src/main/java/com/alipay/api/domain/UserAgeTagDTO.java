@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class UserAgeTagDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 8831626976682921684L;
+	private static final long serialVersionUID = 7789474172463461269L;
 
 	/**
 	 * 用户年龄段占比

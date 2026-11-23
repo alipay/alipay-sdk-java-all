@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayInsUnderwriteSiriusTaskCallbackResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3334973215962579151L;
+	private static final long serialVersionUID = 1571326636923983434L;
 
 	/** 
 	 * 天狼星业务id，通常是天狼星任务主键id

@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayDataAiserviceCloudbusTimeodGetResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3756119645845796924L;
+	private static final long serialVersionUID = 4822124128414198248L;
 
 	/** 
 	 * od分时结果列表

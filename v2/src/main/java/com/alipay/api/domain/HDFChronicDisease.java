@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class HDFChronicDisease extends AlipayObject {
 
-	private static final long serialVersionUID = 4847248192127789792L;
+	private static final long serialVersionUID = 8836293642948249477L;
 
 	/**
 	 * 慢性病描述

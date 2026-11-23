@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class KoubeiSalesLeadsSaleleadsCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3656431446624656271L;
+	private static final long serialVersionUID = 1873987754192161775L;
 
 	/**
 	 * 销售Leads关联的业务主体id

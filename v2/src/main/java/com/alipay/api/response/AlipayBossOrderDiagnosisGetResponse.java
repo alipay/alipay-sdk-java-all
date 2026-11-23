@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayBossOrderDiagnosisGetResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1415428529122135167L;
+	private static final long serialVersionUID = 1284446661718996385L;
 
 	/** 
 	 * 诊断模型

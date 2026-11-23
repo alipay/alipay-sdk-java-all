@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEbppInvoiceExpensecontrolQuotaDeleteModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4667975329869899244L;
+	private static final long serialVersionUID = 4465286236255411443L;
 
 	/**
 	 * 企业id

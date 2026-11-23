@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class HDFMedicalContent extends AlipayObject {
 
-	private static final long serialVersionUID = 3617138841448729977L;
+	private static final long serialVersionUID = 2462898355224418649L;
 
 	/**
 	 * 慢性病

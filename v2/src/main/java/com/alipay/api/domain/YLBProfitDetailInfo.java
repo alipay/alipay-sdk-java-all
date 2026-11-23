@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class YLBProfitDetailInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 8274997458951431452L;
+	private static final long serialVersionUID = 1198757958329882263L;
 
 	/**
 	 * 近1日收益，单位为元

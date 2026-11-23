@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SolWifiInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 8674669414499841195L;
+	private static final long serialVersionUID = 1545955496676758548L;
 
 	/**
 	 * 1：WIFI类型是账密模式时，此值无效，可不传；

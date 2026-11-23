@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * ISV同步样本检测子单信息
  *
  * @author auto create
- * @since 1.0, 2026-08-13 15:57:48
+ * @since 1.0, 2026-11-20 19:57:48
  */
 public class AlipayCommerceMedicalFulfillmentSampletestSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8827797476569856758L;
+	private static final long serialVersionUID = 7696539264796298943L;
 
 	/**
 	 * 履约单号

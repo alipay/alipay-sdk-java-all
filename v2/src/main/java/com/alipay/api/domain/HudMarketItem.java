@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class HudMarketItem extends AlipayObject {
 
-	private static final long serialVersionUID = 4358833798994865265L;
+	private static final long serialVersionUID = 7673498918366537237L;
 
 	/**
 	 * 带符号涨跌幅文本，如 +1.23%、-0.45%；取不到时为 ""

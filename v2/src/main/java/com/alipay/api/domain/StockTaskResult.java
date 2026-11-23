@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class StockTaskResult extends AlipayObject {
 
-	private static final long serialVersionUID = 8674183117566249518L;
+	private static final long serialVersionUID = 6326927667282495325L;
 
 	/**
 	 * 售价方式：CPP（按人次保量）、CPT（按时长售卖）

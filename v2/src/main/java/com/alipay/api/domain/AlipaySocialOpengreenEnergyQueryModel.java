@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipaySocialOpengreenEnergyQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4851171792823434222L;
+	private static final long serialVersionUID = 1552622853519849827L;
 
 	/**
 	 * 生成能量时传入的唯一键

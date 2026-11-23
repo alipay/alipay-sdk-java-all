@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * null
  *
  * @author auto create
- * @since 1.0, 2026-11-10 17:52:17
+ * @since 1.0, 2026-11-23 10:28:03
  */
 public class PredictionResultPointDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 2325818258732353472L;
+	private static final long serialVersionUID = 2848593252219514442L;
 
 	/**
 	 * 预测时间，格式yyyy-MM-dd HH:mm

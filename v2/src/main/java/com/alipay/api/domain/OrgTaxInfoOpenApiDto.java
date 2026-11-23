@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class OrgTaxInfoOpenApiDto extends AlipayObject {
 
-	private static final long serialVersionUID = 1874877756471411732L;
+	private static final long serialVersionUID = 4527474338369857914L;
 
 	/**
 	 * 银行账号

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayPcreditHuabeiSceneprodBenefitAddModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4822554261328974579L;
+	private static final long serialVersionUID = 3662299399436136638L;
 
 	/**
 	 * 权益ID，创建权益时返回的ID

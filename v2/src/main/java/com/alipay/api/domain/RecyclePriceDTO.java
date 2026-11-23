@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RecyclePriceDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 7499539125788984578L;
+	private static final long serialVersionUID = 5776362699688485136L;
 
 	/**
 	 * 最高价（单位为元，金额超过1000就不允许小数点）

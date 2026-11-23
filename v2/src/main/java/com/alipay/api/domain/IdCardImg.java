@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class IdCardImg extends AlipayObject {
 
-	private static final long serialVersionUID = 7768594634655919311L;
+	private static final long serialVersionUID = 2631338576167953512L;
 
 	/**
 	 * 证件类型，营业执照：businessLicense，身份证：IDCARD

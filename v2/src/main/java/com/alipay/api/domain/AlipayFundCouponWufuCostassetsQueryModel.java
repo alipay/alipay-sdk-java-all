@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayFundCouponWufuCostassetsQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7255646866813542612L;
+	private static final long serialVersionUID = 5672176673782965351L;
 
 	/**
 	 * 需要消耗的福卡数量

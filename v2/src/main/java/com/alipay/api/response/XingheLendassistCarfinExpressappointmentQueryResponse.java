@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class XingheLendassistCarfinExpressappointmentQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4568692438182598418L;
+	private static final long serialVersionUID = 6135776675314313218L;
 
 	/** 
 	 * 预约时间列表

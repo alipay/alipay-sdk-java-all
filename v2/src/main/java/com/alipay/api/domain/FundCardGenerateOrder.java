@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class FundCardGenerateOrder extends AlipayObject {
 
-	private static final long serialVersionUID = 3261767422996265546L;
+	private static final long serialVersionUID = 1373451599796486574L;
 
 	/**
 	 * 卡面额，单位：元

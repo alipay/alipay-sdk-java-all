@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class MybankEcnyFundBatchtransferCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3231775813365753255L;
+	private static final long serialVersionUID = 2442761326245723515L;
 
 	/** 
 	 * 转账页面跳转地址

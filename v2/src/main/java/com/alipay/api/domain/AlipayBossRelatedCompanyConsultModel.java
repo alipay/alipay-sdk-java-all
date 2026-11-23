@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayBossRelatedCompanyConsultModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4278488939637573958L;
+	private static final long serialVersionUID = 4713757969832459818L;
 
 	/**
 	 * 咨询发生时间（单位；毫秒）

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RecruitMaterialInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 5121314247282529525L;
+	private static final long serialVersionUID = 8417666699126232878L;
 
 	/**
 	 * 素材ID。

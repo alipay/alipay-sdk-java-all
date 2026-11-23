@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class KoubeiCateringCookConditionBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8786245635588312546L;
+	private static final long serialVersionUID = 2195835791658373641L;
 
 	/** 
 	 * 口碑菜谱模型列表

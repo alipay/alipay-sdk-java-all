@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class ItemEnrollFreezeContent extends AlipayObject {
 
-	private static final long serialVersionUID = 2586487197468896967L;
+	private static final long serialVersionUID = 6547731959455512912L;
 
 	/**
 	 * 是否参与直播秒杀

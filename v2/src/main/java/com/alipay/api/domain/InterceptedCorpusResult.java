@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class InterceptedCorpusResult extends AlipayObject {
 
-	private static final long serialVersionUID = 4279179224765676879L;
+	private static final long serialVersionUID = 6336349127591514334L;
 
 	/**
 	 * 拦截的描述

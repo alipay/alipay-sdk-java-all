@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class ZhimaCustomerJobworthJobdataAddResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3561719437868587793L;
+	private static final long serialVersionUID = 5842334662477295158L;
 
 	/** 
 	 * 受理台单号，用来调用工作证受理台

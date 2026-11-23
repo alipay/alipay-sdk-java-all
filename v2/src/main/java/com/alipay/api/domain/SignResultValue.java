@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SignResultValue extends AlipayObject {
 
-	private static final long serialVersionUID = 3563766136733543253L;
+	private static final long serialVersionUID = 5666642644948781521L;
 
 	/**
 	 * 已生效的销账/出账机构

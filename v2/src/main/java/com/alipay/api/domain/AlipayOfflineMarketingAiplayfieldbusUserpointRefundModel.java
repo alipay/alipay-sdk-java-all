@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOfflineMarketingAiplayfieldbusUserpointRefundModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3667636893679946396L;
+	private static final long serialVersionUID = 3554257945227842983L;
 
 	/**
 	 * 客户业务ID

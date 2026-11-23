@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayUserPassTemplateModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5311751737398547347L;
+	private static final long serialVersionUID = 5528425896184546836L;
 
 	/**
 	 * 基础属性

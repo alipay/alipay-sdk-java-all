@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class EduCheckInRecord extends AlipayObject {
 
-	private static final long serialVersionUID = 4676663715939618328L;
+	private static final long serialVersionUID = 6595413461495583358L;
 
 	/**
 	 * 签到图片链接

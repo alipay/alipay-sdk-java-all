@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceMedicalRegisterBurrypointNotifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3827624342786359347L;
+	private static final long serialVersionUID = 3163423614563438917L;
 
 	/**
 	 * 支付宝用户ID

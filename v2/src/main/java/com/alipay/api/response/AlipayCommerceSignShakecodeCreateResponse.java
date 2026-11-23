@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceSignShakecodeCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6432737551867756213L;
+	private static final long serialVersionUID = 8474241549653248925L;
 
 	/** 
 	 * 创建的吱口令，可复制拉起签约页面

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayUserAntpaasRoleRelationSaveModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1672444972478251423L;
+	private static final long serialVersionUID = 4739341392464212565L;
 
 	/**
 	 * 需要绑定的支付宝用户id

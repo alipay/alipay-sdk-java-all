@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BsMccInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1866461768354112312L;
+	private static final long serialVersionUID = 1148112232588397968L;
 
 	/**
 	 * 门店对应的一级类目编码

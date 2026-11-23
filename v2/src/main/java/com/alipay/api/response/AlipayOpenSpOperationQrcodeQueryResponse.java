@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenSpOperationQrcodeQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8474177696838867817L;
+	private static final long serialVersionUID = 5145561573877421759L;
 
 	/** 
 	 * 支付宝操作批次号

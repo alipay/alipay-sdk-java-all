@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCloudCloudbaseEnvRecoverResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6879225349277195854L;
+	private static final long serialVersionUID = 8286877843775272797L;
 
 	/** 
 	 * 复机结果

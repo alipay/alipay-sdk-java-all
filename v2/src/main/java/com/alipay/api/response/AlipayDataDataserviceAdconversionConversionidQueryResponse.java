@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayDataDataserviceAdconversionConversionidQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2278288178539698148L;
+	private static final long serialVersionUID = 6682328492625993894L;
 
 	/** 
 	 * 转化事件基础信息列表

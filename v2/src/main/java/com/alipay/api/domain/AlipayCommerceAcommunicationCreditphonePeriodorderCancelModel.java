@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 运营商行业信用购分期单撤销
  *
  * @author auto create
- * @since 1.0, 2026-10-23 13:57:00
+ * @since 1.0, 2026-11-23 10:24:03
  */
 public class AlipayCommerceAcommunicationCreditphonePeriodorderCancelModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1185296325432141416L;
+	private static final long serialVersionUID = 6293538464843288354L;
 
 	/**
 	 * 当期支付宝订单号

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOfflineSmddShopWechatApplyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6898998811746344792L;
+	private static final long serialVersionUID = 8162714992924842714L;
 
 	/**
 	 * 商户id

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class OpenAssetPublishConsultResult extends AlipayObject {
 
-	private static final long serialVersionUID = 4734366673844985664L;
+	private static final long serialVersionUID = 4739275816499321882L;
 
 	/**
 	 * 资产id，券id、模板id等

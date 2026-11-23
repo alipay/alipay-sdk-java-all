@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class BenefitGradePoint extends AlipayObject {
 
-	private static final long serialVersionUID = 8535984751145183597L;
+	private static final long serialVersionUID = 1886516214296582355L;
 
 	/**
 	 * 蚂蚁会员权益配置的ID

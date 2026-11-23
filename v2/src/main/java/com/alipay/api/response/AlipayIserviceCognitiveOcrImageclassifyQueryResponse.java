@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayIserviceCognitiveOcrImageclassifyQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4813897998323133619L;
+	private static final long serialVersionUID = 8345854423387742388L;
 
 	/** 
 	 * 图像分类类型

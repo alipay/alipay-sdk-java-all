@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceMedicalLargermodelDoctorcardQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6342545256282455428L;
+	private static final long serialVersionUID = 3627328523679883341L;
 
 	/** 
 	 * 卡片数据

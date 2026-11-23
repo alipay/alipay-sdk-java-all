@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DatadigitalFincloudFinsaasCrowdListBatchqueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7647339332852824832L;
+	private static final long serialVersionUID = 5655712111959493589L;
 
 	/**
 	 * 操作人ID+唯一+人群列表查询

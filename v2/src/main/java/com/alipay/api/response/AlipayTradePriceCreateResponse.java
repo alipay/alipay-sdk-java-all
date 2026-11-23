@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.trade.price.create response.
  * 
  * @author auto create
- * @since 1.0, 2026-10-21 11:18:00
+ * @since 1.0, 2026-11-20 12:00:39
  */
 public class AlipayTradePriceCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1298829299516685972L;
+	private static final long serialVersionUID = 3686223196667959683L;
 
 	/** 
 	 * 价格实例id

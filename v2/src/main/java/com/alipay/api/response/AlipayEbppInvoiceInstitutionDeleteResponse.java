@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayEbppInvoiceInstitutionDeleteResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7169577549658384889L;
+	private static final long serialVersionUID = 5746864712469633764L;
 
 	/** 
 	 * 删除结果是否成功

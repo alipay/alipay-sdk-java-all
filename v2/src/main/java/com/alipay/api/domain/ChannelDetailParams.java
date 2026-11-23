@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 渠道扩展信息
  *
  * @author auto create
- * @since 1.0, 2026-07-13 21:09:11
+ * @since 1.0, 2026-11-20 13:56:39
  */
 public class ChannelDetailParams extends AlipayObject {
 
-	private static final long serialVersionUID = 3695215594941418328L;
+	private static final long serialVersionUID = 2687966272545814644L;
 
 	/**
 	 * 预付卡分组名称
@@ -24,6 +24,12 @@ public class ChannelDetailParams extends AlipayObject {
 	 */
 	@ApiField("credit_risk_info")
 	private String creditRiskInfo;
+
+	/**
+	 * 单位：分
+	 */
+	@ApiField("credit_value")
+	private String creditValue;
 
 	/**
 	 * 是否先采后付垫资版,用于先采后付前置咨询
@@ -56,6 +62,24 @@ public class ChannelDetailParams extends AlipayObject {
 	private String refuseCode;
 
 	/**
+	 * 拒绝描述
+	 */
+	@ApiField("reject_desc")
+	private String rejectDesc;
+
+	/**
+	 * 准入拒绝原因
+	 */
+	@ApiField("reject_reason")
+	private String rejectReason;
+
+	/**
+	 * 单位：分
+	 */
+	@ApiField("total_credit_value")
+	private String totalCreditValue;
+
+	/**
 	 * 芝麻对外部商户用户是否有意愿开通芝麻免密下单的意愿分级，1为高意愿用户，0为低意向用户
 	 */
 	@ApiField("use_agreement_pay_willingness")
@@ -86,6 +110,13 @@ public class ChannelDetailParams extends AlipayObject {
 	}
 	public void setCreditRiskInfo(String creditRiskInfo) {
 		this.creditRiskInfo = creditRiskInfo;
+	}
+
+	public String getCreditValue() {
+		return this.creditValue;
+	}
+	public void setCreditValue(String creditValue) {
+		this.creditValue = creditValue;
 	}
 
 	public String getFundLoanSign() {
@@ -121,6 +152,27 @@ public class ChannelDetailParams extends AlipayObject {
 	}
 	public void setRefuseCode(String refuseCode) {
 		this.refuseCode = refuseCode;
+	}
+
+	public String getRejectDesc() {
+		return this.rejectDesc;
+	}
+	public void setRejectDesc(String rejectDesc) {
+		this.rejectDesc = rejectDesc;
+	}
+
+	public String getRejectReason() {
+		return this.rejectReason;
+	}
+	public void setRejectReason(String rejectReason) {
+		this.rejectReason = rejectReason;
+	}
+
+	public String getTotalCreditValue() {
+		return this.totalCreditValue;
+	}
+	public void setTotalCreditValue(String totalCreditValue) {
+		this.totalCreditValue = totalCreditValue;
 	}
 
 	public String getUseAgreementPayWillingness() {

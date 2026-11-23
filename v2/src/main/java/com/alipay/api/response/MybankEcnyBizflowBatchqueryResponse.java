@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class MybankEcnyBizflowBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1858528611113359379L;
+	private static final long serialVersionUID = 6263252274325592655L;
 
 	/** 
 	 * null

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOpenAppOpenidApplyorderCancelModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1629289381377172133L;
+	private static final long serialVersionUID = 5287361243777695663L;
 
 	/**
 	 * 工单唯一标识

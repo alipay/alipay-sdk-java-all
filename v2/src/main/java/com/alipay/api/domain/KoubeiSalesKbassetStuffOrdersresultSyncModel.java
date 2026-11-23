@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class KoubeiSalesKbassetStuffOrdersresultSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5693539348262249565L;
+	private static final long serialVersionUID = 8297753136297799147L;
 
 	/**
 	 * 物料单据反馈列表，最大200条

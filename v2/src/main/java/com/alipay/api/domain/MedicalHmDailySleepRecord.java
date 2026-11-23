@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MedicalHmDailySleepRecord extends AlipayObject {
 
-	private static final long serialVersionUID = 2125983538628787745L;
+	private static final long serialVersionUID = 5458498818153646569L;
 
 	/**
 	 * 睡眠数据类型

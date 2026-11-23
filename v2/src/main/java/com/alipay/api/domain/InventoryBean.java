@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class InventoryBean extends AlipayObject {
 
-	private static final long serialVersionUID = 1444766671639148817L;
+	private static final long serialVersionUID = 1318578563961439667L;
 
 	/**
 	 * 库存总额，单位：个/份

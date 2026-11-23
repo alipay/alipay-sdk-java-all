@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class WeatherShortTermRainDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 6148986289486681725L;
+	private static final long serialVersionUID = 5615594263652839214L;
 
 	/**
 	 * 预报时间

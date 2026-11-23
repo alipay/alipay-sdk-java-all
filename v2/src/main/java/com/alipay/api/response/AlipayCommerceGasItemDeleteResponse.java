@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceGasItemDeleteResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7851394794697138973L;
+	private static final long serialVersionUID = 8514466544464917148L;
 
 	/** 
 	 * 商品ID

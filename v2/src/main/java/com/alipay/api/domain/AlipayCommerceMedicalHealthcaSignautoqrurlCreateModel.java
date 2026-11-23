@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceMedicalHealthcaSignautoqrurlCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7474665474458877424L;
+	private static final long serialVersionUID = 8671747584454898871L;
 
 	/**
 	 * 黑龙江家医

@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class LogisticsSyncDataDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 8812627112635918547L;
+	private static final long serialVersionUID = 7119865674439987279L;
 
 	/**
 	 * 路由发生地址

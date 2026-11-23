@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class ZhimaCreditEpCreditlinkloanDataQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3564115296198868722L;
+	private static final long serialVersionUID = 5621612941495148568L;
 
 	/**
 	 * 查询的数据类型，是列表类型

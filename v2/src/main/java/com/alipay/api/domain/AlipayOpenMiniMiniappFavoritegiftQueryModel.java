@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayOpenMiniMiniappFavoritegiftQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1224553578777971971L;
+	private static final long serialVersionUID = 8195371111566913851L;
 
 	/**
 	 * 收藏有礼查询每个小程序相关信息的列表

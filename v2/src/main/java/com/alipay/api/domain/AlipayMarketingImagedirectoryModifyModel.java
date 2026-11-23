@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayMarketingImagedirectoryModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8787623741814612272L;
+	private static final long serialVersionUID = 1821443997162628199L;
 
 	/**
 	 * 需修改的目录id。

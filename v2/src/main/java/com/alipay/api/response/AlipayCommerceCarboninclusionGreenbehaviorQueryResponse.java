@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceCarboninclusionGreenbehaviorQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5152496873429764184L;
+	private static final long serialVersionUID = 4592982457626623275L;
 
 	/** 
 	 * null

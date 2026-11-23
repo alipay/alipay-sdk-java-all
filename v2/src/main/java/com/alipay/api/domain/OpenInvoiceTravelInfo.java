@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class OpenInvoiceTravelInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4665969361714763144L;
+	private static final long serialVersionUID = 1766519817178121513L;
 
 	/**
 	 * 有效证件号

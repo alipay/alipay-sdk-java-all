@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayMerchantServiceconsultBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5444973435311466212L;
+	private static final long serialVersionUID = 3651949885787799288L;
 
 	/** 
 	 * 服务咨询工单列表信息

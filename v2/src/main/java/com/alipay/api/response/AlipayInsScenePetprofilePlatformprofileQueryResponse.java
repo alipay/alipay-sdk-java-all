@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayInsScenePetprofilePlatformprofileQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6776224989323168711L;
+	private static final long serialVersionUID = 8176631969682536333L;
 
 	/** 
 	 * 宠物档案

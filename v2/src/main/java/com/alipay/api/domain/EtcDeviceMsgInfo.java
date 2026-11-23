@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class EtcDeviceMsgInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 5433461944995122154L;
+	private static final long serialVersionUID = 8441769427911487914L;
 
 	/**
 	 * ETC设备激活状态

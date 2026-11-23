@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DeskEntity extends AlipayObject {
 
-	private static final long serialVersionUID = 7513237822121181899L;
+	private static final long serialVersionUID = 1212294742812169949L;
 
 	/**
 	 * 餐区ID

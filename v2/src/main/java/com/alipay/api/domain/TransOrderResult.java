@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class TransOrderResult extends AlipayObject {
 
-	private static final long serialVersionUID = 1566844575456138748L;
+	private static final long serialVersionUID = 5675487562897243925L;
 
 	/**
 	 * 转账失败时的错误码描述。

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RentSubscribeLeads extends AlipayObject {
 
-	private static final long serialVersionUID = 2286619767879177998L;
+	private static final long serialVersionUID = 5755976883638881552L;
 
 	/**
 	 * 约定看房日期

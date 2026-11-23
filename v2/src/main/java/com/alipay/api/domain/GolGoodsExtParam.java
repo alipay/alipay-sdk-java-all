@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class GolGoodsExtParam extends AlipayObject {
 
-	private static final long serialVersionUID = 1336643568841264471L;
+	private static final long serialVersionUID = 4573119398188489223L;
 
 	/**
 	 * 品牌名称

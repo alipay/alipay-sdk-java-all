@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PBCHitDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 7888225993692556294L;
+	private static final long serialVersionUID = 6219181139598277913L;
 
 	/**
 	 * 名单匹配属性

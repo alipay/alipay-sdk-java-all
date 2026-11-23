@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CreditPayRefuseVO extends AlipayObject {
 
-	private static final long serialVersionUID = 6548613672842453589L;
+	private static final long serialVersionUID = 1897462631459216482L;
 
 	/**
 	 * 拒绝码

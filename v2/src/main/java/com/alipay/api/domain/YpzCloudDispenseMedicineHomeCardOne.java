@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class YpzCloudDispenseMedicineHomeCardOne extends AlipayObject {
 
-	private static final long serialVersionUID = 8355659142174299853L;
+	private static final long serialVersionUID = 5885148726461921174L;
 
 	/**
 	 * 按钮文案

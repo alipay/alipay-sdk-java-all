@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class MybankCreditSupplychainInventoryOutConsultResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7731781297127894952L;
+	private static final long serialVersionUID = 2822181271542475437L;
 
 	/** 
 	 * 警戒额度

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceCommonTaokerewardQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1256676677612227867L;
+	private static final long serialVersionUID = 6464676287525375273L;
 
 	/**
 	 * 淘客的支付宝账号

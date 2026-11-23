@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOfflineProviderNpromoactivityWithholdvoucherCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3649774589765268938L;
+	private static final long serialVersionUID = 6339149866519187457L;
 
 	/**
 	 * 创建代扣单业务时间

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DeleteContactRequest extends AlipayObject {
 
-	private static final long serialVersionUID = 1214816424868224614L;
+	private static final long serialVersionUID = 5722199567821559188L;
 
 	/**
 	 * id

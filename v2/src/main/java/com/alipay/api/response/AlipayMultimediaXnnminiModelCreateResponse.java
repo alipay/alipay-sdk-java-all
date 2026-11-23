@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayMultimediaXnnminiModelCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3678283144624324894L;
+	private static final long serialVersionUID = 2363942866567253229L;
 
 	/** 
 	 * 模型id

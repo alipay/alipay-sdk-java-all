@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class LargeInfiniteCardInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 8657874781724453219L;
+	private static final long serialVersionUID = 3332944258743323221L;
 
 	/**
 	 * 账户余额,单位:元,精确到小数点后两位

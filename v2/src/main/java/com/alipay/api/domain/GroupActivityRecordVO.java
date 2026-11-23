@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class GroupActivityRecordVO extends AlipayObject {
 
-	private static final long serialVersionUID = 4886788193164968155L;
+	private static final long serialVersionUID = 2496681966466259444L;
 
 	/**
 	 * 商家群活动业务类型

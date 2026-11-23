@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOverseasTravelAccountMktaccountQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6653491626676678474L;
+	private static final long serialVersionUID = 1379252577575698653L;
 
 	/** 
 	 * 是否需要重试

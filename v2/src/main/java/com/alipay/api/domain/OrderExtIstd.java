@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class OrderExtIstd extends AlipayObject {
 
-	private static final long serialVersionUID = 1886468863248163126L;
+	private static final long serialVersionUID = 7615142264178857268L;
 
 	/**
 	 * 骑手应付金额

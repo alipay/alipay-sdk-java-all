@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ZhimaOpenAppDesSendModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5616152715233184431L;
+	private static final long serialVersionUID = 7554343457188927879L;
 
 	/**
 	 * 21

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayMerchantAnchorInfoQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2368911786698321865L;
+	private static final long serialVersionUID = 2577768993821946545L;
 
 	/** 
 	 * 主播ID+唯一+天猫好房带货+根据uid获取

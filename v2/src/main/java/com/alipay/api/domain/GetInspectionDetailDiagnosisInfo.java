@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class GetInspectionDetailDiagnosisInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1812289762347214993L;
+	private static final long serialVersionUID = 5133931349246314559L;
 
 	/**
 	 * ICD诊断编码

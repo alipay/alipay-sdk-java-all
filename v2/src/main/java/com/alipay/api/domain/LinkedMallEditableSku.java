@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class LinkedMallEditableSku extends AlipayObject {
 
-	private static final long serialVersionUID = 5629832517611427743L;
+	private static final long serialVersionUID = 3814168886332335454L;
 
 	/**
 	 * sku图片链接

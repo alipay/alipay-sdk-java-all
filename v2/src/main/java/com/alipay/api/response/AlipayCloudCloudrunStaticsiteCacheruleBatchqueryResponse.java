@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCloudCloudrunStaticsiteCacheruleBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5867275823389977365L;
+	private static final long serialVersionUID = 3623211983247195128L;
 
 	/** 
 	 * 缓存配置列表

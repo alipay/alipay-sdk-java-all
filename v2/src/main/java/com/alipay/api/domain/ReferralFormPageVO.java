@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ReferralFormPageVO extends AlipayObject {
 
-	private static final long serialVersionUID = 1866899179162654238L;
+	private static final long serialVersionUID = 1472778615728844186L;
 
 	/**
 	 * 转诊人的年龄

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BusStation extends AlipayObject {
 
-	private static final long serialVersionUID = 4359746689641167967L;
+	private static final long serialVersionUID = 5417187656289612864L;
 
 	/**
 	 * 站点地址，参考高德地址

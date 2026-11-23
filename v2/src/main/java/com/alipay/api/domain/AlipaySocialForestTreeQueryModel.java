@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipaySocialForestTreeQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7853919217895265535L;
+	private static final long serialVersionUID = 3184764776463247726L;
 
 	/**
 	 * 种树截止时间

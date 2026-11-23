@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 服务商代商户创建MCP
  *
  * @author auto create
- * @since 1.0, 2026-09-18 22:32:55
+ * @since 1.0, 2026-11-20 13:42:55
  */
 public class AlipayOpenSpMcpCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1358134971821786442L;
+	private static final long serialVersionUID = 7831397319485279746L;
 
 	/**
 	 * 商户支付宝账号
@@ -60,7 +60,7 @@ public class AlipayOpenSpMcpCreateModel extends AlipayObject {
 	private String legalPersonName;
 
 	/**
-	 * MCP中文名
+	 * MCP中文名,仅支持中文、英文、数字、连字符、下划线
 	 */
 	@ApiField("mcp_chinese_name")
 	private String mcpChineseName;
@@ -72,7 +72,7 @@ public class AlipayOpenSpMcpCreateModel extends AlipayObject {
 	private String mcpDesc;
 
 	/**
-	 * MCP英文名
+	 * MCP英文名,须以字母开头且仅含小写字母、数字、连字符
 	 */
 	@ApiField("mcp_english_name")
 	private String mcpEnglishName;
@@ -84,7 +84,7 @@ public class AlipayOpenSpMcpCreateModel extends AlipayObject {
 	private String mcpIconPic;
 
 	/**
-	 * MCP服务URL
+	 * MCP服务URL,须为合法的 http/https URL
 	 */
 	@ApiField("mcp_server_url")
 	private String mcpServerUrl;

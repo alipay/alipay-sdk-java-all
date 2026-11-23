@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class MybankCreditLoantradeRepayInitiativeApplyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8163436687742426497L;
+	private static final long serialVersionUID = 1376188123499626688L;
 
 	/** 
 	 * 受理事件单编号。

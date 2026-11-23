@@ -12,7 +12,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RentRiskProVO extends AlipayObject {
 
-	private static final long serialVersionUID = 4837926429943186475L;
+	private static final long serialVersionUID = 5139356626435946224L;
 
 	/**
 	 * 描述信息

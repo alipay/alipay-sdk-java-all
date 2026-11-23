@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ItemPrizeInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1821139122919693976L;
+	private static final long serialVersionUID = 1818998442624767665L;
 
 	/**
 	 * 奖品是否能兑换

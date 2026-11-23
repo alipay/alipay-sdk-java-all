@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AntfortuneStockPokerChipSendResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7726889419322995122L;
+	private static final long serialVersionUID = 6796849725428229229L;
 
 	/** 
 	 * 筹码详情

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayInsSceneFlowcardRechargeNotifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4485298693834824612L;
+	private static final long serialVersionUID = 6416371525442142851L;
 
 	/** 
 	 * 业务单号

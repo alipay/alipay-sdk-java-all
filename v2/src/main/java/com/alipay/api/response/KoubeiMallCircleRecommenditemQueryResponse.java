@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class KoubeiMallCircleRecommenditemQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2235575357321239185L;
+	private static final long serialVersionUID = 5419818972535664342L;
 
 	/** 
 	 * 错误码

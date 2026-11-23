@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceEducateCampuscardQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1692411114961648222L;
+	private static final long serialVersionUID = 1439751187999631726L;
 
 	/** 
 	 * 学生的校园卡列表

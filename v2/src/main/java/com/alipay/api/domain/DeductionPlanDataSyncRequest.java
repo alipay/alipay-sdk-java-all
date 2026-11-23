@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DeductionPlanDataSyncRequest extends AlipayObject {
 
-	private static final long serialVersionUID = 8519317263785778136L;
+	private static final long serialVersionUID = 3884933439849741259L;
 
 	/**
 	 * 课时数（电教馆教培特有）,单位个，表示有1个课时

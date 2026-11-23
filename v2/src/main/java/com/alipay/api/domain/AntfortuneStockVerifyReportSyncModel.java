@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AntfortuneStockVerifyReportSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4393118485643668264L;
+	private static final long serialVersionUID = 8614757321692473282L;
 
 	/**
 	 * 核对记录列表

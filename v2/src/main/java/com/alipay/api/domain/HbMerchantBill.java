@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class HbMerchantBill extends AlipayObject {
 
-	private static final long serialVersionUID = 1615117829424464213L;
+	private static final long serialVersionUID = 5471496381237297637L;
 
 	/**
 	 * 商家贴息金额

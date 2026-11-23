@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class LiveInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1291891431156728354L;
+	private static final long serialVersionUID = 8163364631719687882L;
 
 	/**
 	 * 直播内容信息列表

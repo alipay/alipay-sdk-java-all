@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ContentErrorLine extends AlipayObject {
 
-	private static final long serialVersionUID = 6347152618414378194L;
+	private static final long serialVersionUID = 3334123559168214143L;
 
 	/**
 	 * N品检后原本正确的值

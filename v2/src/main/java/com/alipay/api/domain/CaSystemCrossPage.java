@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CaSystemCrossPage extends AlipayObject {
 
-	private static final long serialVersionUID = 5341516741827412516L;
+	private static final long serialVersionUID = 3384819383366785824L;
 
 	/**
 	 * 默认骑缝章页数

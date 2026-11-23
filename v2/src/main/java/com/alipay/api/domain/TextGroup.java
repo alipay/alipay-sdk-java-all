@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class TextGroup extends AlipayObject {
 
-	private static final long serialVersionUID = 5525752341357198475L;
+	private static final long serialVersionUID = 6148295249812536462L;
 
 	/**
 	 * 价格优惠字段

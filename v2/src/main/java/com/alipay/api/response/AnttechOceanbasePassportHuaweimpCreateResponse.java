@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AnttechOceanbasePassportHuaweimpCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1217898274972323179L;
+	private static final long serialVersionUID = 8186951284843743226L;
 
 	/** 
 	 * 加密后的账号

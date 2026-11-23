@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class KoubeiCateringPosQrcodeSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6583681114488822454L;
+	private static final long serialVersionUID = 5639187762444141765L;
 
 	/**
 	 * 需要同步的桌台与二维码信息

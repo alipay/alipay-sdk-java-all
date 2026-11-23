@@ -14,7 +14,7 @@ VerifyInfo of EVOA application.
  */
 public class VerifiedInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 5153753275863137896L;
+	private static final long serialVersionUID = 3348341871544651968L;
 
 	/**
 	 * 用户申请订单号回传。

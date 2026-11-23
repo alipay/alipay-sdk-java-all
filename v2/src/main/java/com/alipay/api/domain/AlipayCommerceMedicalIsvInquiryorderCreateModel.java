@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 阿福互医创建问诊单
  *
  * @author auto create
- * @since 1.0, 2026-11-04 14:13:18
+ * @since 1.0, 2026-11-20 22:42:54
  */
 public class AlipayCommerceMedicalIsvInquiryorderCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4425935412357698398L;
+	private static final long serialVersionUID = 2268516542945697662L;
 
 	/**
 	 * 订单金额
@@ -65,6 +65,13 @@ IN_INQUIRY
 	 */
 	@ApiField("order_status")
 	private String orderStatus;
+
+	/**
+	 * 医患关系会话id
+报到送次数场景必传
+	 */
+	@ApiField("out_chat_id")
+	private String outChatId;
 
 	/**
 	 * 三方医生id
@@ -169,6 +176,13 @@ out_order_id
 	}
 	public void setOrderStatus(String orderStatus) {
 		this.orderStatus = orderStatus;
+	}
+
+	public String getOutChatId() {
+		return this.outChatId;
+	}
+	public void setOutChatId(String outChatId) {
+		this.outChatId = outChatId;
 	}
 
 	public String getOutDoctorId() {

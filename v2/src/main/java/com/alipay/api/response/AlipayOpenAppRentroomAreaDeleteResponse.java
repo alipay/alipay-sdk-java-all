@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenAppRentroomAreaDeleteResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2735912447523195861L;
+	private static final long serialVersionUID = 3877578228684197967L;
 
 	
 

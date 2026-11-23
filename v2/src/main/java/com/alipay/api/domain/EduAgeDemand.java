@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class EduAgeDemand extends AlipayObject {
 
-	private static final long serialVersionUID = 3771683692393541239L;
+	private static final long serialVersionUID = 1193657223996916946L;
 
 	/**
 	 * 结束年龄

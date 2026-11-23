@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class KoubeiShopMallCardQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5171849397337484251L;
+	private static final long serialVersionUID = 7896183527248623394L;
 
 	/**
 	 * 商圈ID

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEbppIndustryGovserviceRecommendQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4164414914383522444L;
+	private static final long serialVersionUID = 1186719832626585755L;
 
 	/**
 	 * 兜底城市code

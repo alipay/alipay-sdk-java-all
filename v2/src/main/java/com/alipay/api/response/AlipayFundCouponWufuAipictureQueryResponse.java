@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayFundCouponWufuAipictureQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6778865184995257474L;
+	private static final long serialVersionUID = 7176811486312448746L;
 
 	/** 
 	 * AI年画图片列表

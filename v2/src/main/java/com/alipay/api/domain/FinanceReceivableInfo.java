@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class FinanceReceivableInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 8394152185779728332L;
+	private static final long serialVersionUID = 6392164136762979123L;
 
 	/**
 	 * 账款金额，以元为单位，精确到小数点后2位

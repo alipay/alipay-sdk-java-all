@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOpenSpOperationQrcodeQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4382146964972148424L;
+	private static final long serialVersionUID = 8162851184911536184L;
 
 	/**
 	 * 接入的产品编号。

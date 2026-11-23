@@ -14,7 +14,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceTransportTourAssetDeleteResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5372591484941834225L;
+	private static final long serialVersionUID = 4417496974353544976L;
 
 	/** 
 	 * 出库失败的订单号列表。

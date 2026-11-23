@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class PaginationCommGroup extends AlipayObject {
 
-	private static final long serialVersionUID = 8264989638811445845L;
+	private static final long serialVersionUID = 2757576678184429747L;
 
 	/**
 	 * 出参列表

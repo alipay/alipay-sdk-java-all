@@ -14,7 +14,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AntfortuneQuotationNimitzDimQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3292733819143765541L;
+	private static final long serialVersionUID = 6812964161335582264L;
 
 	/** 
 	 * Nimitz 维度查询返回值，json形式

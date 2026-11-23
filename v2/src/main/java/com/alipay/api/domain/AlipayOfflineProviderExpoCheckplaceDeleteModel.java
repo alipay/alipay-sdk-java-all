@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOfflineProviderExpoCheckplaceDeleteModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6873911531992552629L;
+	private static final long serialVersionUID = 1341448183581438294L;
 
 	/**
 	 * 活动code

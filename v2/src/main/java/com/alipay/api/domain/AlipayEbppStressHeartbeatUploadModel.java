@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayEbppStressHeartbeatUploadModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2272314138373482139L;
+	private static final long serialVersionUID = 7521183936634715112L;
 
 	/**
 	 * 引擎错误原因

@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayFundWalletDepositorderCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2337147127527361256L;
+	private static final long serialVersionUID = 8628774128382881716L;
 
 	/**
 	 * 充值的本金金额，单位：元（人民币）

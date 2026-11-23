@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BillApiStatisticInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 3317654485848399765L;
+	private static final long serialVersionUID = 5157666658369581938L;
 
 	/**
 	 * 按照账单的规则进行统计得到的支出金额，单位元

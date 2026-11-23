@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEcoMycarPromoVoucherVerifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7122173925422126618L;
+	private static final long serialVersionUID = 1792792483716841738L;
 
 	/**
 	 * 订单编号

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BcBusinessUserInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7569238481298491668L;
+	private static final long serialVersionUID = 5683432197965831173L;
 
 	/**
 	 * BC互动，B端实体对应的实际B端操作人员的头像地址

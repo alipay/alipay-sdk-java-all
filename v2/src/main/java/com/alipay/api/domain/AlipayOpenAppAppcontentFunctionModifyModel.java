@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayOpenAppAppcontentFunctionModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7896873954985414764L;
+	private static final long serialVersionUID = 1264995773357682485L;
 
 	/**
 	 * 服务区域编码，默认值为 1，表示全国范围。

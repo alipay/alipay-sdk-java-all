@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceLogisticsIncentivecodeActiveSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7847261892425765822L;
+	private static final long serialVersionUID = 7829449574893477513L;
 
 	/**
 	 * 码值绑定时位置的区

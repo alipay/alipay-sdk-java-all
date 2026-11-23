@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AntProdpaasProductSkuListQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1873148745419658972L;
+	private static final long serialVersionUID = 6856178567566647433L;
 
 	/**
 	 * 商品编码

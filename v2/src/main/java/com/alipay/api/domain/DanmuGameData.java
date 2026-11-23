@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class DanmuGameData extends AlipayObject {
 
-	private static final long serialVersionUID = 7852496324892442643L;
+	private static final long serialVersionUID = 5734377613566917598L;
 
 	/**
 	 * 评论内容

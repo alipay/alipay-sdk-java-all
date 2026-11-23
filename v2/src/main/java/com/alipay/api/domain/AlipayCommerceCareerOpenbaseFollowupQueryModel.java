@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceCareerOpenbaseFollowupQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6294637861654848572L;
+	private static final long serialVersionUID = 4672652572416282187L;
 
 	/**
 	 * 客户业务单号，任务定位键。查询仅以该字段定位任务，无其他定位入参。

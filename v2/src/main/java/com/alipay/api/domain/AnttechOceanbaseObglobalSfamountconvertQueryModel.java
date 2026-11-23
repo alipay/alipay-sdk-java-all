@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AnttechOceanbaseObglobalSfamountconvertQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2697122175917938239L;
+	private static final long serialVersionUID = 8123932618741683681L;
 
 	/**
 	 * 最小货币单位整数

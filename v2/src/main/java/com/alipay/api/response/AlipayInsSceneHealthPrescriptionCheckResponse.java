@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayInsSceneHealthPrescriptionCheckResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1381985511588469324L;
+	private static final long serialVersionUID = 4783787163653253314L;
 
 	/** 
 	 * 校验详情

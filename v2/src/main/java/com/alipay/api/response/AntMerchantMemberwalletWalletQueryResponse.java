@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AntMerchantMemberwalletWalletQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8879194629593154971L;
+	private static final long serialVersionUID = 1687252785538849275L;
 
 	/** 
 	 * 是否已开户

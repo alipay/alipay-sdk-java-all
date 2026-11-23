@@ -7,11 +7,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.ebpp.community.affordrentalhouse.upload response.
  * 
  * @author auto create
- * @since 1.0, 2024-11-04 19:57:20
+ * @since 1.0, 2026-11-19 16:24:43
  */
 public class AlipayEbppCommunityAffordrentalhouseUploadResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5427455726656562694L;
+	private static final long serialVersionUID = 5727863663613348766L;
 
 	
 

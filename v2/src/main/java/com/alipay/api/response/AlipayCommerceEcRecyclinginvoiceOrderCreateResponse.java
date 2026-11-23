@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceEcRecyclinginvoiceOrderCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1596999382174762726L;
+	private static final long serialVersionUID = 4655389934423583681L;
 
 	/** 
 	 * 收款即开票页面支付宝URL（自然人端）

@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class VoucherSendRuleInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 5227974799783462685L;
+	private static final long serialVersionUID = 1578512765873381373L;
 
 	/**
 	 * 设置此字段，允许指定单天最大发券数量。

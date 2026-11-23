@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 修改职业培训机构信息
  *
  * @author auto create
- * @since 1.0, 2025-08-26 13:52:36
+ * @since 1.0, 2026-11-19 16:28:13
  */
 public class AlipayEbppIndustryCareertrainingOrginfoModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3343568264679466211L;
+	private static final long serialVersionUID = 6624219326225494455L;
 
 	/**
 	 * 机构地址\考评组织地点

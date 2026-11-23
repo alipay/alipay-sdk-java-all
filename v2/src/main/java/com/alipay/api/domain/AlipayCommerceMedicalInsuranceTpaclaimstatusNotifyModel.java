@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayCommerceMedicalInsuranceTpaclaimstatusNotifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8727389465149199553L;
+	private static final long serialVersionUID = 3255153418732698411L;
 
 	/**
 	 * 申请时间

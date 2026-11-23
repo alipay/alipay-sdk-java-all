@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceZhimaSubmerchantQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2791985372267356794L;
+	private static final long serialVersionUID = 5645161236792838511L;
 
 	/**
 	 * 结算支付宝账号的登陆号

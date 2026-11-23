@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceTransportTaxiDriverqrcodetradeBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2427335859938777969L;
+	private static final long serialVersionUID = 7815193836596868365L;
 
 	/** 
 	 * 出租车司机收钱码交易数据列表

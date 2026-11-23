@@ -10,7 +10,7 @@ import com.alipay.api.AlipayObject;
  */
 public class AlipayMerchantGpStoreidQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2766289821259774713L;
+	private static final long serialVersionUID = 1845769415133497365L;
 
 	
 

@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCloudCloudpromoTravelWeatherQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7175442216663284362L;
+	private static final long serialVersionUID = 4763428681855781568L;
 
 	/** 
 	 * 天气结构

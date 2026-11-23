@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayBossFncPidUnwriteoffQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3238473892351892673L;
+	private static final long serialVersionUID = 2554698273433655273L;
 
 	/** 
 	 * true表示正在核销，false表示当前没有核销的单据

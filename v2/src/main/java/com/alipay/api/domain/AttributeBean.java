@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AttributeBean extends AlipayObject {
 
-	private static final long serialVersionUID = 4269971787295599591L;
+	private static final long serialVersionUID = 3414922998981369236L;
 
 	/**
 	 * 属性名

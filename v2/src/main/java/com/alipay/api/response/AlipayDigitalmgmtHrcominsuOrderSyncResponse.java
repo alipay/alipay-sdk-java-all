@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayDigitalmgmtHrcominsuOrderSyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2711672537614998598L;
+	private static final long serialVersionUID = 4154476363269769376L;
 
 	/** 
 	 * 家空间统一订单号（并发冲突时为空，调用方可重试）

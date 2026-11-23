@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DatadigitalAicsDevinTaskCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4579177446657164497L;
+	private static final long serialVersionUID = 7789131723897868918L;
 
 	/**
 	 * 扩展信息(JSON字符串) 最大并发机器数=CC_MAX_LIMIT；振铃未接挂断时长（单位：秒）= outCallRingingTimeLimit；发起调用时的超时时间= LAUNCH_CALL_TIMEOUT

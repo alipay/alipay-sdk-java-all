@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RepairItem extends AlipayObject {
 
-	private static final long serialVersionUID = 7742133536747492487L;
+	private static final long serialVersionUID = 7686253263212639187L;
 
 	/**
 	 * 配件编码

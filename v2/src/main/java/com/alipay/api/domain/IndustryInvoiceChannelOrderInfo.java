@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class IndustryInvoiceChannelOrderInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 2239321999274766422L;
+	private static final long serialVersionUID = 4745628816584371865L;
 
 	/**
 	 * 渠道订单金额，总位数20位，最多16位整数，最多2位小数，单位：元

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOpenCccDedeCancelModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3292369686273556442L;
+	private static final long serialVersionUID = 5721246348525996531L;
 
 	/**
 	 * 测试

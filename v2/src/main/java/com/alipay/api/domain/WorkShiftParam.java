@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class WorkShiftParam extends AlipayObject {
 
-	private static final long serialVersionUID = 5841464696349275661L;
+	private static final long serialVersionUID = 8245621395489164262L;
 
 	/**
 	 * 扩展参数，json格式，由双方约定取值

@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class UseDuration extends AlipayObject {
 
-	private static final long serialVersionUID = 1166985852923897124L;
+	private static final long serialVersionUID = 4169473719986694438L;
 
 	/**
 	 * 金额卡的不可用时间范围

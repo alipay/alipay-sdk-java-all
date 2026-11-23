@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class IvrTrackingVO extends AlipayObject {
 
-	private static final long serialVersionUID = 2348227568325855887L;
+	private static final long serialVersionUID = 2715418483132813213L;
 
 	/**
 	 * 被叫号码

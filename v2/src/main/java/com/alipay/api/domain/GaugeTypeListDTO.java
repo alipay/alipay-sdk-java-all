@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class GaugeTypeListDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 4814925676663794817L;
+	private static final long serialVersionUID = 4373491774825916558L;
 
 	/**
 	 * 量表图标

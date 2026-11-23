@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class OrderExtInfoDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 6521889587667977582L;
+	private static final long serialVersionUID = 2893398558978215485L;
 
 	/**
 	 * 预约时间，字段名称:预约上门取件时间

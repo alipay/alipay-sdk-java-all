@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class DtBankPreferenceIntelligentRule extends AlipayObject {
 
-	private static final long serialVersionUID = 5883417664978816979L;
+	private static final long serialVersionUID = 6144619416584662691L;
 
 	/**
 	 * 平均优惠金额，单位分

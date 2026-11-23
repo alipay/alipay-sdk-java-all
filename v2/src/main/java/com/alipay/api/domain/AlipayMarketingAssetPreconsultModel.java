@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 权益前置咨询
  *
  * @author auto create
- * @since 1.0, 2026-05-15 20:02:48
+ * @since 1.0, 2026-11-20 17:54:19
  */
 public class AlipayMarketingAssetPreconsultModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4574888956385359846L;
+	private static final long serialVersionUID = 1252248215679851412L;
 
 	/**
 	 * 作为内部交易号使用

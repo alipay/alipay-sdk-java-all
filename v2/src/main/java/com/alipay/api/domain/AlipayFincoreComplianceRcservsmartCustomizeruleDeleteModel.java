@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayFincoreComplianceRcservsmartCustomizeruleDeleteModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4745557653223774468L;
+	private static final long serialVersionUID = 2288231398986285446L;
 
 	/**
 	 * 调用方系统信息

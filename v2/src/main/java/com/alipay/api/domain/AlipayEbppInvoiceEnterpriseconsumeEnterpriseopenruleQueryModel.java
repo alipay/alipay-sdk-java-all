@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEbppInvoiceEnterpriseconsumeEnterpriseopenruleQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6317925421563114389L;
+	private static final long serialVersionUID = 1782815631361862976L;
 
 	/**
 	 * 共同账户ID

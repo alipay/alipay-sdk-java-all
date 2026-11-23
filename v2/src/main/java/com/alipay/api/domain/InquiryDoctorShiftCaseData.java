@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class InquiryDoctorShiftCaseData extends AlipayObject {
 
-	private static final long serialVersionUID = 8388558535979169342L;
+	private static final long serialVersionUID = 7324871363717832774L;
 
 	/**
 	 * 外部排班编码

@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class CurrentChatVideos extends AlipayObject {
 
-	private static final long serialVersionUID = 5124414872732882973L;
+	private static final long serialVersionUID = 7367121148874614893L;
 
 	/**
 	 * 文件类型

@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class UnfreezeOrderDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 8512779722813289278L;
+	private static final long serialVersionUID = 8127844715843265556L;
 
 	/**
 	 * 支付宝订单号

@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayDataDataserviceAdcampaignFreezefinanceBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7825237821914452566L;
+	private static final long serialVersionUID = 3217943734482296243L;
 
 	/** 
 	 * 冻结单信息

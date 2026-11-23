@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class KLineListDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 8245352928264762261L;
+	private static final long serialVersionUID = 8793461211164121793L;
 
 	/**
 	 * 数据项，类型为KLineDTO

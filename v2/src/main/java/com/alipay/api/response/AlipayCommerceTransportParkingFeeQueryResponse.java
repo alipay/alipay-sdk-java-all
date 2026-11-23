@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceTransportParkingFeeQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2688872842384932429L;
+	private static final long serialVersionUID = 6123874417463773443L;
 
 	/** 
 	 * 停车场收费规则图片

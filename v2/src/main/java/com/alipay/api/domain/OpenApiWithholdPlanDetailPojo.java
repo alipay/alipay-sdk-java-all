@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class OpenApiWithholdPlanDetailPojo extends AlipayObject {
 
-	private static final long serialVersionUID = 8592441145551274962L;
+	private static final long serialVersionUID = 6227617416891759179L;
 
 	/**
 	 * 还款期数，1表示第一期

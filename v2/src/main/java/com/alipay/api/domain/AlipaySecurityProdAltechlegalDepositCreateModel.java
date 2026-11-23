@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipaySecurityProdAltechlegalDepositCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3495428419867315532L;
+	private static final long serialVersionUID = 1615516235371284767L;
 
 	/**
 	 * 文件类型标识

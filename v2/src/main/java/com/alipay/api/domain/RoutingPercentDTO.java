@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RoutingPercentDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 7663346444314141777L;
+	private static final long serialVersionUID = 1166897815894269728L;
 
 	/**
 	 * 结束点差，闭区间

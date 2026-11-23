@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class EtcTripInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 5789144638765458356L;
+	private static final long serialVersionUID = 3447778781352286743L;
 
 	/**
 	 * 0:未垫资,1:已垫资,2:垫资已还款

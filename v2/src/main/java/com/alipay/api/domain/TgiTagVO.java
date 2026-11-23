@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class TgiTagVO extends AlipayObject {
 
-	private static final long serialVersionUID = 7862931485212495711L;
+	private static final long serialVersionUID = 5781895448136298579L;
 
 	/**
 	 * 显著性特征推荐

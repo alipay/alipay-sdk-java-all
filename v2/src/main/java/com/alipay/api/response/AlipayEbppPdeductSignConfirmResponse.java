@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayEbppPdeductSignConfirmResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7274342857452732219L;
+	private static final long serialVersionUID = 7584915647777516792L;
 
 	/** 
 	 * 支付宝代扣协议ID

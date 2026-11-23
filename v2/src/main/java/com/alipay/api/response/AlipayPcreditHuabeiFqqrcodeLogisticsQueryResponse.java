@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayPcreditHuabeiFqqrcodeLogisticsQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3716883811144791917L;
+	private static final long serialVersionUID = 4268389831478983386L;
 
 	/** 
 	 * 承接物料运输订单的快递公司名称

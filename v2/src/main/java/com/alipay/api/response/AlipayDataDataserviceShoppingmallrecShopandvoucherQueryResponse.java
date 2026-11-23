@@ -16,7 +16,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayDataDataserviceShoppingmallrecShopandvoucherQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2215894713893385991L;
+	private static final long serialVersionUID = 8314821525575992842L;
 
 	/** 
 	 * 本次推荐的id, 开发者埋点需带入此参数

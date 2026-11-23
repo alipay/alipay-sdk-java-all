@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceRetailBenefitwhiteSetResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1523187549874367238L;
+	private static final long serialVersionUID = 7215831528181374983L;
 
 	
 

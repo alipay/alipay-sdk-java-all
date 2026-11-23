@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PlateNoCertDto extends AlipayObject {
 
-	private static final long serialVersionUID = 2617466346448323116L;
+	private static final long serialVersionUID = 6122992263848271352L;
 
 	/**
 	 * true，false

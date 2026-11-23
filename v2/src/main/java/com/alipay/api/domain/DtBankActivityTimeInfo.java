@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class DtBankActivityTimeInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1196766267567721333L;
+	private static final long serialVersionUID = 1286126985423895415L;
 
 	/**
 	 * 活动开始时间

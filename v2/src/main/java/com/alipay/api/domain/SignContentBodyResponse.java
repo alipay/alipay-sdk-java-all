@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SignContentBodyResponse extends AlipayObject {
 
-	private static final long serialVersionUID = 8889781945593685686L;
+	private static final long serialVersionUID = 4816425484766259848L;
 
 	/**
 	 * 钱包客户端签名rsa内容

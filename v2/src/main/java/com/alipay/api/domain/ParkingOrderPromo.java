@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ParkingOrderPromo extends AlipayObject {
 
-	private static final long serialVersionUID = 7637141987449476522L;
+	private static final long serialVersionUID = 8635693634116794697L;
 
 	/**
 	 * 停车交易返佣pid

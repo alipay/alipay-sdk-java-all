@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayPcreditHuabeiPaysceneMarketingTriggerModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6861313658958554963L;
+	private static final long serialVersionUID = 3564839433594563917L;
 
 	/**
 	 * 支付宝用户的userId

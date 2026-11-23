@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class IndirectAuthOrderFailedReason extends AlipayObject {
 
-	private static final long serialVersionUID = 1753535826563187318L;
+	private static final long serialVersionUID = 2665992194386777742L;
 
 	/**
 	 * 审核失败字段

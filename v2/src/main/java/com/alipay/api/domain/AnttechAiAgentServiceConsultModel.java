@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AnttechAiAgentServiceConsultModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7838322326132342119L;
+	private static final long serialVersionUID = 7846992741328747933L;
 
 	/**
 	 * 用户标识ID。不同用户下的会话是隔离的，互不影响。

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOpenSearchboxDowngradePreconsultModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1782922838576523978L;
+	private static final long serialVersionUID = 7129283327522669147L;
 
 	/**
 	 * 搜索直达boxId

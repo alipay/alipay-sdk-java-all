@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CreditPayDayRangePricingVO extends AlipayObject {
 
-	private static final long serialVersionUID = 1528191189844736152L;
+	private static final long serialVersionUID = 1155787721277474728L;
 
 	/**
 	 * 按天定价结束时间

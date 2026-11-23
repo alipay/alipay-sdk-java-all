@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AiOcrTableRow extends AlipayObject {
 
-	private static final long serialVersionUID = 4711921394979253892L;
+	private static final long serialVersionUID = 6443239821315989294L;
 
 	/**
 	 * table一行的内容

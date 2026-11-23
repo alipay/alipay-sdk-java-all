@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayTradePeriodAccountGetResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2365639941469945988L;
+	private static final long serialVersionUID = 6424216451915271537L;
 
 	/** 
 	 * 表示境内商家结算的卡编号

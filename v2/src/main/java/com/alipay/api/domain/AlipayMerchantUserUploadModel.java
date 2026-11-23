@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayMerchantUserUploadModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4795733686972276854L;
+	private static final long serialVersionUID = 1695844383629755725L;
 
 	/**
 	 * 商家用户列表，注意：上传数量不能大于1000

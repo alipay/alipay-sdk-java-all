@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class IcpAppletsPrincipalInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 3542923714975978123L;
+	private static final long serialVersionUID = 4858428294348624647L;
 
 	/**
 	 * 小程序负责人授权书

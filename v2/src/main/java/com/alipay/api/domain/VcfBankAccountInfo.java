@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class VcfBankAccountInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 5447927572922415817L;
+	private static final long serialVersionUID = 4491577118793759586L;
 
 	/**
 	 * 账户开户人名字

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayInsAutoBenefitUseModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7873852427218266798L;
+	private static final long serialVersionUID = 8821667836756249989L;
 
 	/**
 	 * 支付宝定义的权益编码

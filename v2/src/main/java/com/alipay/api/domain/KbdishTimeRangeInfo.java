@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class KbdishTimeRangeInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1268457836719145838L;
+	private static final long serialVersionUID = 2875172325581967458L;
 
 	/**
 	 * 结束时间点

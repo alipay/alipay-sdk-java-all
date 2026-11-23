@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayPcreditHuabeiAffinitycardIdcardnoApplyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8699767425662223642L;
+	private static final long serialVersionUID = 2582621952631453375L;
 
 	/** 
 	 * 支付宝用户2088账号

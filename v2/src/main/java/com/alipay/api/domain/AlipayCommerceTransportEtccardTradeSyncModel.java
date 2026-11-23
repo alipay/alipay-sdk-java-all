@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceTransportEtccardTradeSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8154654658524281333L;
+	private static final long serialVersionUID = 3781736555652281486L;
 
 	/**
 	 * ETC卡编号

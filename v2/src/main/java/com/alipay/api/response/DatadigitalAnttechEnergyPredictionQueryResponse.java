@@ -11,11 +11,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: datadigital.anttech.energy.prediction.query response.
  * 
  * @author auto create
- * @since 1.0, 2026-11-10 17:52:17
+ * @since 1.0, 2026-11-23 10:28:03
  */
 public class DatadigitalAnttechEnergyPredictionQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8338231731496713413L;
+	private static final long serialVersionUID = 3532239826855388755L;
 
 	/** 
 	 * null

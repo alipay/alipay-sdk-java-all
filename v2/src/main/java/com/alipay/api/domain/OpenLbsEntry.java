@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class OpenLbsEntry extends AlipayObject {
 
-	private static final long serialVersionUID = 4475347299875614935L;
+	private static final long serialVersionUID = 8573368811163199883L;
 
 	/**
 	 * 地理点位地址

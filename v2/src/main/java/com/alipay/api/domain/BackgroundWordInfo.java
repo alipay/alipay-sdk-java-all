@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BackgroundWordInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6177977291343965628L;
+	private static final long serialVersionUID = 6411812528392922556L;
 
 	/**
 	 * 底纹词

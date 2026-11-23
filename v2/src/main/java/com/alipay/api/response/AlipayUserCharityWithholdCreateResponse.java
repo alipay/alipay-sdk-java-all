@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayUserCharityWithholdCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3493466429119619791L;
+	private static final long serialVersionUID = 6613411837552958718L;
 
 	/** 
 	 * 代扣结果

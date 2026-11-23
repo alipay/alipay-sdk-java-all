@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceIotDeviceGeofenceQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1647768718651918514L;
+	private static final long serialVersionUID = 3891338915513966482L;
 
 	/** 
 	 * 返回线路上绑定的设备列表

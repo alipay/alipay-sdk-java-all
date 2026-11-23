@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ExchangeVoucherValueInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4263664593142855692L;
+	private static final long serialVersionUID = 2664376658267144331L;
 
 	/**
 	 * 兑换券本次变更的次数

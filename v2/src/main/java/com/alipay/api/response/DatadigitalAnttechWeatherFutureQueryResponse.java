@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class DatadigitalAnttechWeatherFutureQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4595519445446547266L;
+	private static final long serialVersionUID = 3123682496889292668L;
 
 	/** 
 	 * 消耗的token数量。

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class Mail extends AlipayObject {
 
-	private static final long serialVersionUID = 2456758348438514296L;
+	private static final long serialVersionUID = 6877348538893242768L;
 
 	/**
 	 * 快递员姓名

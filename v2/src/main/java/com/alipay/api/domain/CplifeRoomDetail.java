@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CplifeRoomDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 8666285882935595649L;
+	private static final long serialVersionUID = 8156674147132243745L;
 
 	/**
 	 * 房间完整门牌地址

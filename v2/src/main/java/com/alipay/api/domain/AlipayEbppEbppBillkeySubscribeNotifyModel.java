@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEbppEbppBillkeySubscribeNotifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1896376753482578219L;
+	private static final long serialVersionUID = 5141762249278317951L;
 
 	/**
 	 * 支付宝户号上报流水，户号订阅表的数据库id

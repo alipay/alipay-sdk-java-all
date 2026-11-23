@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class OpenApiGreenBehaviorItem extends AlipayObject {
 
-	private static final long serialVersionUID = 4464629255716992342L;
+	private static final long serialVersionUID = 5367753388648688195L;
 
 	/**
 	 * 行为ID

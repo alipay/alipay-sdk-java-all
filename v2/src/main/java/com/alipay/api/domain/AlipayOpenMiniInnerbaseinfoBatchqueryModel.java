@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayOpenMiniInnerbaseinfoBatchqueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2872791191186852441L;
+	private static final long serialVersionUID = 8761383988579556463L;
 
 	/**
 	 * 租户code，alipay or taobao

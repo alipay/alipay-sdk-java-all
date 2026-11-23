@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayBossBaseAntauthorizeOrgroleQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7317621658715596327L;
+	private static final long serialVersionUID = 8859133385857546414L;
 
 	/**
 	 * 场景用户查询对象-组织视角

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class YpzSdkTimeLagDTOOne extends AlipayObject {
 
-	private static final long serialVersionUID = 7489614667452643538L;
+	private static final long serialVersionUID = 3171874158965344986L;
 
 	/**
 	 * 事件标识

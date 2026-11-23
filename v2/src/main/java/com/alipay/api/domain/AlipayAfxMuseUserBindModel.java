@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayAfxMuseUserBindModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5891739958362111747L;
+	private static final long serialVersionUID = 5173582438474759272L;
 
 	/**
 	 * 用户uid，仅做路由，不实际消费

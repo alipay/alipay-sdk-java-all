@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class DatadigitalAicsDevinClueSyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3837953261313769516L;
+	private static final long serialVersionUID = 5212382274962915212L;
 
 	/** 
 	 * 同步线索业务数据后的返回数据ID

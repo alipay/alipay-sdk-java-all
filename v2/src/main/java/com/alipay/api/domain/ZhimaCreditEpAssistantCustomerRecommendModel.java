@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ZhimaCreditEpAssistantCustomerRecommendModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3144218398316478127L;
+	private static final long serialVersionUID = 7832416342131168422L;
 
 	/**
 	 * 商家二级类目名称，最多30个Unicode码点。建议传入。推荐优先使用企信主营信息，缺失时使用该类目辅助推荐。

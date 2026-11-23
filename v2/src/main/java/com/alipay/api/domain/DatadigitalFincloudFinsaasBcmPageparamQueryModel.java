@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DatadigitalFincloudFinsaasBcmPageparamQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8185432749529393583L;
+	private static final long serialVersionUID = 1378334669456244114L;
 
 	/**
 	 * 城市名称

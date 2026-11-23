@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipaySecurityProdFileConvertQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1154356612511221552L;
+	private static final long serialVersionUID = 8396993274754713262L;
 
 	/** 
 	 * pdf完整文件地址

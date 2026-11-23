@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCloudCloudpromoCustomrouteCreateormodifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5429597834313751375L;
+	private static final long serialVersionUID = 4362727456197231847L;
 
 	/** 
 	 * 伴游卡片唯一id

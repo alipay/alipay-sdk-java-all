@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CommunityBasicInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4479143242671227278L;
+	private static final long serialVersionUID = 4486216715167696653L;
 
 	/**
 	 * 小区的建筑类型

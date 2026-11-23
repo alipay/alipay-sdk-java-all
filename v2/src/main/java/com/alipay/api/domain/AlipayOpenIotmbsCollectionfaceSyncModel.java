@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOpenIotmbsCollectionfaceSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4216493855339565984L;
+	private static final long serialVersionUID = 8851238299986827418L;
 
 	/**
 	 * IOT设备唯一标识

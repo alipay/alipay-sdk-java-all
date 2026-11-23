@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayBossFncGfcreditcontrolRiskdetectionserviceQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7775439179845444984L;
+	private static final long serialVersionUID = 4238781615428677957L;
 
 	/** 
 	 * 风险检测结果

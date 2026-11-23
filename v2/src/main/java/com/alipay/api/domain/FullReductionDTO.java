@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class FullReductionDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 1612667332369192749L;
+	private static final long serialVersionUID = 8149274922346993313L;
 
 	/**
 	 * 是否仅满减商品（Y/N）

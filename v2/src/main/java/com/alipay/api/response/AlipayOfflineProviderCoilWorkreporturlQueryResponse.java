@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOfflineProviderCoilWorkreporturlQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5235237523664572359L;
+	private static final long serialVersionUID = 7481862412288558548L;
 
 	/** 
 	 * 报表文件对应的日期，值同请求传参中的report_date字段

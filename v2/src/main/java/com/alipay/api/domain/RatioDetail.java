@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RatioDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 6812634665129752114L;
+	private static final long serialVersionUID = 5814295195626638123L;
 
 	/**
 	 * 区域编码

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceTransportPaymentLabelQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6198432911427468537L;
+	private static final long serialVersionUID = 6427559163135553395L;
 
 	/** 
 	 * 是否命中该标签。true=命中;对 LOW_PAYMENT 即为低支付力人群;false=未命中(含查无标签/空 value/fail-safe 异常兜底)

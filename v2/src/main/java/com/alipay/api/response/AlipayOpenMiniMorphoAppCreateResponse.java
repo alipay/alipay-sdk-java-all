@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenMiniMorphoAppCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1288838647499427183L;
+	private static final long serialVersionUID = 5832339219822773665L;
 
 	/** 
 	 * 闪蝶应用ID

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayPayCodecApplepayBarcodeeventNotifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8136924443841986322L;
+	private static final long serialVersionUID = 6297757344822427812L;
 
 	/**
 	 * 码的id。{Identifier for this credential}

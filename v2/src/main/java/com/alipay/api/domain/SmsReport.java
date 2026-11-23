@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SmsReport extends AlipayObject {
 
-	private static final long serialVersionUID = 8363634151389153277L;
+	private static final long serialVersionUID = 5743553894531512842L;
 
 	/**
 	 * 内部回执id

@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class SignTask extends AlipayObject {
 
-	private static final long serialVersionUID = 1442414262449744252L;
+	private static final long serialVersionUID = 3754723129624739413L;
 
 	/**
 	 * 业务扩展参数 {"key1":"value2"}

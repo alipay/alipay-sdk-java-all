@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RepaymemtPlanPreview extends AlipayObject {
 
-	private static final long serialVersionUID = 7413994662498678393L;
+	private static final long serialVersionUID = 4488431257311412244L;
 
 	/**
 	 * 每期优惠利息，单位：元

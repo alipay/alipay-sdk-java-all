@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BillRepayResult extends AlipayObject {
 
-	private static final long serialVersionUID = 2744978548611779489L;
+	private static final long serialVersionUID = 4183368116671351919L;
 
 	/**
 	 * 还款错误码，失败时有值

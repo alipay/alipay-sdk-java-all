@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class KoubeiTradeVoucherItemTemplete extends AlipayObject {
 
-	private static final long serialVersionUID = 1158642693671513912L;
+	private static final long serialVersionUID = 6293428598833592985L;
 
 	/**
 	 * 商品可用时间段

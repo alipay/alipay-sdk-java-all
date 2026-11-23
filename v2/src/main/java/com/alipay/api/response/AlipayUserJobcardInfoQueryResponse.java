@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayUserJobcardInfoQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1624442579387945694L;
+	private static final long serialVersionUID = 8435429497483623551L;
 
 	/** 
 	 * 意向行政区域

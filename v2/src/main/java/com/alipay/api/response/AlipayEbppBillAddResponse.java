@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayEbppBillAddResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8252676997488548557L;
+	private static final long serialVersionUID = 3355458683176129176L;
 
 	/** 
 	 * 支付宝的业务订单号，具有唯一性。

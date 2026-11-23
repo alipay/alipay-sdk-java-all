@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AttachmentExplainBean extends AlipayObject {
 
-	private static final long serialVersionUID = 6425863965498724863L;
+	private static final long serialVersionUID = 3431587452545695173L;
 
 	/**
 	 * 页面展示的任务描（collect_attachement值为true时必填）

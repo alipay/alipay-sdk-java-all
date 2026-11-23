@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipaySecurityRiskHideDeviceidQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5737441631324456486L;
+	private static final long serialVersionUID = 5515629841616432667L;
 
 	/** 
 	 * 设备指纹的apdid

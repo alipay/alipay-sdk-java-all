@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenPublicAdvertBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3484275467518329347L;
+	private static final long serialVersionUID = 5791839292552843335L;
 
 	/** 
 	 * 广告位列表 。目前只有一个广告位。

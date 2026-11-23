@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DesignatedDrivingDynamicPrice extends AlipayObject {
 
-	private static final long serialVersionUID = 8572992676442189373L;
+	private static final long serialVersionUID = 7125435542687664188L;
 
 	/**
 	 * 调价金额，元

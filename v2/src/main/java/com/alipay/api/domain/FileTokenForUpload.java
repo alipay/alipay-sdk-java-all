@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class FileTokenForUpload extends AlipayObject {
 
-	private static final long serialVersionUID = 3662515985699763966L;
+	private static final long serialVersionUID = 7185388266446478981L;
 
 	/**
 	 * OSS授权的访问用户

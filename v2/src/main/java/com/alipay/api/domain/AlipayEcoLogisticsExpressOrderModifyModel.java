@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEcoLogisticsExpressOrderModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8512645484146777159L;
+	private static final long serialVersionUID = 3437218824988428446L;
 
 	/**
 	 * 接单类型，已接单状态时必填

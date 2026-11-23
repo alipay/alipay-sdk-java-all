@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayPcreditHuabeiSubsidyConsultResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6863479895838736927L;
+	private static final long serialVersionUID = 2469171851653682238L;
 
 	/** 
 	 * 贴息咨询响应结果

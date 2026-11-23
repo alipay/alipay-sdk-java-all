@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEbppIndustrySupervisionFundstransferQuerystatusModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4285585952778299311L;
+	private static final long serialVersionUID = 2247986922123554934L;
 
 	/**
 	 * 不同的业务场景下对应不同的业务规则

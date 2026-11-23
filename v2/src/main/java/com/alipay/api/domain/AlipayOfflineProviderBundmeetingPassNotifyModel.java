@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOfflineProviderBundmeetingPassNotifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8314141816297556459L;
+	private static final long serialVersionUID = 3289377666127788147L;
 
 	/**
 	 * 1、签入

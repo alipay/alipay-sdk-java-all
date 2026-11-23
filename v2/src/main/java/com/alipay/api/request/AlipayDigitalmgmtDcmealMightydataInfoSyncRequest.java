@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.digitalmgmt.dcmeal.mightydata.info.sync request
  * 
  * @author auto create
- * @since 1.0, 2026-11-05 22:17:57
+ * @since 1.0, 2026-11-21 00:06:14
  */
 public class AlipayDigitalmgmtDcmealMightydataInfoSyncRequest implements AlipayRequest<AlipayDigitalmgmtDcmealMightydataInfoSyncResponse> {
 

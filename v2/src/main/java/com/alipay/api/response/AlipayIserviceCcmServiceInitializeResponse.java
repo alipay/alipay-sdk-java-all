@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayIserviceCcmServiceInitializeResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3811459335968341239L;
+	private static final long serialVersionUID = 6629549462477767775L;
 
 	/** 
 	 * spi在ccm中的唯一标识，与biz_code一一对应

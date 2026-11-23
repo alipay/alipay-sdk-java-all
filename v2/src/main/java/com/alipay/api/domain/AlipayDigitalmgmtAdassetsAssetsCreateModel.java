@@ -1,17 +1,20 @@
 package com.alipay.api.domain;
 
+import java.util.List;
+
 import com.alipay.api.AlipayObject;
 import com.alipay.api.internal.mapping.ApiField;
+import com.alipay.api.internal.mapping.ApiListField;
 
 /**
  * 数资平台档案管理系统资产接入接口
  *
  * @author auto create
- * @since 1.0, 2026-11-11 17:56:52
+ * @since 1.0, 2026-11-19 15:18:00
  */
 public class AlipayDigitalmgmtAdassetsAssetsCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5375967321496221198L;
+	private static final long serialVersionUID = 6277868653516463724L;
 
 	/**
 	 * 系统名称
@@ -20,10 +23,11 @@ public class AlipayDigitalmgmtAdassetsAssetsCreateModel extends AlipayObject {
 	private String appCode;
 
 	/**
-	 * 待推送资产List<AssetPushItem>
+	 * null
 	 */
-	@ApiField("assets")
-	private AssetPushItem assets;
+	@ApiListField("asset_list")
+	@ApiField("asset_push_item")
+	private List<AssetPushItem> assetList;
 
 	/**
 	 * 资产分类编码
@@ -44,11 +48,11 @@ public class AlipayDigitalmgmtAdassetsAssetsCreateModel extends AlipayObject {
 		this.appCode = appCode;
 	}
 
-	public AssetPushItem getAssets() {
-		return this.assets;
+	public List<AssetPushItem> getAssetList() {
+		return this.assetList;
 	}
-	public void setAssets(AssetPushItem assets) {
-		this.assets = assets;
+	public void setAssetList(List<AssetPushItem> assetList) {
+		this.assetList = assetList;
 	}
 
 	public String getCategory() {

@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayTradeFinanceAdvanceApplyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3836392611758465234L;
+	private static final long serialVersionUID = 5897727127774912174L;
 
 	/**
 	 * 垫资申请金额，单位元，精确到小数点后2位

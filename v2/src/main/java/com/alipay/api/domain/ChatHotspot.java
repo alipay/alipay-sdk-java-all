@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ChatHotspot extends AlipayObject {
 
-	private static final long serialVersionUID = 6716843644676549449L;
+	private static final long serialVersionUID = 5216733869858571666L;
 
 	/**
 	 * 热点资讯的详细介绍

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CompanyRefinedOilInventoryItem extends AlipayObject {
 
-	private static final long serialVersionUID = 6464175755321994336L;
+	private static final long serialVersionUID = 3761132855816937392L;
 
 	/**
 	 * 已下载未使用余额，单位为升，支持小数。

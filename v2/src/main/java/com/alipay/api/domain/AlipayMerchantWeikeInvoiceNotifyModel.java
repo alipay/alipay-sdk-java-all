@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayMerchantWeikeInvoiceNotifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3661996213926971471L;
+	private static final long serialVersionUID = 3281447716229861169L;
 
 	/**
 	 * 申请ID

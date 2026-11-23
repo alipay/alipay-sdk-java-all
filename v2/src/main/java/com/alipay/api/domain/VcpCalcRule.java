@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class VcpCalcRule extends AlipayObject {
 
-	private static final long serialVersionUID = 3514955714721247766L;
+	private static final long serialVersionUID = 6238537699675293128L;
 
 	/**
 	 * 计算条件

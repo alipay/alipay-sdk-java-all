@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SellerSyncRentDeliveryExtInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6133276361458641534L;
+	private static final long serialVersionUID = 7252745112611949615L;
 
 	/**
 	 * 物流公司的物流单号，例如：顺丰的物流单号

@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenPublicMatchuserLabelCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7325224539431971363L;
+	private static final long serialVersionUID = 6846632725555253269L;
 
 	/** 
 	 * 用户打标失败数量

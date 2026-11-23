@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceRentGlassesLeaseSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2175434279369231165L;
+	private static final long serialVersionUID = 8717437182547834998L;
 
 	/**
 	 * 设备名称

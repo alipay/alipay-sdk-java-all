@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class InsOpenPurchaseContractInfoDigestDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 5727461698642568355L;
+	private static final long serialVersionUID = 2777727411274649315L;
 
 	/**
 	 * 合约ID

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class TrustBillOrder extends AlipayObject {
 
-	private static final long serialVersionUID = 1177897926118585914L;
+	private static final long serialVersionUID = 8452831882131678521L;
 
 	/**
 	 * 账单支付总金额	，单位元

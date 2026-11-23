@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DishonorOrder extends AlipayObject {
 
-	private static final long serialVersionUID = 2317138471982722148L;
+	private static final long serialVersionUID = 1562915983615569881L;
 
 	/**
 	 * 退票金额：单位：元。

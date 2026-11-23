@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DeviceLocation extends AlipayObject {
 
-	private static final long serialVersionUID = 4467186963276912257L;
+	private static final long serialVersionUID = 4357268252996428778L;
 
 	/**
 	 * 纬度

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class UserTaskProgress extends AlipayObject {
 
-	private static final long serialVersionUID = 8466123726769694733L;
+	private static final long serialVersionUID = 2377536816673158882L;
 
 	/**
 	 * 天天减活动进度日期

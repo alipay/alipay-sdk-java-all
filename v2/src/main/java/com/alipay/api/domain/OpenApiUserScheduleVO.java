@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class OpenApiUserScheduleVO extends AlipayObject {
 
-	private static final long serialVersionUID = 2598367681918354378L;
+	private static final long serialVersionUID = 2249866235887292716L;
 
 	/**
 	 * 是否到达行程天数上限

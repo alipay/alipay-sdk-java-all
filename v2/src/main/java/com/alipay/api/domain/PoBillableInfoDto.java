@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PoBillableInfoDto extends AlipayObject {
 
-	private static final long serialVersionUID = 1353522145663967168L;
+	private static final long serialVersionUID = 3362765611431787724L;
 
 	/**
 	 * 是否海外

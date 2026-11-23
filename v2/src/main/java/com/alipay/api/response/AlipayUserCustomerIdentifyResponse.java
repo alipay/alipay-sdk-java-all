@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayUserCustomerIdentifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7754124951743419257L;
+	private static final long serialVersionUID = 2887793153922263936L;
 
 	/** 
 	 * 账户互通活动信息列表，目前支持的活动名称

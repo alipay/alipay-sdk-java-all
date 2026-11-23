@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class IndflowBizInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4448417885639265771L;
+	private static final long serialVersionUID = 6591861356669563643L;
 
 	/**
 	 * 城市编码

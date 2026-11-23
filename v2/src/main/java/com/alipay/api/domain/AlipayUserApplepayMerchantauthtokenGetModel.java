@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayUserApplepayMerchantauthtokenGetModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4489783735238939598L;
+	private static final long serialVersionUID = 4175231741429258913L;
 
 	/**
 	 * 金额

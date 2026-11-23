@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class NppShowQrCodeDataDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 4877329943213982444L;
+	private static final long serialVersionUID = 7432312474742413254L;
 
 	/**
 	 * 地址描述

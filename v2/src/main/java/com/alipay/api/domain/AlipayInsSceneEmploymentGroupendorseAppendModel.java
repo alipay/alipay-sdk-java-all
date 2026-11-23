@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayInsSceneEmploymentGroupendorseAppendModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7259779481791191452L;
+	private static final long serialVersionUID = 2811439255374319267L;
 
 	/**
 	 * 雇员列表

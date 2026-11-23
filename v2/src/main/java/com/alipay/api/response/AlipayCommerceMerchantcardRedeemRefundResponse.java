@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceMerchantcardRedeemRefundResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4417418262462153346L;
+	private static final long serialVersionUID = 7346525159962865125L;
 
 	/** 
 	 * 实际退款金额（单位：分）

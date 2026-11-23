@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PetMatchScores extends AlipayObject {
 
-	private static final long serialVersionUID = 8499952423963896358L;
+	private static final long serialVersionUID = 1219648421833725585L;
 
 	/**
 	 * 宠物ID

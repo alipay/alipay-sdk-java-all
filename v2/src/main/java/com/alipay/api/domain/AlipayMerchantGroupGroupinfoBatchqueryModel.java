@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayMerchantGroupGroupinfoBatchqueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5376315275369329727L;
+	private static final long serialVersionUID = 7434367928653773272L;
 
 	/**
 	 * 分页页号

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayPayAppSmartwearManagementSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4685222338857888835L;
+	private static final long serialVersionUID = 8173534615252981425L;
 
 	/**
 	 * 具体的子操作类型

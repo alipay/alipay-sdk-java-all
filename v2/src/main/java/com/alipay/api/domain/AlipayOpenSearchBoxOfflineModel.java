@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOpenSearchBoxOfflineModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8713182965152835425L;
+	private static final long serialVersionUID = 5876286257798522286L;
 
 	/**
 	 * 搜索直达配置id

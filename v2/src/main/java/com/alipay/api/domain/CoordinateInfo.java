@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CoordinateInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4651826737271197254L;
+	private static final long serialVersionUID = 1747114332715345515L;
 
 	/**
 	 * 识别信息内容

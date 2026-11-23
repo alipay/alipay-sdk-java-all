@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayBossBaseProcessTaskTakeModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2649399989865278384L;
+	private static final long serialVersionUID = 4528565337486657564L;
 
 	/**
 	 * 备注

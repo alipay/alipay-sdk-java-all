@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOverseasTransferCertifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3643922937184864729L;
+	private static final long serialVersionUID = 6822727766892456851L;
 
 	/** 
 	 * true代表有可用收款方式

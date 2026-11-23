@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayUserDtbankActivityModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8466161645188225483L;
+	private static final long serialVersionUID = 8168928426728283149L;
 
 	/**
 	 * 数字分行活动唯一id，支持天天减和智银管家

@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 服务商代商户SKILL审核结果查询
  *
  * @author auto create
- * @since 1.0, 2026-09-20 10:03:36
+ * @since 1.0, 2026-11-20 13:42:55
  */
 public class AlipayOpenSpSkillAuditQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6698661266957623836L;
+	private static final long serialVersionUID = 5721722718874388261L;
 
 	/**
 	 * SKILL能力编码code

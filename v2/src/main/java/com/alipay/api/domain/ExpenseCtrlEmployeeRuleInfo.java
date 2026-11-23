@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ExpenseCtrlEmployeeRuleInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 3391311296532419593L;
+	private static final long serialVersionUID = 2162783149391263283L;
 
 	/**
 	 * 费控规则状态，1表示有效，0表示无效

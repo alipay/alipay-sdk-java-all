@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOfflineNbinteractSceneBindModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5535641577933461261L;
+	private static final long serialVersionUID = 6543824941313593348L;
 
 	/**
 	 * 跳转支付宝小程序的链接

@@ -14,7 +14,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceMerchantcardSettleaccountBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8817955552635313464L;
+	private static final long serialVersionUID = 8459945819214764861L;
 
 	/** 
 	 * 结算收款的支付宝账号,登录号，非pid

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayMerchantSolcreditserviceprodOrderFinishModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6779698252293311997L;
+	private static final long serialVersionUID = 4715358863892774634L;
 
 	/**
 	 * 扣款失败资金追回（继续扣款）：

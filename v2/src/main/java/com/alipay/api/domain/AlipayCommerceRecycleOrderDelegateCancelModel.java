@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceRecycleOrderDelegateCancelModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2699798182521576341L;
+	private static final long serialVersionUID = 5267621459534665314L;
 
 	/**
 	 * 代用户取消订单，代理方角色类型：BRAND：品牌方

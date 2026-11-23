@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ZMGOSettlementConfig extends AlipayObject {
 
-	private static final long serialVersionUID = 5671575232168887972L;
+	private static final long serialVersionUID = 5445788116379843825L;
 
 	/**
 	 * 会员费扣费名称

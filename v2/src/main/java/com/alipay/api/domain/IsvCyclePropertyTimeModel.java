@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class IsvCyclePropertyTimeModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6665757777943961643L;
+	private static final long serialVersionUID = 6198671296317275631L;
 
 	/**
 	 * 日期

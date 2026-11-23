@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class GiftUserTemplateInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7742329531723471877L;
+	private static final long serialVersionUID = 4359449273825454977L;
 
 	/**
 	 * 红包封面下半部分不带“开”字按钮的图片url

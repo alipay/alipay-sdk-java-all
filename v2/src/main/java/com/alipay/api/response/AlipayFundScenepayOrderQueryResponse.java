@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayFundScenepayOrderQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4351692713428246784L;
+	private static final long serialVersionUID = 6336285799464952775L;
 
 	/** 
 	 * 交易中包含的业务优惠金额

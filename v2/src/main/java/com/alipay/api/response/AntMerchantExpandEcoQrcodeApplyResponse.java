@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AntMerchantExpandEcoQrcodeApplyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3466831679865859397L;
+	private static final long serialVersionUID = 3378593544594264284L;
 
 	/** 
 	 * 用于生态发的空码，码信息详情

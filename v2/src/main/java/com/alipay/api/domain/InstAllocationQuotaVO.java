@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class InstAllocationQuotaVO extends AlipayObject {
 
-	private static final long serialVersionUID = 4551844656714366633L;
+	private static final long serialVersionUID = 6721549569469618949L;
 
 	/**
 	 * 管控账号

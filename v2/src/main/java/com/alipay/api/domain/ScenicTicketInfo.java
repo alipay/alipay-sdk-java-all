@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class ScenicTicketInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 3113979796874454231L;
+	private static final long serialVersionUID = 8243748135541364494L;
 
 	/**
 	 * 自动检票时间

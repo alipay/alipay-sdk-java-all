@@ -14,7 +14,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenAppRentroomAreaQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3332113954339538786L;
+	private static final long serialVersionUID = 2578677368537694521L;
 
 	/** 
 	 * 提报的公寓信息

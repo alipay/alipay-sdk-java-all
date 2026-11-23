@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayFundTransIcrowdTagModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5276613211299673455L;
+	private static final long serialVersionUID = 8752123544391795387L;
 
 	/**
 	 * 手机号码，与user_id不可同时为空

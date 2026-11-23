@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayUserMobilebillListQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2271545761713192862L;
+	private static final long serialVersionUID = 1347721298157456489L;
 
 	/**
 	 * 查询范围-结束时间，开始和结束时间间隔不能大于31天

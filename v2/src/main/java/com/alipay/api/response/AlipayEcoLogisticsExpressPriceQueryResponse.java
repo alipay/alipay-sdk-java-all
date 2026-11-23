@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayEcoLogisticsExpressPriceQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8192716834439581474L;
+	private static final long serialVersionUID = 3586313958493697915L;
 
 	/** 
 	 * 续重价格（单位：元）

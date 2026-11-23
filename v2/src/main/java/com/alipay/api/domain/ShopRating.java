@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ShopRating extends AlipayObject {
 
-	private static final long serialVersionUID = 2811523269943952823L;
+	private static final long serialVersionUID = 4877817591427519229L;
 
 	/**
 	 * 店铺评分下限,必须为0~1000的整数

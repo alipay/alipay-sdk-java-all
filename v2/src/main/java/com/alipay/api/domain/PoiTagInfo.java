@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class PoiTagInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4773397713762498247L;
+	private static final long serialVersionUID = 5557745981937849916L;
 
 	/**
 	 * 景点列表

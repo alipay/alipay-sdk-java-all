@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOpenSearchBaseorderModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2188964568138521522L;
+	private static final long serialVersionUID = 7778714545371814524L;
 
 	/**
 	 * 基础工单提报入参

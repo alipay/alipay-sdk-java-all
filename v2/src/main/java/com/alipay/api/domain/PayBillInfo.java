@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PayBillInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1366354158932155788L;
+	private static final long serialVersionUID = 3827352287839982335L;
 
 	/**
 	 * 本次剩余应付，即动态尾款金额。货币单位固定为"CNY"。

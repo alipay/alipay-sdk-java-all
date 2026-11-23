@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class NetFlowOfferInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 5483935685791224831L;
+	private static final long serialVersionUID = 1197246918364117732L;
 
 	/**
 	 * 流量生效时间

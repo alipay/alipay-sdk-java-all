@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class MybankCreditGuaranteeSelleradmittanceQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5638985967848581183L;
+	private static final long serialVersionUID = 6418955753153563165L;
 
 	/** 
 	 * 查询decision是否准入。为空表示不准入

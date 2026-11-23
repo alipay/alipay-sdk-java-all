@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayMerchantWeikeSettleQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7876494956933171826L;
+	private static final long serialVersionUID = 4644683935795283752L;
 
 	/**
 	 * 外部业务号

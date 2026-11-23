@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipaySecurityProdAltechlegalDepositCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8258229962329656318L;
+	private static final long serialVersionUID = 8754995633862417989L;
 
 	/** 
 	 * 存证发起成功时返回

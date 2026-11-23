@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class WorldBaseRPCResponseInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4192252426133844823L;
+	private static final long serialVersionUID = 5463561465527618432L;
 
 	/**
 	 * 错误信息

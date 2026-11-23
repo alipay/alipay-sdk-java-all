@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CreditTradePayExtendParams extends AlipayObject {
 
-	private static final long serialVersionUID = 4876496597477959699L;
+	private static final long serialVersionUID = 6648784923976743178L;
 
 	/**
 	 * 标识信用支付阶段

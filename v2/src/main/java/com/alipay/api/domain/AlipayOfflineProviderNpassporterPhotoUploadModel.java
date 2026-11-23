@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOfflineProviderNpassporterPhotoUploadModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5785633791139345514L;
+	private static final long serialVersionUID = 7528812143238119359L;
 
 	/**
 	 * encrypted=true 是加密的证件号，false是明文证件号

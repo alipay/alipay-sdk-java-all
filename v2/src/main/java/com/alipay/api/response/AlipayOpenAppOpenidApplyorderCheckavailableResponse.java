@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenAppOpenidApplyorderCheckavailableResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6353785948393863849L;
+	private static final long serialVersionUID = 8825464747335426227L;
 
 	/** 
 	 * 最近创建的10条工单状态信息

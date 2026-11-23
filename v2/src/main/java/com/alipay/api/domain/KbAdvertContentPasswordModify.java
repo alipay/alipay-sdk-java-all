@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class KbAdvertContentPasswordModify extends AlipayObject {
 
-	private static final long serialVersionUID = 6274947167593695573L;
+	private static final long serialVersionUID = 7747271261616858412L;
 
 	/**
 	 * 口令红包背景图的django ID

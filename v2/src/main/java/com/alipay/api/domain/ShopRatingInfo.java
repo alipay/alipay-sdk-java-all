@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ShopRatingInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 5153968695778414568L;
+	private static final long serialVersionUID = 1487536172113692688L;
 
 	/**
 	 * 物流评分（5分制，单位：分）

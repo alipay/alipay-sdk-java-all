@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayEcoRenthousePublicrentApplyscheduleSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6891791187845633337L;
+	private static final long serialVersionUID = 5799152926949824159L;
 
 	/**
 	 * 申请单进度列表

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ContentPoiData extends AlipayObject {
 
-	private static final long serialVersionUID = 3881398371625453679L;
+	private static final long serialVersionUID = 2529487891542916899L;
 
 	/**
 	 * poi纬度

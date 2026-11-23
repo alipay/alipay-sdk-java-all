@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayUserMpointAuthbasePreconsultResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2728958694437386363L;
+	private static final long serialVersionUID = 2681363314135367397L;
 
 	
 

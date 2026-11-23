@@ -11,7 +11,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.commerce.medical.isv.inquiryorder.create request
  * 
  * @author auto create
- * @since 1.0, 2026-11-04 14:13:18
+ * @since 1.0, 2026-11-20 22:42:54
  */
 public class AlipayCommerceMedicalIsvInquiryorderCreateRequest implements AlipayRequest<AlipayCommerceMedicalIsvInquiryorderCreateResponse> {
 

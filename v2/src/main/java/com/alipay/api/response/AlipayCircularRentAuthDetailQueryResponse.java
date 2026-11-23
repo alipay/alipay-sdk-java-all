@@ -14,7 +14,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCircularRentAuthDetailQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7434835814241614413L;
+	private static final long serialVersionUID = 8615316555771612118L;
 
 	/** 
 	 * 该笔资金操作流水operation_id对应的操作金额，单位为：元（人民币）

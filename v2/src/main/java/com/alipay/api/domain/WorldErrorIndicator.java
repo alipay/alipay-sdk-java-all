@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class WorldErrorIndicator extends AlipayObject {
 
-	private static final long serialVersionUID = 8235953729632142886L;
+	private static final long serialVersionUID = 1518686614192954118L;
 
 	/**
 	 * 右动作按钮

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class KoubeiMarketingCampaignQrcodeQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7481714687776584233L;
+	private static final long serialVersionUID = 4254731823558694945L;
 
 	/** 
 	 * 二维码地址，可以根据这个地址生成二维码

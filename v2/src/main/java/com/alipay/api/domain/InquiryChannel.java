@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class InquiryChannel extends AlipayObject {
 
-	private static final long serialVersionUID = 2779174211751764155L;
+	private static final long serialVersionUID = 7726877298788881298L;
 
 	/**
 	 * 问诊医生排班信息列表

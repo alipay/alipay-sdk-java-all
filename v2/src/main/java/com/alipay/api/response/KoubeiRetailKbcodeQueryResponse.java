@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class KoubeiRetailKbcodeQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7395447957829471323L;
+	private static final long serialVersionUID = 7649371866553214461L;
 
 	/** 
 	 * 口碑码信息列表

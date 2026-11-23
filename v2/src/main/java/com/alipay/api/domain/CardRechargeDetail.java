@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CardRechargeDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 5815435795581453519L;
+	private static final long serialVersionUID = 5277777343594578869L;
 
 	/**
 	 * 充值订单号

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class TrafficAirTicketPassengerEncryptedInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 2317438628476154798L;
+	private static final long serialVersionUID = 2835789871516982893L;
 
 	/**
 	 * 乘机人证件号，与证件类型cert_type对应的号码，如示例中的是身份证号码

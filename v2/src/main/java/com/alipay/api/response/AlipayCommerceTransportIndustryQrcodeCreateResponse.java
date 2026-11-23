@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceTransportIndustryQrcodeCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7431942514974899464L;
+	private static final long serialVersionUID = 4887259161142765713L;
 
 	/** 
 	 * null

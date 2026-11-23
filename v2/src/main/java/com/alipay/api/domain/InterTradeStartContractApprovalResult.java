@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class InterTradeStartContractApprovalResult extends AlipayObject {
 
-	private static final long serialVersionUID = 3439592848393333916L;
+	private static final long serialVersionUID = 1739685216987731967L;
 
 	/**
 	 * true：需要蚂蚁关联交易审批

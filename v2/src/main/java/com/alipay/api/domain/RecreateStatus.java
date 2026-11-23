@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RecreateStatus extends AlipayObject {
 
-	private static final long serialVersionUID = 1531976138267471421L;
+	private static final long serialVersionUID = 1724886247691967869L;
 
 	/**
 	 * 实例创建原因

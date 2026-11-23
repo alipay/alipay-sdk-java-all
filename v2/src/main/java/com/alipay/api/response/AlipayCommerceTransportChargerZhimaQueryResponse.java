@@ -9,11 +9,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.transport.charger.zhima.query response.
  * 
  * @author auto create
- * @since 1.0, 2026-11-16 17:27:02
+ * @since 1.0, 2026-11-20 16:07:05
  */
 public class AlipayCommerceTransportChargerZhimaQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5392231334627416738L;
+	private static final long serialVersionUID = 2824274942649933823L;
 
 	/** 
 	 * 开通/授权状态，VALID: 有效，INVALID: 无效
@@ -40,6 +40,12 @@ public class AlipayCommerceTransportChargerZhimaQueryResponse extends AlipayResp
 	private String deductAgreementId;
 
 	/** 
+	 * 营销文案
+	 */
+	@ApiField("marketing_tips")
+	private String marketingTips;
+
+	/** 
 	 * 用户ID
 	 */
 	@ApiField("open_id")
@@ -52,7 +58,7 @@ public class AlipayCommerceTransportChargerZhimaQueryResponse extends AlipayResp
 	private String outAgreementNo;
 
 	/** 
-	 * 芝麻开通插件地址，用于跳转芝麻先充后付签约
+	 * 用户未签约且满足签约条件时，生成的专属芝麻开通插件地址，用于跳转芝麻先充后付签约
 	 */
 	@ApiField("plugin_url")
 	private String pluginUrl;
@@ -89,6 +95,13 @@ public class AlipayCommerceTransportChargerZhimaQueryResponse extends AlipayResp
 	}
 	public String getDeductAgreementId( ) {
 		return this.deductAgreementId;
+	}
+
+	public void setMarketingTips(String marketingTips) {
+		this.marketingTips = marketingTips;
+	}
+	public String getMarketingTips( ) {
+		return this.marketingTips;
 	}
 
 	public void setOpenId(String openId) {

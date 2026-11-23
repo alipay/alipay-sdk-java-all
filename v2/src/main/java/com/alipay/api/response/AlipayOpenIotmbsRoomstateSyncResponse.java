@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenIotmbsRoomstateSyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8125183361185133643L;
+	private static final long serialVersionUID = 2621151311442788684L;
 
 	/** 
 	 * 成功true失败false

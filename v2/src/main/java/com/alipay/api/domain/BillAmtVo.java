@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BillAmtVo extends AlipayObject {
 
-	private static final long serialVersionUID = 3534116139133732678L;
+	private static final long serialVersionUID = 2755493693493818127L;
 
 	/**
 	 * 利息

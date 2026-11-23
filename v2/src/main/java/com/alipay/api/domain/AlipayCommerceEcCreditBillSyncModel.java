@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceEcCreditBillSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7132783321864487695L;
+	private static final long serialVersionUID = 4142755493932754377L;
 
 	/**
 	 * 账单月

@@ -14,7 +14,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceInvoiceOcrIdentifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5266141687393388434L;
+	private static final long serialVersionUID = 6792229251556767277L;
 
 	/** 
 	 * OCR原始解析结果列表

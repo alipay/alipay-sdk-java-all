@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class LogisticsCashierBankCardInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 3762366349116878524L;
+	private static final long serialVersionUID = 1762843786165246318L;
 
 	/**
 	 * 开户支行

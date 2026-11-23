@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class FtokenInfoResult extends AlipayObject {
 
-	private static final long serialVersionUID = 2838935221169419616L;
+	private static final long serialVersionUID = 7498623662383366996L;
 
 	/**
 	 * 离线ftoken

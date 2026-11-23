@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class HonorContractDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 7836678292482976196L;
+	private static final long serialVersionUID = 2155388669585342439L;
 
 	/**
 	 * 合同文本

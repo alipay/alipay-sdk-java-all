@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceTransportChargerChargerbindinfoSyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7579129119397784244L;
+	private static final long serialVersionUID = 3668321152548275266L;
 
 	/** 
 	 * 商户同步的充电桩设备编码

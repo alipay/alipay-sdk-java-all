@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipmcMetaqMessageOpenMqDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 6431331449679196874L;
+	private static final long serialVersionUID = 8538842958917357546L;
 
 	/**
 	 * 消息id

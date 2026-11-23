@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AntMerchantExpandGroupEntrysignQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7132887394886859629L;
+	private static final long serialVersionUID = 4543448222128272293L;
 
 	/**
 	 * openid 是支付宝用户在应用维度下的唯一标识。

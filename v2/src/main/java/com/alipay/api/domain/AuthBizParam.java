@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AuthBizParam extends AlipayObject {
 
-	private static final long serialVersionUID = 6528896121339716517L;
+	private static final long serialVersionUID = 4818621837322976873L;
 
 	/**
 	 * 出资限制模型列表

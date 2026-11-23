@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class IndirectPromoTask extends AlipayObject {
 
-	private static final long serialVersionUID = 3553827659193468392L;
+	private static final long serialVersionUID = 5685566835272768524L;
 
 	/**
 	 * 任务当前完成进度值

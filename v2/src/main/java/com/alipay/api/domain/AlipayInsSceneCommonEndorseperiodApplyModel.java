@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayInsSceneCommonEndorseperiodApplyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3671834414321187866L;
+	private static final long serialVersionUID = 3823669354529853814L;
 
 	/**
 	 * 期望的结束时间

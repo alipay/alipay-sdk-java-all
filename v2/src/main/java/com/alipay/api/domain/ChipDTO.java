@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ChipDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 8442555927647526588L;
+	private static final long serialVersionUID = 8841869616585537137L;
 
 	/**
 	 * 筹码数量，单位个

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AntfortuneMarketingEquitycodeDiscryptGetResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3172483371282256672L;
+	private static final long serialVersionUID = 2411269348926241327L;
 
 	/** 
 	 * 解密后的第三方券码

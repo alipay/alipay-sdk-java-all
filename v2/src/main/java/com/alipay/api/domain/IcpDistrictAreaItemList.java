@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class IcpDistrictAreaItemList extends AlipayObject {
 
-	private static final long serialVersionUID = 3891235536224613718L;
+	private static final long serialVersionUID = 8353656599564385926L;
 
 	/**
 	 * 东城区

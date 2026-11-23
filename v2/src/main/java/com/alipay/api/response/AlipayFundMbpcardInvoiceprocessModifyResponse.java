@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayFundMbpcardInvoiceprocessModifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6542558421448778244L;
+	private static final long serialVersionUID = 1596852771569333949L;
 
 	
 

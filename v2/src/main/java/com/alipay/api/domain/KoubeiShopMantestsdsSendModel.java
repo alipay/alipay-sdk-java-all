@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class KoubeiShopMantestsdsSendModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5778876659118921126L;
+	private static final long serialVersionUID = 2192973566981826284L;
 
 	/**
 	 * 1

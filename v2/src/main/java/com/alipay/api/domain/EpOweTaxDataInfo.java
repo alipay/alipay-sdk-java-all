@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class EpOweTaxDataInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6513654884954895672L;
+	private static final long serialVersionUID = 8175622933553941923L;
 
 	/**
 	 * 命中数据结果

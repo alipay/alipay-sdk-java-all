@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenNfcorderastTagactivedatalistQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7595762683552486365L;
+	private static final long serialVersionUID = 7186435293992615548L;
 
 	/** 
 	 * 线圈活跃数列表

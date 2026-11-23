@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ActivitySpecialVoucher extends AlipayObject {
 
-	private static final long serialVersionUID = 7846516789671699436L;
+	private static final long serialVersionUID = 2226162638621976944L;
 
 	/**
 	 * 门槛金额。说明：该字段可不填，认为无门槛;

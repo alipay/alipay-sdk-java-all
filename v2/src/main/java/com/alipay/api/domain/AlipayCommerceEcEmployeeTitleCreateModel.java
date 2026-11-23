@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayCommerceEcEmployeeTitleCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2433444794383427583L;
+	private static final long serialVersionUID = 3672382337548934676L;
 
 	/**
 	 * 员工与抬头关系列表

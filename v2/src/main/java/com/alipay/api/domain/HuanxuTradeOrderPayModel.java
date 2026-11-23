@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class HuanxuTradeOrderPayModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6293554971339653246L;
+	private static final long serialVersionUID = 4725245281563837924L;
 
 	/**
 	 * 聚合支付的支付渠道，焕旭分配。

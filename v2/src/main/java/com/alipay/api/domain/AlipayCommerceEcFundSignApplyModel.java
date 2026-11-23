@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceEcFundSignApplyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7737766411475114797L;
+	private static final long serialVersionUID = 8673866364891418675L;
 
 	/**
 	 * 企业因公代付的资金账户

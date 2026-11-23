@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class UserFacePaySkinInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 2534124887185225919L;
+	private static final long serialVersionUID = 4316749571719136279L;
 
 	/**
 	 * 支持该皮肤的客户端最低版本

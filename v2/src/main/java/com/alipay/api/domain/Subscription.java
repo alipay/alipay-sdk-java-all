@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * null
  *
  * @author auto create
- * @since 1.0, 2026-11-18 13:17:58
+ * @since 1.0, 2026-11-20 12:15:14
  */
 public class Subscription extends AlipayObject {
 
-	private static final long serialVersionUID = 6553418555551329313L;
+	private static final long serialVersionUID = 4137353544877776852L;
 
 	/**
 	 * true - 周期结束状态生效

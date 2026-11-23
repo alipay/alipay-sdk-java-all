@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayDigitalmgmtEmbenefitMasterdataEmployeeSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3124391646392127822L;
+	private static final long serialVersionUID = 6597873341332739786L;
 
 	/**
 	 * 支付宝的openId

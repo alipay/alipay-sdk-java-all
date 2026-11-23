@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayBossFncWallstreetOrgtaxinfoQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4594777274595812452L;
+	private static final long serialVersionUID = 1844294174169141419L;
 
 	/** 
 	 * ou税务信息

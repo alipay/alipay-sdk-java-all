@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 服务商代商户创建SKILL
  *
  * @author auto create
- * @since 1.0, 2026-09-20 10:03:58
+ * @since 1.0, 2026-11-20 13:42:55
  */
 public class AlipayOpenSpSkillCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4822427858942253657L;
+	private static final long serialVersionUID = 6555277462283481666L;
 
 	/**
 	 * 商户支付宝账号
@@ -35,13 +35,27 @@ public class AlipayOpenSpSkillCreateModel extends AlipayObject {
 	private String businessLicenseName;
 
 	/**
+	 * null
+	 */
+	@ApiListField("config_param_list")
+	@ApiField("config_param")
+	private List<ConfigParam> configParamList;
+
+	/**
 	 * 商家法人名称
 	 */
 	@ApiField("legal_person_name")
 	private String legalPersonName;
 
 	/**
-	 * SKILL中文名称
+	 * null
+	 */
+	@ApiListField("mcp_rel_list")
+	@ApiField("mcp_rel")
+	private List<McpRel> mcpRelList;
+
+	/**
+	 * SKILL中文名称，仅支持中文、英文、数字、下划线、连字符
 	 */
 	@ApiField("skill_chinese_name")
 	private String skillChineseName;
@@ -53,7 +67,7 @@ public class AlipayOpenSpSkillCreateModel extends AlipayObject {
 	private String skillDesc;
 
 	/**
-	 * SKILL英文名称
+	 * SKILL英文名称，须以小写字母开头且不以连字符开头/结尾
 	 */
 	@ApiField("skill_english_name")
 	private String skillEnglishName;
@@ -77,6 +91,18 @@ public class AlipayOpenSpSkillCreateModel extends AlipayObject {
 	@ApiField("string")
 	private List<String> supportMerchantTypeList;
 
+	/**
+	 * 模板 code
+	 */
+	@ApiField("template_code")
+	private String templateCode;
+
+	/**
+	 * 模版版本
+	 */
+	@ApiField("template_version")
+	private String templateVersion;
+
 	public String getAccount() {
 		return this.account;
 	}
@@ -98,11 +124,25 @@ public class AlipayOpenSpSkillCreateModel extends AlipayObject {
 		this.businessLicenseName = businessLicenseName;
 	}
 
+	public List<ConfigParam> getConfigParamList() {
+		return this.configParamList;
+	}
+	public void setConfigParamList(List<ConfigParam> configParamList) {
+		this.configParamList = configParamList;
+	}
+
 	public String getLegalPersonName() {
 		return this.legalPersonName;
 	}
 	public void setLegalPersonName(String legalPersonName) {
 		this.legalPersonName = legalPersonName;
+	}
+
+	public List<McpRel> getMcpRelList() {
+		return this.mcpRelList;
+	}
+	public void setMcpRelList(List<McpRel> mcpRelList) {
+		this.mcpRelList = mcpRelList;
 	}
 
 	public String getSkillChineseName() {
@@ -145,6 +185,20 @@ public class AlipayOpenSpSkillCreateModel extends AlipayObject {
 	}
 	public void setSupportMerchantTypeList(List<String> supportMerchantTypeList) {
 		this.supportMerchantTypeList = supportMerchantTypeList;
+	}
+
+	public String getTemplateCode() {
+		return this.templateCode;
+	}
+	public void setTemplateCode(String templateCode) {
+		this.templateCode = templateCode;
+	}
+
+	public String getTemplateVersion() {
+		return this.templateVersion;
+	}
+	public void setTemplateVersion(String templateVersion) {
+		this.templateVersion = templateVersion;
 	}
 
 }

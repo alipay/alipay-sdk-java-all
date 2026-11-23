@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class ShortPlayAlbumInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7691786112281163738L;
+	private static final long serialVersionUID = 6273163799121612743L;
 
 	/**
 	 * 短剧唯一标识

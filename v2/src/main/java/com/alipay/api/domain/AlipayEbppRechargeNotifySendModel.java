@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEbppRechargeNotifySendModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4216984295763479711L;
+	private static final long serialVersionUID = 3592124391594255276L;
 
 	/**
 	 * 充值面额或者优惠面额

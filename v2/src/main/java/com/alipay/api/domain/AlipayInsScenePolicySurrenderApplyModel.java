@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayInsScenePolicySurrenderApplyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6879795441999121552L;
+	private static final long serialVersionUID = 5296451545446515862L;
 
 	/**
 	 * 退保扩展参数 ;标准json格式

@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AntlescenterFileDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 8356351485662338471L;
+	private static final long serialVersionUID = 8536166215911429276L;
 
 	/**
 	 * 文件日期
