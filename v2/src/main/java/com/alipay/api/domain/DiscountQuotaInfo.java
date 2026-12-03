@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DiscountQuotaInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 2577176855994798344L;
+	private static final long serialVersionUID = 1873563716215558634L;
 
 	/**
 	 * 剩余额度信息，单位为元

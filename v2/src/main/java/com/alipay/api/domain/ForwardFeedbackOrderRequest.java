@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ForwardFeedbackOrderRequest extends AlipayObject {
 
-	private static final long serialVersionUID = 3469651311688229674L;
+	private static final long serialVersionUID = 4627429567162493712L;
 
 	/**
 	 * 反馈说明

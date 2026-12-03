@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceEducateSportsDepartDeleteModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5198659569872859431L;
+	private static final long serialVersionUID = 5842734594236525227L;
 
 	/**
 	 * 部门主键code，用于定位被删除的部门

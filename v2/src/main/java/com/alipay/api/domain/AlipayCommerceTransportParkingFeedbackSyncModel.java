@@ -9,11 +9,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 停车行程异常情况反馈
  *
  * @author auto create
- * @since 1.0, 2025-12-30 10:05:41
+ * @since 1.0, 2026-11-23 20:07:05
  */
 public class AlipayCommerceTransportParkingFeedbackSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5689744178521323252L;
+	private static final long serialVersionUID = 2142755969549224721L;
 
 	/**
 	 * 服务商对于支付宝提供的异常行程处理的结果
@@ -33,13 +33,13 @@ public class AlipayCommerceTransportParkingFeedbackSyncModel extends AlipayObjec
 	private Date feedbackTime;
 
 	/**
-	 * 反馈类型
+	 * 反馈问题类型
 	 */
 	@ApiField("feedback_type")
 	private String feedbackType;
 
 	/**
-	 * 用户反馈的行程异常的原因
+	 * 用户反馈的行程异常的原因，当反馈类型为其他时，请将具体原因以通过字段同步给支付宝
 	 */
 	@ApiField("feedback_type_msg")
 	private String feedbackTypeMsg;

@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 反向订单操作_审核
  *
  * @author auto create
- * @since 1.0, 2026-04-27 18:00:12
+ * @since 1.0, 2026-12-01 22:26:58
  */
 public class AlipayCommerceEcRecyclinginvoiceOrderAuditModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7657116494913474742L;
+	private static final long serialVersionUID = 5595877155856843671L;
 
 	/**
 	 * 订单的备注字段,用于发票的备注显示

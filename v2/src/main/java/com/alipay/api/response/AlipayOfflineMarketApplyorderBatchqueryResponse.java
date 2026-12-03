@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOfflineMarketApplyorderBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7329149437868279277L;
+	private static final long serialVersionUID = 1563422892557967766L;
 
 	/** 
 	 * 支付宝操作流水信息列表

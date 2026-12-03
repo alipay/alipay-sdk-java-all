@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayInsSceneHealthGiftQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7226215983632732328L;
+	private static final long serialVersionUID = 6776439421356559727L;
 
 	/** 
 	 * 赠险是否已开通，true标识已开通，false标识未开通

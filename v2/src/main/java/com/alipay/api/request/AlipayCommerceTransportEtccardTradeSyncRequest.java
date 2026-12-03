@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.commerce.transport.etccard.trade.sync request
  * 
  * @author auto create
- * @since 1.0, 2025-03-14 16:52:25
+ * @since 1.0, 2026-12-01 00:05:28
  */
 public class AlipayCommerceTransportEtccardTradeSyncRequest implements AlipayRequest<AlipayCommerceTransportEtccardTradeSyncResponse> {
 

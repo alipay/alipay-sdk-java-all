@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipaySocialAntforestWelfareforestTransferResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5827366855898272681L;
+	private static final long serialVersionUID = 3684323831934261943L;
 
 	/** 
 	 * 本次实际浇水能量g数

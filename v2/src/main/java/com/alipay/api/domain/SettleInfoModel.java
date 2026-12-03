@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SettleInfoModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3653938185923957865L;
+	private static final long serialVersionUID = 5466439136448816458L;
 
 	/**
 	 * 结算账号,一般是手机号或者邮箱

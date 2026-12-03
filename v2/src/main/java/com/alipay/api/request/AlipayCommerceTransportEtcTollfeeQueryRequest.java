@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.commerce.transport.etc.tollfee.query request
  * 
  * @author auto create
- * @since 1.0, 2026-08-24 14:22:53
+ * @since 1.0, 2026-12-01 00:05:28
  */
 public class AlipayCommerceTransportEtcTollfeeQueryRequest implements AlipayRequest<AlipayCommerceTransportEtcTollfeeQueryResponse> {
 

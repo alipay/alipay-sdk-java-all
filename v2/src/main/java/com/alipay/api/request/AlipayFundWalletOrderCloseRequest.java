@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.fund.wallet.order.close request
  * 
  * @author auto create
- * @since 1.0, 2024-06-27 19:54:19
+ * @since 1.0, 2026-12-01 00:07:43
  */
 public class AlipayFundWalletOrderCloseRequest implements AlipayRequest<AlipayFundWalletOrderCloseResponse> {
 

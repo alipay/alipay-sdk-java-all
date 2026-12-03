@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: anttech.morse.marketing.payinst.coupon.send request
  * 
  * @author auto create
- * @since 1.0, 2025-12-19 12:02:42
+ * @since 1.0, 2026-11-24 09:57:58
  */
 public class AnttechMorseMarketingPayinstCouponSendRequest implements AlipayRequest<AnttechMorseMarketingPayinstCouponSendResponse> {
 

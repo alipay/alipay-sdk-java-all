@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayUserCharityCommonwealCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4869254668642835694L;
+	private static final long serialVersionUID = 7835222489581788147L;
 
 	/**
 	 * 业务时间；格式yyyy-MM-dd hh:mm:ss

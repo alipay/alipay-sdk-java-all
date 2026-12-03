@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class JumpInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6485327962116323823L;
+	private static final long serialVersionUID = 7362268919414155634L;
 
 	/**
 	 * 安卓系统的package名称。注意：必须是安卓系统才有

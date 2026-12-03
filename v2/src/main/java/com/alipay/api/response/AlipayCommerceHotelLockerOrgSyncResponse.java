@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceHotelLockerOrgSyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8222231725488738267L;
+	private static final long serialVersionUID = 2596395575268157313L;
 
 	/** 
 	 * 支付宝机构唯一ID

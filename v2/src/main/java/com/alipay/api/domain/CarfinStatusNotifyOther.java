@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class CarfinStatusNotifyOther extends AlipayObject {
 
-	private static final long serialVersionUID = 2415182199537113358L;
+	private static final long serialVersionUID = 3465592364838968847L;
 
 	/**
 	 * 是否事故车

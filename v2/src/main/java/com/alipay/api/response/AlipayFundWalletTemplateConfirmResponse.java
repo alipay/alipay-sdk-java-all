@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.fund.wallet.template.confirm response.
  * 
  * @author auto create
- * @since 1.0, 2025-07-14 13:42:03
+ * @since 1.0, 2026-12-01 00:07:44
  */
 public class AlipayFundWalletTemplateConfirmResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5229549986383413127L;
+	private static final long serialVersionUID = 7295194329794155618L;
 
 	/** 
 	 * 钱包场景

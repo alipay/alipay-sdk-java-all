@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class HDFIllnessHistory extends AlipayObject {
 
-	private static final long serialVersionUID = 1116835828822221118L;
+	private static final long serialVersionUID = 2887838678741241676L;
 
 	/**
 	 * 既往病史描述

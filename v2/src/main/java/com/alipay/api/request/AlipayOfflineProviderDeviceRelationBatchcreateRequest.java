@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.offline.provider.device.relation.batchcreate request
  * 
  * @author auto create
- * @since 1.0, 2026-06-10 11:07:55
+ * @since 1.0, 2026-11-27 14:43:18
  */
 public class AlipayOfflineProviderDeviceRelationBatchcreateRequest implements AlipayRequest<AlipayOfflineProviderDeviceRelationBatchcreateResponse> {
 

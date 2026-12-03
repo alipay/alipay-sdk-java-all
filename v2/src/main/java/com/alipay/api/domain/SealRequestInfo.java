@@ -7,20 +7,20 @@ import com.alipay.api.internal.mapping.ApiField;
  * 用印申请信息，包括印章id，用印位置，用印对齐方式，印章旋转角度等
  *
  * @author auto create
- * @since 1.0, 2019-12-26 14:23:27
+ * @since 1.0, 2026-11-25 15:18:54
  */
 public class SealRequestInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 8174423573272164934L;
+	private static final long serialVersionUID = 3651785559422292413L;
 
 	/**
-	 * 图章对齐位置的x坐标自
+	 * 图章对齐位置的x坐标，单位px
 	 */
 	@ApiField("axis_x")
 	private Long axisX;
 
 	/**
-	 * 图章用印位置的y坐标
+	 * 图章用印位置的y坐标，单位px
 	 */
 	@ApiField("axis_y")
 	private Long axisY;
@@ -32,7 +32,7 @@ public class SealRequestInfo extends AlipayObject {
 	private String locationType;
 
 	/**
-	 * 图章旋转角度，取值范围为-360到360，正数为顺时针旋转，负数为逆时针旋转
+	 * 图章旋转角度，取值范围为0到360，正数为顺时针旋转
 	 */
 	@ApiField("rotate_angle")
 	private Long rotateAngle;

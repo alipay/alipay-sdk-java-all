@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenAppRentroomAreaCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4558368394163691897L;
+	private static final long serialVersionUID = 4481871797121542749L;
 
 	/** 
 	 * 平台生成的小区ID

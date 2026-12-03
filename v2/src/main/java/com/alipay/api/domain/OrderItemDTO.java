@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * null
  *
  * @author auto create
- * @since 1.0, 2026-07-09 17:57:52
+ * @since 1.0, 2026-11-23 10:58:02
  */
 public class OrderItemDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 4597468921786996258L;
+	private static final long serialVersionUID = 6345561518953588556L;
 
 	/**
 	 * 小计金额（单位：元，必须为两位小数点的正数，建议 unit_price x quantity，如 99.90）

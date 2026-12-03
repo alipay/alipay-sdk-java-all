@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 碰点餐物料铺设回传送审
  *
  * @author auto create
- * @since 1.0, 2026-11-11 17:26:05
+ * @since 1.0, 2026-11-23 14:47:58
  */
 public class AlipayOpenSpNordermaterialsapplyMaterialsrecordSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7625581875332935365L;
+	private static final long serialVersionUID = 3129678815327814396L;
 
 	/**
 	 * 门店提报/一次性场景必填
@@ -65,6 +65,12 @@ public class AlipayOpenSpNordermaterialsapplyMaterialsrecordSyncModel extends Al
 	 */
 	@ApiField("order_app_id")
 	private String orderAppId;
+
+	/**
+	 * 部分场景下，门头照必传
+	 */
+	@ApiField("out_door_pic_file_id")
+	private String outDoorPicFileId;
 
 	/**
 	 * 门店信息二选一：地址5要素之一
@@ -156,6 +162,13 @@ public class AlipayOpenSpNordermaterialsapplyMaterialsrecordSyncModel extends Al
 	}
 	public void setOrderAppId(String orderAppId) {
 		this.orderAppId = orderAppId;
+	}
+
+	public String getOutDoorPicFileId() {
+		return this.outDoorPicFileId;
+	}
+	public void setOutDoorPicFileId(String outDoorPicFileId) {
+		this.outDoorPicFileId = outDoorPicFileId;
 	}
 
 	public String getProvince() {

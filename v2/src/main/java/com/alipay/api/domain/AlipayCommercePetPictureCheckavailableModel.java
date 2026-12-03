@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommercePetPictureCheckavailableModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6545171359397882564L;
+	private static final long serialVersionUID = 5375866795496667116L;
 
 	/**
 	 * 文件Id

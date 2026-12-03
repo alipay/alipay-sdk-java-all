@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceLogisticsPointTagOfflineModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1774594166139534567L;
+	private static final long serialVersionUID = 6148675811911631289L;
 
 	/**
 	 * 物流行业线圈ID

@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayTradeCreditOrderQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1295214291362115748L;
+	private static final long serialVersionUID = 2174758725864749216L;
 
 	/** 
 	 * 信用服务订单中的垫资金额。单位：元

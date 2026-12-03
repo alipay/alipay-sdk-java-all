@@ -14,7 +14,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceMedicalMisetorderOrdernoBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5523542397966364251L;
+	private static final long serialVersionUID = 7111165788787437945L;
 
 	/** 
 	 * 订单号

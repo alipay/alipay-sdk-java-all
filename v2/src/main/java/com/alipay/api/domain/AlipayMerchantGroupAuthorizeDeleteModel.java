@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayMerchantGroupAuthorizeDeleteModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4736541526425649969L;
+	private static final long serialVersionUID = 3875818939464882366L;
 
 	/**
 	 * 授权记录id

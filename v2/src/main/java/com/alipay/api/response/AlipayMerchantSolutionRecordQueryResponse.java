@@ -11,11 +11,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.merchant.solution.record.query response.
  * 
  * @author auto create
- * @since 1.0, 2026-08-21 14:13:37
+ * @since 1.0, 2026-11-30 14:07:57
  */
 public class AlipayMerchantSolutionRecordQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4549786427584634484L;
+	private static final long serialVersionUID = 3163891787917841187L;
 
 	/** 
 	 * smid不准入原因描述

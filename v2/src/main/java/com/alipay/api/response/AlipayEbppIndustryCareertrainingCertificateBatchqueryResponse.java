@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayEbppIndustryCareertrainingCertificateBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2743332159687588121L;
+	private static final long serialVersionUID = 7857765827896231711L;
 
 	/** 
 	 * null

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BankQuotaResult extends AlipayObject {
 
-	private static final long serialVersionUID = 3488897524816128294L;
+	private static final long serialVersionUID = 1613487257278688866L;
 
 	/**
 	 * 月度额度（单位：元）

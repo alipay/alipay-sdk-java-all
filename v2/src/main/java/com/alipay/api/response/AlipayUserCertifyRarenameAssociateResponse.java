@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayUserCertifyRarenameAssociateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5175857817541448715L;
+	private static final long serialVersionUID = 7331877671418839643L;
 
 	/** 
 	 * rare_name_infos

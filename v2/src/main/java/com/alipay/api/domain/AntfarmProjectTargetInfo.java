@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AntfarmProjectTargetInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4375479239976543631L;
+	private static final long serialVersionUID = 1531595379389458529L;
 
 	/**
 	 * 标的物当前捐赠的数量

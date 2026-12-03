@@ -14,7 +14,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipaySocialGiftStockQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3752971289983722173L;
+	private static final long serialVersionUID = 6791269539636346662L;
 
 	/** 
 	 * 可用库存总条数

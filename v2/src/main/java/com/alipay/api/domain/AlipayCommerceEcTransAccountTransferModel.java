@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 资金专户转账
  *
  * @author auto create
- * @since 1.0, 2024-08-16 19:31:18
+ * @since 1.0, 2026-12-02 16:18:32
  */
 public class AlipayCommerceEcTransAccountTransferModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6487457479928645715L;
+	private static final long serialVersionUID = 1288823529837393551L;
 
 	/**
 	 * 付款资金专户号

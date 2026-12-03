@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceTransportTradeOrderCloseResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1295318172379347912L;
+	private static final long serialVersionUID = 7154621675673225616L;
 
 	/** 
 	 * 恒星平台订单号

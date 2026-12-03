@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PosOrderKey extends AlipayObject {
 
-	private static final long serialVersionUID = 1168855692744761167L;
+	private static final long serialVersionUID = 3615742279126377289L;
 
 	/**
 	 * pos设备序列号

@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.fund.trans.entrust.query response.
  * 
  * @author auto create
- * @since 1.0, 2024-07-04 17:32:00
+ * @since 1.0, 2026-11-23 14:17:56
  */
 public class AlipayFundTransEntrustQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7237948229784487747L;
+	private static final long serialVersionUID = 5117795563474339889L;
 
 	/** 
 	 * 该笔委托支付在支付宝系统内部的单据ID

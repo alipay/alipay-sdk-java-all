@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class TimeRestrictInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7169515913536897361L;
+	private static final long serialVersionUID = 4267928926278297319L;
 
 	/**
 	 * 不可用时间段

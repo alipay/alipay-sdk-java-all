@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class WorkPattern extends AlipayObject {
 
-	private static final long serialVersionUID = 1782274189224867738L;
+	private static final long serialVersionUID = 1446563485168786718L;
 
 	/**
 	 * 线路方向

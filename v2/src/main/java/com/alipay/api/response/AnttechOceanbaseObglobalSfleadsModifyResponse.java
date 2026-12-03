@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: anttech.oceanbase.obglobal.sfleads.modify response.
  * 
  * @author auto create
- * @since 1.0, 2026-11-17 12:23:46
+ * @since 1.0, 2026-11-23 10:58:03
  */
 public class AnttechOceanbaseObglobalSfleadsModifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3136261282872484974L;
+	private static final long serialVersionUID = 6777188586161385669L;
 
 	/** 
 	 * 商机id

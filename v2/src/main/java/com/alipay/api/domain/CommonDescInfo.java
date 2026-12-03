@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CommonDescInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 5353478224781728999L;
+	private static final long serialVersionUID = 8133838757679249342L;
 
 	/**
 	 * 图片URL地址，最大不超过60K，必须使用https

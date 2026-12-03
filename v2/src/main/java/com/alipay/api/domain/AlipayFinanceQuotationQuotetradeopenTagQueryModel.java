@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayFinanceQuotationQuotetradeopenTagQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4368522665178181845L;
+	private static final long serialVersionUID = 7855626191386846638L;
 
 	/**
 	 * 标签查询请求，必传

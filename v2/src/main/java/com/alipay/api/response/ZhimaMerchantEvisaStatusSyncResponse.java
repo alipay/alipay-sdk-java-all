@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class ZhimaMerchantEvisaStatusSyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5488285579798114328L;
+	private static final long serialVersionUID = 2152234161757681596L;
 
 	/** 
 	 * 商户生成唯一的外部接口调用事务号

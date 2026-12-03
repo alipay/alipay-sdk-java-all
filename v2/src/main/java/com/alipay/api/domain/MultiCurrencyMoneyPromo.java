@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MultiCurrencyMoneyPromo extends AlipayObject {
 
-	private static final long serialVersionUID = 5897793552469364392L;
+	private static final long serialVersionUID = 6635228661396538459L;
 
 	/**
 	 * 钱，分为单位

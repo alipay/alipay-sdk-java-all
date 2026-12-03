@@ -10,11 +10,23 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 好大夫附件链接批量查询服务
  *
  * @author auto create
- * @since 1.0, 2026-10-14 16:27:59
+ * @since 1.0, 2026-11-27 15:02:59
  */
 public class AlipayCommerceMedicalHdfAttachBatchqueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1213134718541991827L;
+	private static final long serialVersionUID = 1888923828213584122L;
+
+	/**
+	 * 源表
+	 */
+	@ApiField("attach_table")
+	private String attachTable;
+
+	/**
+	 * 附件类型
+	 */
+	@ApiField("attach_type")
+	private String attachType;
 
 	/**
 	 * null
@@ -34,6 +46,12 @@ public class AlipayCommerceMedicalHdfAttachBatchqueryModel extends AlipayObject 
 	 */
 	@ApiField("auth_way")
 	private String authWay;
+
+	/**
+	 * 批量附件
+	 */
+	@ApiField("batch_attach_arg")
+	private String batchAttachArg;
 
 	/**
 	 * 业务key（用于计算图片参数）
@@ -72,6 +90,12 @@ public class AlipayCommerceMedicalHdfAttachBatchqueryModel extends AlipayObject 
 	private String imgFormat;
 
 	/**
+	 * 是否需要全部 URL（originUrl/privUrl/nurl/murl），getAllAttachmentFilePathBatch 场景使用
+	 */
+	@ApiField("need_all_urls")
+	private Boolean needAllUrls;
+
+	/**
 	 * 调用方用户ID（鉴权用）
 	 */
 	@ApiField("owner_id")
@@ -102,6 +126,20 @@ public class AlipayCommerceMedicalHdfAttachBatchqueryModel extends AlipayObject 
 	@ApiField("width")
 	private String width;
 
+	public String getAttachTable() {
+		return this.attachTable;
+	}
+	public void setAttachTable(String attachTable) {
+		this.attachTable = attachTable;
+	}
+
+	public String getAttachType() {
+		return this.attachType;
+	}
+	public void setAttachType(String attachType) {
+		this.attachType = attachType;
+	}
+
 	public List<String> getAttachmentIdList() {
 		return this.attachmentIdList;
 	}
@@ -121,6 +159,13 @@ public class AlipayCommerceMedicalHdfAttachBatchqueryModel extends AlipayObject 
 	}
 	public void setAuthWay(String authWay) {
 		this.authWay = authWay;
+	}
+
+	public String getBatchAttachArg() {
+		return this.batchAttachArg;
+	}
+	public void setBatchAttachArg(String batchAttachArg) {
+		this.batchAttachArg = batchAttachArg;
 	}
 
 	public String getBiz() {
@@ -163,6 +208,13 @@ public class AlipayCommerceMedicalHdfAttachBatchqueryModel extends AlipayObject 
 	}
 	public void setImgFormat(String imgFormat) {
 		this.imgFormat = imgFormat;
+	}
+
+	public Boolean getNeedAllUrls() {
+		return this.needAllUrls;
+	}
+	public void setNeedAllUrls(Boolean needAllUrls) {
+		this.needAllUrls = needAllUrls;
 	}
 
 	public String getOwnerId() {

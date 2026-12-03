@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class YunTaskWhiteUserDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 3246239265377633814L;
+	private static final long serialVersionUID = 1668534527545377196L;
 
 	/**
 	 * 姓名

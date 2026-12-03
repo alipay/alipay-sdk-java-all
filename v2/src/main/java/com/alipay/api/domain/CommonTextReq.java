@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class CommonTextReq extends AlipayObject {
 
-	private static final long serialVersionUID = 6258242952796524476L;
+	private static final long serialVersionUID = 6641166961433566437L;
 
 	/**
 	 * 是一个List<Body>

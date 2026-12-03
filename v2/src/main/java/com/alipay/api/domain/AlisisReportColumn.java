@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlisisReportColumn extends AlipayObject {
 
-	private static final long serialVersionUID = 1325172319483616256L;
+	private static final long serialVersionUID = 4615927661944916436L;
 
 	/**
 	 * 列别名

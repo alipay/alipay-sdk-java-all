@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.fund.mbpcard.purchase.sign response.
  * 
  * @author auto create
- * @since 1.0, 2023-10-25 17:56:49
+ * @since 1.0, 2026-12-01 00:07:41
  */
 public class AlipayFundMbpcardPurchaseSignResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1651328526871989421L;
+	private static final long serialVersionUID = 4219783582162511435L;
 
 	/** 
 	 * 加密算法名称

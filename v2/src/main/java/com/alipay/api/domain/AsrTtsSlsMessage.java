@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AsrTtsSlsMessage extends AlipayObject {
 
-	private static final long serialVersionUID = 8393596324931379935L;
+	private static final long serialVersionUID = 4535885222831486861L;
 
 	/**
 	 * 会话id

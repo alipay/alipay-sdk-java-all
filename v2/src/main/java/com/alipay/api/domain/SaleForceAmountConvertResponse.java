@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SaleForceAmountConvertResponse extends AlipayObject {
 
-	private static final long serialVersionUID = 6593332877171589273L;
+	private static final long serialVersionUID = 1258674315144372316L;
 
 	/**
 	 * 最小货币单位整数

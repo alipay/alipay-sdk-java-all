@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DateTabs extends AlipayObject {
 
-	private static final long serialVersionUID = 8335781574884355342L;
+	private static final long serialVersionUID = 6512956974218716145L;
 
 	/**
 	 * x坐标，单位点（point）

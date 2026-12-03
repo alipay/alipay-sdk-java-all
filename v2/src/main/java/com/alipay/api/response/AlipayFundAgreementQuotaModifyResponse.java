@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayFundAgreementQuotaModifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6139619151612336914L;
+	private static final long serialVersionUID = 4214921471584815171L;
 
 	/** 
 	 * 额度变更结果集合

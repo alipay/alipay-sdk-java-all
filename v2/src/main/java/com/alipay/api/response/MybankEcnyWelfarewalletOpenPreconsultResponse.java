@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class MybankEcnyWelfarewalletOpenPreconsultResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1531445118162817824L;
+	private static final long serialVersionUID = 2695961166953493999L;
 
 	/** 
 	 * 预咨询通过返回true，反之false

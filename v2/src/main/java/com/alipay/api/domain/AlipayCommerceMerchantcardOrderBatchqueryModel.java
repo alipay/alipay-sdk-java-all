@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 订购单分页查询
  *
  * @author auto create
- * @since 1.0, 2026-09-28 12:42:22
+ * @since 1.0, 2026-11-30 14:37:35
  */
 public class AlipayCommerceMerchantcardOrderBatchqueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5323281916697534666L;
+	private static final long serialVersionUID = 2593817291226929562L;
 
 	/**
 	 * 卡名称

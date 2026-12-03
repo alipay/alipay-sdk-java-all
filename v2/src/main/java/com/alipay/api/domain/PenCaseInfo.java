@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PenCaseInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6667158659391486176L;
+	private static final long serialVersionUID = 3265985182834398684L;
 
 	/**
 	 * 社会统一信用代码

@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.fund.mbpcard.gencard.create response.
  * 
  * @author auto create
- * @since 1.0, 2023-10-25 17:56:48
+ * @since 1.0, 2026-12-01 00:07:40
  */
 public class AlipayFundMbpcardGencardCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2682668862875382926L;
+	private static final long serialVersionUID = 7471541653537246253L;
 
 	/** 
 	 * 制卡单据下单成功之后返回的单号，可以用来查询进度

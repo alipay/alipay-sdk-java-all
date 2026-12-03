@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayDataMdaLeftticketQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8268854329885993359L;
+	private static final long serialVersionUID = 7571663515336373797L;
 
 	/** 
 	 * 渠道售票

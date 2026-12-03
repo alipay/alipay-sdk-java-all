@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class JASchoolEntityInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7784612842743368263L;
+	private static final long serialVersionUID = 3891142294238831276L;
 
 	/**
 	 * 小荷包ID

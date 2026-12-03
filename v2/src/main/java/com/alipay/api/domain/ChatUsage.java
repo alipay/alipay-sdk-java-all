@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ChatUsage extends AlipayObject {
 
-	private static final long serialVersionUID = 6364651262976545552L;
+	private static final long serialVersionUID = 8695179394232682794L;
 
 	/**
 	 * input 部分消耗的 Token 总数。

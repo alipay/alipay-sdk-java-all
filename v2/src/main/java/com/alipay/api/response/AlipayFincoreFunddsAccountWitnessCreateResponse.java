@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.fincore.fundds.account.witness.create response.
  * 
  * @author auto create
- * @since 1.0, 2025-08-29 15:32:38
+ * @since 1.0, 2026-11-23 17:44:53
  */
 public class AlipayFincoreFunddsAccountWitnessCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7619683323561264382L;
+	private static final long serialVersionUID = 7872295762385654753L;
 
 	/** 
 	 * 开户账号

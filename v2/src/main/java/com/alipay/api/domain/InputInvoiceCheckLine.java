@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class InputInvoiceCheckLine extends AlipayObject {
 
-	private static final long serialVersionUID = 8668675138799637884L;
+	private static final long serialVersionUID = 2625742391827814579L;
 
 	/**
 	 * 含税金额

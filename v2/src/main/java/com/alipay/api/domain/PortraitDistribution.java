@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PortraitDistribution extends AlipayObject {
 
-	private static final long serialVersionUID = 7715557699532277888L;
+	private static final long serialVersionUID = 8663993329923328193L;
 
 	/**
 	 * 分布段的key

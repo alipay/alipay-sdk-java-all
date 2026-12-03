@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class EpContactBaseInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 3216857767964533163L;
+	private static final long serialVersionUID = 2186785819145183846L;
 
 	/**
 	 * 联系方式可信度

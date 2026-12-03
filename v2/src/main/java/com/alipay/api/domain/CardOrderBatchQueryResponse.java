@@ -9,11 +9,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 分页查询售卖订单结果
  *
  * @author auto create
- * @since 1.0, 2025-07-07 09:47:31
+ * @since 1.0, 2026-11-30 14:37:35
  */
 public class CardOrderBatchQueryResponse extends AlipayObject {
 
-	private static final long serialVersionUID = 3379989668933496682L;
+	private static final long serialVersionUID = 6257184896446766829L;
 
 	/**
 	 * 卡关联的最新的售后单编号
@@ -170,6 +170,12 @@ public class CardOrderBatchQueryResponse extends AlipayObject {
 	 */
 	@ApiField("order_scene")
 	private String orderScene;
+
+	/**
+	 * 当订单是续时订单的时候，该值是RENEWAL
+	 */
+	@ApiField("order_type")
+	private String orderType;
 
 	/**
 	 * 用户购卡时的卡原价，单位分
@@ -472,6 +478,13 @@ public class CardOrderBatchQueryResponse extends AlipayObject {
 	}
 	public void setOrderScene(String orderScene) {
 		this.orderScene = orderScene;
+	}
+
+	public String getOrderType() {
+		return this.orderType;
+	}
+	public void setOrderType(String orderType) {
+		this.orderType = orderType;
 	}
 
 	public Long getOriginPriceTotal() {

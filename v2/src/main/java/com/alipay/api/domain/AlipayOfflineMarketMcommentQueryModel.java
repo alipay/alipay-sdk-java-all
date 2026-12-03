@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOfflineMarketMcommentQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2188135644827678973L;
+	private static final long serialVersionUID = 7651377634612455766L;
 
 	/**
 	 * 调用途径：

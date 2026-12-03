@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.ec.recyclinginvoice.order.create response.
  * 
  * @author auto create
- * @since 1.0, 2026-09-16 14:02:53
+ * @since 1.0, 2026-11-24 11:03:02
  */
 public class AlipayCommerceEcRecyclinginvoiceOrderCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4655389934423583681L;
+	private static final long serialVersionUID = 5231345148659634258L;
 
 	/** 
 	 * 收款即开票页面支付宝URL（自然人端）

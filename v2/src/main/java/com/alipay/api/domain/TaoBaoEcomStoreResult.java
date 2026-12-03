@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class TaoBaoEcomStoreResult extends AlipayObject {
 
-	private static final long serialVersionUID = 5687996321689582214L;
+	private static final long serialVersionUID = 4141419847622688465L;
 
 	/**
 	 * 行政处罚（市监）信息列表

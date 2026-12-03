@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CloudResumeSkillInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1665657663499373283L;
+	private static final long serialVersionUID = 4182741199479968444L;
 
 	/**
 	 * 技能标签名字

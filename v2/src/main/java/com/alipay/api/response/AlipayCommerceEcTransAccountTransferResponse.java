@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.ec.trans.account.transfer response.
  * 
  * @author auto create
- * @since 1.0, 2024-08-21 09:32:07
+ * @since 1.0, 2026-12-02 16:18:32
  */
 public class AlipayCommerceEcTransAccountTransferResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6285735212249211869L;
+	private static final long serialVersionUID = 8633324894148778443L;
 
 	/** 
 	 * 支付宝支付资金流水号

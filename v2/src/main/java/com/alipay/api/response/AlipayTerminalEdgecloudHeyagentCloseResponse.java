@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayTerminalEdgecloudHeyagentCloseResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4169684185435934357L;
+	private static final long serialVersionUID = 3479399351229945711L;
 
 	
 

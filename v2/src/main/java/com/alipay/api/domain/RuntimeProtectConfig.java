@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RuntimeProtectConfig extends AlipayObject {
 
-	private static final long serialVersionUID = 5157225724221348641L;
+	private static final long serialVersionUID = 3256136491828694526L;
 
 	/**
 	 * 防调试,0为检测到风险退出，1不处理

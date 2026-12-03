@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class EduPlaceInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1371835788914545749L;
+	private static final long serialVersionUID = 1486523773414771275L;
 
 	/**
 	 * 关联花名册学工号列表

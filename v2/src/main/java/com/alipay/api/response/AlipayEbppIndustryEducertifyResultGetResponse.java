@@ -9,11 +9,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.ebpp.industry.educertify.result.get response.
  * 
  * @author auto create
- * @since 1.0, 2026-08-06 09:42:49
+ * @since 1.0, 2026-11-26 10:37:02
  */
 public class AlipayEbppIndustryEducertifyResultGetResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2647955326358917641L;
+	private static final long serialVersionUID = 6819395634685453371L;
 
 	/** 
 	 * 学历认证票据

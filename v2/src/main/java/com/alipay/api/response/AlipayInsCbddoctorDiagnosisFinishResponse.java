@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayInsCbddoctorDiagnosisFinishResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2555855497121698787L;
+	private static final long serialVersionUID = 8325992696531373841L;
 
 	/** 
 	 * 医生在蚂蚁插件填写的病情处置建议

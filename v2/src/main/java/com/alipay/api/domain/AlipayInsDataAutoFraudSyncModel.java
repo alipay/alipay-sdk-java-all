@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayInsDataAutoFraudSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5459948627482795589L;
+	private static final long serialVersionUID = 5819513614238128618L;
 
 	/**
 	 * 减损金额，单位：元

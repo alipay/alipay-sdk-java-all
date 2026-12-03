@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayMarketingCampaignRecruitEnrollCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6736695326557416958L;
+	private static final long serialVersionUID = 6382664148257496894L;
 
 	/** 
 	 * 创建活动报名请求是否被受理。

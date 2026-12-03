@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RiskRankInfoCode extends AlipayObject {
 
-	private static final long serialVersionUID = 2524793617388336263L;
+	private static final long serialVersionUID = 5887634921199854642L;
 
 	/**
 	 * infocode

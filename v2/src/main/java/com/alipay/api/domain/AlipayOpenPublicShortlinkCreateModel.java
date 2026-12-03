@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOpenPublicShortlinkCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4157344337775627788L;
+	private static final long serialVersionUID = 8468944988998334581L;
 
 	/**
 	 * 对于场景 ID 的描述，由商户自定义。

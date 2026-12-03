@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class WitnessPrincipalDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 8265885917515623555L;
+	private static final long serialVersionUID = 2666889632936622233L;
 
 	/**
 	 * 主体账号

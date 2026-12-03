@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayFundTaxbillSignQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1854139282142238945L;
+	private static final long serialVersionUID = 8215578355276639435L;
 
 	/**
 	 * 场景码，固定值：SIGN

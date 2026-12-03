@@ -11,11 +11,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.user.flexiblestaffing.riskconsult.apply response.
  * 
  * @author auto create
- * @since 1.0, 2026-06-11 15:22:56
+ * @since 1.0, 2026-12-01 00:07:45
  */
 public class AlipayUserFlexiblestaffingRiskconsultApplyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7516758869196447679L;
+	private static final long serialVersionUID = 1459733389957495572L;
 
 	/** 
 	 * 场景码

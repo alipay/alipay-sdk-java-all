@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayEcoCplifeRoominfoDeleteResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2276393287784859227L;
+	private static final long serialVersionUID = 5721725592537769138L;
 
 	
 

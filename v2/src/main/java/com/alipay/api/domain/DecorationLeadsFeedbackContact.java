@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DecorationLeadsFeedbackContact extends AlipayObject {
 
-	private static final long serialVersionUID = 3587581467365433951L;
+	private static final long serialVersionUID = 3229747639314792374L;
 
 	/**
 	 * true客户电话可用；false客户电话不可用

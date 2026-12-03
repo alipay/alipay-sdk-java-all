@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class ZhimaOpenAppRisktagQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4439621738776444746L;
+	private static final long serialVersionUID = 4552334798415577214L;
 
 	/** 
 	 * 响应参数

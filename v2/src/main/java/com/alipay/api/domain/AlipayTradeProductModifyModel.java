@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 商品修改
  *
  * @author auto create
- * @since 1.0, 2026-11-20 12:01:00
+ * @since 1.0, 2026-12-01 14:13:04
  */
 public class AlipayTradeProductModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2228894196981368484L;
+	private static final long serialVersionUID = 4457865593289855865L;
 
 	/**
 	 * 该商品默认价格id
@@ -42,6 +42,12 @@ public class AlipayTradeProductModifyModel extends AlipayObject {
 	 */
 	@ApiField("product_id")
 	private String productId;
+
+	/**
+	 * 二级商户ID
+	 */
+	@ApiField("smid")
+	private String smid;
 
 	public String getDefaultPriceId() {
 		return this.defaultPriceId;
@@ -76,6 +82,13 @@ public class AlipayTradeProductModifyModel extends AlipayObject {
 	}
 	public void setProductId(String productId) {
 		this.productId = productId;
+	}
+
+	public String getSmid() {
+		return this.smid;
+	}
+	public void setSmid(String smid) {
+		this.smid = smid;
 	}
 
 }

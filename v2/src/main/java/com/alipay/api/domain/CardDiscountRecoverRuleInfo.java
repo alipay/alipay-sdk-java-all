@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CardDiscountRecoverRuleInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7337543237476298872L;
+	private static final long serialVersionUID = 4724896828979321592L;
 
 	/**
 	 * 周期付

@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class MpcpromoVoucherList extends AlipayObject {
 
-	private static final long serialVersionUID = 2755482918432573218L;
+	private static final long serialVersionUID = 2247712362556736253L;
 
 	/**
 	 * 创建商家券活动成功后获取

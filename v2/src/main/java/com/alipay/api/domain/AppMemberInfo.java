@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AppMemberInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 3888631467371148656L;
+	private static final long serialVersionUID = 2694169223165565857L;
 
 	/**
 	 * 邀请时间，格式为yyyy-MM-dd HH:mm:ss

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayMarketingUserulePidQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6139787392316326919L;
+	private static final long serialVersionUID = 1568671968445371988L;
 
 	/** 
 	 * 满足条件的所有pid，多个pid使用英文逗号隔开

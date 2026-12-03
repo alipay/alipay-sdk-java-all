@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceGreenItemUploadResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5626778378746242846L;
+	private static final long serialVersionUID = 3237898384446981521L;
 
 	/** 
 	 * 失败的能量码操作日志

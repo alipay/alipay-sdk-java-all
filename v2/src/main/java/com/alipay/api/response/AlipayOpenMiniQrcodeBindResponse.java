@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenMiniQrcodeBindResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8441682458752598899L;
+	private static final long serialVersionUID = 5142247523666872986L;
 
 	/** 
 	 * 路由规则组，用于唯一标记一条路由规则

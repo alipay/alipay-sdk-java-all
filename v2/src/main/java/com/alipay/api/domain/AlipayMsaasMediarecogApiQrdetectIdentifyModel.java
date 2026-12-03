@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayMsaasMediarecogApiQrdetectIdentifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1199849723363461714L;
+	private static final long serialVersionUID = 3853517993389847358L;
 
 	/**
 	 * 待检测的图片url

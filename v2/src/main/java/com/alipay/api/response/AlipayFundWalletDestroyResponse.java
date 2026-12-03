@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.fund.wallet.destroy response.
  * 
  * @author auto create
- * @since 1.0, 2026-04-20 12:02:45
+ * @since 1.0, 2026-12-01 00:07:42
  */
 public class AlipayFundWalletDestroyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2476926147934238388L;
+	private static final long serialVersionUID = 8326321272656253126L;
 
 	/** 
 	 * 单位元，实际退款金额

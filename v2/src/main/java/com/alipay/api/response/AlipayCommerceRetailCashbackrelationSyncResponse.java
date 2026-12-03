@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.retail.cashbackrelation.sync response.
  * 
  * @author auto create
- * @since 1.0, 2026-11-06 16:56:12
+ * @since 1.0, 2026-11-24 16:53:01
  */
 public class AlipayCommerceRetailCashbackrelationSyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4458188395668237192L;
+	private static final long serialVersionUID = 2298376823933859551L;
 
 	/** 
 	 * 当前批次成功条数

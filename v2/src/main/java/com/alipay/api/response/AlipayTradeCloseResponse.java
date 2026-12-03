@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.trade.close response.
  * 
  * @author auto create
- * @since 1.0, 2026-06-04 21:49:11
+ * @since 1.0, 2026-11-27 15:32:02
  */
 public class AlipayTradeCloseResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1576918376141938875L;
+	private static final long serialVersionUID = 6782669195259638522L;
 
 	/** 
 	 * 创建交易传入的商户订单号

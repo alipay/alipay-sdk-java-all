@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.fund.wallet.order.close response.
  * 
  * @author auto create
- * @since 1.0, 2024-06-27 19:54:19
+ * @since 1.0, 2026-12-01 00:07:43
  */
 public class AlipayFundWalletOrderCloseResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4111753757421296247L;
+	private static final long serialVersionUID = 4169366761518139911L;
 
 	/** 
 	 * 关单是否成功

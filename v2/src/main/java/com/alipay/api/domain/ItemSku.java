@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * SKU商品信息
  *
  * @author auto create
- * @since 1.0, 2026-10-10 10:20:20
+ * @since 1.0, 2026-11-27 23:52:47
  */
 public class ItemSku extends AlipayObject {
 
-	private static final long serialVersionUID = 5811985315618393923L;
+	private static final long serialVersionUID = 8222516123863383631L;
 
 	/**
 	 * 原价，单位分。 字段值需要大于或等于sale_price。

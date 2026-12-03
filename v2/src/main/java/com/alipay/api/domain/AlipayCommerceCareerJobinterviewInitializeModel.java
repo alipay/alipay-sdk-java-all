@@ -4,14 +4,14 @@ import com.alipay.api.AlipayObject;
 import com.alipay.api.internal.mapping.ApiField;
 
 /**
- * AI面试-邀约面试
+ * AI面试-生成面试链接
  *
  * @author auto create
- * @since 1.0, 2026-11-12 15:12:57
+ * @since 1.0, 2026-11-23 15:28:01
  */
 public class AlipayCommerceCareerJobinterviewInitializeModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7448767159666165176L;
+	private static final long serialVersionUID = 2224311392881693882L;
 
 	/**
 	 * 用于报告上岗位展示。不传则默认展示用户面试过程中授权的身份证ID。枚举：MALE（男）、FEMALE（女）

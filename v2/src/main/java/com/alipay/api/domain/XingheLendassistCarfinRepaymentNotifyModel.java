@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class XingheLendassistCarfinRepaymentNotifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4844735142749328783L;
+	private static final long serialVersionUID = 2131156961239913727L;
 
 	/**
 	 * 星河侧唯一业务编号

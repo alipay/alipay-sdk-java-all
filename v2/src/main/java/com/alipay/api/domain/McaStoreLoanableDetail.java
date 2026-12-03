@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class McaStoreLoanableDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 1844956522872979419L;
+	private static final long serialVersionUID = 7843538719495921836L;
 
 	/**
 	 * 是否准入

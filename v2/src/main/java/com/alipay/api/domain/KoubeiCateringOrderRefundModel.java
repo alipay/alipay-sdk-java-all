@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class KoubeiCateringOrderRefundModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3452795185647532688L;
+	private static final long serialVersionUID = 3248523573666729389L;
 
 	/**
 	 * 退款金额

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class TbapiQueryAmountResponse extends AlipayObject {
 
-	private static final long serialVersionUID = 3599736871163818465L;
+	private static final long serialVersionUID = 8893896793927784348L;
 
 	/**
 	 * 指定产品码额度

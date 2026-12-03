@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayDigitalmgmtPunchoutBasketCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7356395615981529739L;
+	private static final long serialVersionUID = 2269558787492271397L;
 
 	/** 
 	 * 合并成功后跳转链接

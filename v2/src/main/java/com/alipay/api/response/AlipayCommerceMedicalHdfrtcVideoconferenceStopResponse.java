@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceMedicalHdfrtcVideoconferenceStopResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7224961557655929148L;
+	private static final long serialVersionUID = 6269217515713497577L;
 
 	/** 
 	 * 视频时长（单位秒）

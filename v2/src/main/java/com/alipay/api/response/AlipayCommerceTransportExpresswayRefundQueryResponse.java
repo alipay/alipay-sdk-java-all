@@ -9,11 +9,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.transport.expressway.refund.query response.
  * 
  * @author auto create
- * @since 1.0, 2026-05-28 20:52:48
+ * @since 1.0, 2026-12-01 00:05:30
  */
 public class AlipayCommerceTransportExpresswayRefundQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2821357556592758442L;
+	private static final long serialVersionUID = 8485227784873178584L;
 
 	/** 
 	 * 外部退款流水号

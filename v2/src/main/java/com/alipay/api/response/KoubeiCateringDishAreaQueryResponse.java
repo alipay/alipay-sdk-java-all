@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class KoubeiCateringDishAreaQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3369145948511152186L;
+	private static final long serialVersionUID = 2811775556573695223L;
 
 	/** 
 	 * 返回餐区大模型列表

@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceTransportUservoucherQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8835865513265795935L;
+	private static final long serialVersionUID = 3177374187746443313L;
 
 	/** 
 	 * 优惠力度最大的单张券

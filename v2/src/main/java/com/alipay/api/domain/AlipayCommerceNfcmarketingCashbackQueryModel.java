@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 返现记录详情查询
  *
  * @author auto create
- * @since 1.0, 2026-11-07 19:53:00
+ * @since 1.0, 2026-11-29 10:32:56
  */
 public class AlipayCommerceNfcmarketingCashbackQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1719762798235377238L;
+	private static final long serialVersionUID = 8514911336637628826L;
 
 	/**
 	 * 用户返现单全局业务编号

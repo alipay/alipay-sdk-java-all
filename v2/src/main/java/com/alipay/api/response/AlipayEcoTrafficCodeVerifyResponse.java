@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayEcoTrafficCodeVerifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6816795912725746146L;
+	private static final long serialVersionUID = 6854178157238197712L;
 
 	/** 
 	 * 解码是否成功

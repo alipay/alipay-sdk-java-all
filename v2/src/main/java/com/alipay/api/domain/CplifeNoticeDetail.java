@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class CplifeNoticeDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 8318982595295127433L;
+	private static final long serialVersionUID = 7891735489831991795L;
 
 	/**
 	 * 通告公告的具体内容

@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.nfcmarketing.cashback.query response.
  * 
  * @author auto create
- * @since 1.0, 2026-11-07 19:53:00
+ * @since 1.0, 2026-11-29 10:32:56
  */
 public class AlipayCommerceNfcmarketingCashbackQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5319147254729872462L;
+	private static final long serialVersionUID = 5216869947653478286L;
 
 	/** 
 	 * 待提现金额允许转为可提现的日期

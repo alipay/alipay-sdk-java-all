@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class TaxiRewardDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 1336751987973635752L;
+	private static final long serialVersionUID = 4125238522835545762L;
 
 	/**
 	 * 发奖金额 单位：元

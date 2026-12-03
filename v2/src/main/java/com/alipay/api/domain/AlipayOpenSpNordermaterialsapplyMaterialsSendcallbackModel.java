@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayOpenSpNordermaterialsapplyMaterialsSendcallbackModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1629648586367389813L;
+	private static final long serialVersionUID = 1836541383149363521L;
 
 	/**
 	 * 申请单ID，等同创建申请单返回的ID

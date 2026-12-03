@@ -11,11 +11,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.fund.mbpcard.invoiceprocess.submit response.
  * 
  * @author auto create
- * @since 1.0, 2024-02-01 16:31:58
+ * @since 1.0, 2026-12-01 00:07:40
  */
 public class AlipayFundMbpcardInvoiceprocessSubmitResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5157768282318555643L;
+	private static final long serialVersionUID = 6621156677895169219L;
 
 	/** 
 	 * 发票外部索引信息

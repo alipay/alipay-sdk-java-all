@@ -11,11 +11,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.aipay.nowpay.charge.query response.
  * 
  * @author auto create
- * @since 1.0, 2026-09-28 15:32:54
+ * @since 1.0, 2026-11-25 05:02:55
  */
 public class AlipayAipayNowpayChargeQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1168959415476235355L;
+	private static final long serialVersionUID = 4259471189562923846L;
 
 	/** 
 	 * 最终收费模式
@@ -35,6 +35,12 @@ public class AlipayAipayNowpayChargeQueryResponse extends AlipayResponse {
 	@ApiListField("charging_options")
 	@ApiField("charging_option")
 	private List<ChargingOption> chargingOptions;
+
+	/** 
+	 * 商品是否开启抽佣
+	 */
+	@ApiField("commission_enabled")
+	private Boolean commissionEnabled;
 
 	/** 
 	 * 平台直接使用该地址进入商品管理
@@ -91,6 +97,13 @@ public class AlipayAipayNowpayChargeQueryResponse extends AlipayResponse {
 	}
 	public List<ChargingOption> getChargingOptions( ) {
 		return this.chargingOptions;
+	}
+
+	public void setCommissionEnabled(Boolean commissionEnabled) {
+		this.commissionEnabled = commissionEnabled;
+	}
+	public Boolean getCommissionEnabled( ) {
+		return this.commissionEnabled;
 	}
 
 	public void setManagementUrl(String managementUrl) {

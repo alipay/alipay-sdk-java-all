@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class BillInferenceResult extends AlipayObject {
 
-	private static final long serialVersionUID = 1841928686974442336L;
+	private static final long serialVersionUID = 7323581519567723212L;
 
 	/**
 	 * 角度

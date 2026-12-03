@@ -11,11 +11,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: ant.merchant.expand.indirect.activity.query response.
  * 
  * @author auto create
- * @since 1.0, 2025-04-27 14:27:18
+ * @since 1.0, 2026-11-30 20:16:59
  */
 public class AntMerchantExpandIndirectActivityQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3596754959481783725L;
+	private static final long serialVersionUID = 5458523417929775454L;
 
 	/** 
 	 * 多活动申请返回结果

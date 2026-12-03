@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 商品
  *
  * @author auto create
- * @since 1.0, 2026-11-06 15:40:20
+ * @since 1.0, 2026-11-27 23:52:48
  */
 public class MerchantCardTemplate extends AlipayObject {
 
-	private static final long serialVersionUID = 2439147426393867865L;
+	private static final long serialVersionUID = 1654723168862523968L;
 
 	/**
 	 * 续充后是否自动延长有效期
@@ -83,6 +83,12 @@ public class MerchantCardTemplate extends AlipayObject {
 	 */
 	@ApiField("card_template_status")
 	private String cardTemplateStatus;
+
+	/**
+	 * 创建续时商品时，该字段需要传TEMPLATE_AXF_RENEWAL
+	 */
+	@ApiField("card_template_type")
+	private String cardTemplateType;
 
 	/**
 	 * 卡类型
@@ -348,6 +354,13 @@ public class MerchantCardTemplate extends AlipayObject {
 	}
 	public void setCardTemplateStatus(String cardTemplateStatus) {
 		this.cardTemplateStatus = cardTemplateStatus;
+	}
+
+	public String getCardTemplateType() {
+		return this.cardTemplateType;
+	}
+	public void setCardTemplateType(String cardTemplateType) {
+		this.cardTemplateType = cardTemplateType;
 	}
 
 	public String getCardType() {

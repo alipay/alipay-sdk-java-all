@@ -11,11 +11,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.lifeservice.booking.query response.
  * 
  * @author auto create
- * @since 1.0, 2026-11-17 09:52:59
+ * @since 1.0, 2026-11-28 13:08:01
  */
 public class AlipayCommerceLifeserviceBookingQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7228325847218557979L;
+	private static final long serialVersionUID = 2344366834924776953L;
 
 	/** 
 	 * null

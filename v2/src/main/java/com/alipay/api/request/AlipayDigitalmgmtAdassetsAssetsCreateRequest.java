@@ -11,7 +11,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.digitalmgmt.adassets.assets.create request
  * 
  * @author auto create
- * @since 1.0, 2026-11-19 15:18:00
+ * @since 1.0, 2026-11-26 16:13:01
  */
 public class AlipayDigitalmgmtAdassetsAssetsCreateRequest implements AlipayRequest<AlipayDigitalmgmtAdassetsAssetsCreateResponse> {
 

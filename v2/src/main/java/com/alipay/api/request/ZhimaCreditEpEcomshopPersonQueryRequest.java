@@ -11,7 +11,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: zhima.credit.ep.ecomshop.person.query request
  * 
  * @author auto create
- * @since 1.0, 2026-11-12 15:07:56
+ * @since 1.0, 2026-11-26 13:43:01
  */
 public class ZhimaCreditEpEcomshopPersonQueryRequest implements AlipayRequest<ZhimaCreditEpEcomshopPersonQueryResponse> {
 

@@ -11,11 +11,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.transport.etc.media.get response.
  * 
  * @author auto create
- * @since 1.0, 2023-08-28 16:33:50
+ * @since 1.0, 2026-12-01 00:08:00
  */
 public class AlipayCommerceTransportEtcMediaGetResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8373582318199694122L;
+	private static final long serialVersionUID = 6728756856935966892L;
 
 	/** 
 	 * 申请单资料列表

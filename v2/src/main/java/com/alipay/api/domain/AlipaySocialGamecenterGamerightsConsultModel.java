@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipaySocialGamecenterGamerightsConsultModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8334399578442999199L;
+	private static final long serialVersionUID = 7275816674519576864L;
 
 	/**
 	 * 咨询权益数量

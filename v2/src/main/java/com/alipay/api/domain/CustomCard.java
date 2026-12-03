@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CustomCard extends AlipayObject {
 
-	private static final long serialVersionUID = 6741229955133796542L;
+	private static final long serialVersionUID = 6825527397763599593L;
 
 	/**
 	 * 自定义卡片body，选择自定义卡片时需要填写

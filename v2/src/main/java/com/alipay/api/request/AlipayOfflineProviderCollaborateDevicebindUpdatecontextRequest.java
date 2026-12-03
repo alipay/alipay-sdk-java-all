@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.offline.provider.collaborate.devicebind.updatecontext request
  * 
  * @author auto create
- * @since 1.0, 2025-09-08 12:02:39
+ * @since 1.0, 2026-11-27 14:42:54
  */
 public class AlipayOfflineProviderCollaborateDevicebindUpdatecontextRequest implements AlipayRequest<AlipayOfflineProviderCollaborateDevicebindUpdatecontextResponse> {
 

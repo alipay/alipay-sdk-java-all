@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayTerminalEdgecloudHeyagentApplyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1617638986184555987L;
+	private static final long serialVersionUID = 7192887898287268112L;
 
 	/**
 	 * 云渲染启动的小程序ID

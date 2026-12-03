@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceTransportVehownerbaseBenefitrecordQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3289321764553829856L;
+	private static final long serialVersionUID = 2147821882593791222L;
 
 	/**
 	 * 城市编码，用于判断城市过滤规则。例如330310等，非固定值，由业务运营圈定权益参加范围。

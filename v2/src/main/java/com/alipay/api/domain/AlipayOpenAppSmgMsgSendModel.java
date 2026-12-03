@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOpenAppSmgMsgSendModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4155614137236458296L;
+	private static final long serialVersionUID = 6232434667472418234L;
 
 	/**
 	 * 5555

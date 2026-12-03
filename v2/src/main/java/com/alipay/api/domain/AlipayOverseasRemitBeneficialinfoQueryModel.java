@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOverseasRemitBeneficialinfoQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1369523151662662135L;
+	private static final long serialVersionUID = 8525257777925521271L;
 
 	/**
 	 * 相对于汇率的基准货币

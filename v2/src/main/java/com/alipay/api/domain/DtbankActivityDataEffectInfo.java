@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DtbankActivityDataEffectInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 5877421361488157618L;
+	private static final long serialVersionUID = 3811543661468848469L;
 
 	/**
 	 * 笔均核销优惠金额，单位：分

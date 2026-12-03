@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayInsMarketingCampaignDecisionResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7674384113262744527L;
+	private static final long serialVersionUID = 2126235445963578239L;
 
 	/** 
 	 * 保险营销标的关联的活动列表

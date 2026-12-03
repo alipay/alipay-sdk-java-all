@@ -11,11 +11,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.fincore.fundds.accountlog.witness.query response.
  * 
  * @author auto create
- * @since 1.0, 2025-08-29 15:32:38
+ * @since 1.0, 2026-11-23 17:44:53
  */
 public class AlipayFincoreFunddsAccountlogWitnessQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1555873342821887494L;
+	private static final long serialVersionUID = 8742129932271166533L;
 
 	/** 
 	 * 账户流水列表

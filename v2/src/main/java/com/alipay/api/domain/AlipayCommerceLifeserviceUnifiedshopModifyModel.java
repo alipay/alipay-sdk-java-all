@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 安心生活门店更新
  *
  * @author auto create
- * @since 1.0, 2026-09-11 15:32:57
+ * @since 1.0, 2026-12-01 15:33:03
  */
 public class AlipayCommerceLifeserviceUnifiedshopModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3256153352331814316L;
+	private static final long serialVersionUID = 5433792628689552444L;
 
 	/**
 	 * 授权委托书图片osskey

@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RentCarFreeCancelRule extends AlipayObject {
 
-	private static final long serialVersionUID = 7877263313854441667L;
+	private static final long serialVersionUID = 2566721541844169389L;
 
 	/**
 	 * 免费取消截止时间。free_type=1时使用此字段

@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 正向通用发票商品信息
  *
  * @author auto create
- * @since 1.0, 2025-09-10 00:31:43
+ * @since 1.0, 2026-12-01 14:23:25
  */
 public class IndustryInvoiceItemInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7875665983145887514L;
+	private static final long serialVersionUID = 1897276639755467114L;
 
 	/**
 	 * 优惠政策标识

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipaySocialAntiepLinkedmallenergyReturnModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2758999377113827426L;
+	private static final long serialVersionUID = 7675291426926288479L;
 
 	/**
 	 * LinkedMall分配的业务ID

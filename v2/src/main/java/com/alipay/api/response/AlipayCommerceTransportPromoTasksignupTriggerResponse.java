@@ -7,11 +7,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.transport.promo.tasksignup.trigger response.
  * 
  * @author auto create
- * @since 1.0, 2024-09-04 19:42:08
+ * @since 1.0, 2026-11-26 15:58:03
  */
 public class AlipayCommerceTransportPromoTasksignupTriggerResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4132718251775889722L;
+	private static final long serialVersionUID = 8787996783312667712L;
 
 	
 

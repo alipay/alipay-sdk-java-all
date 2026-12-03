@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class EbikeChargeQrCodeResult extends AlipayObject {
 
-	private static final long serialVersionUID = 2573518833113827241L;
+	private static final long serialVersionUID = 5145979597386497455L;
 
 	/**
 	 * 业务流水号，入参原样返回

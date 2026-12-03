@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MpcRefundReason extends AlipayObject {
 
-	private static final long serialVersionUID = 5873861542122915616L;
+	private static final long serialVersionUID = 6573724468465449641L;
 
 	/**
 	 * 是否要求上传凭证

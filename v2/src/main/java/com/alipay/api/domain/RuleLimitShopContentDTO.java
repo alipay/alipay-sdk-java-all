@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RuleLimitShopContentDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 8794371223818335633L;
+	private static final long serialVersionUID = 3189325499434492592L;
 
 	/**
 	 * 商圈物理门店ID

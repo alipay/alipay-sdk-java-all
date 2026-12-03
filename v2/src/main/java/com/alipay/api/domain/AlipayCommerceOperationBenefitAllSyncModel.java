@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayCommerceOperationBenefitAllSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5419892781766293125L;
+	private static final long serialVersionUID = 5729382925194223335L;
 
 	/**
 	 * 内券活动列表，最多可填写0-20个券活动

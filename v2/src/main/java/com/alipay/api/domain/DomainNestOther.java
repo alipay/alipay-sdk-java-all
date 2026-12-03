@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DomainNestOther extends AlipayObject {
 
-	private static final long serialVersionUID = 5772986715677351515L;
+	private static final long serialVersionUID = 3798274471185495173L;
 
 	/**
 	 * 1

@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * null
  *
  * @author auto create
- * @since 1.0, 2026-11-17 09:52:59
+ * @since 1.0, 2026-11-28 13:08:01
  */
 public class LifeServiceBookingInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4648635122543865873L;
+	private static final long serialVersionUID = 3623659584648563542L;
 
 	/**
 	 * 商家已经发起了核销，此时在待用户确认状态。如果用户一直没确认，会在yyyy-MM-dd HH:mm:ss自动确认核销
@@ -79,6 +79,12 @@ public class LifeServiceBookingInfo extends AlipayObject {
 	private String itemId;
 
 	/**
+	 * 安心生活平台关联的主预约单 ID，如：续时场景
+	 */
+	@ApiField("main_order_id")
+	private String mainOrderId;
+
+	/**
 	 * 预约人昵称
 	 */
 	@ApiField("nick")
@@ -101,6 +107,12 @@ public class LifeServiceBookingInfo extends AlipayObject {
 	 */
 	@ApiField("out_item_id")
 	private String outItemId;
+
+	/**
+	 * 外部关联的主预约单 ID，如：外部主单续时场景
+	 */
+	@ApiField("out_main_order_id")
+	private String outMainOrderId;
 
 	/**
 	 * 预约的外部场地id
@@ -256,6 +268,13 @@ public class LifeServiceBookingInfo extends AlipayObject {
 		this.itemId = itemId;
 	}
 
+	public String getMainOrderId() {
+		return this.mainOrderId;
+	}
+	public void setMainOrderId(String mainOrderId) {
+		this.mainOrderId = mainOrderId;
+	}
+
 	public String getNick() {
 		return this.nick;
 	}
@@ -282,6 +301,13 @@ public class LifeServiceBookingInfo extends AlipayObject {
 	}
 	public void setOutItemId(String outItemId) {
 		this.outItemId = outItemId;
+	}
+
+	public String getOutMainOrderId() {
+		return this.outMainOrderId;
+	}
+	public void setOutMainOrderId(String outMainOrderId) {
+		this.outMainOrderId = outMainOrderId;
 	}
 
 	public String getOutRoomId() {

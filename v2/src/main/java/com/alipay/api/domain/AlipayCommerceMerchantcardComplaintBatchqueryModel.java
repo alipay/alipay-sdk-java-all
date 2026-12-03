@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceMerchantcardComplaintBatchqueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7787469455847681644L;
+	private static final long serialVersionUID = 8837823322148571793L;
 
 	/**
 	 * 投诉状态

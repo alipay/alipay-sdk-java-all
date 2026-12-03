@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayMerchantQipanTuringtagQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5743521688292823372L;
+	private static final long serialVersionUID = 5697966765566379793L;
 
 	/** 
 	 * 节点列表

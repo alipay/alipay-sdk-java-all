@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 车务材料回传
  *
  * @author auto create
- * @since 1.0, 2026-06-26 10:10:55
+ * @since 1.0, 2026-12-02 10:54:10
  */
 public class XingheLendassistCarfinCarproxymaterialNotifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1565866326897189387L;
+	private static final long serialVersionUID = 5616724895668496473L;
 
 	/**
 	 * 文件信息列表

@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.transport.expressway.trip.unsign response.
  * 
  * @author auto create
- * @since 1.0, 2026-05-28 20:52:48
+ * @since 1.0, 2026-12-01 00:05:31
  */
 public class AlipayCommerceTransportExpresswayTripUnsignResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1475866769255337258L;
+	private static final long serialVersionUID = 4667726694594663321L;
 
 	/** 
 	 * 支付宝车牌付代扣协议号

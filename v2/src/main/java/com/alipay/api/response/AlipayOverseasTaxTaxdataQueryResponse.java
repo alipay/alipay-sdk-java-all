@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.overseas.tax.taxdata.query response.
  * 
  * @author auto create
- * @since 1.0, 2025-11-19 11:12:41
+ * @since 1.0, 2026-11-30 14:52:17
  */
 public class AlipayOverseasTaxTaxdataQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2796628748745777482L;
+	private static final long serialVersionUID = 4614139224825571984L;
 
 	/** 
 	 * 最终退税金额，单位为元

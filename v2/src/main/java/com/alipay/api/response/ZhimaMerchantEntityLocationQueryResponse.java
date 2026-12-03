@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class ZhimaMerchantEntityLocationQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2852399719174259861L;
+	private static final long serialVersionUID = 2136314582299669659L;
 
 	/** 
 	 * 充电宝位置

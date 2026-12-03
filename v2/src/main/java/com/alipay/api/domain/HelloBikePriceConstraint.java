@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class HelloBikePriceConstraint extends AlipayObject {
 
-	private static final long serialVersionUID = 7792957752765156823L;
+	private static final long serialVersionUID = 3745856285271391896L;
 
 	/**
 	 * 优惠卡原价，单位为分

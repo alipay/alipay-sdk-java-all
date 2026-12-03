@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RoomBatchCreateResult extends AlipayObject {
 
-	private static final long serialVersionUID = 1428786427888494996L;
+	private static final long serialVersionUID = 5286617253874925889L;
 
 	/**
 	 * 失败编码

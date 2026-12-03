@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenPublicLifeLabelDeleteResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6725247994495955275L;
+	private static final long serialVersionUID = 6353382983859416519L;
 
 	
 

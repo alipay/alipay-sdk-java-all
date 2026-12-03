@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MerchantSceneRoleFailInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1764678563698838827L;
+	private static final long serialVersionUID = 7724598646824738826L;
 
 	/**
 	 * 失败原因码

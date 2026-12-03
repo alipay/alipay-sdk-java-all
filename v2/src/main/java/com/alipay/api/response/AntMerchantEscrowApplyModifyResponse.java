@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AntMerchantEscrowApplyModifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6774318259633129885L;
+	private static final long serialVersionUID = 2815459423821171754L;
 
 	/** 
 	 * 支付宝受理主单号

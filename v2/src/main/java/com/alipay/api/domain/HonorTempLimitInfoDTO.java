@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class HonorTempLimitInfoDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 6833934996975981758L;
+	private static final long serialVersionUID = 4765482969839844948L;
 
 	/**
 	 * 临额可用额度，单位：分

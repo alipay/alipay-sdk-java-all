@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayMerchantMultiendserviceprodQrcodeMatchModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7651346165756747765L;
+	private static final long serialVersionUID = 8637399275235813391L;
 
 	/**
 	 * 二维码码值

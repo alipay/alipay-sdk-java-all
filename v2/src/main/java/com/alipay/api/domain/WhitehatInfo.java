@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class WhitehatInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 8542113486694951349L;
+	private static final long serialVersionUID = 2263153853517736739L;
 
 	/**
 	 * 当前有效的安全币奖励

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class TravelRecord extends AlipayObject {
 
-	private static final long serialVersionUID = 2493213843345543784L;
+	private static final long serialVersionUID = 2865355323942116385L;
 
 	/**
 	 * 当天公交乘车记录是否存在

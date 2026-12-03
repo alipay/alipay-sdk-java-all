@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayFundIndustryOperationQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4678496685262859665L;
+	private static final long serialVersionUID = 5235254134383171245L;
 
 	/**
 	 * 支付宝流水号（fascore流水号）

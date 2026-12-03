@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEbppIndustryBotChatQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5599844135993298319L;
+	private static final long serialVersionUID = 2831932381848915834L;
 
 	/**
 	 * 问答机器人id

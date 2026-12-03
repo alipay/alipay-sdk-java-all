@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class IpAddrLbsInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1831498264362516186L;
+	private static final long serialVersionUID = 5571265422467368593L;
 
 	/**
 	 * IP地址归属地所以城市

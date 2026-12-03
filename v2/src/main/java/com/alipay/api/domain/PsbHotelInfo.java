@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PsbHotelInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 8586511325324167244L;
+	private static final long serialVersionUID = 1138512346873328349L;
 
 	/**
 	 * PSB中台将酒店授权给PSB服务商待调用的授权码

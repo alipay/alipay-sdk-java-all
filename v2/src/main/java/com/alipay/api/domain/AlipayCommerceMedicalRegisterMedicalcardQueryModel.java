@@ -7,11 +7,23 @@ import com.alipay.api.internal.mapping.ApiField;
  * 就诊卡查询
  *
  * @author auto create
- * @since 1.0, 2026-11-20 18:44:52
+ * @since 1.0, 2026-12-02 10:01:26
  */
 public class AlipayCommerceMedicalRegisterMedicalcardQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2793456871272115516L;
+	private static final long serialVersionUID = 5152968155887472792L;
+
+	/**
+	 *   │ 参数说明 │ 就诊人证件号码（明文）。须与 patient_name、card_type 整组传入，单独或拆散传入不生效。
+	 */
+	@ApiField("card_no")
+	private String cardNo;
+
+	/**
+	 * 证件类型枚举码，须与 patient_name、card_no 整组传入。
+	 */
+	@ApiField("card_type")
+	private String cardType;
 
 	/**
 	 * 业务渠道编码，由调用方按挂号渠道接入配置传入；未配置时不传。
@@ -44,6 +56,12 @@ public class AlipayCommerceMedicalRegisterMedicalcardQueryModel extends AlipayOb
 	private String patientId;
 
 	/**
+	 * 就诊人姓名。与 card_no、card_type 组成三要素
+	 */
+	@ApiField("patient_name")
+	private String patientName;
+
+	/**
 	 * 平台编码，由服务商接入配置提供，与服务商约定的挂号平台保持一致。
 	 */
 	@ApiField("platform_code")
@@ -60,6 +78,20 @@ public class AlipayCommerceMedicalRegisterMedicalcardQueryModel extends AlipayOb
 	 */
 	@ApiField("user_id")
 	private String userId;
+
+	public String getCardNo() {
+		return this.cardNo;
+	}
+	public void setCardNo(String cardNo) {
+		this.cardNo = cardNo;
+	}
+
+	public String getCardType() {
+		return this.cardType;
+	}
+	public void setCardType(String cardType) {
+		this.cardType = cardType;
+	}
 
 	public String getChannel() {
 		return this.channel;
@@ -94,6 +126,13 @@ public class AlipayCommerceMedicalRegisterMedicalcardQueryModel extends AlipayOb
 	}
 	public void setPatientId(String patientId) {
 		this.patientId = patientId;
+	}
+
+	public String getPatientName() {
+		return this.patientName;
+	}
+	public void setPatientName(String patientName) {
+		this.patientName = patientName;
 	}
 
 	public String getPlatformCode() {

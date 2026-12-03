@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 租赁订单创建
  *
  * @author auto create
- * @since 1.0, 2026-10-26 11:41:54
+ * @since 1.0, 2026-11-23 11:22:52
  */
 public class AlipayCommerceRentOrderCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1357313595948226118L;
+	private static final long serialVersionUID = 4243297544822446272L;
 
 	/**
 	 * 优惠前置咨询组件返回的优惠活动咨询ID
@@ -81,6 +81,12 @@ public class AlipayCommerceRentOrderCreateModel extends AlipayObject {
 	 */
 	@ApiField("external_scenarios_merchant")
 	private ExternalScenariosMerchantDTO externalScenariosMerchant;
+
+	/**
+	 * 附加业务信息，需跟具体的运营活动方约定
+	 */
+	@ApiField("extra_biz_info")
+	private String extraBizInfo;
 
 	/**
 	 * 商品详细信息。当前只支持单个商品。
@@ -278,6 +284,13 @@ public class AlipayCommerceRentOrderCreateModel extends AlipayObject {
 	}
 	public void setExternalScenariosMerchant(ExternalScenariosMerchantDTO externalScenariosMerchant) {
 		this.externalScenariosMerchant = externalScenariosMerchant;
+	}
+
+	public String getExtraBizInfo() {
+		return this.extraBizInfo;
+	}
+	public void setExtraBizInfo(String extraBizInfo) {
+		this.extraBizInfo = extraBizInfo;
 	}
 
 	public List<RentGoodsDetailInfoDTO> getItemInfos() {

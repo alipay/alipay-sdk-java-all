@@ -11,11 +11,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.transport.etcenterprise.trip.query response.
  * 
  * @author auto create
- * @since 1.0, 2025-04-29 21:57:25
+ * @since 1.0, 2026-12-01 00:05:29
  */
 public class AlipayCommerceTransportEtcenterpriseTripQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2678579321262813964L;
+	private static final long serialVersionUID = 3374493261364921798L;
 
 	/** 
 	 * SUCCESS：订单申请成功； FAIL:申请失败

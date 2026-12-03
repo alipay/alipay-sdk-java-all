@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 间连服务商小蓝环作业商户报表链接查询
  *
  * @author auto create
- * @since 1.0, 2026-01-30 16:31:21
+ * @since 1.0, 2026-11-27 14:44:35
  */
 public class AlipayOfflineProviderCoilWorkreporturlQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8656942542279338776L;
+	private static final long serialVersionUID = 8234633987673825926L;
 
 	/**
 	 * 用于指定某一天的全量报表，由于每日数据产出时效为T+1，通常传入T日日期查询最新报表，例如2025年5月1日的数据会在2025年5月2日产出，传入20250501以查询最新报表

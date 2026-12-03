@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BedDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 5468988511965514454L;
+	private static final long serialVersionUID = 8473522688841858161L;
 
 	/**
 	 * 床型长度（m）

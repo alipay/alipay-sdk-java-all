@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceSportsVenueSimpleModifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4388325897642417717L;
+	private static final long serialVersionUID = 6291577246194553473L;
 
 	/** 
 	 * 具体地址

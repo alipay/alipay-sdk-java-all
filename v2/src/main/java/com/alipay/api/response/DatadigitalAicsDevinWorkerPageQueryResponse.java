@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class DatadigitalAicsDevinWorkerPageQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8615562438321199294L;
+	private static final long serialVersionUID = 6548263825753376847L;
 
 	/** 
 	 * 当前页码

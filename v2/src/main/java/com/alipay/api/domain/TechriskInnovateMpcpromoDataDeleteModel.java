@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class TechriskInnovateMpcpromoDataDeleteModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4555614382855687369L;
+	private static final long serialVersionUID = 4695624899883782279L;
 
 	/**
 	 * 商品列表ids

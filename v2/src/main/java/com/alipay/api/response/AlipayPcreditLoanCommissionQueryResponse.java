@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayPcreditLoanCommissionQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4663894444679324989L;
+	private static final long serialVersionUID = 3593342611864523267L;
 
 	/** 
 	 * 活动期间累计佣金金额

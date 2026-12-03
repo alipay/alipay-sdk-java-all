@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class HittedRule extends AlipayObject {
 
-	private static final long serialVersionUID = 5429251653581873134L;
+	private static final long serialVersionUID = 8136299816617774388L;
 
 	/**
 	 * null

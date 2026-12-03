@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class MybankCreditCreditriskWidgetQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3387557925281324353L;
+	private static final long serialVersionUID = 5822573529271326925L;
 
 	/** 
 	 * widget json数据

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RobbyOpenTaskCancelModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5264877627132664351L;
+	private static final long serialVersionUID = 2827627428839933368L;
 
 	/**
 	 * 机器人编号

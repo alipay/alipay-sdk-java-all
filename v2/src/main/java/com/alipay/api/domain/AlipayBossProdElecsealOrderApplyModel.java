@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 法务中台 电子用印请求
  *
  * @author auto create
- * @since 1.0, 2024-08-02 16:33:24
+ * @since 1.0, 2026-11-25 15:18:55
  */
 public class AlipayBossProdElecsealOrderApplyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3654362869191671273L;
+	private static final long serialVersionUID = 1533287769389675851L;
 
 	/**
 	 * 接入法务中台电子应用服务的主体，一般为app名称
@@ -53,6 +53,12 @@ public class AlipayBossProdElecsealOrderApplyModel extends AlipayObject {
 	private String hashValue;
 
 	/**
+	 * 是否独立部署： 1：是 0：否
+	 */
+	@ApiField("independent")
+	private Long independent;
+
+	/**
 	 * 按页定义模式下的用印申请信息，每一页单独定义
 	 */
 	@ApiListField("seal_page_info_list")
@@ -71,6 +77,12 @@ public class AlipayBossProdElecsealOrderApplyModel extends AlipayObject {
 	@ApiListField("second_parties")
 	@ApiField("antlaw_sign_operator")
 	private List<AntlawSignOperator> secondParties;
+
+	/**
+	 * 租户
+	 */
+	@ApiField("tenant")
+	private String tenant;
 
 	/**
 	 * 统一模式下需要用印的页码列表
@@ -127,6 +139,13 @@ public class AlipayBossProdElecsealOrderApplyModel extends AlipayObject {
 		this.hashValue = hashValue;
 	}
 
+	public Long getIndependent() {
+		return this.independent;
+	}
+	public void setIndependent(Long independent) {
+		this.independent = independent;
+	}
+
 	public List<SealPageInfo> getSealPageInfoList() {
 		return this.sealPageInfoList;
 	}
@@ -146,6 +165,13 @@ public class AlipayBossProdElecsealOrderApplyModel extends AlipayObject {
 	}
 	public void setSecondParties(List<AntlawSignOperator> secondParties) {
 		this.secondParties = secondParties;
+	}
+
+	public String getTenant() {
+		return this.tenant;
+	}
+	public void setTenant(String tenant) {
+		this.tenant = tenant;
 	}
 
 	public List<Long> getUnifiedPageIndexList() {

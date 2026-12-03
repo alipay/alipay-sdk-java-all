@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MybankCreditGuaranteeContractSignModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3127897195576153776L;
+	private static final long serialVersionUID = 7118441967868298366L;
 
 	/**
 	 * 支付宝ID

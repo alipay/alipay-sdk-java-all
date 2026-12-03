@@ -11,11 +11,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.fund.account.bill.query response.
  * 
  * @author auto create
- * @since 1.0, 2024-07-08 20:12:04
+ * @since 1.0, 2026-12-01 00:07:35
  */
 public class AlipayFundAccountBillQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6656758732625931268L;
+	private static final long serialVersionUID = 7733315873762961928L;
 
 	/** 
 	 * 账单详情

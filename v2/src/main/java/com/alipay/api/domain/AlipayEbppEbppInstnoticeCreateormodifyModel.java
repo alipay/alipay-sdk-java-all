@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayEbppEbppInstnoticeCreateormodifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4147268969677896577L;
+	private static final long serialVersionUID = 1734356972624483121L;
 
 	/**
 	 * 城市编码可选例如 320100：南京

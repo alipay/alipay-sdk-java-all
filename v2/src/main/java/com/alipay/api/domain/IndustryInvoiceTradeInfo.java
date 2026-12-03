@@ -7,17 +7,23 @@ import com.alipay.api.internal.mapping.ApiField;
  * 订单交易信息
  *
  * @author auto create
- * @since 1.0, 2026-10-30 14:38:37
+ * @since 1.0, 2026-12-01 13:43:12
  */
 public class IndustryInvoiceTradeInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1834153624452833471L;
+	private static final long serialVersionUID = 4483229521496525129L;
 
 	/**
 	 * 交易渠道
 	 */
 	@ApiField("channel_type")
 	private String channelType;
+
+	/**
+	 * 交易含税开票金额，单位元，最多2位小数；汇总开票场景必填；单笔开票不传以商品明细行为准；
+	 */
+	@ApiField("invoice_amount")
+	private String invoiceAmount;
 
 	/**
 	 * 交易流水号： 销售管理系统或者相关业务系统中的业务订单号，需长期保存用以支持税务事后抽查。支付宝收单交易建议使用账单信息中的商家订单号
@@ -42,6 +48,13 @@ public class IndustryInvoiceTradeInfo extends AlipayObject {
 	}
 	public void setChannelType(String channelType) {
 		this.channelType = channelType;
+	}
+
+	public String getInvoiceAmount() {
+		return this.invoiceAmount;
+	}
+	public void setInvoiceAmount(String invoiceAmount) {
+		this.invoiceAmount = invoiceAmount;
 	}
 
 	public String getTradeBizNo() {

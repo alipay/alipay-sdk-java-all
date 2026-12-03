@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * null
  *
  * @author auto create
- * @since 1.0, 2026-11-17 11:17:59
+ * @since 1.0, 2026-11-30 15:47:58
  */
 public class ReigsterServiceInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6544752994594169778L;
+	private static final long serialVersionUID = 5595837365395239724L;
 
 	/**
 	 * 扩展信息

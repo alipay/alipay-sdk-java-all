@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.commerce.medical.member.benefitlink.query request
  * 
  * @author auto create
- * @since 1.0, 2026-11-11 13:44:11
+ * @since 1.0, 2026-11-25 16:08:00
  */
 public class AlipayCommerceMedicalMemberBenefitlinkQueryRequest implements AlipayRequest<AlipayCommerceMedicalMemberBenefitlinkQueryResponse> {
 

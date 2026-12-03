@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MorphoMiniMeta extends AlipayObject {
 
-	private static final long serialVersionUID = 1588272777693914293L;
+	private static final long serialVersionUID = 4878471326496946168L;
 
 	/**
 	 * 小程序的名称

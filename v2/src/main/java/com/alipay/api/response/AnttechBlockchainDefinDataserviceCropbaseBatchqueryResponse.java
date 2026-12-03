@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AnttechBlockchainDefinDataserviceCropbaseBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8741578973987973967L;
+	private static final long serialVersionUID = 2683369365441941876L;
 
 	/** 
 	 * 农作物基础信息列表

@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.fund.card.generate.create response.
  * 
  * @author auto create
- * @since 1.0, 2024-05-28 17:52:04
+ * @since 1.0, 2026-12-01 00:07:37
  */
 public class AlipayFundCardGenerateCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6672232781514161941L;
+	private static final long serialVersionUID = 5819991244947627459L;
 
 	/** 
 	 * 接收制卡请求落地之后的返回的支付宝制卡单号

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayIserviceCognitiveOcrBusinesslicenseQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1456126495386942459L;
+	private static final long serialVersionUID = 2235277217187179927L;
 
 	/** 
 	 * 住所

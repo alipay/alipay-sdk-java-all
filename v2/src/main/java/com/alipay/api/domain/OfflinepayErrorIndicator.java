@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class OfflinepayErrorIndicator extends AlipayObject {
 
-	private static final long serialVersionUID = 7388783655798252944L;
+	private static final long serialVersionUID = 8797841584924997222L;
 
 	/**
 	 * 右动作按钮

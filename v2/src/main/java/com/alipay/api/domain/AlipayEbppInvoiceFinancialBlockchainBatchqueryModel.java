@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEbppInvoiceFinancialBlockchainBatchqueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7127858235418686912L;
+	private static final long serialVersionUID = 5795782942378357297L;
 
 	/**
 	 * 证件号码的hash值，使用MD5算法获取的hash

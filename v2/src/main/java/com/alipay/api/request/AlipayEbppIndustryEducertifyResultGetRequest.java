@@ -11,7 +11,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.ebpp.industry.educertify.result.get request
  * 
  * @author auto create
- * @since 1.0, 2026-08-06 09:42:49
+ * @since 1.0, 2026-11-26 10:37:02
  */
 public class AlipayEbppIndustryEducertifyResultGetRequest implements AlipayRequest<AlipayEbppIndustryEducertifyResultGetResponse> {
 

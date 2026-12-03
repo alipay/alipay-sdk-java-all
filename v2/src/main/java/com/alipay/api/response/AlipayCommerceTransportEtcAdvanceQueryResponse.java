@@ -11,11 +11,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.transport.etc.advance.query response.
  * 
  * @author auto create
- * @since 1.0, 2024-03-06 16:21:58
+ * @since 1.0, 2026-12-01 00:05:26
  */
 public class AlipayCommerceTransportEtcAdvanceQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2662635241685231984L;
+	private static final long serialVersionUID = 5771724195279982575L;
 
 	/** 
 	 * 行程垫资未还列表

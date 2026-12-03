@@ -4,14 +4,26 @@ import com.alipay.api.AlipayObject;
 import com.alipay.api.internal.mapping.ApiField;
 
 /**
- * 渠道运营展示数据
+ * 渠道运营展示数据新增is_fee_free和installment_fee_ratio
  *
  * @author auto create
- * @since 1.0, 2025-11-03 19:38:44
+ * @since 1.0, 2026-11-30 16:50:19
  */
 public class PrePayOperationInfoViewData extends AlipayObject {
 
-	private static final long serialVersionUID = 1773552647865271836L;
+	private static final long serialVersionUID = 8388582652218476186L;
+
+	/**
+	 * 分期折扣
+	 */
+	@ApiField("installment_fee_ratio")
+	private String installmentFeeRatio;
+
+	/**
+	 * 是否免息
+	 */
+	@ApiField("is_fee_free")
+	private String isFeeFree;
 
 	/**
 	 * 渠道或者优惠的图像表达url
@@ -73,6 +85,20 @@ public class PrePayOperationInfoViewData extends AlipayObject {
 	 */
 	@ApiField("threshold_amount")
 	private String thresholdAmount;
+
+	public String getInstallmentFeeRatio() {
+		return this.installmentFeeRatio;
+	}
+	public void setInstallmentFeeRatio(String installmentFeeRatio) {
+		this.installmentFeeRatio = installmentFeeRatio;
+	}
+
+	public String getIsFeeFree() {
+		return this.isFeeFree;
+	}
+	public void setIsFeeFree(String isFeeFree) {
+		this.isFeeFree = isFeeFree;
+	}
 
 	public String getLogo() {
 		return this.logo;

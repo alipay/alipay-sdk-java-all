@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceLivestreamOrderQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3285254233585665316L;
+	private static final long serialVersionUID = 4324938951432578177L;
 
 	/** 
 	 * 订单列表

@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 打款认证结果查询
  *
  * @author auto create
- * @since 1.0, 2026-10-22 18:32:58
+ * @since 1.0, 2026-11-29 15:58:00
  */
 public class AlipayTradeSaasBankverifyQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7453999975898195644L;
+	private static final long serialVersionUID = 8866185416767463897L;
 
 	/**
 	 * 创建打款认证链接时使用的客户幂等号，长度 1-64，仅允许 `[A-Za-z0-9_-]+`

@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class MeasureUnitInfoVO extends AlipayObject {
 
-	private static final long serialVersionUID = 8836415947858746579L;
+	private static final long serialVersionUID = 1658958185138759318L;
 
 	/**
 	 * 度量衡单位的模板id

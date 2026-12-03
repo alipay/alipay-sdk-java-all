@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipaySecurityProdJhjtestSupportauthtokenModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2523714655891339487L;
+	private static final long serialVersionUID = 4821883538536286567L;
 
 	/**
 	 * 2313

@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayDaoweiWeikeTaskviewQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8643276779445758485L;
+	private static final long serialVersionUID = 5441848497925186861L;
 
 	/** 
 	 * 微客当前城市的任务视图列表

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.fund.bail.collection.finish request
  * 
  * @author auto create
- * @since 1.0, 2024-07-04 17:31:54
+ * @since 1.0, 2026-12-01 00:07:36
  */
 public class AlipayFundBailCollectionFinishRequest implements AlipayRequest<AlipayFundBailCollectionFinishResponse> {
 

@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.fund.wallet.withdraw response.
  * 
  * @author auto create
- * @since 1.0, 2026-05-21 15:32:49
+ * @since 1.0, 2026-12-01 00:07:45
  */
 public class AlipayFundWalletWithdrawResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6522137655863653568L;
+	private static final long serialVersionUID = 3521733973846949467L;
 
 	/** 
 	 * 提现单据

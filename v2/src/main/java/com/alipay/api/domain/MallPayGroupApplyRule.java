@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MallPayGroupApplyRule extends AlipayObject {
 
-	private static final long serialVersionUID = 8187694168236145429L;
+	private static final long serialVersionUID = 1586911857497313482L;
 
 	/**
 	 * 业务规则Id

@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 统一收单交易撤销接口
  *
  * @author auto create
- * @since 1.0, 2024-07-09 14:48:17
+ * @since 1.0, 2026-11-25 23:36:00
  */
 public class AlipayTradeCancelModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1232152265838535733L;
+	private static final long serialVersionUID = 3529584523471115229L;
 
 	/**
 	 * 原支付请求的商户订单号,和支付宝交易号不能同时为空

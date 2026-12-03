@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class IndustryWithholdPlanDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 6543773377839447254L;
+	private static final long serialVersionUID = 4311414452411497367L;
 
 	/**
 	 * 某一笔交易中的已扣款金额，单位为分

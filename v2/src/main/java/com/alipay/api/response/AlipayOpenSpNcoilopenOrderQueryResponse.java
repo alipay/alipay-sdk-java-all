@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenSpNcoilopenOrderQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1757432723419259535L;
+	private static final long serialVersionUID = 7444754253539635664L;
 
 	/** 
 	 * 实际发货时间

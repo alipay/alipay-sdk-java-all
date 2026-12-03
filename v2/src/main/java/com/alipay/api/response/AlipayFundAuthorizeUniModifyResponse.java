@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.fund.authorize.uni.modify response.
  * 
  * @author auto create
- * @since 1.0, 2025-09-08 13:37:38
+ * @since 1.0, 2026-12-01 00:07:36
  */
 public class AlipayFundAuthorizeUniModifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1261464814735884221L;
+	private static final long serialVersionUID = 4275413936665857618L;
 
 	/** 
 	 * 授权资产切换跳转链接

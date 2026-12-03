@@ -11,11 +11,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.data.dataservice.ad.agentreportdata.query response.
  * 
  * @author auto create
- * @since 1.0, 2026-10-22 16:03:01
+ * @since 1.0, 2026-11-30 16:15:58
  */
 public class AlipayDataDataserviceAdAgentreportdataQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8628479158758135276L;
+	private static final long serialVersionUID = 8574439591452877289L;
 
 	/** 
 	 * 查询结果数据列表，当无投放未产生展现消数据时，查询数据为空

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenMiniBizdataTemplatemessageDeleteResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7225916982711747166L;
+	private static final long serialVersionUID = 3149968344798895969L;
 
 	/** 
 	 * 成功：true 失败：false

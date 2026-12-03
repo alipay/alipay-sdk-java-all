@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceHotelVerifyNotifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3165468928951422853L;
+	private static final long serialVersionUID = 5577779953844579815L;
 
 	/**
 	 * 设备唯一id

@@ -11,11 +11,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 提供给saleforce更新商机接口的入参
  *
  * @author auto create
- * @since 1.0, 2026-11-17 12:23:46
+ * @since 1.0, 2026-11-23 10:58:03
  */
 public class SaleForceUpdateLeadsParams extends AlipayObject {
 
-	private static final long serialVersionUID = 1425458452536891943L;
+	private static final long serialVersionUID = 4547733389597947854L;
 
 	/**
 	 * 实际主导方
@@ -276,6 +276,13 @@ public class SaleForceUpdateLeadsParams extends AlipayObject {
 	 */
 	@ApiField("platform_uid_id")
 	private String platformUidId;
+
+	/**
+	 * null
+	 */
+	@ApiListField("platform_user_ids")
+	@ApiField("string")
+	private List<String> platformUserIds;
 
 	/**
 	 * 产品家族
@@ -681,6 +688,13 @@ public class SaleForceUpdateLeadsParams extends AlipayObject {
 	}
 	public void setPlatformUidId(String platformUidId) {
 		this.platformUidId = platformUidId;
+	}
+
+	public List<String> getPlatformUserIds() {
+		return this.platformUserIds;
+	}
+	public void setPlatformUserIds(List<String> platformUserIds) {
+		this.platformUserIds = platformUserIds;
 	}
 
 	public String getProductFamily() {

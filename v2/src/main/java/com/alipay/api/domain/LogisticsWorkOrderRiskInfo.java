@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class LogisticsWorkOrderRiskInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 3852891514737938717L;
+	private static final long serialVersionUID = 7429932388198953382L;
 
 	/**
 	 * 风控完成时间

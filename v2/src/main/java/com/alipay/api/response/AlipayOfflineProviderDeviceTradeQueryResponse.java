@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.offline.provider.device.trade.query response.
  * 
  * @author auto create
- * @since 1.0, 2026-06-16 14:27:55
+ * @since 1.0, 2026-11-27 14:43:33
  */
 public class AlipayOfflineProviderDeviceTradeQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4277694126362775643L;
+	private static final long serialVersionUID = 2746363513492426432L;
 
 	/** 
 	 * 累计有效交易笔数

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CropsHarvestProgressInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 5595962326453263285L;
+	private static final long serialVersionUID = 8292986368653574263L;
 
 	/**
 	 * 数据实际日期，YYYYMMDD

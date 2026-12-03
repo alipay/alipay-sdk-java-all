@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DetectionDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 5326473711377553955L;
+	private static final long serialVersionUID = 5183495544386637922L;
 
 	/**
 	 * AI 面试监考检测的业务结论，仅命中时返回、未命中为空（取值见枚举表，属报告内容数据）

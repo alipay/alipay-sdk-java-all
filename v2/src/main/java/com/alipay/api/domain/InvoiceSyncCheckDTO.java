@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class InvoiceSyncCheckDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 7178115721838272538L;
+	private static final long serialVersionUID = 5353577211266389373L;
 
 	/**
 	 * ou代码

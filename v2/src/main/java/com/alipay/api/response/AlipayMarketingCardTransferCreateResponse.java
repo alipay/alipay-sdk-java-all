@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayMarketingCardTransferCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7291529238652292723L;
+	private static final long serialVersionUID = 4245681197314482837L;
 
 	/** 
 	 * 商户卡信息（包括支付宝分配的业务卡号）

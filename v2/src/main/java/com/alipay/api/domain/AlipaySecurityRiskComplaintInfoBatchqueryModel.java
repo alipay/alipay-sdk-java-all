@@ -11,11 +11,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 查询消费者投诉列表
  *
  * @author auto create
- * @since 1.0, 2026-06-04 11:13:13
+ * @since 1.0, 2026-11-30 11:17:54
  */
 public class AlipaySecurityRiskComplaintInfoBatchqueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1545144229363569375L;
+	private static final long serialVersionUID = 4735297191349192351L;
 
 	/**
 	 * 分页查询页码，不传则默认为1
@@ -36,6 +36,18 @@ public class AlipaySecurityRiskComplaintInfoBatchqueryModel extends AlipayObject
 	private Date gmtComplaintStart;
 
 	/**
+	 * 结束推送时间（工单创建时间）
+	 */
+	@ApiField("gmt_create_end")
+	private Date gmtCreateEnd;
+
+	/**
+	 * 开始推送时间（工单创建时间）
+	 */
+	@ApiField("gmt_create_start")
+	private Date gmtCreateStart;
+
+	/**
 	 * 按处理时间范围进行查询：时间范围的上界，取值单位为秒
 	 */
 	@ApiField("gmt_process_end")
@@ -46,6 +58,18 @@ public class AlipaySecurityRiskComplaintInfoBatchqueryModel extends AlipayObject
 	 */
 	@ApiField("gmt_process_start")
 	private Date gmtProcessStart;
+
+	/**
+	 * 结束升级投诉推送时间（升级投诉工单流入商户侧的时间）
+	 */
+	@ApiField("gmt_upgrade_push_time_end")
+	private Date gmtUpgradePushTimeEnd;
+
+	/**
+	 * 开始升级投诉推送时间（升级投诉工单流入商户侧的时间）
+	 */
+	@ApiField("gmt_upgrade_push_time_start")
+	private Date gmtUpgradePushTimeStart;
 
 	/**
 	 * 查询条件：筛选高风险标签工单
@@ -112,6 +136,20 @@ public class AlipaySecurityRiskComplaintInfoBatchqueryModel extends AlipayObject
 		this.gmtComplaintStart = gmtComplaintStart;
 	}
 
+	public Date getGmtCreateEnd() {
+		return this.gmtCreateEnd;
+	}
+	public void setGmtCreateEnd(Date gmtCreateEnd) {
+		this.gmtCreateEnd = gmtCreateEnd;
+	}
+
+	public Date getGmtCreateStart() {
+		return this.gmtCreateStart;
+	}
+	public void setGmtCreateStart(Date gmtCreateStart) {
+		this.gmtCreateStart = gmtCreateStart;
+	}
+
 	public Date getGmtProcessEnd() {
 		return this.gmtProcessEnd;
 	}
@@ -124,6 +162,20 @@ public class AlipaySecurityRiskComplaintInfoBatchqueryModel extends AlipayObject
 	}
 	public void setGmtProcessStart(Date gmtProcessStart) {
 		this.gmtProcessStart = gmtProcessStart;
+	}
+
+	public Date getGmtUpgradePushTimeEnd() {
+		return this.gmtUpgradePushTimeEnd;
+	}
+	public void setGmtUpgradePushTimeEnd(Date gmtUpgradePushTimeEnd) {
+		this.gmtUpgradePushTimeEnd = gmtUpgradePushTimeEnd;
+	}
+
+	public Date getGmtUpgradePushTimeStart() {
+		return this.gmtUpgradePushTimeStart;
+	}
+	public void setGmtUpgradePushTimeStart(Date gmtUpgradePushTimeStart) {
+		this.gmtUpgradePushTimeStart = gmtUpgradePushTimeStart;
 	}
 
 	public Boolean getHighRiskTag() {

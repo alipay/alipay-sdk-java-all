@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 企业打款认证详情
  *
  * @author auto create
- * @since 1.0, 2026-10-21 20:43:49
+ * @since 1.0, 2026-11-29 14:07:10
  */
 public class BankVerifyDetailInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1746762144315333769L;
+	private static final long serialVersionUID = 5527666487513756554L;
 
 	/**
 	 * 对公账户户名
@@ -48,6 +48,18 @@ public class BankVerifyDetailInfo extends AlipayObject {
 	 */
 	@ApiField("certify_end_time")
 	private String certifyEndTime;
+
+	/**
+	 * 统一社会信用代码
+	 */
+	@ApiField("credit_code")
+	private String creditCode;
+
+	/**
+	 * 企业名称
+	 */
+	@ApiField("enterprise_name")
+	private String enterpriseName;
 
 	/**
 	 * 客户请求号，外部请求幂等号
@@ -113,6 +125,20 @@ public class BankVerifyDetailInfo extends AlipayObject {
 	}
 	public void setCertifyEndTime(String certifyEndTime) {
 		this.certifyEndTime = certifyEndTime;
+	}
+
+	public String getCreditCode() {
+		return this.creditCode;
+	}
+	public void setCreditCode(String creditCode) {
+		this.creditCode = creditCode;
+	}
+
+	public String getEnterpriseName() {
+		return this.enterpriseName;
+	}
+	public void setEnterpriseName(String enterpriseName) {
+		this.enterpriseName = enterpriseName;
 	}
 
 	public String getOutRequestNo() {

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOverseasTaxTaxdataConfirmResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7147825778156768319L;
+	private static final long serialVersionUID = 3498775688437377871L;
 
 	/** 
 	 * 退税支付宝流水号

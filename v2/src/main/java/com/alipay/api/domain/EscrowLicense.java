@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class EscrowLicense extends AlipayObject {
 
-	private static final long serialVersionUID = 7186381271951837825L;
+	private static final long serialVersionUID = 1857748839623747881L;
 
 	/**
 	 * 证件有效期，格式yyyy-MM-dd

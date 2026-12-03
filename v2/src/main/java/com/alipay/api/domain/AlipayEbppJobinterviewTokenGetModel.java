@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEbppJobinterviewTokenGetModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8485484738644891574L;
+	private static final long serialVersionUID = 4899857578479186348L;
 
 	/**
 	 * candidate_id 为可选参数，用于限定 token 的访问范围。传入时，token 仅可访问指定候选人的面试报告；未传入时，token 可访问当前租户下所有候选人的面试报告。建议传入该参数，遵循最小权限原则。

@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipaySocialBaseMcommentFootprintSendResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8651422678621879128L;
+	private static final long serialVersionUID = 8855536933238612658L;
 
 	
 

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEbppInstserviceVoucherDeleteModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3538863744337425199L;
+	private static final long serialVersionUID = 6156933221159388713L;
 
 	/**
 	 * 业务发生时间

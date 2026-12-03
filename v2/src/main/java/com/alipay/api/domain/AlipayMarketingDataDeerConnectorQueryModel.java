@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayMarketingDataDeerConnectorQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2633568491757192574L;
+	private static final long serialVersionUID = 2574447173618682914L;
 
 	/**
 	 * 活动洞察数据查询标识

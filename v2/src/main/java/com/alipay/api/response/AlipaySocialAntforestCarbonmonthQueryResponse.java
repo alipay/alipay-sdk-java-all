@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipaySocialAntforestCarbonmonthQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7377552319399347279L;
+	private static final long serialVersionUID = 3186131359824847885L;
 
 	/** 
 	 * 是否开通森林

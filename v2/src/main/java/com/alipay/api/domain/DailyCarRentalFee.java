@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DailyCarRentalFee extends AlipayObject {
 
-	private static final long serialVersionUID = 5156678652119678275L;
+	private static final long serialVersionUID = 2832418153613116236L;
 
 	/**
 	 * 当日租金的金额，单位为分，注意金额是优惠前的

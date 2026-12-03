@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class VcpBizIndicator extends AlipayObject {
 
-	private static final long serialVersionUID = 6667751311124214139L;
+	private static final long serialVersionUID = 2273759269338537889L;
 
 	/**
 	 * 子集

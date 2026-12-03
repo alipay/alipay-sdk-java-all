@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 订阅修改
  *
  * @author auto create
- * @since 1.0, 2026-11-20 12:15:17
+ * @since 1.0, 2026-12-01 13:23:01
  */
 public class AlipayTradeSubscriptionModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7814113499721784992L;
+	private static final long serialVersionUID = 1447661796936942454L;
 
 	/**
 	 * 是否在周期结束时取消，仅用于取消/取消后恢复订阅，其他场景无需使用。
@@ -49,6 +49,12 @@ false：CANCEL场景传false表示立即取消并发起退款，REVERT_CANCEL场
 	private Long gracePeriodDays;
 
 	/**
+	 * 叠加天数。每次调用增加insert_days天数。能力仅对受邀商家开放。
+	 */
+	@ApiField("insert_days")
+	private Long insertDays;
+
+	/**
 	 * null
 	 */
 	@ApiListField("items")
@@ -68,6 +74,12 @@ false：CANCEL场景传false表示立即取消并发起退款，REVERT_CANCEL场
 	 */
 	@ApiField("next_billing_amount")
 	private Long nextBillingAmount;
+
+	/**
+	 * 商户请求号，用于幂等
+	 */
+	@ApiField("out_request_no")
+	private String outRequestNo;
 
 	/**
 	 * 支付金额，单位分； 仅用于商户自定义金额，若传了该值，用户实际支付金额会以该值为准，目前仅用于普通订阅升级场景，具体使用方式详见接入指南。
@@ -90,6 +102,12 @@ false：重置周期，具体使用方式详见接入指南。
 	 */
 	@ApiField("refund_amount")
 	private Long refundAmount;
+
+	/**
+	 * 直付通场景下，可以通过该字段传入二级商户ID
+	 */
+	@ApiField("smid")
+	private String smid;
 
 	/**
 	 * 订单标题，请规范命名，避免文字、数字长度冗余。用户签约页中，对客展示字段为商品名称。
@@ -138,6 +156,13 @@ false：重置周期，具体使用方式详见接入指南。
 		this.gracePeriodDays = gracePeriodDays;
 	}
 
+	public Long getInsertDays() {
+		return this.insertDays;
+	}
+	public void setInsertDays(Long insertDays) {
+		this.insertDays = insertDays;
+	}
+
 	public List<SubscriptionItem> getItems() {
 		return this.items;
 	}
@@ -159,6 +184,13 @@ false：重置周期，具体使用方式详见接入指南。
 		this.nextBillingAmount = nextBillingAmount;
 	}
 
+	public String getOutRequestNo() {
+		return this.outRequestNo;
+	}
+	public void setOutRequestNo(String outRequestNo) {
+		this.outRequestNo = outRequestNo;
+	}
+
 	public Long getPayAmount() {
 		return this.payAmount;
 	}
@@ -178,6 +210,13 @@ false：重置周期，具体使用方式详见接入指南。
 	}
 	public void setRefundAmount(Long refundAmount) {
 		this.refundAmount = refundAmount;
+	}
+
+	public String getSmid() {
+		return this.smid;
+	}
+	public void setSmid(String smid) {
+		this.smid = smid;
 	}
 
 	public String getSubscribeTitle() {

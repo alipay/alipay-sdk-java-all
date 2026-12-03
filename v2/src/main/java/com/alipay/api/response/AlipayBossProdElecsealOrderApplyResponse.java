@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.boss.prod.elecseal.order.apply response.
  * 
  * @author auto create
- * @since 1.0, 2026-09-08 16:12:53
+ * @since 1.0, 2026-11-25 15:23:02
  */
 public class AlipayBossProdElecsealOrderApplyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3353615747934457866L;
+	private static final long serialVersionUID = 1742776744419184974L;
 
 	/** 
 	 * 法务中台电子用印流水号

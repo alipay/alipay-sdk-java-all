@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 间连商户小蓝环碰交易情况查询
  *
  * @author auto create
- * @since 1.0, 2026-01-30 16:29:03
+ * @since 1.0, 2026-11-27 14:42:24
  */
 public class AlipayOfflineProviderSmidCoilpaydescriptionQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3813547925699581593L;
+	private static final long serialVersionUID = 3348525112848979614L;
 
 	/**
 	 * 支付宝间连商家smid

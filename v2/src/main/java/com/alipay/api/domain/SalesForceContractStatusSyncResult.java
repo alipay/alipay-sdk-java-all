@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SalesForceContractStatusSyncResult extends AlipayObject {
 
-	private static final long serialVersionUID = 1715534983155984432L;
+	private static final long serialVersionUID = 6446435679267635515L;
 
 	/**
 	 * 本次接收的合同状态

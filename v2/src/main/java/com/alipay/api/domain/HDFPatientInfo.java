@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class HDFPatientInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7265117384618347153L;
+	private static final long serialVersionUID = 6625456151447762971L;
 
 	/**
 	 * 生日

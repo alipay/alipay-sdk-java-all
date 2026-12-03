@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class SolShopWifiInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4554326789562763497L;
+	private static final long serialVersionUID = 6583581599298971883L;
 
 	/**
 	 * 门店ID

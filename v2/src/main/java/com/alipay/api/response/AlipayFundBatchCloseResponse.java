@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.fund.batch.close response.
  * 
  * @author auto create
- * @since 1.0, 2023-11-23 21:06:51
+ * @since 1.0, 2026-12-01 00:07:37
  */
 public class AlipayFundBatchCloseResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6681363519494143742L;
+	private static final long serialVersionUID = 7235138459343268444L;
 
 	/** 
 	 * 支付宝内部的批次ID

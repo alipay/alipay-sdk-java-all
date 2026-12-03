@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.fund.card.cancel response.
  * 
  * @author auto create
- * @since 1.0, 2024-05-28 17:52:04
+ * @since 1.0, 2026-12-01 00:07:37
  */
 public class AlipayFundCardCancelResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7146248734595155842L;
+	private static final long serialVersionUID = 6872495573771147445L;
 
 	/** 
 	 * 作废流程的流程单据Id

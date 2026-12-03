@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayDigitalmgmtTreasuryPaymentAcceptModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8873869276465365679L;
+	private static final long serialVersionUID = 8768784638653625274L;
 
 	/**
 	 * 主动/被动；ACTIVE/PASSIVE

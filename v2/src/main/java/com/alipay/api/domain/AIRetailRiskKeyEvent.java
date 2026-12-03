@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AIRetailRiskKeyEvent extends AlipayObject {
 
-	private static final long serialVersionUID = 6295347348479165529L;
+	private static final long serialVersionUID = 8597252558535589677L;
 
 	/**
 	 * null

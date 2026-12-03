@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayMerchantQipanCommoninsightQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2493716151988568419L;
+	private static final long serialVersionUID = 1166211292153392614L;
 
 	/** 
 	 * 人群洞察分析数据，包含高tgi显著性特征

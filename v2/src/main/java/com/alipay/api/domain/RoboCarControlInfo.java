@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RoboCarControlInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4442945195331814497L;
+	private static final long serialVersionUID = 4489736198617975817L;
 
 	/**
 	 * 空调信息

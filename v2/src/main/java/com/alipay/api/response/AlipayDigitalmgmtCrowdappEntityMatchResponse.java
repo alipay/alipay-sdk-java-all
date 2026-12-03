@@ -14,7 +14,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayDigitalmgmtCrowdappEntityMatchResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2739832477732852158L;
+	private static final long serialVersionUID = 4113175654995494938L;
 
 	/** 
 	 * null

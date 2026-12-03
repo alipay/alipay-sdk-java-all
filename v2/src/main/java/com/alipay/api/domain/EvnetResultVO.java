@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class EvnetResultVO extends AlipayObject {
 
-	private static final long serialVersionUID = 2376911687456883388L;
+	private static final long serialVersionUID = 6115131216458911576L;
 
 	/**
 	 * 事件回溯,按照回溯内容事件升序排序

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class EntityStatus extends AlipayObject {
 
-	private static final long serialVersionUID = 2682763678246923876L;
+	private static final long serialVersionUID = 1556429664965667326L;
 
 	/**
 	 * 安卓是否可借

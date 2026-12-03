@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BudgetLibResult extends AlipayObject {
 
-	private static final long serialVersionUID = 8825914166216948587L;
+	private static final long serialVersionUID = 5257438363425347418L;
 
 	/**
 	 * 预算阀值，低于这个数据的时候才预警

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayInsSceneEmploymentBatchpreorderSubmitResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5517586323754849926L;
+	private static final long serialVersionUID = 1656391648166434247L;
 
 	/** 
 	 * 外部幂等单号

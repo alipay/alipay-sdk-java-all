@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 互联网医院医生基础数据同步
  *
  * @author auto create
- * @since 1.0, 2026-09-22 17:47:52
+ * @since 1.0, 2026-12-01 11:32:56
  */
 public class AlipayCommerceMedicalInquiryDoctorUploadModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4666887628125731933L;
+	private static final long serialVersionUID = 4518226361313678489L;
 
 	/**
 	 * 认证状态

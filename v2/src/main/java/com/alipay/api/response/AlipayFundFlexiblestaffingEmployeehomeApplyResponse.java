@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.fund.flexiblestaffing.employeehome.apply response.
  * 
  * @author auto create
- * @since 1.0, 2025-12-22 17:42:48
+ * @since 1.0, 2026-12-01 00:07:39
  */
 public class AlipayFundFlexiblestaffingEmployeehomeApplyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7579261794691313425L;
+	private static final long serialVersionUID = 4825542891161736929L;
 
 	/** 
 	 * 授权跳转链接

@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AftAifinFireeyeOcrImageQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3195164958695776883L;
+	private static final long serialVersionUID = 6189557182371881112L;
 
 	/** 
 	 * 识别结果字段，这个是一个JSON字符串

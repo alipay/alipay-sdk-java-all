@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MerchantCardRechargeOption extends AlipayObject {
 
-	private static final long serialVersionUID = 7825584396584474678L;
+	private static final long serialVersionUID = 5667285552915757868L;
 
 	/**
 	 * 续充原价，单位分。根据续充售价+主售价和主原价等比例计算出该续充原价。

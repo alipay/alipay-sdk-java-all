@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayUserInfoDesignatedShareResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6593248989998221627L;
+	private static final long serialVersionUID = 4627786214662723565L;
 
 	/** 
 	 * 用户授权给三方的借记卡相关信息

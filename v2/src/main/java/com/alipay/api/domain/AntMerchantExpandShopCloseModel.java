@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 蚂蚁店铺关闭
  *
  * @author auto create
- * @since 1.0, 2026-07-20 11:11:41
+ * @since 1.0, 2026-12-01 10:22:55
  */
 public class AntMerchantExpandShopCloseModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6799855359795853154L;
+	private static final long serialVersionUID = 5671672498757375627L;
 
 	/**
 	 * 扩展信息列表。key值需要向对应行业的bd进行申请。

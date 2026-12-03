@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayDataMdaMaplineinfoQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2639944756217547371L;
+	private static final long serialVersionUID = 2153734344674827686L;
 
 	/** 
 	 * 火炬传递飞线图

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CostDistributionOcrResultNode extends AlipayObject {
 
-	private static final long serialVersionUID = 2726584736796769282L;
+	private static final long serialVersionUID = 3127398664764778374L;
 
 	/**
 	 * 全部演员片酬占制作总成本比例（%），识别自图片中的总片酬占总投资比例

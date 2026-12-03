@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class LbsVO extends AlipayObject {
 
-	private static final long serialVersionUID = 5515894133575345265L;
+	private static final long serialVersionUID = 4512226817482235494L;
 
 	/**
 	 * 纬度（单位：度，WGS84 坐标系，字符串形式）。

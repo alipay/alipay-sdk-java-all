@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class GetAgentStatusVO extends AlipayObject {
 
-	private static final long serialVersionUID = 8467638144699691178L;
+	private static final long serialVersionUID = 8817248751537354939L;
 
 	/**
 	 * 智能体id，开启了ai医生时必填

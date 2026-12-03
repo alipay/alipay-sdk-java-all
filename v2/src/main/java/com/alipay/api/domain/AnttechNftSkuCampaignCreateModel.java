@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AnttechNftSkuCampaignCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2174563374984235374L;
+	private static final long serialVersionUID = 3576659374646594357L;
 
 	/**
 	 * 活动业务类型 

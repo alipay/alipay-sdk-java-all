@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RemitTransferQuotew extends AlipayObject {
 
-	private static final long serialVersionUID = 2778881328517536321L;
+	private static final long serialVersionUID = 5194873213449345218L;
 
 	/**
 	 * 基础币种

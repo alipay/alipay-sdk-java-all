@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class LocationAuthConfigVO extends AlipayObject {
 
-	private static final long serialVersionUID = 4526167753571554356L;
+	private static final long serialVersionUID = 1527778729531843925L;
 
 	/**
 	 * 配置开关 true|false

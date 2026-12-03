@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class KoubeiCateringKdsInfoQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7853297778574842456L;
+	private static final long serialVersionUID = 5656154942563825326L;
 
 	/** 
 	 * kds 配置信息列表

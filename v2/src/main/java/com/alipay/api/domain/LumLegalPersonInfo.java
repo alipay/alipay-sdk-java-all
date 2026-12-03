@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 法人身份证信息，与business_license_info同时传或同时不传
  *
  * @author auto create
- * @since 1.0, 2026-09-11 15:32:57
+ * @since 1.0, 2026-12-01 15:33:03
  */
 public class LumLegalPersonInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7178457855187883884L;
+	private static final long serialVersionUID = 7856753774786338393L;
 
 	/**
 	 * 法人身份证反面图片URL

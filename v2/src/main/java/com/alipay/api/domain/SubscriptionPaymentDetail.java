@@ -11,11 +11,23 @@ import com.alipay.api.internal.mapping.ApiListField;
  * null
  *
  * @author auto create
- * @since 1.0, 2026-10-12 17:58:00
+ * @since 1.0, 2026-12-01 14:13:05
  */
 public class SubscriptionPaymentDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 5492989267563695759L;
+	private static final long serialVersionUID = 8846524526356391867L;
+
+	/**
+	 * 预计资金可用时间
+	 */
+	@ApiField("balance_available_on")
+	private String balanceAvailableOn;
+
+	/**
+	 * 资金状态
+	 */
+	@ApiField("balance_status")
+	private String balanceStatus;
 
 	/**
 	 * 事件发生时间，针对subscription_create、subscription_upgrade、subscription_cycle为支付成功时间；subscription_refund为立即取消的请求时间（退款为异步退款），实际退款时间可以参考refund_details退款明细中的refund_time
@@ -71,6 +83,20 @@ public class SubscriptionPaymentDetail extends AlipayObject {
 	 */
 	@ApiField("trade_no")
 	private String tradeNo;
+
+	public String getBalanceAvailableOn() {
+		return this.balanceAvailableOn;
+	}
+	public void setBalanceAvailableOn(String balanceAvailableOn) {
+		this.balanceAvailableOn = balanceAvailableOn;
+	}
+
+	public String getBalanceStatus() {
+		return this.balanceStatus;
+	}
+	public void setBalanceStatus(String balanceStatus) {
+		this.balanceStatus = balanceStatus;
+	}
 
 	public Date getGmtOccur() {
 		return this.gmtOccur;

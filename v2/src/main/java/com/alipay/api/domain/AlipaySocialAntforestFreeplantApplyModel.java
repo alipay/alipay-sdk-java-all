@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipaySocialAntforestFreeplantApplyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8859629582832281933L;
+	private static final long serialVersionUID = 7724136985738378678L;
 
 	/**
 	 * 用于标记支付宝用户在应用下的唯一标识

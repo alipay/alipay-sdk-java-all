@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class IntelligentPromo extends AlipayObject {
 
-	private static final long serialVersionUID = 7127755498877215681L;
+	private static final long serialVersionUID = 1631851756845216372L;
 
 	/**
 	 * 是否允许自动续期

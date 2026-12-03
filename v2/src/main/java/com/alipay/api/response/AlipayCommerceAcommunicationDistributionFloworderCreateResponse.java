@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.acommunication.distribution.floworder.create response.
  * 
  * @author auto create
- * @since 1.0, 2026-07-30 10:32:55
+ * @since 1.0, 2026-11-26 17:37:04
  */
 public class AlipayCommerceAcommunicationDistributionFloworderCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1486699631311425837L;
+	private static final long serialVersionUID = 3229857812211952229L;
 
 	/** 
 	 * 支付宝订单id

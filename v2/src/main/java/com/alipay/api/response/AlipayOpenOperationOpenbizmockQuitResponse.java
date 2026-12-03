@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenOperationOpenbizmockQuitResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7356356373862581921L;
+	private static final long serialVersionUID = 7772525625372587249L;
 
 	
 

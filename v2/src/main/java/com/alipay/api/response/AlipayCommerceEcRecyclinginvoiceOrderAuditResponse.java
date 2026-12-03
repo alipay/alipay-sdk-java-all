@@ -7,11 +7,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.ec.recyclinginvoice.order.audit response.
  * 
  * @author auto create
- * @since 1.0, 2026-04-27 18:00:12
+ * @since 1.0, 2026-12-01 22:52:59
  */
 public class AlipayCommerceEcRecyclinginvoiceOrderAuditResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3845834192579889418L;
+	private static final long serialVersionUID = 8783747793326113585L;
 
 	
 

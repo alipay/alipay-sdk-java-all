@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.fund.trans.entrust.query request
  * 
  * @author auto create
- * @since 1.0, 2024-07-04 17:32:00
+ * @since 1.0, 2026-11-23 14:17:56
  */
 public class AlipayFundTransEntrustQueryRequest implements AlipayRequest<AlipayFundTransEntrustQueryResponse> {
 

@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayOpenSpNdeviceWorkBindModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1349445137647188255L;
+	private static final long serialVersionUID = 7485497621594422932L;
 
 	/**
 	 * 碰一下设备SN标识

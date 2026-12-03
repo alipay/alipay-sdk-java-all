@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class OpenFundComponentDetailDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 8228751392139444887L;
+	private static final long serialVersionUID = 8272321573745688721L;
 
 	/**
 	 * 本次交易流水的金额

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RoomDetailInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 5434159871892629677L;
+	private static final long serialVersionUID = 7874794695196772558L;
 
 	/**
 	 * 房间面积，单位为平方米

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PrePayApplyCancelOrder extends AlipayObject {
 
-	private static final long serialVersionUID = 8353466834663173743L;
+	private static final long serialVersionUID = 8479172756198263482L;
 
 	/**
 	 * 预付取消金额 cent为分 1元=100分

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RndBenefitRule extends AlipayObject {
 
-	private static final long serialVersionUID = 3217464399853311123L;
+	private static final long serialVersionUID = 8772134218154657756L;
 
 	/**
 	 * 最大优惠

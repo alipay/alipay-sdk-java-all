@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.fund.accountbook.card.query response.
  * 
  * @author auto create
- * @since 1.0, 2025-08-13 15:57:41
+ * @since 1.0, 2026-12-01 00:07:36
  */
 public class AlipayFundAccountbookCardQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4679885535919143625L;
+	private static final long serialVersionUID = 3823612238572831763L;
 
 	/** 
 	 * 记账本外卡卡号

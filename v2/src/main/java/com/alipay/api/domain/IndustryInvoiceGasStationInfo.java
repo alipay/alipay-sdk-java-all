@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 加油站特定要素明细
  *
  * @author auto create
- * @since 1.0, 2026-10-30 19:06:07
+ * @since 1.0, 2026-12-01 14:23:25
  */
 public class IndustryInvoiceGasStationInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 5297951594521464631L;
+	private static final long serialVersionUID = 1866392156535746354L;
 
 	/**
 	 * 支付渠道
@@ -38,19 +38,25 @@ public class IndustryInvoiceGasStationInfo extends AlipayObject {
 	private String gasStationTaxNo;
 
 	/**
+	 * 含税开票金额，单位元，最多16位整数，最多2位小数；汇总开票场景下必选；
+	 */
+	@ApiField("invoice_amount")
+	private String invoiceAmount;
+
+	/**
 	 * 开票触发方式
 	 */
 	@ApiField("invoice_trigger_type")
 	private String invoiceTriggerType;
 
 	/**
-	 * 金额，最多2位小数，最大18位，单位元
+	 * 不含税金额，单位元，最多16位整数，最多2位小数
 	 */
 	@ApiField("item_amount")
 	private String itemAmount;
 
 	/**
-	 * 数量，最大长度25位
+	 * 数量，最多17位整数，最多13位小数
 	 */
 	@ApiField("item_num")
 	private String itemNum;
@@ -74,7 +80,7 @@ public class IndustryInvoiceGasStationInfo extends AlipayObject {
 	private String plateNo;
 
 	/**
-	 * 对应发票明细序号
+	 * 明细行对应非折扣行商品
 	 */
 	@ApiField("related_item_serial_no")
 	private Long relatedItemSerialNo;
@@ -104,7 +110,7 @@ public class IndustryInvoiceGasStationInfo extends AlipayObject {
 	private String tradeProduct;
 
 	/**
-	 * 单价，最大长度25位，单位元
+	 * 单价，单位元，最多17位整数，最多13位小数
 	 */
 	@ApiField("unit_price")
 	private String unitPrice;
@@ -135,6 +141,13 @@ public class IndustryInvoiceGasStationInfo extends AlipayObject {
 	}
 	public void setGasStationTaxNo(String gasStationTaxNo) {
 		this.gasStationTaxNo = gasStationTaxNo;
+	}
+
+	public String getInvoiceAmount() {
+		return this.invoiceAmount;
+	}
+	public void setInvoiceAmount(String invoiceAmount) {
+		this.invoiceAmount = invoiceAmount;
 	}
 
 	public String getInvoiceTriggerType() {

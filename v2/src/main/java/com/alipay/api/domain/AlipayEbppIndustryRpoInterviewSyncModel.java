@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEbppIndustryRpoInterviewSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1112356395186193784L;
+	private static final long serialVersionUID = 4216493422751897213L;
 
 	/**
 	 * 候选人面试评估摘要

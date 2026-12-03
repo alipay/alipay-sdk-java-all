@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class LoginRecordDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 1422345524171854397L;
+	private static final long serialVersionUID = 5173166338538551964L;
 
 	/**
 	 * 退出时间

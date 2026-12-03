@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayFundJointaccountAccountlistQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1448964833455728941L;
+	private static final long serialVersionUID = 8863655565827964947L;
 
 	/**
 	 * 授权协议号

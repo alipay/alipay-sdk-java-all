@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOverseasTravelBenefitTransferModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1227783946711885582L;
+	private static final long serialVersionUID = 3181552275867895686L;
 
 	/**
 	 * 权益同步时传递的统一权益池权益id

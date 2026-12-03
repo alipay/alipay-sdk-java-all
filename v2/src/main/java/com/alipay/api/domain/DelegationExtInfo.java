@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DelegationExtInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 3522922788378137659L;
+	private static final long serialVersionUID = 6638419483523662816L;
 
 	/**
 	 * 客户端ip

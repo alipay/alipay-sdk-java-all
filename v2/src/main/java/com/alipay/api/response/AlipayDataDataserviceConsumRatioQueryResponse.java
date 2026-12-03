@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayDataDataserviceConsumRatioQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5355553535613948478L;
+	private static final long serialVersionUID = 5467375351961254997L;
 
 	/** 
 	 * 占比数据接口返回数据结构

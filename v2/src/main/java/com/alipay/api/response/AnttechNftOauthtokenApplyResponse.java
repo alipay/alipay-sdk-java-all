@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AnttechNftOauthtokenApplyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6646738723812394913L;
+	private static final long serialVersionUID = 3673414631332441773L;
 
 	/** 
 	 * 后续调用接口鉴权的token，有效期30天

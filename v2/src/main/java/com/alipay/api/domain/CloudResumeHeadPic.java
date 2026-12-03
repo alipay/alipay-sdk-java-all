@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CloudResumeHeadPic extends AlipayObject {
 
-	private static final long serialVersionUID = 3558687615465511694L;
+	private static final long serialVersionUID = 6433516985553263666L;
 
 	/**
 	 * 头像连接url

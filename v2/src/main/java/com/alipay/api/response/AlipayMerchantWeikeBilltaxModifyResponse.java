@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayMerchantWeikeBilltaxModifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4849975981217755929L;
+	private static final long serialVersionUID = 8369979731136865554L;
 
 	
 

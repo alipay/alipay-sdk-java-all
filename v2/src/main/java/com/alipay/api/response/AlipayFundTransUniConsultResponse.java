@@ -9,11 +9,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.fund.trans.uni.consult response.
  * 
  * @author auto create
- * @since 1.0, 2024-08-14 20:42:08
+ * @since 1.0, 2026-12-01 00:07:42
  */
 public class AlipayFundTransUniConsultResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8527932746516247351L;
+	private static final long serialVersionUID = 2771975826252481278L;
 
 	/** 
 	 * 咨询时间，格式为yyyy-MM-dd HH:mm:ss

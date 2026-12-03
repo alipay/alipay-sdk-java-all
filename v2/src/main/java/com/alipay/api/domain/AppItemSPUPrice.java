@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AppItemSPUPrice extends AlipayObject {
 
-	private static final long serialVersionUID = 6436257438725551777L;
+	private static final long serialVersionUID = 5433993538152912541L;
 
 	/**
 	 * 标识该SPU商品是否含有价格

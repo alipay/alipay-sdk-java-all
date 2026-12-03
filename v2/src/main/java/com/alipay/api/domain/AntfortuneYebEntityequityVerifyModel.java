@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AntfortuneYebEntityequityVerifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4856898131554622244L;
+	private static final long serialVersionUID = 2678796562278248157L;
 
 	/**
 	 * 阿里云回调接口应用ID, appid这个名称是阿里云定义的

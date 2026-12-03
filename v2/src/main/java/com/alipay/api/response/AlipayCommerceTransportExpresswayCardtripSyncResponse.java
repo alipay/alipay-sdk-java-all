@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.transport.expressway.cardtrip.sync response.
  * 
  * @author auto create
- * @since 1.0, 2026-09-21 21:57:52
+ * @since 1.0, 2026-12-01 00:05:30
  */
 public class AlipayCommerceTransportExpresswayCardtripSyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3712198812798643418L;
+	private static final long serialVersionUID = 8149984654765629483L;
 
 	/** 
 	 * 路网侧唯一高速行程单号

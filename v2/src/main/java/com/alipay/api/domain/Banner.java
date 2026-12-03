@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class Banner extends AlipayObject {
 
-	private static final long serialVersionUID = 5223869116387638643L;
+	private static final long serialVersionUID = 7733224454439977115L;
 
 	/**
 	 * 链接

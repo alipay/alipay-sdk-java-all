@@ -14,7 +14,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayEbppIndustryNucleicremindSubscribeQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7333442385729213154L;
+	private static final long serialVersionUID = 5751948462622487636L;
 
 	/** 
 	 * 有效时间，单位小时

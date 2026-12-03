@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RcvLineDto extends AlipayObject {
 
-	private static final long serialVersionUID = 2131327956969574465L;
+	private static final long serialVersionUID = 3679342717714635429L;
 
 	/**
 	 * 费用归属月份

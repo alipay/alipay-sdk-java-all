@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ApplyAttatchmentVO extends AlipayObject {
 
-	private static final long serialVersionUID = 1788232338661663369L;
+	private static final long serialVersionUID = 4373331561217527958L;
 
 	/**
 	 * 保函开立申请书

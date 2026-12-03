@@ -11,7 +11,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.aipay.nowpay.charge.query request
  * 
  * @author auto create
- * @since 1.0, 2026-09-28 15:32:54
+ * @since 1.0, 2026-11-25 05:02:55
  */
 public class AlipayAipayNowpayChargeQueryRequest implements AlipayRequest<AlipayAipayNowpayChargeQueryResponse> {
 

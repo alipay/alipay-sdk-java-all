@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.commerce.transport.etc.signinfo.query request
  * 
  * @author auto create
- * @since 1.0, 2025-05-14 16:12:28
+ * @since 1.0, 2026-12-01 00:05:28
  */
 public class AlipayCommerceTransportEtcSigninfoQueryRequest implements AlipayRequest<AlipayCommerceTransportEtcSigninfoQueryResponse> {
 

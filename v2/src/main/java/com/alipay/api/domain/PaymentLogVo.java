@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PaymentLogVo extends AlipayObject {
 
-	private static final long serialVersionUID = 5338366764813289755L;
+	private static final long serialVersionUID = 7399362584136413711L;
 
 	/**
 	 * 结束日期

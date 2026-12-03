@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class LsqBusinessLicenseInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 5336124522881557796L;
+	private static final long serialVersionUID = 5224564441544433469L;
 
 	/**
 	 * 营业执照图片OSS Key

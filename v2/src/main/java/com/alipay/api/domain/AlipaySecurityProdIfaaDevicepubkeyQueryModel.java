@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipaySecurityProdIfaaDevicepubkeyQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5567512871854623476L;
+	private static final long serialVersionUID = 6161799429851965241L;
 
 	/**
 	 * 用于协商ECDH的publickey，base6编码

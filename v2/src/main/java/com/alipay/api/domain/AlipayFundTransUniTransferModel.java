@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 支付宝转账支付接口
  *
  * @author auto create
- * @since 1.0, 2026-09-19 01:03:13
+ * @since 1.0, 2026-11-30 21:40:14
  */
 public class AlipayFundTransUniTransferModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7623891249326557873L;
+	private static final long serialVersionUID = 1167321147866194329L;
 
 	/**
 	 * 描述特定的业务场景，可传的参数如下：

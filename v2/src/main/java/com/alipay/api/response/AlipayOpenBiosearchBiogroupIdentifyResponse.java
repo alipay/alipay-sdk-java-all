@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenBiosearchBiogroupIdentifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7123917235542619249L;
+	private static final long serialVersionUID = 5297448716986136859L;
 
 	/** 
 	 * 生物搜索结果，可能没有可能多个

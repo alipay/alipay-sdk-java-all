@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CloudResumeCertificateInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 2811667342783552363L;
+	private static final long serialVersionUID = 1192337724697194393L;
 
 	/**
 	 * 证书等级

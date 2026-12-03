@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayUserCardLevelQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3676277691216959182L;
+	private static final long serialVersionUID = 3145955496372446121L;
 
 	/** 
 	 * card_level_configs：卡等级配置

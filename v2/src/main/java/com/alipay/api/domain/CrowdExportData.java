@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CrowdExportData extends AlipayObject {
 
-	private static final long serialVersionUID = 7468314844114554357L;
+	private static final long serialVersionUID = 1318922322692716713L;
 
 	/**
 	 * 人群的业务日期

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class UnbindApplyBizDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 3576754674718244347L;
+	private static final long serialVersionUID = 3649664324537874257L;
 
 	/**
 	 * 请求流水号

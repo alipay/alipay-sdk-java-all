@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 特种卡信息模型对象
  *
  * @author auto create
- * @since 1.0, 2025-08-04 17:01:51
+ * @since 1.0, 2026-11-25 15:30:47
  */
 public class SpecialCardInfoModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1773888667687532643L;
+	private static final long serialVersionUID = 5569211544464159373L;
 
 	/**
 	 * 按钮的跳转链接
@@ -79,10 +79,29 @@ public class SpecialCardInfoModel extends AlipayObject {
 	private List<String> effectiveDentificationTypes;
 
 	/**
+	 * 权益链接参数
+	 */
+	@ApiField("identification_link")
+	private String identificationLink;
+
+	/**
+	 * 权益状态值
+	 */
+	@ApiField("identification_status")
+	private String identificationStatus;
+
+	/**
 	 * 卡面链接
 	 */
 	@ApiField("image_url")
 	private String imageUrl;
+
+	/**
+	 * 用户权益模型列表
+	 */
+	@ApiListField("user_benefit_list")
+	@ApiField("user_benefit_model")
+	private List<UserBenefitModel> userBenefitList;
 
 	public String getActionLink() {
 		return this.actionLink;
@@ -154,11 +173,32 @@ public class SpecialCardInfoModel extends AlipayObject {
 		this.effectiveDentificationTypes = effectiveDentificationTypes;
 	}
 
+	public String getIdentificationLink() {
+		return this.identificationLink;
+	}
+	public void setIdentificationLink(String identificationLink) {
+		this.identificationLink = identificationLink;
+	}
+
+	public String getIdentificationStatus() {
+		return this.identificationStatus;
+	}
+	public void setIdentificationStatus(String identificationStatus) {
+		this.identificationStatus = identificationStatus;
+	}
+
 	public String getImageUrl() {
 		return this.imageUrl;
 	}
 	public void setImageUrl(String imageUrl) {
 		this.imageUrl = imageUrl;
+	}
+
+	public List<UserBenefitModel> getUserBenefitList() {
+		return this.userBenefitList;
+	}
+	public void setUserBenefitList(List<UserBenefitModel> userBenefitList) {
+		this.userBenefitList = userBenefitList;
 	}
 
 }

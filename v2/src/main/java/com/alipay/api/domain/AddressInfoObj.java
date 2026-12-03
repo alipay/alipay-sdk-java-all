@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AddressInfoObj extends AlipayObject {
 
-	private static final long serialVersionUID = 5195738634457477153L;
+	private static final long serialVersionUID = 1792914561417936814L;
 
 	/**
 	 * 详细地址

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class VisitShopDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 7121622427572679923L;
+	private static final long serialVersionUID = 4151373818424344464L;
 
 	/**
 	 * 店铺地址

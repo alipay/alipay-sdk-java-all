@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 院区排班列表
  *
  * @author auto create
- * @since 1.0, 2025-04-22 15:04:13
+ * @since 1.0, 2026-11-30 15:44:21
  */
 public class DoctorHospitalCampusScheduleDetailDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 6426883746891472285L;
+	private static final long serialVersionUID = 6142127889623718152L;
 
 	/**
 	 * 科室排班信息
@@ -30,10 +30,40 @@ public class DoctorHospitalCampusScheduleDetailDTO extends AlipayObject {
 	private String distance;
 
 	/**
+	 * 平台医生id
+	 */
+	@ApiField("doctor_id")
+	private String doctorId;
+
+	/**
+	 * 灵知行业医院名称
+	 */
+	@ApiField("hos_name")
+	private String hosName;
+
+	/**
 	 * 医院id
 	 */
 	@ApiField("hospital_id")
 	private String hospitalId;
+
+	/**
+	 * 服务商编码
+	 */
+	@ApiField("isv_code")
+	private String isvCode;
+
+	/**
+	 * 若numberDetailFlag为true, 优先展示号源明细页，反之，根据是否跳转isv页面标识 true: 需要跳转 false: 不需要跳转
+	 */
+	@ApiField("jump_isv_page_flag")
+	private Boolean jumpIsvPageFlag;
+
+	/**
+	 * 是否有号源明细标识， true: 有 false: 没有
+	 */
+	@ApiField("number_detail_flag")
+	private Boolean numberDetailFlag;
 
 	/**
 	 * 平台编码
@@ -67,11 +97,46 @@ public class DoctorHospitalCampusScheduleDetailDTO extends AlipayObject {
 		this.distance = distance;
 	}
 
+	public String getDoctorId() {
+		return this.doctorId;
+	}
+	public void setDoctorId(String doctorId) {
+		this.doctorId = doctorId;
+	}
+
+	public String getHosName() {
+		return this.hosName;
+	}
+	public void setHosName(String hosName) {
+		this.hosName = hosName;
+	}
+
 	public String getHospitalId() {
 		return this.hospitalId;
 	}
 	public void setHospitalId(String hospitalId) {
 		this.hospitalId = hospitalId;
+	}
+
+	public String getIsvCode() {
+		return this.isvCode;
+	}
+	public void setIsvCode(String isvCode) {
+		this.isvCode = isvCode;
+	}
+
+	public Boolean getJumpIsvPageFlag() {
+		return this.jumpIsvPageFlag;
+	}
+	public void setJumpIsvPageFlag(Boolean jumpIsvPageFlag) {
+		this.jumpIsvPageFlag = jumpIsvPageFlag;
+	}
+
+	public Boolean getNumberDetailFlag() {
+		return this.numberDetailFlag;
+	}
+	public void setNumberDetailFlag(Boolean numberDetailFlag) {
+		this.numberDetailFlag = numberDetailFlag;
 	}
 
 	public String getPlatformCode() {

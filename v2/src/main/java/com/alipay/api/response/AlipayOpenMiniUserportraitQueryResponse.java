@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenMiniUserportraitQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6748897965236223317L;
+	private static final long serialVersionUID = 2597192285963257381L;
 
 	/** 
 	 * 用户画像

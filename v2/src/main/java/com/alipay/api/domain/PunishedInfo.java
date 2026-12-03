@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PunishedInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 8151672598319781688L;
+	private static final long serialVersionUID = 5481442556829159864L;
 
 	/**
 	 * 身份证号或工商注册号

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.fund.account.thaworfreeze.modify request
  * 
  * @author auto create
- * @since 1.0, 2024-09-05 11:56:03
+ * @since 1.0, 2026-12-01 00:07:36
  */
 public class AlipayFundAccountThaworfreezeModifyRequest implements AlipayRequest<AlipayFundAccountThaworfreezeModifyResponse> {
 

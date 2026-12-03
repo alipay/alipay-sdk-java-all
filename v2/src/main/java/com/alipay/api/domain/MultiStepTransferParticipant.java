@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MultiStepTransferParticipant extends AlipayObject {
 
-	private static final long serialVersionUID = 5674385824761531519L;
+	private static final long serialVersionUID = 8523235826355943457L;
 
 	/**
 	 * 代扣协议号

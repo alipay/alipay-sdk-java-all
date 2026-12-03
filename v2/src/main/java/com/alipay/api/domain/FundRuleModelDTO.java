@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class FundRuleModelDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 8187794668746218764L;
+	private static final long serialVersionUID = 1231721556934833979L;
 
 	/**
 	 * 出资协议号，由出资协议创建时获取

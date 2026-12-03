@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class UserCert extends AlipayObject {
 
-	private static final long serialVersionUID = 3572351575526493758L;
+	private static final long serialVersionUID = 1276532226182766164L;
 
 	/**
 	 * 申请证书的时间，不是种树时间

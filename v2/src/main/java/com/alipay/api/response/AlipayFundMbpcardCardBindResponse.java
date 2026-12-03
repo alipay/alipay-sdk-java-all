@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.fund.mbpcard.card.bind response.
  * 
  * @author auto create
- * @since 1.0, 2024-03-01 16:26:13
+ * @since 1.0, 2026-12-01 00:07:40
  */
 public class AlipayFundMbpcardCardBindResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8594412917936393285L;
+	private static final long serialVersionUID = 7131828167799741344L;
 
 	/** 
 	 * 绑卡结果

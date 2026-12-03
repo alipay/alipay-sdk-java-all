@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 摩斯支付机构营销代金券发放
  *
  * @author auto create
- * @since 1.0, 2025-12-19 11:58:16
+ * @since 1.0, 2026-11-24 09:56:09
  */
 public class AnttechMorseMarketingPayinstCouponSendModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2384664323415556898L;
+	private static final long serialVersionUID = 3236244143353116411L;
 
 	/**
 	 * 发券活动的活动id，对应要发放的权益红包

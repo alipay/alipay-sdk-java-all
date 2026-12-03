@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class OpenCrowdOperationTag extends AlipayObject {
 
-	private static final long serialVersionUID = 4413955655578929327L;
+	private static final long serialVersionUID = 1185888916563123871L;
 
 	/**
 	 * 标签所有必须的圈选项列表

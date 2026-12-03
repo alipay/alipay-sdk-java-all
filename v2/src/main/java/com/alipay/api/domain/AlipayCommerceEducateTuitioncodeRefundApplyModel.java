@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayCommerceEducateTuitioncodeRefundApplyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8877151913793478317L;
+	private static final long serialVersionUID = 8789588352874258939L;
 
 	/**
 	 * 订单支付人支付宝编号

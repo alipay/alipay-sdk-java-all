@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayDataBillTransferaccountbookQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6525226715231159945L;
+	private static final long serialVersionUID = 7616722768253751437L;
 
 	/** 
 	 * 充值、提现、转账明细记录

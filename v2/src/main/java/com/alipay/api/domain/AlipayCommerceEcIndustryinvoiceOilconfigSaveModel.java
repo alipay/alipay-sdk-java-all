@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayCommerceEcIndustryinvoiceOilconfigSaveModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6744551659127856129L;
+	private static final long serialVersionUID = 6328489455911167666L;
 
 	/**
 	 * 本次保存的成品油库存规则列表，单次1至200条。按税编新增或修改，不接收配置ID；同一次请求中的税编不能重复。

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ShiftStockVO extends AlipayObject {
 
-	private static final long serialVersionUID = 6681189163173586313L;
+	private static final long serialVersionUID = 2343189721926522635L;
 
 	/**
 	 * 时间段结束毫秒时间戳

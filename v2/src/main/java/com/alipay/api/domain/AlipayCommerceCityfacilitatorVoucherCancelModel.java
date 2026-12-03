@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceCityfacilitatorVoucherCancelModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4374162336125527693L;
+	private static final long serialVersionUID = 4366745634526926725L;
 
 	/**
 	 * 渠道商提供的其它信息

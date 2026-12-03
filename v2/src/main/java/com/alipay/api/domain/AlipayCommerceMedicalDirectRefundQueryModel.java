@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceMedicalDirectRefundQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6492585494943344188L;
+	private static final long serialVersionUID = 1289182789851469887L;
 
 	/**
 	 * 外部交易号，该字段与逸康交易号不能都为空

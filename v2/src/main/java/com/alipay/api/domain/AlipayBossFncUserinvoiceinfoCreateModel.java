@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayBossFncUserinvoiceinfoCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3769843673946571997L;
+	private static final long serialVersionUID = 4456412492192681167L;
 
 	/**
 	 * 是否接受电子票 true:是，false:否

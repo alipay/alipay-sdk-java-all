@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.fund.trans.refund response.
  * 
  * @author auto create
- * @since 1.0, 2026-09-18 00:05:22
+ * @since 1.0, 2026-11-30 18:03:03
  */
 public class AlipayFundTransRefundResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8142623181198657727L;
+	private static final long serialVersionUID = 5289683941883968699L;
 
 	/** 
 	 * 发红包时支付宝返回的支付宝订单号order_id。

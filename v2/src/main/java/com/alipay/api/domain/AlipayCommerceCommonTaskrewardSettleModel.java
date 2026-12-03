@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceCommonTaskrewardSettleModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8376485118518116848L;
+	private static final long serialVersionUID = 5732765449455231743L;
 
 	/**
 	 * 导购员的userId

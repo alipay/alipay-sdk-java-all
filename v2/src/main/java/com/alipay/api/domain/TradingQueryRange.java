@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class TradingQueryRange extends AlipayObject {
 
-	private static final long serialVersionUID = 1744697517385721494L;
+	private static final long serialVersionUID = 2822468495128896318L;
 
 	/**
 	 * 结束时间的时间戳，单位为毫秒

@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayUserQuanyibaoPointdeductSubmitResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7589427231542218854L;
+	private static final long serialVersionUID = 1842132352463978841L;
 
 	
 

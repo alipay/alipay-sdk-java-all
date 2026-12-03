@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AdCamPagination extends AlipayObject {
 
-	private static final long serialVersionUID = 1546284937238441778L;
+	private static final long serialVersionUID = 3362161225995326642L;
 
 	/**
 	 * 当前页

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceRecycleUserassetRecordBatchqueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3858554624931214422L;
+	private static final long serialVersionUID = 3678516845238741315L;
 
 	/**
 	 * 用于标记支付宝用户在应用下的唯一标识

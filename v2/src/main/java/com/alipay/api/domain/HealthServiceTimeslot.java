@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class HealthServiceTimeslot extends AlipayObject {
 
-	private static final long serialVersionUID = 4474226359341457463L;
+	private static final long serialVersionUID = 3297799922759319874L;
 
 	/**
 	 * 时间段结束时间

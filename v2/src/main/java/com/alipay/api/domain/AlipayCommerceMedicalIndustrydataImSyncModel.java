@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceMedicalIndustrydataImSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4635228926934281338L;
+	private static final long serialVersionUID = 1219841387675214654L;
 
 	/**
 	 * 内部im会话chatId

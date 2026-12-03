@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class InsOpenPolicyDigestDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 5266278634777763528L;
+	private static final long serialVersionUID = 8388849766421185253L;
 
 	/**
 	 * 保险公司id

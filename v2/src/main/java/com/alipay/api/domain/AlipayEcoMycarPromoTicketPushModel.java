@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEcoMycarPromoTicketPushModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8851219988999232776L;
+	private static final long serialVersionUID = 2886533489743375123L;
 
 	/**
 	 * 核销流水

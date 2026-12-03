@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayOfflineProviderIndflowVoucherReceiveModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7482732956821754226L;
+	private static final long serialVersionUID = 6771724926126388417L;
 
 	/**
 	 * 用户手机号

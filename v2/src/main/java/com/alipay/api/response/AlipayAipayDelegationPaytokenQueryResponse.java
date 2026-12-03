@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayAipayDelegationPaytokenQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5118173569619385857L;
+	private static final long serialVersionUID = 5476215537133782615L;
 
 	/** 
 	 * Token绑定的外部业务订单号，由商户生成，须与申请Token时传入的biz_order_no一致。

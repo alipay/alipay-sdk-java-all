@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayMarketingCampaignDrawcampWhitelistCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6734991338663649655L;
+	private static final long serialVersionUID = 4167578498387958967L;
 
 	/**
 	 * 活动id

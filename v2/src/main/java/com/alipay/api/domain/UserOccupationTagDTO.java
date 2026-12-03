@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class UserOccupationTagDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 4351794265786541339L;
+	private static final long serialVersionUID = 7729391486344188568L;
 
 	/**
 	 * 用户职业占比

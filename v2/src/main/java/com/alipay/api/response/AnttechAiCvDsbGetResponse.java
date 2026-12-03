@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AnttechAiCvDsbGetResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8275648813389571365L;
+	private static final long serialVersionUID = 3549664274817265383L;
 
 	/** 
 	 * 定损结果的下载链接，15分钟内有效

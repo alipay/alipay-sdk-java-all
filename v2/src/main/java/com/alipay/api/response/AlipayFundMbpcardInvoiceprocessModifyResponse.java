@@ -7,11 +7,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.fund.mbpcard.invoiceprocess.modify response.
  * 
  * @author auto create
- * @since 1.0, 2024-02-01 17:01:57
+ * @since 1.0, 2026-12-01 00:07:40
  */
 public class AlipayFundMbpcardInvoiceprocessModifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1596852771569333949L;
+	private static final long serialVersionUID = 6161524354366883914L;
 
 	
 

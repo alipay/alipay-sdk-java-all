@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOpenIotmbsDeviceTransferModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7878315623595647576L;
+	private static final long serialVersionUID = 1867341983361182784L;
 
 	/**
 	 * 设备要转入的isv的pid

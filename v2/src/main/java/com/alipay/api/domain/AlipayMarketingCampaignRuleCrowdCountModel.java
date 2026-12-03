@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayMarketingCampaignRuleCrowdCountModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4531782126872379583L;
+	private static final long serialVersionUID = 4643596122587579329L;
 
 	/**
 	 * 签约商户下属机构唯一编号

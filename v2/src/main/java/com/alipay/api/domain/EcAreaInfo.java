@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class EcAreaInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1358535424319287511L;
+	private static final long serialVersionUID = 8419745422721994946L;
 
 	/**
 	 * 行政编码

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CarfinVehicleVerificationInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 3229439312251157796L;
+	private static final long serialVersionUID = 3186659447929139132L;
 
 	/**
 	 * 人车一致标识

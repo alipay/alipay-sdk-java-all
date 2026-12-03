@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class ScenicAudioCardDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 3334753568972767562L;
+	private static final long serialVersionUID = 5628667155111493456L;
 
 	/**
 	 * 语音讲解url

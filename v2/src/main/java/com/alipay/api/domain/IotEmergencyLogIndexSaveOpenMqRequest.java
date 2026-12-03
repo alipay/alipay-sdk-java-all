@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class IotEmergencyLogIndexSaveOpenMqRequest extends AlipayObject {
 
-	private static final long serialVersionUID = 3276189316397215343L;
+	private static final long serialVersionUID = 2356412478917726444L;
 
 	/**
 	 * 指标id

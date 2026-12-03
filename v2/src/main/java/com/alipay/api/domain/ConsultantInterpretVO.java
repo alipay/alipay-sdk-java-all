@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ConsultantInterpretVO extends AlipayObject {
 
-	private static final long serialVersionUID = 4587661592854638141L;
+	private static final long serialVersionUID = 8623418791636766949L;
 
 	/**
 	 * 解读正文 Markdown

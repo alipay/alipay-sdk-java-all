@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCloudCloudbaseMonitorWebhookbindGetResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5488519264882914765L;
+	private static final long serialVersionUID = 3111682366528912616L;
 
 	/** 
 	 * 绑定名称

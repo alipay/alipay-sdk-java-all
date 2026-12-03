@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceYuntaskTaxbillCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8696396988418669575L;
+	private static final long serialVersionUID = 4386412282655874845L;
 
 	/** 
 	 * 吱口令短链接

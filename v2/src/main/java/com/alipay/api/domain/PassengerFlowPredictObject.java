@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PassengerFlowPredictObject extends AlipayObject {
 
-	private static final long serialVersionUID = 6577284787976474924L;
+	private static final long serialVersionUID = 3215154626454835148L;
 
 	/**
 	 * 进站客流预测数量

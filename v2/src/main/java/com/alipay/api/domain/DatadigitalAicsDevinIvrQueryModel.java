@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class DatadigitalAicsDevinIvrQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5786733769283783514L;
+	private static final long serialVersionUID = 6313977793293945279L;
 
 	/**
 	 * 完整流程名称

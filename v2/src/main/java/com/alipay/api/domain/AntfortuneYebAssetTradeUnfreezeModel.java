@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AntfortuneYebAssetTradeUnfreezeModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2411861615787988953L;
+	private static final long serialVersionUID = 1568694884959215199L;
 
 	/**
 	 * 金额

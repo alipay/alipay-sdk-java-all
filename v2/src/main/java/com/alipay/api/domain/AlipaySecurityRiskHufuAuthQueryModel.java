@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipaySecurityRiskHufuAuthQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3194139596281517615L;
+	private static final long serialVersionUID = 6676542421167687556L;
 
 	/**
 	 * 获取虎符结果需要的code

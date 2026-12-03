@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ZhimaCreditEpDossierCourtassessPrecreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2125793714134326518L;
+	private static final long serialVersionUID = 2539624346928381884L;
 
 	/**
 	 * 入口来源

@@ -11,11 +11,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.transport.etcenterprise.invoicerepeat.apply response.
  * 
  * @author auto create
- * @since 1.0, 2025-12-19 14:03:05
+ * @since 1.0, 2026-12-01 00:05:29
  */
 public class AlipayCommerceTransportEtcenterpriseInvoicerepeatApplyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2299468654693815528L;
+	private static final long serialVersionUID = 6491692833514375522L;
 
 	/** 
 	 * 匹配到的交易

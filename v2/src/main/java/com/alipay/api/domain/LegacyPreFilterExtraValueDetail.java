@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class LegacyPreFilterExtraValueDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 4321849168983366132L;
+	private static final long serialVersionUID = 4246854662616682325L;
 
 	/**
 	 * 筛选值

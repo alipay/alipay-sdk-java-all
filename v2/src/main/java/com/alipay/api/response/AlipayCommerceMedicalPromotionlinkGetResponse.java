@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.medical.promotionlink.get response.
  * 
  * @author auto create
- * @since 1.0, 2026-11-21 17:23:41
+ * @since 1.0, 2026-11-27 17:48:02
  */
 public class AlipayCommerceMedicalPromotionlinkGetResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3357843878446737159L;
+	private static final long serialVersionUID = 8711357351846763255L;
 
 	/** 
 	 * 推广短链

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AntfortuneStockGrayTrafficCheckResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4833193951854598495L;
+	private static final long serialVersionUID = 5187485676188495318L;
 
 	/** 
 	 * 是否通过校验（发布前未配灰度流量=true）

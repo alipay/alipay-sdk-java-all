@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MsgApplyKeyword extends AlipayObject {
 
-	private static final long serialVersionUID = 5599675145955414432L;
+	private static final long serialVersionUID = 2879927324669741182L;
 
 	/**
 	 * 模板关键字名称

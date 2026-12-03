@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceYuntaskRecruitenrolledinfoBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3184966145844929532L;
+	private static final long serialVersionUID = 6256568784668312736L;
 
 	/** 
 	 * 招商报名记录

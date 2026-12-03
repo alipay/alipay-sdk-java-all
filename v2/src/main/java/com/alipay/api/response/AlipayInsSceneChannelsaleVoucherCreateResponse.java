@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayInsSceneChannelsaleVoucherCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4469924165259598861L;
+	private static final long serialVersionUID = 1233316251187495429L;
 
 	/** 
 	 * 凭证失效时间

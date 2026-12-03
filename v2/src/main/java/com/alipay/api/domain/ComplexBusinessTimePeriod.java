@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ComplexBusinessTimePeriod extends AlipayObject {
 
-	private static final long serialVersionUID = 7855715734915913843L;
+	private static final long serialVersionUID = 7246118778871666866L;
 
 	/**
 	 * 关门时间 格式：HH:mm

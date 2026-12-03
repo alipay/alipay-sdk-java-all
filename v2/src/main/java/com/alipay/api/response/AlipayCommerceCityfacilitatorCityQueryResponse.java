@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceCityfacilitatorCityQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6684635123973977638L;
+	private static final long serialVersionUID = 5835171817374723724L;
 
 	/** 
 	 * 城市列表

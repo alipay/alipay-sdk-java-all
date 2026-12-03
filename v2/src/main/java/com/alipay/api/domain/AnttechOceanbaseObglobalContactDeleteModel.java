@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AnttechOceanbaseObglobalContactDeleteModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3865557125828885857L;
+	private static final long serialVersionUID = 2424553717824886999L;
 
 	/**
 	 * 删除联系人请求

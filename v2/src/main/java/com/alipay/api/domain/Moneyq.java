@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class Moneyq extends AlipayObject {
 
-	private static final long serialVersionUID = 6528431871412982491L;
+	private static final long serialVersionUID = 1585542472487771651L;
 
 	/**
 	 * 3-letter currency code, refer to ISO 4217 Standard currency alphabetic code

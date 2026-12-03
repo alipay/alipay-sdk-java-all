@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 反向订单查询
  *
  * @author auto create
- * @since 1.0, 2026-09-11 17:50:54
+ * @since 1.0, 2026-12-01 22:26:46
  */
 public class AlipayCommerceEcRecyclinginvoiceOrderQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3653256585367419155L;
+	private static final long serialVersionUID = 4894561379993346669L;
 
 	/**
 	 * 订单号，调用反向订单创建接口时返回

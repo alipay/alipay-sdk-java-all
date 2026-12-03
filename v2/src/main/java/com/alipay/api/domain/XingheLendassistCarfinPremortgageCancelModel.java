@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class XingheLendassistCarfinPremortgageCancelModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8472485514791533868L;
+	private static final long serialVersionUID = 4815381568144154516L;
 
 	/**
 	 * 星河侧唯一申请单号

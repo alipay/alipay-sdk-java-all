@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class IdentityVerifiedInfoDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 4278238315157294216L;
+	private static final long serialVersionUID = 5221917696675178862L;
 
 	/**
 	 * MD5加密处理后的证件号

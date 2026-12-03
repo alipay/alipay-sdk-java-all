@@ -8,11 +8,17 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.career.jobinterview.initialize response.
  * 
  * @author auto create
- * @since 1.0, 2026-11-12 15:12:57
+ * @since 1.0, 2026-11-23 15:28:01
  */
 public class AlipayCommerceCareerJobinterviewInitializeResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4738937291569561515L;
+	private static final long serialVersionUID = 3395889495758572667L;
+
+	/** 
+	 * 面试邀约到期时间
+	 */
+	@ApiField("interview_expire_time")
+	private String interviewExpireTime;
 
 	/** 
 	 * 候选人面试的专属链接，长链接。
@@ -43,6 +49,13 @@ public class AlipayCommerceCareerJobinterviewInitializeResponse extends AlipayRe
 	 */
 	@ApiField("status")
 	private String status;
+
+	public void setInterviewExpireTime(String interviewExpireTime) {
+		this.interviewExpireTime = interviewExpireTime;
+	}
+	public String getInterviewExpireTime( ) {
+		return this.interviewExpireTime;
+	}
 
 	public void setInterviewUrl(String interviewUrl) {
 		this.interviewUrl = interviewUrl;

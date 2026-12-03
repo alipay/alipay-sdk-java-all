@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PolicyOrgHolderVO extends AlipayObject {
 
-	private static final long serialVersionUID = 3258685456125283234L;
+	private static final long serialVersionUID = 6535822465652782626L;
 
 	/**
 	 * 枚举值：

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CreditGoInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7771551573664971912L;
+	private static final long serialVersionUID = 2285194975323765191L;
 
 	/**
 	 * 芝麻任务权益信息

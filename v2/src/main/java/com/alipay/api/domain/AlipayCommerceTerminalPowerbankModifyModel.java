@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceTerminalPowerbankModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1554885886411727219L;
+	private static final long serialVersionUID = 1529476645768762825L;
 
 	/**
 	 * 是否删除

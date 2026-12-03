@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class DefiCustUserDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 7854717368754147399L;
+	private static final long serialVersionUID = 1723992213273165792L;
 
 	/**
 	 * 管理员名称

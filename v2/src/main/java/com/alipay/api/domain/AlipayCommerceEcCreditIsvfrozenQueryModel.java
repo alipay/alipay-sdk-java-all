@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceEcCreditIsvfrozenQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1847367888817655363L;
+	private static final long serialVersionUID = 2354183256653887977L;
 
 	/**
 	 * 企业统一社会信用代码

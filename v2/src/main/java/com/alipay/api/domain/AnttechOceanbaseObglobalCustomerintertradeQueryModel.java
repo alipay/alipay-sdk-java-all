@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AnttechOceanbaseObglobalCustomerintertradeQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7738553136484413211L;
+	private static final long serialVersionUID = 4377821445472147347L;
 
 	/**
 	 * 官网passportId；支持原始账号或与region一致的DO/OS前缀。服务端去除首尾空白和前缀后，账号须为1至62位字母、数字、下划线或连字符。

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class MybankCreditSceneprodLoanAssetTransferResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5628234651227523172L;
+	private static final long serialVersionUID = 6684656392597574363L;
 
 	/** 
 	 * 是否可重试

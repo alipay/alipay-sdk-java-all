@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.pay.aggrepay.order.create response.
  * 
  * @author auto create
- * @since 1.0, 2026-06-24 17:55:22
+ * @since 1.0, 2026-12-01 00:07:45
  */
 public class AlipayPayAggrepayOrderCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4887358798318252937L;
+	private static final long serialVersionUID = 2239263868886547488L;
 
 	/** 
 	 * 微信支付参数相关信息

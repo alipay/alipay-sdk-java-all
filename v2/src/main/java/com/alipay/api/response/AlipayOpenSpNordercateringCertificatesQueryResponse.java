@@ -16,7 +16,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenSpNordercateringCertificatesQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1652325589769388893L;
+	private static final long serialVersionUID = 3855664388431622167L;
 
 	/** 
 	 * null

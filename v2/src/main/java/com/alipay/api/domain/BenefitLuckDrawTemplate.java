@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BenefitLuckDrawTemplate extends AlipayObject {
 
-	private static final long serialVersionUID = 8465698643472668397L;
+	private static final long serialVersionUID = 5316416946341156887L;
 
 	/**
 	 * 参与标识。有流水为true，反之为false。

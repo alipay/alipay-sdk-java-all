@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayUserFamilyShareAuthCheckModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1531826889664988635L;
+	private static final long serialVersionUID = 3656661274976736797L;
 
 	/**
 	 * 共享授权的资源ID

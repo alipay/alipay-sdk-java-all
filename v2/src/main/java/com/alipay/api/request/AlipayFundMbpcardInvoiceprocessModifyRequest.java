@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.fund.mbpcard.invoiceprocess.modify request
  * 
  * @author auto create
- * @since 1.0, 2024-02-01 17:01:57
+ * @since 1.0, 2026-12-01 00:07:40
  */
 public class AlipayFundMbpcardInvoiceprocessModifyRequest implements AlipayRequest<AlipayFundMbpcardInvoiceprocessModifyResponse> {
 

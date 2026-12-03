@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayFinanceQuotationQuotetradeNimitzdataQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1265289996598574181L;
+	private static final long serialVersionUID = 7453873386726941552L;
 
 	/** 
 	 * Nimitz数据返回结果，Json结构

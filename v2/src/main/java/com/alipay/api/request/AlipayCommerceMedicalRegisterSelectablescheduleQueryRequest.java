@@ -11,7 +11,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.commerce.medical.register.selectableschedule.query request
  * 
  * @author auto create
- * @since 1.0, 2026-11-17 11:17:59
+ * @since 1.0, 2026-11-30 15:47:58
  */
 public class AlipayCommerceMedicalRegisterSelectablescheduleQueryRequest implements AlipayRequest<AlipayCommerceMedicalRegisterSelectablescheduleQueryResponse> {
 

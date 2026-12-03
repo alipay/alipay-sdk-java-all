@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BreakCosts extends AlipayObject {
 
-	private static final long serialVersionUID = 3613958154534864412L;
+	private static final long serialVersionUID = 6877966921694518548L;
 
 	/**
 	 * 收取剩余金额的15%作为违约金

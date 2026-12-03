@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class MybankMarketingMcaplatformLevelQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3544568619247876959L;
+	private static final long serialVersionUID = 7391157289474838727L;
 
 	/** 
 	 * 绿色等级，不唯一

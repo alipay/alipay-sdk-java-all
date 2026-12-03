@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceMedicalItemDeleteResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7747733719125794633L;
+	private static final long serialVersionUID = 3493747116548928549L;
 
 	
 

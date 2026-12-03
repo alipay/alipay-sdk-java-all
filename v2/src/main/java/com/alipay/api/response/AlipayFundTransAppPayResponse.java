@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.fund.trans.app.pay response.
  * 
  * @author auto create
- * @since 1.0, 2024-07-31 10:18:37
+ * @since 1.0, 2026-12-01 00:07:41
  */
 public class AlipayFundTransAppPayResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3727117682796799227L;
+	private static final long serialVersionUID = 2639428476661825939L;
 
 	/** 
 	 * 该笔转账在支付宝系统内部的单据ID

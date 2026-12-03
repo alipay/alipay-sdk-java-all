@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEcoCityserviceOpeneventAppstatusModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5591194438621285623L;
+	private static final long serialVersionUID = 6879991354953692753L;
 
 	/**
 	 * 光华平台服务入驻接口返回的唯一编码

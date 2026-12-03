@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class IndustrySubFee extends AlipayObject {
 
-	private static final long serialVersionUID = 5255247659343522116L;
+	private static final long serialVersionUID = 8887882382591878922L;
 
 	/**
 	 * 实收费用。单位：元。

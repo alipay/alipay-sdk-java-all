@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class HomedoctorServicePlanDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 2565333958621118283L;
+	private static final long serialVersionUID = 8457232816311266939L;
 
 	/**
 	 * 费用（单位分；免费服务包返回0）

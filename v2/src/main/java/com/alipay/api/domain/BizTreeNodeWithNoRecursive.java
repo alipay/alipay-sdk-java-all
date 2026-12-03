@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BizTreeNodeWithNoRecursive extends AlipayObject {
 
-	private static final long serialVersionUID = 7297126778644271435L;
+	private static final long serialVersionUID = 7869166478635832421L;
 
 	/**
 	 * 是否有孩子节点。0表示无 1表示有

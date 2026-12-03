@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class MybankPaymentTradeDistrictQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2465924845615758862L;
+	private static final long serialVersionUID = 3272759789217349825L;
 
 	/** 
 	 * District列表

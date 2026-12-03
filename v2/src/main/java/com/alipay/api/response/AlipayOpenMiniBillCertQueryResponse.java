@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenMiniBillCertQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6759951983977595921L;
+	private static final long serialVersionUID = 5763373614916275848L;
 
 	/** 
 	 * 查询返回的账单

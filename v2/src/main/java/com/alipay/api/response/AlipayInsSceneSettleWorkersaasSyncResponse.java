@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayInsSceneSettleWorkersaasSyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5636831991926771398L;
+	private static final long serialVersionUID = 3169286297322452925L;
 
 	
 

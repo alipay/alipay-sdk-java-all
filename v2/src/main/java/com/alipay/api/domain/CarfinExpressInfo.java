@@ -7,11 +7,17 @@ import com.alipay.api.internal.mapping.ApiField;
  * 快递信息
  *
  * @author auto create
- * @since 1.0, 2026-06-25 21:33:25
+ * @since 1.0, 2026-11-25 10:55:57
  */
 public class CarfinExpressInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 3758583995131911965L;
+	private static final long serialVersionUID = 1524574594589317113L;
+
+	/**
+	 * 预约上门时间 yyyy-MM-dd hh:mm:ss
+	 */
+	@ApiField("appointment_time")
+	private String appointmentTime;
 
 	/**
 	 * 快递员姓名
@@ -42,6 +48,13 @@ public class CarfinExpressInfo extends AlipayObject {
 	 */
 	@ApiField("tracking_no")
 	private String trackingNo;
+
+	public String getAppointmentTime() {
+		return this.appointmentTime;
+	}
+	public void setAppointmentTime(String appointmentTime) {
+		this.appointmentTime = appointmentTime;
+	}
 
 	public String getCourierName() {
 		return this.courierName;

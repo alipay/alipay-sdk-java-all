@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEbppIndustryCareertrainingCertificateBatchqueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1459186682192266795L;
+	private static final long serialVersionUID = 2648163675889611755L;
 
 	/**
 	 * 页码

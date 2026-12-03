@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RainyPublicForUploadTestComplexInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7456982365494877253L;
+	private static final long serialVersionUID = 8387339275884594862L;
 
 	/**
 	 * 复杂类型嵌套

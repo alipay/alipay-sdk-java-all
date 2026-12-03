@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class TreatTipsRedEnvelope extends AlipayObject {
 
-	private static final long serialVersionUID = 1188371932371915498L;
+	private static final long serialVersionUID = 8378649443624254659L;
 
 	/**
 	 * 文案

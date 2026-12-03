@@ -9,11 +9,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 音响设备交易信息查询
  *
  * @author auto create
- * @since 1.0, 2026-06-16 14:14:42
+ * @since 1.0, 2026-11-27 14:43:33
  */
 public class AlipayOfflineProviderDeviceTradeQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4885412177221984621L;
+	private static final long serialVersionUID = 7249915632626158312L;
 
 	/**
 	 * 设备sn，传多个sn时用逗号进行分隔

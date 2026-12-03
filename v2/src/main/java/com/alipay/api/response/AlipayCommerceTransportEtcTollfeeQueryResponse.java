@@ -9,11 +9,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.transport.etc.tollfee.query response.
  * 
  * @author auto create
- * @since 1.0, 2026-08-24 14:22:53
+ * @since 1.0, 2026-12-01 00:05:28
  */
 public class AlipayCommerceTransportEtcTollfeeQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4244693152369798744L;
+	private static final long serialVersionUID = 1144697455257883575L;
 
 	/** 
 	 * 出站城市

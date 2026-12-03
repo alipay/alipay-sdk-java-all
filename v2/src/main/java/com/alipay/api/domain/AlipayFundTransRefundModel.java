@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 资金退款
  *
  * @author auto create
- * @since 1.0, 2025-07-21 11:37:31
+ * @since 1.0, 2026-11-30 16:15:27
  */
 public class AlipayFundTransRefundModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2195726214921387175L;
+	private static final long serialVersionUID = 1283944398499811294L;
 
 	/**
 	 * 场景码

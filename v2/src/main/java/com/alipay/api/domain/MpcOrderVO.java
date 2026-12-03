@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MpcOrderVO extends AlipayObject {
 
-	private static final long serialVersionUID = 3881132751351774842L;
+	private static final long serialVersionUID = 7293862447498247375L;
 
 	/**
 	 * 小程序云订单编码

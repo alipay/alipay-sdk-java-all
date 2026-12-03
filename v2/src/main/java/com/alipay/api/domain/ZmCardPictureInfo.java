@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ZmCardPictureInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4397165212245424756L;
+	private static final long serialVersionUID = 4769319183142586324L;
 
 	/**
 	 * 图片名称

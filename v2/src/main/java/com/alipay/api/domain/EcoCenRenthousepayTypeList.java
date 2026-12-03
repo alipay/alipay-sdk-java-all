@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class EcoCenRenthousepayTypeList extends AlipayObject {
 
-	private static final long serialVersionUID = 8559268852532999182L;
+	private static final long serialVersionUID = 8791429966841355935L;
 
 	/**
 	 * 集中式房源最小押金

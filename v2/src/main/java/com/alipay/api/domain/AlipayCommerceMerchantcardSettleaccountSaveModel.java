@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceMerchantcardSettleaccountSaveModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4329694133518563935L;
+	private static final long serialVersionUID = 2167324384849254722L;
 
 	/**
 	 * 结算收款的支付宝账号，是登录账号，非pid

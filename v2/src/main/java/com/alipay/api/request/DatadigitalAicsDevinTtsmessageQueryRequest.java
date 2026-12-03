@@ -11,7 +11,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: datadigital.aics.devin.ttsmessage.query request
  * 
  * @author auto create
- * @since 1.0, 2026-05-26 10:52:46
+ * @since 1.0, 2026-11-26 21:18:00
  */
 public class DatadigitalAicsDevinTtsmessageQueryRequest implements AlipayRequest<DatadigitalAicsDevinTtsmessageQueryResponse> {
 

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOpenMiniOrderbillLocalsettleBatchqueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8653818623351183514L;
+	private static final long serialVersionUID = 8815327189533528213L;
 
 	/**
 	 * 页大小，最大值为10，单位：条目数。

@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 生活服务预约单查询
  *
  * @author auto create
- * @since 1.0, 2026-11-17 09:52:59
+ * @since 1.0, 2026-11-28 13:08:01
  */
 public class AlipayCommerceLifeserviceBookingQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3279278317434512432L;
+	private static final long serialVersionUID = 2421292714944936387L;
 
 	/**
 	 * 查询预约结束日期
@@ -34,6 +34,20 @@ public class AlipayCommerceLifeserviceBookingQueryModel extends AlipayObject {
 	 */
 	@ApiField("booking_start_date")
 	private String bookingStartDate;
+
+	/**
+	 * null
+	 */
+	@ApiListField("main_order_ids")
+	@ApiField("string")
+	private List<String> mainOrderIds;
+
+	/**
+	 * null
+	 */
+	@ApiListField("out_main_order_ids")
+	@ApiField("string")
+	private List<String> outMainOrderIds;
 
 	/**
 	 * 页码
@@ -85,6 +99,20 @@ public class AlipayCommerceLifeserviceBookingQueryModel extends AlipayObject {
 	}
 	public void setBookingStartDate(String bookingStartDate) {
 		this.bookingStartDate = bookingStartDate;
+	}
+
+	public List<String> getMainOrderIds() {
+		return this.mainOrderIds;
+	}
+	public void setMainOrderIds(List<String> mainOrderIds) {
+		this.mainOrderIds = mainOrderIds;
+	}
+
+	public List<String> getOutMainOrderIds() {
+		return this.outMainOrderIds;
+	}
+	public void setOutMainOrderIds(List<String> outMainOrderIds) {
+		this.outMainOrderIds = outMainOrderIds;
 	}
 
 	public Long getPageNum() {

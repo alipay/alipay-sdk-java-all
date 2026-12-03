@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MedicalShopTag extends AlipayObject {
 
-	private static final long serialVersionUID = 3449133747744621187L;
+	private static final long serialVersionUID = 1747262213335374143L;
 
 	/**
 	 * 门店标签类型

@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class VoyagerSegmentOfPassengersInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6381598716589569965L;
+	private static final long serialVersionUID = 4672596558328614522L;
 
 	/**
 	 * 三字码，例如：PEK

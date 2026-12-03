@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RobbyOpenObjectInfoQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4874285713283655488L;
+	private static final long serialVersionUID = 4346132411899678686L;
 
 	/**
 	 * 业务对象名称（如药品名），模糊匹配

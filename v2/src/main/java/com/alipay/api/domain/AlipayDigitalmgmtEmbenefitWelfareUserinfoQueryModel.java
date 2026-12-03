@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 用户福利权限查询
  *
  * @author auto create
- * @since 1.0, 2026-11-11 10:32:59
+ * @since 1.0, 2026-11-26 10:11:21
  */
 public class AlipayDigitalmgmtEmbenefitWelfareUserinfoQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3124888119449787337L;
+	private static final long serialVersionUID = 4898397755775234968L;
 
 	/**
 	 * token信息

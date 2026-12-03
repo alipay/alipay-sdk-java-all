@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayItemLimitPeriodInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 8299982612526284286L;
+	private static final long serialVersionUID = 2314865477752795771L;
 
 	/**
 	 * 区间范围枚举，分为：

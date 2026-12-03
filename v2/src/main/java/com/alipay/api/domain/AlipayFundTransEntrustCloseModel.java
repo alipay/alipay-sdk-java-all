@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayFundTransEntrustCloseModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1196519988815892438L;
+	private static final long serialVersionUID = 3251196276548168498L;
 
 	/**
 	 * CREDIT_SALE_REPAY

@@ -11,11 +11,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: datadigital.aics.devin.ttsmessage.query response.
  * 
  * @author auto create
- * @since 1.0, 2026-05-26 10:52:46
+ * @since 1.0, 2026-11-26 21:18:00
  */
 public class DatadigitalAicsDevinTtsmessageQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5424333932946823446L;
+	private static final long serialVersionUID = 1256594269666877392L;
 
 	/** 
 	 * null

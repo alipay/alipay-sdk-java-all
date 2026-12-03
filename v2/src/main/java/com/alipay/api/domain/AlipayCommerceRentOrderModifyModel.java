@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 订单信息修改
  *
  * @author auto create
- * @since 1.0, 2026-09-16 19:51:53
+ * @since 1.0, 2026-11-23 14:39:37
  */
 public class AlipayCommerceRentOrderModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7298975112846637188L;
+	private static final long serialVersionUID = 6161249195382245238L;
 
 	/**
 	 * 订单收货地址
@@ -39,6 +39,12 @@ public class AlipayCommerceRentOrderModifyModel extends AlipayObject {
 	 */
 	@ApiField("enterprise_info")
 	private OrderModifyEnterpriseInfoOpenApiVO enterpriseInfo;
+
+	/**
+	 * 发货物流单号
+	 */
+	@ApiField("logistics_info")
+	private OrderLogisticsInfoOpenApiVO logisticsInfo;
 
 	/**
 	 * 用于标记支付宝用户在应用下的唯一标识
@@ -115,6 +121,13 @@ public class AlipayCommerceRentOrderModifyModel extends AlipayObject {
 	}
 	public void setEnterpriseInfo(OrderModifyEnterpriseInfoOpenApiVO enterpriseInfo) {
 		this.enterpriseInfo = enterpriseInfo;
+	}
+
+	public OrderLogisticsInfoOpenApiVO getLogisticsInfo() {
+		return this.logisticsInfo;
+	}
+	public void setLogisticsInfo(OrderLogisticsInfoOpenApiVO logisticsInfo) {
+		this.logisticsInfo = logisticsInfo;
 	}
 
 	public String getOpenId() {

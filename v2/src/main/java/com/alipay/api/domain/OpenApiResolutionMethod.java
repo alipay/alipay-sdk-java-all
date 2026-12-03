@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class OpenApiResolutionMethod extends AlipayObject {
 
-	private static final long serialVersionUID = 3181153243465535659L;
+	private static final long serialVersionUID = 3287886144823571727L;
 
 	/**
 	 * Otp校验方法的标识

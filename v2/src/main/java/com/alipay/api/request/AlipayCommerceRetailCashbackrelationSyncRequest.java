@@ -11,7 +11,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.commerce.retail.cashbackrelation.sync request
  * 
  * @author auto create
- * @since 1.0, 2026-11-06 16:56:12
+ * @since 1.0, 2026-11-24 16:53:01
  */
 public class AlipayCommerceRetailCashbackrelationSyncRequest implements AlipayRequest<AlipayCommerceRetailCashbackrelationSyncResponse> {
 

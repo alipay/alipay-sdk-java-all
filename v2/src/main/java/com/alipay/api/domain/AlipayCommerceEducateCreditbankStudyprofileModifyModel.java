@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayCommerceEducateCreditbankStudyprofileModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3311316548794779533L;
+	private static final long serialVersionUID = 4322888714779692418L;
 
 	/**
 	 * 学分银行用户ID

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class MybankEcnyMerchantSignQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1453397351225434555L;
+	private static final long serialVersionUID = 5165997711345727535L;
 
 	/** 
 	 * 商户ID，签约成功时必填

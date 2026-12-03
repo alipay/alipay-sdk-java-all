@@ -9,11 +9,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.fund.wallet.info.query response.
  * 
  * @author auto create
- * @since 1.0, 2024-10-28 18:02:23
+ * @since 1.0, 2026-12-01 00:07:43
  */
 public class AlipayFundWalletInfoQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4733955928264696783L;
+	private static final long serialVersionUID = 2712394512117491687L;
 
 	/** 
 	 * 钱包创建时间

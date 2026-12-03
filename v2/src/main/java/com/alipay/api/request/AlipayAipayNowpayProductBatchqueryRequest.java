@@ -11,7 +11,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.aipay.nowpay.product.batchquery request
  * 
  * @author auto create
- * @since 1.0, 2026-10-20 11:48:00
+ * @since 1.0, 2026-11-25 05:02:56
  */
 public class AlipayAipayNowpayProductBatchqueryRequest implements AlipayRequest<AlipayAipayNowpayProductBatchqueryResponse> {
 

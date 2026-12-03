@@ -16,7 +16,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayMarketingCampaignUnicardCardConsultResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6859435333759378892L;
+	private static final long serialVersionUID = 7762815263942937425L;
 
 	/** 
 	 * 联营卡卡状态

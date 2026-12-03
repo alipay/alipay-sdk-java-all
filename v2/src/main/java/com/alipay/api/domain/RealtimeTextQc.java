@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RealtimeTextQc extends AlipayObject {
 
-	private static final long serialVersionUID = 2553128144413387729L;
+	private static final long serialVersionUID = 4353769419324863724L;
 
 	/**
 	 * 当前时间

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CommissionFirstRoleInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1884752999352834689L;
+	private static final long serialVersionUID = 4133784845561652274L;
 
 	/**
 	 * 合作伙伴支付宝账号名称

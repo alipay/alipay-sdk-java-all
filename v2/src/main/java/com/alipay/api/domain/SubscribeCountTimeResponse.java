@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SubscribeCountTimeResponse extends AlipayObject {
 
-	private static final long serialVersionUID = 7323887527695914729L;
+	private static final long serialVersionUID = 6446788768833187284L;
 
 	/**
 	 * 计次是否成功

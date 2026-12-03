@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayFundTransTrusteeshipAccountCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1264166793886293115L;
+	private static final long serialVersionUID = 6362183752996822643L;
 
 	/** 
 	 * 开通的托管子户账号

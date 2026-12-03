@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class KcpLeadsInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 3334842551119399765L;
+	private static final long serialVersionUID = 3446713992458236881L;
 
 	/**
 	 * 购买须知

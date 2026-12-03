@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CodeResInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1659953931259953196L;
+	private static final long serialVersionUID = 4769372123586271487L;
 
 	/**
 	 * 二维码唯一标识id

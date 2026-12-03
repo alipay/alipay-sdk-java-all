@@ -11,7 +11,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.open.sp.nordermaterialsapply.materialsrecord.query request
  * 
  * @author auto create
- * @since 1.0, 2026-11-11 17:45:28
+ * @since 1.0, 2026-11-23 14:47:57
  */
 public class AlipayOpenSpNordermaterialsapplyMaterialsrecordQueryRequest implements AlipayRequest<AlipayOpenSpNordermaterialsapplyMaterialsrecordQueryResponse> {
 

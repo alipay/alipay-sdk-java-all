@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: anttech.morse.marketing.payinst.coupon.send response.
  * 
  * @author auto create
- * @since 1.0, 2025-12-19 12:02:42
+ * @since 1.0, 2026-11-24 09:57:58
  */
 public class AnttechMorseMarketingPayinstCouponSendResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1719486524376187248L;
+	private static final long serialVersionUID = 7675749691633351891L;
 
 	/** 
 	 * 同入参的活动id

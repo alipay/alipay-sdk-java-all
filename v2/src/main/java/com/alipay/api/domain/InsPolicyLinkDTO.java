@@ -9,11 +9,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 场景开放平台对外开放场景链接
  *
  * @author auto create
- * @since 1.0, 2024-03-20 11:16:48
+ * @since 1.0, 2026-11-24 16:07:23
  */
 public class InsPolicyLinkDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 3118786138387858241L;
+	private static final long serialVersionUID = 2356558678568187939L;
 
 	/**
 	 * 授权token
@@ -32,6 +32,12 @@ public class InsPolicyLinkDTO extends AlipayObject {
 	 */
 	@ApiField("expiration")
 	private Date expiration;
+
+	/**
+	 * 蚂蚁保单号
+	 */
+	@ApiField("policy_no")
+	private String policyNo;
 
 	/**
 	 * 保单状态
@@ -82,6 +88,13 @@ public class InsPolicyLinkDTO extends AlipayObject {
 	}
 	public void setExpiration(Date expiration) {
 		this.expiration = expiration;
+	}
+
+	public String getPolicyNo() {
+		return this.policyNo;
+	}
+	public void setPolicyNo(String policyNo) {
+		this.policyNo = policyNo;
 	}
 
 	public String getPolicyStatus() {

@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayOverseasTravelAccountMktaccountQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7285277561983898653L;
+	private static final long serialVersionUID = 6528811634676941637L;
 
 	/**
 	 * cn账号列表

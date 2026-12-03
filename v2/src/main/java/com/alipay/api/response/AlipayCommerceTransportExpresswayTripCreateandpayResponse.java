@@ -9,11 +9,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.transport.expressway.trip.createandpay response.
  * 
  * @author auto create
- * @since 1.0, 2026-05-28 20:52:48
+ * @since 1.0, 2026-12-01 00:05:30
  */
 public class AlipayCommerceTransportExpresswayTripCreateandpayResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2648253762276376255L;
+	private static final long serialVersionUID = 6243733684382468665L;
 
 	/** 
 	 * 路网侧扣款行程单号： 1、需要与真实的扣款行程对应 2、路网侧全国车牌付场景下唯一

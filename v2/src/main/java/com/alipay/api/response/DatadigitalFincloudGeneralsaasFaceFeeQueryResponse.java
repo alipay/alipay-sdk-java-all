@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class DatadigitalFincloudGeneralsaasFaceFeeQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7457873421387119375L;
+	private static final long serialVersionUID = 8176726498247418789L;
 
 	/** 
 	 * certify_id：要查询计费状态的单据

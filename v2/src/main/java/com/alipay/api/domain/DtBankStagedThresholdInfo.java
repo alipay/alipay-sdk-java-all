@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DtBankStagedThresholdInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6665815113982876797L;
+	private static final long serialVersionUID = 6281414494547412426L;
 
 	/**
 	 * 满足优惠的订单金额阈值最大值，单位为分

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceEducateCampusSchoolcardSignModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7651239347356216565L;
+	private static final long serialVersionUID = 3471933237381971971L;
 
 	/**
 	 * 学校签约的签约ID，由支付宝生成，分配给商户

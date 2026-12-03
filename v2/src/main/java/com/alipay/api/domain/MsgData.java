@@ -7,11 +7,17 @@ import com.alipay.api.internal.mapping.ApiField;
  * 消息列表
  *
  * @author auto create
- * @since 1.0, 2026-06-09 13:49:35
+ * @since 1.0, 2026-12-02 17:14:58
  */
 public class MsgData extends AlipayObject {
 
-	private static final long serialVersionUID = 3185298424331817898L;
+	private static final long serialVersionUID = 6851641318428972776L;
+
+	/**
+	 * 取值 "1"(活跃)/"0"(不活跃)，缺省按不活跃处理
+	 */
+	@ApiField("active_user_status")
+	private String activeUserStatus;
 
 	/**
 	 * 问诊订单ID
@@ -132,6 +138,13 @@ public class MsgData extends AlipayObject {
 	 */
 	@ApiField("user_id")
 	private String userId;
+
+	public String getActiveUserStatus() {
+		return this.activeUserStatus;
+	}
+	public void setActiveUserStatus(String activeUserStatus) {
+		this.activeUserStatus = activeUserStatus;
+	}
 
 	public String getConsultationOrderId() {
 		return this.consultationOrderId;

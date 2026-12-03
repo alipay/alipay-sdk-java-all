@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class EduOrderExtendParams extends AlipayObject {
 
-	private static final long serialVersionUID = 8326334251514661228L;
+	private static final long serialVersionUID = 3377244819152385117L;
 
 	/**
 	 * 银行备注信息

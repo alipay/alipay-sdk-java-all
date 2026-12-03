@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ConsumerLoanNotMatchData extends AlipayObject {
 
-	private static final long serialVersionUID = 8111959349696233966L;
+	private static final long serialVersionUID = 8453483881199187965L;
 
 	/**
 	 * 未能匹配上的用户姓名

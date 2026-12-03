@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DrinkFrequency extends AlipayObject {
 
-	private static final long serialVersionUID = 3215755217488962433L;
+	private static final long serialVersionUID = 5266428138397929432L;
 
 	/**
 	 * 次

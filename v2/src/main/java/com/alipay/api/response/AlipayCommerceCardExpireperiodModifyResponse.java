@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceCardExpireperiodModifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2653763255714461988L;
+	private static final long serialVersionUID = 4251972441721552688L;
 
 	/** 
 	 * 卡id

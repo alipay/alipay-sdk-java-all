@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceTransportAirticketTobpriceQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3479434929842427112L;
+	private static final long serialVersionUID = 4793418728941523523L;
 
 	/** 
 	 * 机票价格信息

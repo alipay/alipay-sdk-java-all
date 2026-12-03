@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CloudbusStop extends AlipayObject {
 
-	private static final long serialVersionUID = 6567997973445792421L;
+	private static final long serialVersionUID = 3522496623924488123L;
 
 	/**
 	 * 维度

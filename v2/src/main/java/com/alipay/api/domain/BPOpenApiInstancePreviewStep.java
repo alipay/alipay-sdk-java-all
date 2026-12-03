@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class BPOpenApiInstancePreviewStep extends AlipayObject {
 
-	private static final long serialVersionUID = 1435949111957863875L;
+	private static final long serialVersionUID = 1526717466644617624L;
 
 	/**
 	 * 活动id

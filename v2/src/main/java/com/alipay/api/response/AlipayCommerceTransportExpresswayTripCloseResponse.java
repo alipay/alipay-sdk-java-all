@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.transport.expressway.trip.close response.
  * 
  * @author auto create
- * @since 1.0, 2026-05-28 22:02:47
+ * @since 1.0, 2026-12-01 00:05:30
  */
 public class AlipayCommerceTransportExpresswayTripCloseResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5648868837925153441L;
+	private static final long serialVersionUID = 1337844221287112358L;
 
 	/** 
 	 * 路网侧扣款行程单号

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.fund.trans.innovate.order.query request
  * 
  * @author auto create
- * @since 1.0, 2024-03-01 16:28:32
+ * @since 1.0, 2026-12-01 00:07:41
  */
 public class AlipayFundTransInnovateOrderQueryRequest implements AlipayRequest<AlipayFundTransInnovateOrderQueryResponse> {
 

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.fund.wallet.externalaccount.consult request
  * 
  * @author auto create
- * @since 1.0, 2026-06-25 11:42:55
+ * @since 1.0, 2026-12-01 00:07:43
  */
 public class AlipayFundWalletExternalaccountConsultRequest implements AlipayRequest<AlipayFundWalletExternalaccountConsultResponse> {
 

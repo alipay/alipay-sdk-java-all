@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.commerce.transport.promo.prizesendorder.query request
  * 
  * @author auto create
- * @since 1.0, 2024-09-04 20:47:09
+ * @since 1.0, 2026-11-26 15:58:34
  */
 public class AlipayCommerceTransportPromoPrizesendorderQueryRequest implements AlipayRequest<AlipayCommerceTransportPromoPrizesendorderQueryResponse> {
 

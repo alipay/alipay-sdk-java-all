@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class MybankCreditSupplychainCloudfundSubaccountQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2142711543325229665L;
+	private static final long serialVersionUID = 8129361376952652495L;
 
 	/** 
 	 * 云资金账户号，也是账户外标

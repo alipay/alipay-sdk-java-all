@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceMedicalRegisterPaymentQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1342336566489732372L;
+	private static final long serialVersionUID = 2891657787919515231L;
 
 	/** 
 	 * 挂号订单的支付业务状态，不表示本接口调用是否成功。FINISH：订单已支付；FAIL：订单支付未完成；WAIT：订单等待支付。接口调用错误通过平台标准错误码返回。

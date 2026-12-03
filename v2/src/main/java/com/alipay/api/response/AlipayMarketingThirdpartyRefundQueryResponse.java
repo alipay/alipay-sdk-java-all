@@ -9,11 +9,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.marketing.thirdparty.refund.query response.
  * 
  * @author auto create
- * @since 1.0, 2026-09-15 10:47:56
+ * @since 1.0, 2026-11-23 16:17:58
  */
 public class AlipayMarketingThirdpartyRefundQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3648363611852834841L;
+	private static final long serialVersionUID = 1552852519228522464L;
 
 	/** 
 	 * 当前页码

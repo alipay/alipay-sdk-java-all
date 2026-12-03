@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SlmArtifactInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6172118637355785762L;
+	private static final long serialVersionUID = 7565131524639935626L;
 
 	/**
 	 * 图片名称

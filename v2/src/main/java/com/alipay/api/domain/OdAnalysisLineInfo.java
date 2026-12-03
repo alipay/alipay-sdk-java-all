@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class OdAnalysisLineInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 5887512368559442477L;
+	private static final long serialVersionUID = 8487842483333817139L;
 
 	/**
 	 * 线路方向（UP-上行，DOWN-下行）

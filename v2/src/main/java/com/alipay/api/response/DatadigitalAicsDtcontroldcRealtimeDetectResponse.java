@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class DatadigitalAicsDtcontroldcRealtimeDetectResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8186226493176344988L;
+	private static final long serialVersionUID = 1449748392351124285L;
 
 	/** 
 	 * 业务编码

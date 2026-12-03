@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayDataMdaDigitaltorchofflineQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8566119868782355498L;
+	private static final long serialVersionUID = 6665751122731249552L;
 
 	/** 
 	 * 数字火炬手年龄分布

@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.trade.saas.bankverify.query response.
  * 
  * @author auto create
- * @since 1.0, 2026-10-22 18:32:58
+ * @since 1.0, 2026-11-29 15:58:00
  */
 public class AlipayTradeSaasBankverifyQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1421729268467834278L;
+	private static final long serialVersionUID = 8114913872175797747L;
 
 	/** 
 	 * 对公账户户名
@@ -43,6 +43,18 @@ public class AlipayTradeSaasBankverifyQueryResponse extends AlipayResponse {
 	 */
 	@ApiField("branch_bank_name")
 	private String branchBankName;
+
+	/** 
+	 * 统一社会信用代码
+	 */
+	@ApiField("credit_code")
+	private String creditCode;
+
+	/** 
+	 * 企业名称
+	 */
+	@ApiField("enterprise_name")
+	private String enterpriseName;
 
 	/** 
 	 * 创建打款认证链接时使用的客户幂等号，长度 1-64，仅允许 `[A-Za-z0-9_-]+`
@@ -107,6 +119,20 @@ public class AlipayTradeSaasBankverifyQueryResponse extends AlipayResponse {
 	}
 	public String getBranchBankName( ) {
 		return this.branchBankName;
+	}
+
+	public void setCreditCode(String creditCode) {
+		this.creditCode = creditCode;
+	}
+	public String getCreditCode( ) {
+		return this.creditCode;
+	}
+
+	public void setEnterpriseName(String enterpriseName) {
+		this.enterpriseName = enterpriseName;
+	}
+	public String getEnterpriseName( ) {
+		return this.enterpriseName;
 	}
 
 	public void setOutRequestNo(String outRequestNo) {

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceRetailCashbackcrowdSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1743267757575741854L;
+	private static final long serialVersionUID = 5889513687818854238L;
 
 	/**
 	 * 图灵ID

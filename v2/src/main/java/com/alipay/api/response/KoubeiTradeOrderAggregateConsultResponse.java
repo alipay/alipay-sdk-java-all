@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class KoubeiTradeOrderAggregateConsultResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7242352214367931152L;
+	private static final long serialVersionUID = 4862745372459166842L;
 
 	/** 
 	 * 买家ID, 支付成功时才返回

@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class WorldOfflineDataInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7329168877421886882L;
+	private static final long serialVersionUID = 3613749381673635143L;
 
 	/**
 	 * 生码模式

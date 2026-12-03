@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class KoubeiItemExtitemInfoDeleteModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2396673711965875397L;
+	private static final long serialVersionUID = 5672123626956862885L;
 
 	/**
 	 * 商品编码

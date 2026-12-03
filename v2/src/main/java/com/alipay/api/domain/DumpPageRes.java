@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class DumpPageRes extends AlipayObject {
 
-	private static final long serialVersionUID = 4626265794797419533L;
+	private static final long serialVersionUID = 2762599719754353164L;
 
 	/**
 	 * 元素为单个dump任务的信息

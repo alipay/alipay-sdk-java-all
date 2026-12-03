@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class LiveTaskList extends AlipayObject {
 
-	private static final long serialVersionUID = 6592899181747991168L;
+	private static final long serialVersionUID = 3177868392926945486L;
 
 	/**
 	 * 任务日期（月份）

@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayUserSocialinfoQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1673342225888473387L;
+	private static final long serialVersionUID = 8283375459942519315L;
 
 	/** 
 	 * 头像、昵称信息视图【注意】如果入参中某一userId不存在，返回的视图列表中将不包含该userId对应视图。（举例：入参里10个userId，其中1个userId不存在，则出参列表里有9个视图）

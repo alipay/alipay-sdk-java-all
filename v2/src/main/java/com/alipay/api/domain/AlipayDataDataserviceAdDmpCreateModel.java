@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayDataDataserviceAdDmpCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8118612922614735871L;
+	private static final long serialVersionUID = 7367661361428595284L;
 
 	/**
 	 * 支付宝统一编码，2088开头字符串。人群包创建人id

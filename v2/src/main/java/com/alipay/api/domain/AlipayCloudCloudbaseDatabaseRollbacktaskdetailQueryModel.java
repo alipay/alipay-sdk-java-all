@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayCloudCloudbaseDatabaseRollbacktaskdetailQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5194656861761492657L;
+	private static final long serialVersionUID = 7123854545447288223L;
 
 	/**
 	 * 归档时间

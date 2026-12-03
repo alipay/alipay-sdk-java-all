@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 反向开票订单明细
  *
  * @author auto create
- * @since 1.0, 2026-08-10 15:33:41
+ * @since 1.0, 2026-12-01 22:26:46
  */
 public class RecyclinginvoiceOrderItem extends AlipayObject {
 
-	private static final long serialVersionUID = 1476184469261523995L;
+	private static final long serialVersionUID = 4783943187819569629L;
 
 	/**
 	 * 企业商品ID
@@ -36,6 +36,12 @@ public class RecyclinginvoiceOrderItem extends AlipayObject {
 	 */
 	@ApiField("item_num")
 	private String itemNum;
+
+	/**
+	 * 规格型号
+	 */
+	@ApiField("item_spec")
+	private String itemSpec;
 
 	/**
 	 * 金额（元，整数最长七位，小数最长两位）
@@ -93,6 +99,13 @@ public class RecyclinginvoiceOrderItem extends AlipayObject {
 	}
 	public void setItemNum(String itemNum) {
 		this.itemNum = itemNum;
+	}
+
+	public String getItemSpec() {
+		return this.itemSpec;
+	}
+	public void setItemSpec(String itemSpec) {
+		this.itemSpec = itemSpec;
 	}
 
 	public String getItemTotalAmount() {

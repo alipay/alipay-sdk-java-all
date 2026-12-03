@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 三方码退款异常订单查询
  *
  * @author auto create
- * @since 1.0, 2026-09-15 10:47:56
+ * @since 1.0, 2026-11-23 16:17:58
  */
 public class AlipayMarketingThirdpartyRefundQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5277355715731689854L;
+	private static final long serialVersionUID = 3434559517515515359L;
 
 	/**
 	 * 退款异常订单的结束时间，可选，格式 yyyy-MM-dd HH:mm:ss
@@ -26,7 +26,7 @@ public class AlipayMarketingThirdpartyRefundQueryModel extends AlipayObject {
 	private Long pageNum;
 
 	/**
-	 * 每页条数
+	 * 每页条数,最大限制100
 	 */
 	@ApiField("page_size")
 	private Long pageSize;

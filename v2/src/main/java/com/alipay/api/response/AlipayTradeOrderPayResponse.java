@@ -9,11 +9,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.trade.order.pay response.
  * 
  * @author auto create
- * @since 1.0, 2024-09-11 20:21:24
+ * @since 1.0, 2026-11-27 14:43:02
  */
 public class AlipayTradeOrderPayResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1677216546674642727L;
+	private static final long serialVersionUID = 1727522728821432932L;
 
 	/** 
 	 * 异步支付模式。订单使用异步支付模式时才有值。
@@ -21,6 +21,12 @@ public class AlipayTradeOrderPayResponse extends AlipayResponse {
 	 */
 	@ApiField("async_payment_mode")
 	private String asyncPaymentMode;
+
+	/** 
+	 * 信用支付模式。表示订单是采用信用支付方式（支付时买家没有出资，需要后续履约）。"creditAdvanceV2"表示芝麻先用后付模式，用户后续需要履约扣款。 此字段只有信用支付场景才有值，商户需要根据字段值单独处理。此字段以后可能扩展其他值，建议商户使用白名单方式识别，对于未识别的值做失败处理，并联系支付宝技术支持人员。
+	 */
+	@ApiField("credit_pay_mode")
+	private String creditPayMode;
 
 	/** 
 	 * 实际履约金额，单位（元）。仅履约场景才会返回
@@ -63,6 +69,13 @@ public class AlipayTradeOrderPayResponse extends AlipayResponse {
 	}
 	public String getAsyncPaymentMode( ) {
 		return this.asyncPaymentMode;
+	}
+
+	public void setCreditPayMode(String creditPayMode) {
+		this.creditPayMode = creditPayMode;
+	}
+	public String getCreditPayMode( ) {
+		return this.creditPayMode;
 	}
 
 	public void setFulfillmentAmount(String fulfillmentAmount) {

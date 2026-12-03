@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SubCheckLabel extends AlipayObject {
 
-	private static final long serialVersionUID = 4144752513536128761L;
+	private static final long serialVersionUID = 5774658685256424591L;
 
 	/**
 	 * 机器审核内容的类型：0:图片内容,1:图片上的文字

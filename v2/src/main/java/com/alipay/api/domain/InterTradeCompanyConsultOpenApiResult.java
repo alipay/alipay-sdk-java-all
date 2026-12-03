@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class InterTradeCompanyConsultOpenApiResult extends AlipayObject {
 
-	private static final long serialVersionUID = 8266356524215825146L;
+	private static final long serialVersionUID = 5647156389471248163L;
 
 	/**
 	 * 归属组织.若没有查询到关联方公司，则返回null

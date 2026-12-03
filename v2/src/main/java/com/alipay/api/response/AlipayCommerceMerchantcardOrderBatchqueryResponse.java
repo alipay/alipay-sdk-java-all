@@ -11,11 +11,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.merchantcard.order.batchquery response.
  * 
  * @author auto create
- * @since 1.0, 2026-09-28 13:47:51
+ * @since 1.0, 2026-11-30 17:18:03
  */
 public class AlipayCommerceMerchantcardOrderBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3871592148631929661L;
+	private static final long serialVersionUID = 7144812291768889473L;
 
 	/** 
 	 * 订购分页信息

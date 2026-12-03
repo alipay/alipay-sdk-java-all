@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AntMerchantExpandScodeEledeSignResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5681327457346461726L;
+	private static final long serialVersionUID = 8325259587383997958L;
 
 	/** 
 	 * 打标接口返回结果

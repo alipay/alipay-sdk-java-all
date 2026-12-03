@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.commerce.transport.etccard.bind.consult request
  * 
  * @author auto create
- * @since 1.0, 2026-07-06 19:37:57
+ * @since 1.0, 2026-12-01 00:05:28
  */
 public class AlipayCommerceTransportEtccardBindConsultRequest implements AlipayRequest<AlipayCommerceTransportEtccardBindConsultResponse> {
 

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class QuotaQueryResponse extends AlipayObject {
 
-	private static final long serialVersionUID = 8478485332831652449L;
+	private static final long serialVersionUID = 1295229264832678134L;
 
 	/**
 	 * 协议号

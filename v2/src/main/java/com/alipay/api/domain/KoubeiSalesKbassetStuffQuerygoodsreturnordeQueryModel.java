@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class KoubeiSalesKbassetStuffQuerygoodsreturnordeQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8715639847161287521L;
+	private static final long serialVersionUID = 6881144662148675695L;
 
 	/**
 	 * 扩展字段，备用

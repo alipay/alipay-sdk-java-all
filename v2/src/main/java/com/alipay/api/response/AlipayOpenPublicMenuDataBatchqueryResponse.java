@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenPublicMenuDataBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6586375814493471782L;
+	private static final long serialVersionUID = 5867558518684534196L;
 
 	/** 
 	 * 菜单分析数据列表

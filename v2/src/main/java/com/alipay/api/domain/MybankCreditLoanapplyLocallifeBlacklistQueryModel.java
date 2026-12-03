@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MybankCreditLoanapplyLocallifeBlacklistQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7866545564338284122L;
+	private static final long serialVersionUID = 5515431693268322463L;
 
 	/**
 	 * 站点会员

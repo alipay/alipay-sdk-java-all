@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class TransactionAuthenticationDetailDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 2411652252773122584L;
+	private static final long serialVersionUID = 6872265975697285896L;
 
 	/**
 	 * 支付打断推进方式

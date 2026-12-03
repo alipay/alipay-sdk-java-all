@@ -11,11 +11,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.security.risk.complaint.info.batchquery response.
  * 
  * @author auto create
- * @since 1.0, 2026-07-30 18:22:50
+ * @since 1.0, 2026-11-30 11:22:57
  */
 public class AlipaySecurityRiskComplaintInfoBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7899299388574316749L;
+	private static final long serialVersionUID = 2866545797522168591L;
 
 	/** 
 	 * 投诉详情信息列表

@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CdpDisplayContent extends AlipayObject {
 
-	private static final long serialVersionUID = 2553921119179591241L;
+	private static final long serialVersionUID = 3229781597917514959L;
 
 	/**
 	 * 点击投放内容跳转地址

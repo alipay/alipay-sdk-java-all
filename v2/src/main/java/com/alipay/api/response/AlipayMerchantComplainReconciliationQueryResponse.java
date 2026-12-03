@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayMerchantComplainReconciliationQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3174136759515943685L;
+	private static final long serialVersionUID = 8389935251935151297L;
 
 	/** 
 	 * 一些不影响开通12315一键和解流程，但是有问题的地方

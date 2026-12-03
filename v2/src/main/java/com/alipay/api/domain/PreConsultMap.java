@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PreConsultMap extends AlipayObject {
 
-	private static final long serialVersionUID = 2361724775288636747L;
+	private static final long serialVersionUID = 7174813842137576423L;
 
 	/**
 	 * v1等级下的花呗金返回比例

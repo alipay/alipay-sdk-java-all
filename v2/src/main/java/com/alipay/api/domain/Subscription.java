@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * null
  *
  * @author auto create
- * @since 1.0, 2026-11-20 12:15:14
+ * @since 1.0, 2026-12-01 13:23:01
  */
 public class Subscription extends AlipayObject {
 
-	private static final long serialVersionUID = 4137353544877776852L;
+	private static final long serialVersionUID = 5315284454644629342L;
 
 	/**
 	 * true - 周期结束状态生效
@@ -78,6 +78,12 @@ false - 周期结束依旧生效
 	private String gracePeriodEnd;
 
 	/**
+	 * 当前是否在叠加期间
+	 */
+	@ApiField("in_overlay")
+	private Boolean inOverlay;
+
+	/**
 	 * null
 	 */
 	@ApiListField("items")
@@ -93,9 +99,22 @@ false - 周期结束依旧生效
 	/**
 	 * null
 	 */
+	@ApiListField("overlay_items")
+	@ApiField("subscription_query_item")
+	private List<SubscriptionQueryItem> overlayItems;
+
+	/**
+	 * null
+	 */
 	@ApiListField("pending_items")
 	@ApiField("subscription_query_pending_item")
 	private List<SubscriptionQueryPendingItem> pendingItems;
+
+	/**
+	 * 直付通二级商户SMID
+	 */
+	@ApiField("smid")
+	private String smid;
 
 	/**
 	 * 订阅开始日期
@@ -203,6 +222,13 @@ false - 周期结束依旧生效
 		this.gracePeriodEnd = gracePeriodEnd;
 	}
 
+	public Boolean getInOverlay() {
+		return this.inOverlay;
+	}
+	public void setInOverlay(Boolean inOverlay) {
+		this.inOverlay = inOverlay;
+	}
+
 	public List<SubscriptionQueryItem> getItems() {
 		return this.items;
 	}
@@ -217,11 +243,25 @@ false - 周期结束依旧生效
 		this.metadata = metadata;
 	}
 
+	public List<SubscriptionQueryItem> getOverlayItems() {
+		return this.overlayItems;
+	}
+	public void setOverlayItems(List<SubscriptionQueryItem> overlayItems) {
+		this.overlayItems = overlayItems;
+	}
+
 	public List<SubscriptionQueryPendingItem> getPendingItems() {
 		return this.pendingItems;
 	}
 	public void setPendingItems(List<SubscriptionQueryPendingItem> pendingItems) {
 		this.pendingItems = pendingItems;
+	}
+
+	public String getSmid() {
+		return this.smid;
+	}
+	public void setSmid(String smid) {
+		this.smid = smid;
 	}
 
 	public String getStartDate() {

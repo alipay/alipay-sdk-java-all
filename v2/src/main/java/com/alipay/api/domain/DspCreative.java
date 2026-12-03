@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class DspCreative extends AlipayObject {
 
-	private static final long serialVersionUID = 7864841862826175485L;
+	private static final long serialVersionUID = 5331491874711655172L;
 
 	/**
 	 * 应用下载

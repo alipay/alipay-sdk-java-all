@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayUserStepcounterQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2372713736192681282L;
+	private static final long serialVersionUID = 1348328845933823218L;
 
 	/** 
 	 * 用户的日计步值。为用户某个时区下某个日期的步数总值。

@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayTradePageMergePayModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8396576333426972974L;
+	private static final long serialVersionUID = 5862126995163781773L;
 
 	/**
 	 * 外部指定买家

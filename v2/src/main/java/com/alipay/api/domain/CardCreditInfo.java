@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CardCreditInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 2193476525854318536L;
+	private static final long serialVersionUID = 3247195799738395735L;
 
 	/**
 	 * 是否允许超扣

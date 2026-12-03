@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCloudCloudpromoAichatHotspotQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2328249477179473354L;
+	private static final long serialVersionUID = 7473554537162297374L;
 
 	/**
 	 * 客户唯一标识

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class InstCashPoolAllocationRuleVO extends AlipayObject {
 
-	private static final long serialVersionUID = 3513649877535641857L;
+	private static final long serialVersionUID = 2535175193215137568L;
 
 	/**
 	 * 机构账号

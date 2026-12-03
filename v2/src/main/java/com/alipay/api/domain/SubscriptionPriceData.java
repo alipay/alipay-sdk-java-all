@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SubscriptionPriceData extends AlipayObject {
 
-	private static final long serialVersionUID = 6516854958731919185L;
+	private static final long serialVersionUID = 4519675764967248155L;
 
 	/**
 	 * 价格元数据，必须是合法的 JSON object 字符串，且每个 value 必须是字符串

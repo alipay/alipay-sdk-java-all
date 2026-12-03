@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PushChannelDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 5742547375575967991L;
+	private static final long serialVersionUID = 8156133983943652735L;
 
 	/**
 	 * 本次请求的业务id，业务方提供

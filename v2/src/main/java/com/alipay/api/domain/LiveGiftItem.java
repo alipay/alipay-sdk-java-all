@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class LiveGiftItem extends AlipayObject {
 
-	private static final long serialVersionUID = 4356697463911421278L;
+	private static final long serialVersionUID = 5693193186729515247L;
 
 	/**
 	 * 礼物图标

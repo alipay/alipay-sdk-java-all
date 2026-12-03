@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.trade.crowd.consult request
  * 
  * @author auto create
- * @since 1.0, 2026-10-10 21:42:59
+ * @since 1.0, 2026-12-01 00:07:45
  */
 public class AlipayTradeCrowdConsultRequest implements AlipayRequest<AlipayTradeCrowdConsultResponse> {
 

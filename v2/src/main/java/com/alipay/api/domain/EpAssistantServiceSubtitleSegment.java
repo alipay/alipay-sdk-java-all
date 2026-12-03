@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class EpAssistantServiceSubtitleSegment extends AlipayObject {
 
-	private static final long serialVersionUID = 3112551221527771124L;
+	private static final long serialVersionUID = 4288433345135689544L;
 
 	/**
 	 * 分段文本对应的样式，示例：{"color": "#FF6B35", "fontWeight": "bold"} ，没有样式时此字段可能为null

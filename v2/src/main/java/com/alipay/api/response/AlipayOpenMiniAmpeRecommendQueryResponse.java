@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenMiniAmpeRecommendQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6273528337528469196L;
+	private static final long serialVersionUID = 2513765343335827118L;
 
 	/** 
 	 * 卡片内容的JS，可直接在浏览器打开。

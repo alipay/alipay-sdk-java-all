@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.transport.etccard.trade.sync response.
  * 
  * @author auto create
- * @since 1.0, 2025-03-14 16:52:25
+ * @since 1.0, 2026-12-01 00:05:28
  */
 public class AlipayCommerceTransportEtccardTradeSyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4655973445241189117L;
+	private static final long serialVersionUID = 3364862513574967868L;
 
 	/** 
 	 * 用于标记支付宝用户在应用下的唯一标识

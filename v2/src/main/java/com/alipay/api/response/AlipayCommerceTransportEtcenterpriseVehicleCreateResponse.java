@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.transport.etcenterprise.vehicle.create response.
  * 
  * @author auto create
- * @since 1.0, 2025-03-12 16:07:28
+ * @since 1.0, 2026-12-01 00:05:29
  */
 public class AlipayCommerceTransportEtcenterpriseVehicleCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4246696275539244635L;
+	private static final long serialVersionUID = 5535131573524751189L;
 
 	/** 
 	 * SUCCESS：订单申请成功； FAIL:申请失败原因

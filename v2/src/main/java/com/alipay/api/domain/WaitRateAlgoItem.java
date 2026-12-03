@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class WaitRateAlgoItem extends AlipayObject {
 
-	private static final long serialVersionUID = 8854587938525514228L;
+	private static final long serialVersionUID = 4216243416521539275L;
 
 	/**
 	 * 待评价算法打分itemId

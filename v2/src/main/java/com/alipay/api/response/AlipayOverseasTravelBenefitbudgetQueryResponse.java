@@ -16,7 +16,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOverseasTravelBenefitbudgetQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2221638477874328933L;
+	private static final long serialVersionUID = 2596187358832571463L;
 
 	/** 
 	 * 预算详情列表

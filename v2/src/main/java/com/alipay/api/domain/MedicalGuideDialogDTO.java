@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MedicalGuideDialogDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 3247252715152783523L;
+	private static final long serialVersionUID = 2553897155449381841L;
 
 	/**
 	 * 当前轮次对话id

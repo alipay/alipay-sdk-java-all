@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AnttechNftCtocRealtimeTransferResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6492745946468274588L;
+	private static final long serialVersionUID = 6139665213751969897L;
 
 	
 

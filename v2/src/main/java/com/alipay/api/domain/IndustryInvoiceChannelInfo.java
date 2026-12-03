@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 渠道开票场景相关信息
  *
  * @author auto create
- * @since 1.0, 2026-08-03 14:07:19
+ * @since 1.0, 2026-12-01 14:23:25
  */
 public class IndustryInvoiceChannelInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1454518535417272528L;
+	private static final long serialVersionUID = 1133313668799343815L;
 
 	/**
 	 * 渠道编码

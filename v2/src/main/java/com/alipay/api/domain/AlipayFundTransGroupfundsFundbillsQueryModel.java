@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayFundTransGroupfundsFundbillsQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5317676719561349677L;
+	private static final long serialVersionUID = 5438111863836629667L;
 
 	/**
 	 * 流水关联的批次号

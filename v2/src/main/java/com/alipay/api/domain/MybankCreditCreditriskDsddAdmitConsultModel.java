@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MybankCreditCreditriskDsddAdmitConsultModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1234621481899768444L;
+	private static final long serialVersionUID = 1251556511773464472L;
 
 	/**
 	 * 支付宝SMID

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.fincore.fundds.account.witness.modify request
  * 
  * @author auto create
- * @since 1.0, 2025-08-29 15:32:38
+ * @since 1.0, 2026-11-23 17:44:53
  */
 public class AlipayFincoreFunddsAccountWitnessModifyRequest implements AlipayRequest<AlipayFincoreFunddsAccountWitnessModifyResponse> {
 

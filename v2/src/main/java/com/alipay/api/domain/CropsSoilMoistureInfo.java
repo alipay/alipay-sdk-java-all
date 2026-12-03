@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CropsSoilMoistureInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6462627392647837112L;
+	private static final long serialVersionUID = 3276134333653713916L;
 
 	/**
 	 * 数据实际日期，YYYYMMDD

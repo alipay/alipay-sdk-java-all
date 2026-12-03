@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayBossFncGfacceptanceSyncbillCancelResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4838399674228857162L;
+	private static final long serialVersionUID = 7478919842396919143L;
 
 	/** 
 	 * 业财受理结果

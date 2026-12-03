@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayCommerceMedicalItemStockModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7748583286938492383L;
+	private static final long serialVersionUID = 2645332598715925135L;
 
 	/**
 	 * 商品库存

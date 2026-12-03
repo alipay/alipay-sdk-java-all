@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayMerchantMrchsurplmitemDeletionSyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6671466631559377465L;
+	private static final long serialVersionUID = 5829736216543634275L;
 
 	/** 
 	 * 请求ID

@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 用户发奖
  *
  * @author auto create
- * @since 1.0, 2024-09-03 10:46:03
+ * @since 1.0, 2026-11-26 15:59:10
  */
 public class AlipayCommerceTransportPromoTaskgiveprizeTriggerModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5253932121466994453L;
+	private static final long serialVersionUID = 1458817156827141643L;
 
 	/**
 	 * 用于标记支付宝用户在应用下的唯一标识

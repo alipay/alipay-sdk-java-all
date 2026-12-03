@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SubAccountBalanceFreezeResultOpenApiDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 8358632968387177193L;
+	private static final long serialVersionUID = 1769767259488983325L;
 
 	/**
 	 * 冻结号(实际通过outBizNo作为冻结号)

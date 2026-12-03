@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.lifeservice.unifiedshop.modify response.
  * 
  * @author auto create
- * @since 1.0, 2026-09-11 15:32:57
+ * @since 1.0, 2026-12-01 15:33:03
  */
 public class AlipayCommerceLifeserviceUnifiedshopModifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8259791539772479559L;
+	private static final long serialVersionUID = 1139711689384575644L;
 
 	/** 
 	 * 副本业务ID

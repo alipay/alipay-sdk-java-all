@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class FcStarRobotSessionPage extends AlipayObject {
 
-	private static final long serialVersionUID = 8819158219763857773L;
+	private static final long serialVersionUID = 3357639924526893133L;
 
 	/**
 	 * 总记录条数

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SendCodeResult extends AlipayObject {
 
-	private static final long serialVersionUID = 3134852863552868234L;
+	private static final long serialVersionUID = 3494279877369261267L;
 
 	/**
 	 * 服务商发奖后返回的券码列表

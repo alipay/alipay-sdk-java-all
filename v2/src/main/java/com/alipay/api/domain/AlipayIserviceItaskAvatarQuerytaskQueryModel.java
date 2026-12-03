@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayIserviceItaskAvatarQuerytaskQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6767857616283773234L;
+	private static final long serialVersionUID = 7327552675351556236L;
 
 	/**
 	 * 任务列表

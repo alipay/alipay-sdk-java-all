@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceMerchantcardSmidBindModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3466266693828815593L;
+	private static final long serialVersionUID = 3124954782455796624L;
 
 	/**
 	 * 门店id，门店是归属于pid的，不是smid下的门店

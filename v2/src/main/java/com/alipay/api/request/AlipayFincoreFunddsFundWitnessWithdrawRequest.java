@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.fincore.fundds.fund.witness.withdraw request
  * 
  * @author auto create
- * @since 1.0, 2024-03-01 16:29:19
+ * @since 1.0, 2026-12-01 00:07:59
  */
 public class AlipayFincoreFunddsFundWitnessWithdrawRequest implements AlipayRequest<AlipayFincoreFunddsFundWitnessWithdrawResponse> {
 

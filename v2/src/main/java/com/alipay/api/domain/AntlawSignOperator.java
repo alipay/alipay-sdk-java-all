@@ -7,17 +7,23 @@ import com.alipay.api.internal.mapping.ApiField;
  * 法务中台签约者信息
  *
  * @author auto create
- * @since 1.0, 2019-12-26 14:30:13
+ * @since 1.0, 2026-11-25 15:18:54
  */
 public class AntlawSignOperator extends AlipayObject {
 
-	private static final long serialVersionUID = 8378928733755228894L;
+	private static final long serialVersionUID = 4114635736766433869L;
 
 	/**
 	 * 证件类型，包括IDENTIFY（身份证号），USCC（统一社会信用码）
 	 */
 	@ApiField("cert_type")
 	private String certType;
+
+	/**
+	 * 用于标记支付宝用户在应用下的唯一标识
+	 */
+	@ApiField("open_id")
+	private String openId;
 
 	/**
 	 * 签约人证件号，个人为身份证号，企业为统一社会信用编码
@@ -48,6 +54,13 @@ public class AntlawSignOperator extends AlipayObject {
 	}
 	public void setCertType(String certType) {
 		this.certType = certType;
+	}
+
+	public String getOpenId() {
+		return this.openId;
+	}
+	public void setOpenId(String openId) {
+		this.openId = openId;
 	}
 
 	public String getOperatorCertNo() {

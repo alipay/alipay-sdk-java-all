@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayEcoCmsCdataUploadResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1625387991179841485L;
+	private static final long serialVersionUID = 6598578963765681286L;
 
 	/** 
 	 * 投放消息ID

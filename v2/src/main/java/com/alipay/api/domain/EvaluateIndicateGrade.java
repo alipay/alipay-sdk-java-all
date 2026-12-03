@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class EvaluateIndicateGrade extends AlipayObject {
 
-	private static final long serialVersionUID = 2219546335929759865L;
+	private static final long serialVersionUID = 8127653356787522686L;
 
 	/**
 	 * 得分单位

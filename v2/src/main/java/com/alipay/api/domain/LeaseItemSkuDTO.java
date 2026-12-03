@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class LeaseItemSkuDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 1383171671887352541L;
+	private static final long serialVersionUID = 8284358953935827966L;
 
 	/**
 	 * 品牌方pid

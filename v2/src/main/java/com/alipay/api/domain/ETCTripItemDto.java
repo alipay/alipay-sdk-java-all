@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ETCTripItemDto extends AlipayObject {
 
-	private static final long serialVersionUID = 5349385164365493522L;
+	private static final long serialVersionUID = 3477942488874395884L;
 
 	/**
 	 * 高速收费站出口

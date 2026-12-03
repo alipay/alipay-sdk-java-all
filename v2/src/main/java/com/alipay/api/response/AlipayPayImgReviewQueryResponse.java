@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayPayImgReviewQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6655671657981213968L;
+	private static final long serialVersionUID = 4136487323637736153L;
 
 	/** 
 	 * 图片审核状态结果，

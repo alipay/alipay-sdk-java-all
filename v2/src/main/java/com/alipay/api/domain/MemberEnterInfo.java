@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MemberEnterInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7717925376358144122L;
+	private static final long serialVersionUID = 1555567242923382319L;
 
 	/**
 	 * 医生是否进入过会议室

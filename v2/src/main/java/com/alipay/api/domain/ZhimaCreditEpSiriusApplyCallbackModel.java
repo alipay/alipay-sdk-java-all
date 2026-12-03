@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ZhimaCreditEpSiriusApplyCallbackModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4761148442432664824L;
+	private static final long serialVersionUID = 1241576356759651589L;
 
 	/**
 	 * 申请单号

@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 学历认证结果
  *
  * @author auto create
- * @since 1.0, 2026-08-06 09:42:49
+ * @since 1.0, 2026-11-26 10:37:02
  */
 public class EduOcrResult extends AlipayObject {
 
-	private static final long serialVersionUID = 2472485681769791341L;
+	private static final long serialVersionUID = 6838948846937853631L;
 
 	/**
 	 * 出生年月日

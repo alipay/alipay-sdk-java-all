@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ConsumerNotifyIstd extends AlipayObject {
 
-	private static final long serialVersionUID = 5872969899184214238L;
+	private static final long serialVersionUID = 8449733666193125542L;
 
 	/**
 	 * 商品数量

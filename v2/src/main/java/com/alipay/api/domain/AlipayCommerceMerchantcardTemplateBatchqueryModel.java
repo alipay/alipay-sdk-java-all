@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 卡模版分页查询
  *
  * @author auto create
- * @since 1.0, 2026-11-06 15:49:08
+ * @since 1.0, 2026-11-27 23:52:51
  */
 public class AlipayCommerceMerchantcardTemplateBatchqueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6856451658738365654L;
+	private static final long serialVersionUID = 2392826325379338445L;
 
 	/**
 	 * 卡的归属appid
@@ -30,6 +30,12 @@ public class AlipayCommerceMerchantcardTemplateBatchqueryModel extends AlipayObj
 	 */
 	@ApiField("card_template_status")
 	private String cardTemplateStatus;
+
+	/**
+	 * 创建续时商品时，该字段需要传入TEMPLATE_AXF_RENEWAL
+	 */
+	@ApiField("card_template_type")
+	private String cardTemplateType;
 
 	/**
 	 * 卡类型。需要查询次卡周期付时不用传。查询金额卡必传AXF_MONEY_CARD
@@ -86,6 +92,13 @@ public class AlipayCommerceMerchantcardTemplateBatchqueryModel extends AlipayObj
 	}
 	public void setCardTemplateStatus(String cardTemplateStatus) {
 		this.cardTemplateStatus = cardTemplateStatus;
+	}
+
+	public String getCardTemplateType() {
+		return this.cardTemplateType;
+	}
+	public void setCardTemplateType(String cardTemplateType) {
+		this.cardTemplateType = cardTemplateType;
 	}
 
 	public String getCardType() {

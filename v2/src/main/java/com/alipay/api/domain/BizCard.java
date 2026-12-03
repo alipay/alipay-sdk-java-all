@@ -6,14 +6,14 @@ import com.alipay.api.AlipayObject;
 import com.alipay.api.internal.mapping.ApiField;
 
 /**
- * null
+ * 行业卡信息
  *
  * @author auto create
- * @since 1.0, 2026-08-19 15:02:52
+ * @since 1.0, 2026-05-19 10:56:35
  */
 public class BizCard extends AlipayObject {
 
-	private static final long serialVersionUID = 6811364688266431642L;
+	private static final long serialVersionUID = 7874464327118978112L;
 
 	/**
 	 * 卡生效日期

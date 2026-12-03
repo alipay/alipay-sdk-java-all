@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RainyComplexTypesTheten extends AlipayObject {
 
-	private static final long serialVersionUID = 7618146263228182546L;
+	private static final long serialVersionUID = 5668183826451476199L;
 
 	/**
 	 * 用于标记支付宝用户在应用下的唯一标识

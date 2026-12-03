@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.open.app.openid.openidtouid.batchquery request
  * 
  * @author auto create
- * @since 1.0, 2025-09-08 10:23:21
+ * @since 1.0, 2026-11-24 16:15:22
  */
 public class AlipayOpenAppOpenidOpenidtouidBatchqueryRequest implements AlipayRequest<AlipayOpenAppOpenidOpenidtouidBatchqueryResponse> {
 

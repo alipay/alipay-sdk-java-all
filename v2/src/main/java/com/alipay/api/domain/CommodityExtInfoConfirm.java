@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CommodityExtInfoConfirm extends AlipayObject {
 
-	private static final long serialVersionUID = 8137319459638935894L;
+	private static final long serialVersionUID = 8383656853634614573L;
 
 	/**
 	 * 城市上架结果 【 0：表示失败，  1：表示成功】

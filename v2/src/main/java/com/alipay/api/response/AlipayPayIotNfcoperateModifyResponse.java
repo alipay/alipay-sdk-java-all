@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayPayIotNfcoperateModifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4444566554657827988L;
+	private static final long serialVersionUID = 3487384586417591352L;
 
 	/** 
 	 * 操作成功的计划id

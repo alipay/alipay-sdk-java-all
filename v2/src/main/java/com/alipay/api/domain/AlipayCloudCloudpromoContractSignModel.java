@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCloudCloudpromoContractSignModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5155815634984618274L;
+	private static final long serialVersionUID = 5186632195983429599L;
 
 	/**
 	 * 业务机器id，用于埋点数据上报

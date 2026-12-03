@@ -6,14 +6,14 @@ import com.alipay.api.AlipayObject;
 import com.alipay.api.internal.mapping.ApiField;
 
 /**
- * null
+ * 充电省钱卡发放计划
  *
  * @author auto create
- * @since 1.0, 2026-08-19 15:02:52
+ * @since 1.0, 2026-05-19 10:57:02
  */
 public class BizGrantPlan extends AlipayObject {
 
-	private static final long serialVersionUID = 6628486649588235114L;
+	private static final long serialVersionUID = 8212194832363135134L;
 
 	/**
 	 * 商户品牌链接

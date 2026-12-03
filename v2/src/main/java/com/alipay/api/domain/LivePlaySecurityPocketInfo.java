@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class LivePlaySecurityPocketInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7121268772124654254L;
+	private static final long serialVersionUID = 8344783698449733764L;
 
 	/**
 	 * 商品描述内容

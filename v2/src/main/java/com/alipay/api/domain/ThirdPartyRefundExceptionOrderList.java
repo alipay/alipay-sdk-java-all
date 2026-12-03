@@ -11,11 +11,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 订单列表
  *
  * @author auto create
- * @since 1.0, 2026-09-15 10:47:56
+ * @since 1.0, 2026-11-23 16:17:58
  */
 public class ThirdPartyRefundExceptionOrderList extends AlipayObject {
 
-	private static final long serialVersionUID = 8233134392189883355L;
+	private static final long serialVersionUID = 1886796337299168513L;
 
 	/**
 	 * null

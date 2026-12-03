@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MerchantIndirectSmidVerifyResultRecord extends AlipayObject {
 
-	private static final long serialVersionUID = 6596351676831162146L;
+	private static final long serialVersionUID = 5392134464389993187L;
 
 	/**
 	 * org_id

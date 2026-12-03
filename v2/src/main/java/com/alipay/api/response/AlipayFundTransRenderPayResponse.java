@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.fund.trans.render.pay response.
  * 
  * @author auto create
- * @since 1.0, 2024-10-30 10:35:56
+ * @since 1.0, 2026-12-01 00:07:42
  */
 public class AlipayFundTransRenderPayResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5292933754413665879L;
+	private static final long serialVersionUID = 5268343867685526623L;
 
 	/** 
 	 * 场景码

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEcoFilePathQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2683293246647785698L;
+	private static final long serialVersionUID = 1182681166172867615L;
 
 	/**
 	 * 先计算文件md5值，在对该md5值进行base64编码

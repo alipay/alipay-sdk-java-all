@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayUserSafeboxRecordSaveModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8523678372344511722L;
+	private static final long serialVersionUID = 6485372277144471921L;
 
 	/**
 	 * 用钢铁匣公钥加密后的内容

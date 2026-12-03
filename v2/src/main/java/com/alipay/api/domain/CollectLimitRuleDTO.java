@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CollectLimitRuleDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 5739164562517925835L;
+	private static final long serialVersionUID = 4297852254157372611L;
 
 	/**
 	 * 1  就是一次

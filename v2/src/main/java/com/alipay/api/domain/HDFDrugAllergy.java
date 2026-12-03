@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class HDFDrugAllergy extends AlipayObject {
 
-	private static final long serialVersionUID = 4628463236437611762L;
+	private static final long serialVersionUID = 3833755531989189321L;
 
 	/**
 	 * 过敏描述

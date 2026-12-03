@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class DeployShift extends AlipayObject {
 
-	private static final long serialVersionUID = 8326975283687289226L;
+	private static final long serialVersionUID = 7243475811427681631L;
 
 	/**
 	 * null

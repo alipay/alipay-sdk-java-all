@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayCommerceOperationBrandsolutionMerchantactivityPauseModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8263836481478741733L;
+	private static final long serialVersionUID = 1465449629261814745L;
 
 	/**
 	 * 活动唯一标识

@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 权益账户订单查询
  *
  * @author auto create
- * @since 1.0, 2026-06-24 17:23:21
+ * @since 1.0, 2026-11-24 13:15:38
  */
 public class AlipayMarketingBenefitaccountOrderQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8838595339779571225L;
+	private static final long serialVersionUID = 2432835868613554849L;
 
 	/**
 	 * 权益账户id

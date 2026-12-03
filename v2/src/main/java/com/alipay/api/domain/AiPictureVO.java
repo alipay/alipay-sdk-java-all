@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AiPictureVO extends AlipayObject {
 
-	private static final long serialVersionUID = 7367733162234382751L;
+	private static final long serialVersionUID = 3213815397143855796L;
 
 	/**
 	 * 图片ID

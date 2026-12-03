@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlarmCompareRule extends AlipayObject {
 
-	private static final long serialVersionUID = 2435743837747117267L;
+	private static final long serialVersionUID = 8871485318515592753L;
 
 	/**
 	 * 比较操作类型

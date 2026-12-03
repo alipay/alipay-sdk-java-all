@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class WithholdingDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 1143874931315548429L;
+	private static final long serialVersionUID = 5835894794517953943L;
 
 	/**
 	 * 应扣时间

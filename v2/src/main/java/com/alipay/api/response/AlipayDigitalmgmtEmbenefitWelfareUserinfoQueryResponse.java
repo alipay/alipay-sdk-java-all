@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.digitalmgmt.embenefit.welfare.userinfo.query response.
  * 
  * @author auto create
- * @since 1.0, 2026-11-11 10:32:59
+ * @since 1.0, 2026-11-26 10:11:21
  */
 public class AlipayDigitalmgmtEmbenefitWelfareUserinfoQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3595923548783593932L;
+	private static final long serialVersionUID = 2383761868471753766L;
 
 	/** 
 	 * 登录人生日

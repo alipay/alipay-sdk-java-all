@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.fund.wallet.scene.sign response.
  * 
  * @author auto create
- * @since 1.0, 2026-01-23 15:02:43
+ * @since 1.0, 2026-12-01 00:07:44
  */
 public class AlipayFundWalletSceneSignResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1378616963569929736L;
+	private static final long serialVersionUID = 3658373586395626415L;
 
 	/** 
 	 * 资产id

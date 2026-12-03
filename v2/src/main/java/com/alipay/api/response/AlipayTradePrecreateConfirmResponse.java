@@ -18,7 +18,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayTradePrecreateConfirmResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2373152421849878188L;
+	private static final long serialVersionUID = 4429324231335679986L;
 
 	/** 
 	 * 收单模式

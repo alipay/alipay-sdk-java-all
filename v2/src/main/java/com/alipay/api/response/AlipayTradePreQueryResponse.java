@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.trade.pre.query response.
  * 
  * @author auto create
- * @since 1.0, 2026-09-21 10:32:55
+ * @since 1.0, 2026-11-25 16:09:00
  */
 public class AlipayTradePreQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7174786936816694842L;
+	private static final long serialVersionUID = 1812237551341674238L;
 
 	/** 
 	 * 卖家账号类型，1:单位、2:个人。

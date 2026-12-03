@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class UserPublicQueryResponse extends AlipayObject {
 
-	private static final long serialVersionUID = 3122219817557468843L;
+	private static final long serialVersionUID = 4585941747214389196L;
 
 	/**
 	 * 生活号授权到期时间

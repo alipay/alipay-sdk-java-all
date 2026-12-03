@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 支付可开票开票申请创建
  *
  * @author auto create
- * @since 1.0, 2026-11-09 13:50:16
+ * @since 1.0, 2026-12-01 14:23:26
  */
 public class AlipayCommerceEcIndustryinvoiceInvoiceapplyCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7377184731167373347L;
+	private static final long serialVersionUID = 5756189813837565661L;
 
 	/**
 	 * 附加要素列表
@@ -281,7 +281,7 @@ public class AlipayCommerceEcIndustryinvoiceInvoiceapplyCreateModel extends Alip
 	private String taxNo;
 
 	/**
-	 * 交易信息列表,当前仅支持单个交易,交易渠道仅支持支付宝-ALIPAY和加油卡-GAS_CARD
+	 * 交易信息列表，基础版交易渠道仅支持支付宝-ALIPAY和加油卡-GAS_CARD；旅客运输、不动产支持支付宝-ALIPAY
 	 */
 	@ApiListField("trade_list")
 	@ApiField("industry_invoice_trade_info")

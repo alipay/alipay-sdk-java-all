@@ -11,14 +11,14 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 获取已授权的保单地址列表
  *
  * @author auto create
- * @since 1.0, 2024-03-20 11:17:49
+ * @since 1.0, 2026-11-24 16:07:23
  */
 public class AlipayInsScenePolicyLinksAuthModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8825599139995736949L;
+	private static final long serialVersionUID = 3722321241424767895L;
 
 	/**
-	 * 登录用户id
+	 * 投被保人2088/用户id
 	 */
 	@ApiField("login_user_id")
 	private String loginUserId;

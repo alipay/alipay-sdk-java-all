@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEbppProdmodeProvcityQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3357642516658623511L;
+	private static final long serialVersionUID = 1444443619651618479L;
 
 	/**
 	 * 省市编号

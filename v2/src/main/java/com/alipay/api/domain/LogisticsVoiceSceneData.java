@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class LogisticsVoiceSceneData extends AlipayObject {
 
-	private static final long serialVersionUID = 8239589821877635282L;
+	private static final long serialVersionUID = 2827798223881867372L;
 
 	/**
 	 * 业务日期

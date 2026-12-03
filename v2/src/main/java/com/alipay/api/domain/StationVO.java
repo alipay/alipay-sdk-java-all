@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class StationVO extends AlipayObject {
 
-	private static final long serialVersionUID = 5373164989328164121L;
+	private static final long serialVersionUID = 1298847624852811612L;
 
 	/**
 	 * 跨线路的全局站点编码（换乘站不同线路同站编码一致）。

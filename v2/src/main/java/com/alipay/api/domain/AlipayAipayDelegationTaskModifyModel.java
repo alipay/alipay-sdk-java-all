@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 委托任务修改
  *
  * @author auto create
- * @since 1.0, 2026-09-07 14:27:52
+ * @since 1.0, 2026-12-01 10:38:02
  */
 public class AlipayAipayDelegationTaskModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4548581644991545339L;
+	private static final long serialVersionUID = 7647977618812826712L;
 
 	/**
 	 * 智能体id

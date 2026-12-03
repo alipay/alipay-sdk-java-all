@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class RecycleSkuPriceExtDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 3471363751747221864L;
+	private static final long serialVersionUID = 5144134961644251919L;
 
 	/**
 	 * 价格的个性化扩展列表

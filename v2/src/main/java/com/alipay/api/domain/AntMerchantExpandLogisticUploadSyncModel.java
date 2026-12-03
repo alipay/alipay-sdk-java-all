@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AntMerchantExpandLogisticUploadSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4721635565774733814L;
+	private static final long serialVersionUID = 1253391959666971682L;
 
 	/**
 	 * 回收场景上门取件后回传上门取件状态以及上门取件物流信息

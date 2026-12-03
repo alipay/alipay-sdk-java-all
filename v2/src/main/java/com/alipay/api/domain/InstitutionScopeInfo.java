@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class InstitutionScopeInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 2656237952965199266L;
+	private static final long serialVersionUID = 7887245324233117447L;
 
 	/**
 	 * 制度适用范围，支持配置全员、指定员工和指定部门

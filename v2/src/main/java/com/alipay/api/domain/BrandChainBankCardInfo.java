@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BrandChainBankCardInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7678878664432383286L;
+	private static final long serialVersionUID = 7217437645422221764L;
 
 	/**
 	 * 开户支行

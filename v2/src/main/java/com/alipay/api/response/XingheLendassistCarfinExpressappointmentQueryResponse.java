@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: xinghe.lendassist.carfin.expressappointment.query response.
  * 
  * @author auto create
- * @since 1.0, 2026-06-04 15:37:54
+ * @since 1.0, 2026-11-25 11:23:01
  */
 public class XingheLendassistCarfinExpressappointmentQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6135776675314313218L;
+	private static final long serialVersionUID = 5414656329975616927L;
 
 	/** 
 	 * 预约时间列表

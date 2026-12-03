@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayEbppIndustryRentAccfundQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8297993816615482951L;
+	private static final long serialVersionUID = 6253759828875229895L;
 
 	/** 
 	 * 公积金付总金额，单位(分)

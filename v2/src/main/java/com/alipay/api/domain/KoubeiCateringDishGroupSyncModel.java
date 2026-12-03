@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class KoubeiCateringDishGroupSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2764855887855972578L;
+	private static final long serialVersionUID = 4315841357938766159L;
 
 	/**
 	 * 口碑菜品套餐项目组

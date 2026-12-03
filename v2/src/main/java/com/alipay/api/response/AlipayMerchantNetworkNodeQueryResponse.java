@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayMerchantNetworkNodeQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8197927951847147816L;
+	private static final long serialVersionUID = 7452845664893464119L;
 
 	/** 
 	 * 商家创建节点时需要携带的业务信息（比如地址）

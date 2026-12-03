@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOpenMiniPoiShowstatusModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4384419458517884971L;
+	private static final long serialVersionUID = 6652341657987396924L;
 
 	/**
 	 * poi id，地理位置标记信息

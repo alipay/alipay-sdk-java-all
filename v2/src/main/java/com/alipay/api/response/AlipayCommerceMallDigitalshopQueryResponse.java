@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceMallDigitalshopQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7776891622528359252L;
+	private static final long serialVersionUID = 1889154898819472936L;
 
 	/** 
 	 * 商圈下数字化门店信息列表

@@ -11,11 +11,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.ins.scene.policy.links.auth response.
  * 
  * @author auto create
- * @since 1.0, 2026-11-18 16:53:01
+ * @since 1.0, 2026-11-24 16:13:01
  */
 public class AlipayInsScenePolicyLinksAuthResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2869577565533567941L;
+	private static final long serialVersionUID = 8471812179251868674L;
 
 	/** 
 	 * 保单链接列表

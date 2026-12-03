@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CancelInfoDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 1835882772933895639L;
+	private static final long serialVersionUID = 4372559879516251356L;
 
 	/**
 	 * 取消类型,PAY_FAILED-未支付（超时关闭）

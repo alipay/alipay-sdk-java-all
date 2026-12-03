@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class VenueConfigModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4717619124293914315L;
+	private static final long serialVersionUID = 8432582625563717838L;
 
 	/**
 	 * 最多可容纳签到的人数

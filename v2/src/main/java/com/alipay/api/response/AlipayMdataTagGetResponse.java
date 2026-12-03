@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayMdataTagGetResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6321529825121826212L;
+	private static final long serialVersionUID = 4484922378279781439L;
 
 	/** 
 	 * 查询到的标签值, JSON字符串

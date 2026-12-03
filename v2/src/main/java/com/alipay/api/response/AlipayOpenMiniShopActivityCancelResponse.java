@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenMiniShopActivityCancelResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4693658146774535292L;
+	private static final long serialVersionUID = 3257188434344672514L;
 
 	/** 
 	 * 返回传入的业务处理流水号

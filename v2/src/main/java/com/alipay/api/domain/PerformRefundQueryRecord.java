@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PerformRefundQueryRecord extends AlipayObject {
 
-	private static final long serialVersionUID = 8126461127151661285L;
+	private static final long serialVersionUID = 4196789757442735379L;
 
 	/**
 	 * 退款金额

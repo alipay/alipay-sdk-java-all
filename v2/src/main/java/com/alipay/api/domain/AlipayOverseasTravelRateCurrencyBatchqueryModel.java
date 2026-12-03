@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOverseasTravelRateCurrencyBatchqueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6787231823963354356L;
+	private static final long serialVersionUID = 6532919346665512523L;
 
 	/**
 	 * 业务类型:

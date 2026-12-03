@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayCommerceAcommunicationCrowdMatchModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2443634564133718999L;
+	private static final long serialVersionUID = 5272787144815326974L;
 
 	/**
 	 * 运营商行业定义的人群ID，运营商行业给出

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceEcRecyclinginvoiceBatchdepositApplyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8727725926577145421L;
+	private static final long serialVersionUID = 1537128532933914439L;
 
 	/** 
 	 * 批次请款单ID

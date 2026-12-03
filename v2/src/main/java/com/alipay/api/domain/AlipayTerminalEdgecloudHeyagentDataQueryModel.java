@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayTerminalEdgecloudHeyagentDataQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6293532994188184267L;
+	private static final long serialVersionUID = 6634296748871434613L;
 
 	/**
 	 * 本次绘话的ID

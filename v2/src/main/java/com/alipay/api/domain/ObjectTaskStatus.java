@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ObjectTaskStatus extends AlipayObject {
 
-	private static final long serialVersionUID = 6252747227314583596L;
+	private static final long serialVersionUID = 5288343814559157538L;
 
 	/**
 	 * 对象放入的篮子编号

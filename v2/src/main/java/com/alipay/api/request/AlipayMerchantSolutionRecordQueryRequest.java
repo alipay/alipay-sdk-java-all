@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.merchant.solution.record.query request
  * 
  * @author auto create
- * @since 1.0, 2026-08-21 14:13:37
+ * @since 1.0, 2026-11-30 14:07:57
  */
 public class AlipayMerchantSolutionRecordQueryRequest implements AlipayRequest<AlipayMerchantSolutionRecordQueryResponse> {
 

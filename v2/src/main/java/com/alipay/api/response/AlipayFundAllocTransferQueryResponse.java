@@ -9,11 +9,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.fund.alloc.transfer.query response.
  * 
  * @author auto create
- * @since 1.0, 2025-04-07 17:12:29
+ * @since 1.0, 2026-12-01 00:07:36
  */
 public class AlipayFundAllocTransferQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3642574398262425594L;
+	private static final long serialVersionUID = 7744359397537978183L;
 
 	/** 
 	 * 分佣的转账时间

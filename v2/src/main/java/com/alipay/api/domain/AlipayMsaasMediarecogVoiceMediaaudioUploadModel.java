@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayMsaasMediarecogVoiceMediaaudioUploadModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1872415124218216845L;
+	private static final long serialVersionUID = 8275148516295729237L;
 
 	/**
 	 * base64编码的声音数据

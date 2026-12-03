@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayUserAntpaasAddtesttagModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4212176628915591179L;
+	private static final long serialVersionUID = 4452132456494742484L;
 
 	/**
 	 * 支付宝账户id

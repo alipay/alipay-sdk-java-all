@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DmActivityShopData extends AlipayObject {
 
-	private static final long serialVersionUID = 7646386181928637636L;
+	private static final long serialVersionUID = 6774293762524821116L;
 
 	/**
 	 * 数据创建时间戳

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AntMerchantExpandApprecommendAvailableQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7574938633478393378L;
+	private static final long serialVersionUID = 7896934172137626758L;
 
 	/**
 	 * 页码

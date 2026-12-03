@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class OrderAmountInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7568573413295665912L;
+	private static final long serialVersionUID = 4727448926368668578L;
 
 	/**
 	 * 优惠后总金额（支付金额）=订单总金额 - 优惠后总金额 =ItemVO 中优惠总计金额，单位：元，精确到小数点后两位。

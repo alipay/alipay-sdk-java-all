@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BenefitAccountFundBudgetInfoDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 5387761295984181895L;
+	private static final long serialVersionUID = 7528683614875769932L;
 
 	/**
 	 * 退回预算，实际可能未退资金，单位：元

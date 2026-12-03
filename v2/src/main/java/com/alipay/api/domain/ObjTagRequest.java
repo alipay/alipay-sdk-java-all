@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class ObjTagRequest extends AlipayObject {
 
-	private static final long serialVersionUID = 3563653983996687979L;
+	private static final long serialVersionUID = 6727279417463287146L;
 
 	/**
 	 * 股票代码列表，限制条数100个以内

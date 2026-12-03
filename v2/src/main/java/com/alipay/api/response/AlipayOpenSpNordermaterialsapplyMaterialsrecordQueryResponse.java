@@ -8,11 +8,23 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.open.sp.nordermaterialsapply.materialsrecord.query response.
  * 
  * @author auto create
- * @since 1.0, 2026-11-11 17:45:28
+ * @since 1.0, 2026-11-23 14:47:57
  */
 public class AlipayOpenSpNordermaterialsapplyMaterialsrecordQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3385593683571219475L;
+	private static final long serialVersionUID = 3328376331857427773L;
+
+	/** 
+	 * 门店提报失败原因，仅当leads_status为REJECTED或FAILED时返回，其他状态为空
+	 */
+	@ApiField("leads_fail_reason")
+	private String leadsFailReason;
+
+	/** 
+	 * 门店提报状态
+	 */
+	@ApiField("leads_status")
+	private String leadsStatus;
 
 	/** 
 	 * 铺设记录ID
@@ -39,10 +51,24 @@ public class AlipayOpenSpNordermaterialsapplyMaterialsrecordQueryResponse extend
 	private String shopBizId;
 
 	/** 
-	 * 审核状态
+	 * 仅表示视频审核结果，不含门店提报状态
 	 */
 	@ApiField("status")
 	private String status;
+
+	public void setLeadsFailReason(String leadsFailReason) {
+		this.leadsFailReason = leadsFailReason;
+	}
+	public String getLeadsFailReason( ) {
+		return this.leadsFailReason;
+	}
+
+	public void setLeadsStatus(String leadsStatus) {
+		this.leadsStatus = leadsStatus;
+	}
+	public String getLeadsStatus( ) {
+		return this.leadsStatus;
+	}
 
 	public void setRecordId(String recordId) {
 		this.recordId = recordId;

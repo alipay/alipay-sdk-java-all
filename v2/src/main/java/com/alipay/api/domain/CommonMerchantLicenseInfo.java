@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class CommonMerchantLicenseInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 3389344219595622383L;
+	private static final long serialVersionUID = 6742418828617468545L;
 
 	/**
 	 * 经营范围

@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SettleDetailResponse extends AlipayObject {
 
-	private static final long serialVersionUID = 5111459512741284999L;
+	private static final long serialVersionUID = 7311575715751123637L;
 
 	/**
 	 * 分账金额

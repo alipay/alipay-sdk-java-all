@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayPayAppSmartwearStatusQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3676191148643268483L;
+	private static final long serialVersionUID = 4527931313159542673L;
 
 	/**
 	 * 设备型号

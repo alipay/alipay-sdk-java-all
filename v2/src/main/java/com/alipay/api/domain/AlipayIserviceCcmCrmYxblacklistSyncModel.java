@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayIserviceCcmCrmYxblacklistSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2733465276226852527L;
+	private static final long serialVersionUID = 6265281878272314466L;
 
 	/**
 	 * 黑名单的备注信息

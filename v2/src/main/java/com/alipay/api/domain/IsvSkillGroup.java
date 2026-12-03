@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class IsvSkillGroup extends AlipayObject {
 
-	private static final long serialVersionUID = 3558969226542835338L;
+	private static final long serialVersionUID = 7855866658238582345L;
 
 	/**
 	 * isv定义的热线技能组id

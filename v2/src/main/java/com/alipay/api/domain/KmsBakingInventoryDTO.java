@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class KmsBakingInventoryDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 7199991544291597259L;
+	private static final long serialVersionUID = 4113776311369995975L;
 
 	/**
 	 * 累计库存；本字段不能为负数

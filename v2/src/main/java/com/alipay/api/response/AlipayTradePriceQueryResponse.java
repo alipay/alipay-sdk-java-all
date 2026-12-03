@@ -11,11 +11,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.trade.price.query response.
  * 
  * @author auto create
- * @since 1.0, 2026-11-20 11:58:16
+ * @since 1.0, 2026-12-01 14:13:04
  */
 public class AlipayTradePriceQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7498474213125461419L;
+	private static final long serialVersionUID = 3185112122358259494L;
 
 	/** 
 	 * 该价格实例是否可用

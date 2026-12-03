@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class KoubeiMarketingDataBizadviserMyddsreportQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4697665568328473941L;
+	private static final long serialVersionUID = 6341343396175212426L;
 
 	/** 
 	 * result是一个所有结果集合的json串。

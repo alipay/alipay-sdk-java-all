@@ -11,11 +11,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.overseas.tax.taxdata.evaluate response.
  * 
  * @author auto create
- * @since 1.0, 2025-11-19 11:12:41
+ * @since 1.0, 2026-11-30 14:51:29
  */
 public class AlipayOverseasTaxTaxdataEvaluateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4391442359165826566L;
+	private static final long serialVersionUID = 6341981775223833119L;
 
 	/** 
 	 * 收款人对象

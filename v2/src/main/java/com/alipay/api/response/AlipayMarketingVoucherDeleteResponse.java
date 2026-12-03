@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayMarketingVoucherDeleteResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3648715823325582742L;
+	private static final long serialVersionUID = 7646639223615872281L;
 
 	/** 
 	 * 本张券的原始面额，单位元

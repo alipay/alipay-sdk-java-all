@@ -11,11 +11,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.fund.trans.multistep.query response.
  * 
  * @author auto create
- * @since 1.0, 2024-10-30 10:34:57
+ * @since 1.0, 2026-12-01 00:07:41
  */
 public class AlipayFundTransMultistepQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7797474962223877618L;
+	private static final long serialVersionUID = 2769149177742279915L;
 
 	/** 
 	 * 订单明细

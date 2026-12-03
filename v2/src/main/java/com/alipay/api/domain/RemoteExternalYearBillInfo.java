@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class RemoteExternalYearBillInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4361929779579982476L;
+	private static final long serialVersionUID = 3341738369883755152L;
 
 	/**
 	 * 账单明细

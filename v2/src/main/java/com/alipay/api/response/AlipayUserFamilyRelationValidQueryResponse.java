@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayUserFamilyRelationValidQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3191159224997151593L;
+	private static final long serialVersionUID = 3355651565897736123L;
 
 	/** 
 	 * 是否加入过家庭

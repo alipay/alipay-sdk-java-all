@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceMedicalFractalRagsearchQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3412963917963923229L;
+	private static final long serialVersionUID = 5734565434918774713L;
 
 	/**
 	 * 通行证code

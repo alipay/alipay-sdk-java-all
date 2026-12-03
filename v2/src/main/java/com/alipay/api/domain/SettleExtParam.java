@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SettleExtParam extends AlipayObject {
 
-	private static final long serialVersionUID = 6715755851978212538L;
+	private static final long serialVersionUID = 2664865782276763446L;
 
 	/**
 	 * 本笔交易的分账操作是否已完结，可传入的值：true/false。 如果指定完结分账，则本次分账处理完成后会把该笔交易的剩余冻结金额全额解冻；

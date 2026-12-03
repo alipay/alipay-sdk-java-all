@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AnttechBlockchainDefinDataserviceOcrSubmitModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4457293798555633456L;
+	private static final long serialVersionUID = 6315471225913491232L;
 
 	/**
 	 * base64编码的业务参数

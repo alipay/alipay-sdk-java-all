@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class HomedoctorModifyProgressInfoDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 6814846644783539153L;
+	private static final long serialVersionUID = 4825626929999969382L;
 
 	/**
 	 * 转签后医生ID，签约后分配模式不传

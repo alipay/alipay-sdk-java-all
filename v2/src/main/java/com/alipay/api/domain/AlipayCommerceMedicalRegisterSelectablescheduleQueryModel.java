@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 查询医生可选预约信息
  *
  * @author auto create
- * @since 1.0, 2026-11-17 11:17:59
+ * @since 1.0, 2026-11-30 15:47:58
  */
 public class AlipayCommerceMedicalRegisterSelectablescheduleQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7648698433617483496L;
+	private static final long serialVersionUID = 5319943594372946974L;
 
 	/**
 	 * 机构智能体id

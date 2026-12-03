@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceHousingApartmentRentalQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8865817883324596419L;
+	private static final long serialVersionUID = 2245143724175321928L;
 
 	/**
 	 * 公寓房源id

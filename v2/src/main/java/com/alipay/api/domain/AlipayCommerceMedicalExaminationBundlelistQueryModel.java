@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceMedicalExaminationBundlelistQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7517524225771877961L;
+	private static final long serialVersionUID = 5559883685158813586L;
 
 	/**
 	 * 标签编码(对应是检查类型或者检验类型)

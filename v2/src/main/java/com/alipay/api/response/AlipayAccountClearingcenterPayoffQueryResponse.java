@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayAccountClearingcenterPayoffQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5661281372644823289L;
+	private static final long serialVersionUID = 3797951249622519543L;
 
 	/** 
 	 * 待解付登记薄列表

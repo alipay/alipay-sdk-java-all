@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayOpenPublicOdpsCrowdSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6818881593518992279L;
+	private static final long serialVersionUID = 3357594288987188529L;
 
 	/**
 	 * 人群来源渠道

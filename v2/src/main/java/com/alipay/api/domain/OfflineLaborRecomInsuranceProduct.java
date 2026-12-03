@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class OfflineLaborRecomInsuranceProduct extends AlipayObject {
 
-	private static final long serialVersionUID = 3449119285356974291L;
+	private static final long serialVersionUID = 2277447174173743399L;
 
 	/**
 	 * 保司ID

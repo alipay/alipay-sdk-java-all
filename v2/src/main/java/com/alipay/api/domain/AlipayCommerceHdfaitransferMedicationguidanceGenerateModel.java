@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayCommerceHdfaitransferMedicationguidanceGenerateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4492964449758788438L;
+	private static final long serialVersionUID = 1813647794853813119L;
 
 	/**
 	 * 年龄

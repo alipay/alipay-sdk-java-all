@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceCityfacilitatorIotbspFwjnfcBindModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7115643515541924912L;
+	private static final long serialVersionUID = 8414684249349452233L;
 
 	/**
 	 * NFC模块SN

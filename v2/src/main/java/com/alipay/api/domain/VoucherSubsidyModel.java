@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class VoucherSubsidyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8715768782619726376L;
+	private static final long serialVersionUID = 1575178253499412813L;
 
 	/**
 	 * 该张券适用的银行机构，供信用卡分期组装参数时使用

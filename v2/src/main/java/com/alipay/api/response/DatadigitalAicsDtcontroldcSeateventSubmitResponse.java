@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class DatadigitalAicsDtcontroldcSeateventSubmitResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1376236365221469375L;
+	private static final long serialVersionUID = 7159479475183399796L;
 
 	
 

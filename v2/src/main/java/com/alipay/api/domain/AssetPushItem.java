@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * null
  *
  * @author auto create
- * @since 1.0, 2026-11-19 15:18:00
+ * @since 1.0, 2026-11-26 16:13:01
  */
 public class AssetPushItem extends AlipayObject {
 
-	private static final long serialVersionUID = 2264536657355833127L;
+	private static final long serialVersionUID = 6887255298323986912L;
 
 	/**
 	 * null

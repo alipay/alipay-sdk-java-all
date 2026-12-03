@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RiskStrategy extends AlipayObject {
 
-	private static final long serialVersionUID = 1464571524568549374L;
+	private static final long serialVersionUID = 5417682151539722685L;
 
 	/**
 	 * 是否有详情

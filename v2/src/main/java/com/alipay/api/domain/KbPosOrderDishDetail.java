@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class KbPosOrderDishDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 5451567367121144624L;
+	private static final long serialVersionUID = 7167945419771981666L;
 
 	/**
 	 * 改价（单价），以元为单位，精度到分

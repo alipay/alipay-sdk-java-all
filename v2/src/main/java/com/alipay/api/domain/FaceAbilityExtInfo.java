@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class FaceAbilityExtInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7698273388391372437L;
+	private static final long serialVersionUID = 4331419185827824778L;
 
 	/**
 	 * 已不支持

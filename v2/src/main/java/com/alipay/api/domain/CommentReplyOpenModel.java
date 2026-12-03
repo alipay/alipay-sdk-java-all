@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CommentReplyOpenModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5124159835213651761L;
+	private static final long serialVersionUID = 4495416794596722354L;
 
 	/**
 	 * 回复内容，最多500字，不区分中英文

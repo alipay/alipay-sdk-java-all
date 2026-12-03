@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.trade.credit.goods.confirm request
  * 
  * @author auto create
- * @since 1.0, 2025-09-30 17:12:40
+ * @since 1.0, 2026-11-26 19:37:57
  */
 public class AlipayTradeCreditGoodsConfirmRequest implements AlipayRequest<AlipayTradeCreditGoodsConfirmResponse> {
 

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceYuntaskWhiteuserDeleteModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4559743438725361126L;
+	private static final long serialVersionUID = 4765876192868666827L;
 
 	/**
 	 * 操作人open id

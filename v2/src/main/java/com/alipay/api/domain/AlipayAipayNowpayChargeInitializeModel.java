@@ -10,17 +10,23 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 初始化收费配置
  *
  * @author auto create
- * @since 1.0, 2026-11-12 20:52:37
+ * @since 1.0, 2026-11-25 05:02:56
  */
 public class AlipayAipayNowpayChargeInitializeModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2851144823964447562L;
+	private static final long serialVersionUID = 4695145649987576461L;
 
 	/**
 	 * 配置完成返回平台地址
 	 */
 	@ApiField("callback_url")
 	private String callbackUrl;
+
+	/**
+	 * 商品是否开启抽佣,不传默认不开启
+	 */
+	@ApiField("commission_enabled")
+	private Boolean commissionEnabled;
 
 	/**
 	 * 商品所有者标识
@@ -64,6 +70,13 @@ public class AlipayAipayNowpayChargeInitializeModel extends AlipayObject {
 	}
 	public void setCallbackUrl(String callbackUrl) {
 		this.callbackUrl = callbackUrl;
+	}
+
+	public Boolean getCommissionEnabled() {
+		return this.commissionEnabled;
+	}
+	public void setCommissionEnabled(Boolean commissionEnabled) {
+		this.commissionEnabled = commissionEnabled;
 	}
 
 	public String getExternalOwnerId() {

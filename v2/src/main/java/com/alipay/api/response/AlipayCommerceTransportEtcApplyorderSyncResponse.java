@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.transport.etc.applyorder.sync response.
  * 
  * @author auto create
- * @since 1.0, 2026-04-02 17:02:44
+ * @since 1.0, 2026-12-01 00:05:26
  */
 public class AlipayCommerceTransportEtcApplyorderSyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1596157957888269787L;
+	private static final long serialVersionUID = 5353397595886284116L;
 
 	/** 
 	 * SUCCESS：成功； {FAIL}:{失败原因}

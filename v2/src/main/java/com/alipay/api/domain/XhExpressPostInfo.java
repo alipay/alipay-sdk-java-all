@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class XhExpressPostInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4621156324987464545L;
+	private static final long serialVersionUID = 2672182637361279387L;
 
 	/**
 	 * 详细的邮寄地址

@@ -11,7 +11,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: anttech.oceanbase.obglobal.customercheck.query request
  * 
  * @author auto create
- * @since 1.0, 2026-11-17 22:03:00
+ * @since 1.0, 2026-12-02 17:53:04
  */
 public class AnttechOceanbaseObglobalCustomercheckQueryRequest implements AlipayRequest<AnttechOceanbaseObglobalCustomercheckQueryResponse> {
 

@@ -9,11 +9,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.transport.etcenterprise.vehicle.query response.
  * 
  * @author auto create
- * @since 1.0, 2025-07-04 14:17:33
+ * @since 1.0, 2026-12-01 00:05:29
  */
 public class AlipayCommerceTransportEtcenterpriseVehicleQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2392754124672261455L;
+	private static final long serialVersionUID = 6572218442633313377L;
 
 	/** 
 	 * 支付宝etc平台扣款协议号

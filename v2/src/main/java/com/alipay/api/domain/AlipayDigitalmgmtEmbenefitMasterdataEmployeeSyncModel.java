@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 员工信息同步
  *
  * @author auto create
- * @since 1.0, 2026-11-11 10:32:59
+ * @since 1.0, 2026-11-25 21:20:20
  */
 public class AlipayDigitalmgmtEmbenefitMasterdataEmployeeSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6597873341332739786L;
+	private static final long serialVersionUID = 4412259767121432589L;
 
 	/**
 	 * 支付宝的openId

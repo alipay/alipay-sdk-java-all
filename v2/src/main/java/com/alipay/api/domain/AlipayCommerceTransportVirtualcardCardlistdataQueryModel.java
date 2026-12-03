@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 虚拟卡通用数据查询
  *
  * @author auto create
- * @since 1.0, 2025-08-04 17:01:51
+ * @since 1.0, 2026-11-25 15:30:47
  */
 public class AlipayCommerceTransportVirtualcardCardlistdataQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7694969491411321717L;
+	private static final long serialVersionUID = 8812232446334575599L;
 
 	/**
 	 * 用于标记支付宝用户在应用下的唯一标识

@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenIotmbsCollectionfaceSyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7859635395317413972L;
+	private static final long serialVersionUID = 1633472453716273862L;
 
 	
 

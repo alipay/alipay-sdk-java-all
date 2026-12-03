@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayUserSafeboxAgreementSignModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2836569813847297744L;
+	private static final long serialVersionUID = 4266286382233385834L;
 
 	/**
 	 * 用户（UserId）在应用（AppId）下的唯一用户标识

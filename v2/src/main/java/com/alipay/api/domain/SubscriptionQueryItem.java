@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 订阅查询场景下项目列表
  *
  * @author auto create
- * @since 1.0, 2026-10-12 17:06:58
+ * @since 1.0, 2026-12-01 13:22:10
  */
 public class SubscriptionQueryItem extends AlipayObject {
 
-	private static final long serialVersionUID = 5574237412931169514L;
+	private static final long serialVersionUID = 2161783553985781646L;
 
 	/**
 	 * 续费模式代表用户后续续费的支付方式，只在订阅的聚合收银模式下才会返回该字段
@@ -44,6 +44,18 @@ public class SubscriptionQueryItem extends AlipayObject {
 	private String itemId;
 
 	/**
+	 * 订阅项周期截止时间
+	 */
+	@ApiField("period_end")
+	private String periodEnd;
+
+	/**
+	 * 订阅项周期开始时间
+	 */
+	@ApiField("period_start")
+	private String periodStart;
+
+	/**
 	 * 商品价格模型
 	 */
 	@ApiField("price")
@@ -54,6 +66,12 @@ public class SubscriptionQueryItem extends AlipayObject {
 	 */
 	@ApiField("quantity")
 	private Long quantity;
+
+	/**
+	 * 叠加状态
+	 */
+	@ApiField("status")
+	private String status;
 
 	public String getChargeMode() {
 		return this.chargeMode;
@@ -90,6 +108,20 @@ public class SubscriptionQueryItem extends AlipayObject {
 		this.itemId = itemId;
 	}
 
+	public String getPeriodEnd() {
+		return this.periodEnd;
+	}
+	public void setPeriodEnd(String periodEnd) {
+		this.periodEnd = periodEnd;
+	}
+
+	public String getPeriodStart() {
+		return this.periodStart;
+	}
+	public void setPeriodStart(String periodStart) {
+		this.periodStart = periodStart;
+	}
+
 	public NexusPayPrice getPrice() {
 		return this.price;
 	}
@@ -102,6 +134,13 @@ public class SubscriptionQueryItem extends AlipayObject {
 	}
 	public void setQuantity(Long quantity) {
 		this.quantity = quantity;
+	}
+
+	public String getStatus() {
+		return this.status;
+	}
+	public void setStatus(String status) {
+		this.status = status;
 	}
 
 }

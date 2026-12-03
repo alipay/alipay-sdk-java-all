@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayFundFlexiblestaffingInsureConsultResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3733518651385383792L;
+	private static final long serialVersionUID = 1174534742931816682L;
 
 	/** 
 	 * 推荐的产品方案列表

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PoCumAccruedBalanceAmtDetailDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 1717479144515242685L;
+	private static final long serialVersionUID = 4195593186312498888L;
 
 	/**
 	 * 累计预提金额

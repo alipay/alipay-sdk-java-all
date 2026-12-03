@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AntLinkeAlcollectioncenterPreviewurlQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5859997269937126988L;
+	private static final long serialVersionUID = 8275577166698638546L;
 
 	/**
 	 * 查询案件下的函件预览链接

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayFundExpandindirectImageUploadResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3796928464223352923L;
+	private static final long serialVersionUID = 6243291365595195293L;
 
 	/** 
 	 * 文件在平台上传的标识，比如oss的key

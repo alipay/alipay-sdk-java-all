@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipaySecurityProdCyftestGreyQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6278882871557622231L;
+	private static final long serialVersionUID = 2628955255694738479L;
 
 	/**
 	 * asdf

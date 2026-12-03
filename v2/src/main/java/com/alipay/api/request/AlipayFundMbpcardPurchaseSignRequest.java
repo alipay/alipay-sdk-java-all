@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.fund.mbpcard.purchase.sign request
  * 
  * @author auto create
- * @since 1.0, 2023-10-25 17:56:49
+ * @since 1.0, 2026-12-01 00:07:41
  */
 public class AlipayFundMbpcardPurchaseSignRequest implements AlipayRequest<AlipayFundMbpcardPurchaseSignResponse> {
 

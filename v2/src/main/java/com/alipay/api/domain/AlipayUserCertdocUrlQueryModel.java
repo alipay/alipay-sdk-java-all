@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayUserCertdocUrlQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2493416514461444183L;
+	private static final long serialVersionUID = 7429517749934667295L;
 
 	/**
 	 * 业务类型。向支付宝证件夹PD申请。

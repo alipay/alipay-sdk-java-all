@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MerchantInvoiceUKDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 6118399611631814537L;
+	private static final long serialVersionUID = 3355424487715791625L;
 
 	/**
 	 * 发票代码

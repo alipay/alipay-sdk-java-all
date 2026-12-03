@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class TuitionBankAccountDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 8123279373262127995L;
+	private static final long serialVersionUID = 1145891538544389986L;
 
 	/**
 	 * 银行收款账号

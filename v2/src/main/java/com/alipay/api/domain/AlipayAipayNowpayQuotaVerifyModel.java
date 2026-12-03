@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayAipayNowpayQuotaVerifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1768688992916935539L;
+	private static final long serialVersionUID = 6182593541167977986L;
 
 	/**
 	 * COUNT 默认 1；POINT 为正整数，，单位次数或积分

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenIotmbsIsvhotelCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2546118824779391298L;
+	private static final long serialVersionUID = 4573663141858482633L;
 
 	/** 
 	 * project_id+需要编辑的酒店id

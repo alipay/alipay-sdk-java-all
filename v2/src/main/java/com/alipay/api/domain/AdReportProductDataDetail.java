@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * null
  *
  * @author auto create
- * @since 1.0, 2026-10-23 09:53:00
+ * @since 1.0, 2026-11-30 16:16:40
  */
 public class AdReportProductDataDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 8821885185566365924L;
+	private static final long serialVersionUID = 6632111811721287857L;
 
 	/**
 	 * 消耗/转化量(单位:元)

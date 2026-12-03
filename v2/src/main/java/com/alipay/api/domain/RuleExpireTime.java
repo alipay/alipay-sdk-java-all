@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RuleExpireTime extends AlipayObject {
 
-	private static final long serialVersionUID = 4187448933337358682L;
+	private static final long serialVersionUID = 1522868678139735818L;
 
 	/**
 	 * 规则生效时间，当过期标识选true时必传

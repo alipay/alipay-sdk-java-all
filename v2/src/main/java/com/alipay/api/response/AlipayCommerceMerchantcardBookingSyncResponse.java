@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceMerchantcardBookingSyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3256648499348186716L;
+	private static final long serialVersionUID = 6491583161313915116L;
 
 	/** 
 	 * 预约单id

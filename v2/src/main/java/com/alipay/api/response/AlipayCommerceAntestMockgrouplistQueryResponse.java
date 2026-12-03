@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceAntestMockgrouplistQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1743866467496179964L;
+	private static final long serialVersionUID = 7348787638317988553L;
 
 	/** 
 	 * 挡板集列表

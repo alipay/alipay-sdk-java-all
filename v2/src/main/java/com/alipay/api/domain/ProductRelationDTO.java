@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * null
  *
  * @author auto create
- * @since 1.0, 2026-11-06 16:56:26
+ * @since 1.0, 2026-11-24 16:53:01
  */
 public class ProductRelationDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 4682691893643522974L;
+	private static final long serialVersionUID = 6497981791412289417L;
 
 	/**
 	 * BANNER挂件

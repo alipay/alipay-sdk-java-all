@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.commerce.transport.parking.feedback.sync request
  * 
  * @author auto create
- * @since 1.0, 2025-12-30 10:05:41
+ * @since 1.0, 2026-11-23 20:08:01
  */
 public class AlipayCommerceTransportParkingFeedbackSyncRequest implements AlipayRequest<AlipayCommerceTransportParkingFeedbackSyncResponse> {
 

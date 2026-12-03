@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class FoodItem extends AlipayObject {
 
-	private static final long serialVersionUID = 5353777993852742429L;
+	private static final long serialVersionUID = 3236936516442128588L;
 
 	/**
 	 * 该项热量 kcal

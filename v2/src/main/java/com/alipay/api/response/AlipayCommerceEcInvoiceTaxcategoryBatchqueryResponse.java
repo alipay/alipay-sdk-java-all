@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceEcInvoiceTaxcategoryBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1166526621824978489L;
+	private static final long serialVersionUID = 4547769428431346712L;
 
 	/** 
 	 * 税收分类编码列表

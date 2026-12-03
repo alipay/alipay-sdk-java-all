@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 价格创建
  *
  * @author auto create
- * @since 1.0, 2026-11-20 12:00:39
+ * @since 1.0, 2026-12-01 14:13:05
  */
 public class AlipayTradePriceCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2433685425317376762L;
+	private static final long serialVersionUID = 8367769335299269847L;
 
 	/**
 	 * 自定义单价，当 unit_amount 为空时必选
@@ -55,6 +55,12 @@ public class AlipayTradePriceCreateModel extends AlipayObject {
 	 */
 	@ApiField("recurring")
 	private RecurringConfig recurring;
+
+	/**
+	 * 二级商户ID
+	 */
+	@ApiField("smid")
+	private String smid;
 
 	/**
 	 * 单位金额，单位：分
@@ -109,6 +115,13 @@ public class AlipayTradePriceCreateModel extends AlipayObject {
 	}
 	public void setRecurring(RecurringConfig recurring) {
 		this.recurring = recurring;
+	}
+
+	public String getSmid() {
+		return this.smid;
+	}
+	public void setSmid(String smid) {
+		this.smid = smid;
 	}
 
 	public Long getUnitAmount() {

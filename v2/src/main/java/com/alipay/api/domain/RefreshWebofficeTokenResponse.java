@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RefreshWebofficeTokenResponse extends AlipayObject {
 
-	private static final long serialVersionUID = 7279159811756937824L;
+	private static final long serialVersionUID = 7759936993737918113L;
 
 	/**
 	 * ak

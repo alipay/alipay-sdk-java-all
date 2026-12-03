@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class ItemPromoInfoSyncRequest extends AlipayObject {
 
-	private static final long serialVersionUID = 4676626832542352818L;
+	private static final long serialVersionUID = 7573462986853142442L;
 
 	/**
 	 * 营销扩展信息

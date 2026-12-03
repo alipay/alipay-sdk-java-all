@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class ZhimaCreditEpEsgInfoQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4396315576571218297L;
+	private static final long serialVersionUID = 2527613654574297924L;
 
 	/** 
 	 * 近12个月内企业是否强制清算或破产

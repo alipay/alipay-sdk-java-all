@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceEducateTuitioncodeFundtransferQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2688987194416747858L;
+	private static final long serialVersionUID = 1611812345748387973L;
 
 	/** 
 	 * 资金划拨单的理论划拨金额

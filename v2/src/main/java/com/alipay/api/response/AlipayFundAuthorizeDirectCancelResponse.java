@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.fund.authorize.direct.cancel response.
  * 
  * @author auto create
- * @since 1.0, 2024-04-29 16:16:59
+ * @since 1.0, 2026-12-01 00:07:36
  */
 public class AlipayFundAuthorizeDirectCancelResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8868975893135387818L;
+	private static final long serialVersionUID = 1472716551224538621L;
 
 	/** 
 	 * 授权协议号

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AnttechOceanbaseMegagameTaskQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2261839415788221891L;
+	private static final long serialVersionUID = 8464819853126995149L;
 
 	/** 
 	 * 参赛选手的提测代码分支，推荐用master。支持自定义

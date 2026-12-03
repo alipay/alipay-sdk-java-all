@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class IndustryItemSkuSyncResultDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 4574137795121112515L;
+	private static final long serialVersionUID = 2758255229169124956L;
 
 	/**
 	 * 支付宝侧skuId

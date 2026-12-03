@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayPayAppPocketmoneyPromoBatchqueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4491742387999165225L;
+	private static final long serialVersionUID = 7165675931915434198L;
 
 	/**
 	 * 为空-批量查询，不为空-根据流水id查询

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RefundHistory extends AlipayObject {
 
-	private static final long serialVersionUID = 4833743211397911156L;
+	private static final long serialVersionUID = 6125929177681589545L;
 
 	/**
 	 * 提现金额(分)

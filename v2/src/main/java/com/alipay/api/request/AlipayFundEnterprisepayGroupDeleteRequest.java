@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.fund.enterprisepay.group.delete request
  * 
  * @author auto create
- * @since 1.0, 2025-08-13 15:07:40
+ * @since 1.0, 2026-12-01 00:07:38
  */
 public class AlipayFundEnterprisepayGroupDeleteRequest implements AlipayRequest<AlipayFundEnterprisepayGroupDeleteResponse> {
 

@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class DatadigitalAnttechLoadForecastQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1815621271526228311L;
+	private static final long serialVersionUID = 8875522393285671294L;
 
 	/** 
 	 * 负荷预测数据信息

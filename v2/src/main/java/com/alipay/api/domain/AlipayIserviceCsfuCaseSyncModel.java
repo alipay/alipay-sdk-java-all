@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayIserviceCsfuCaseSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8181459394297529968L;
+	private static final long serialVersionUID = 5436126858378672952L;
 
 	/**
 	 * 案件编号，租户内全局唯一

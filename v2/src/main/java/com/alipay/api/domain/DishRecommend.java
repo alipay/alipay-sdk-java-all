@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DishRecommend extends AlipayObject {
 
-	private static final long serialVersionUID = 4522439359487184552L;
+	private static final long serialVersionUID = 6735779478967184722L;
 
 	/**
 	 * 购买可能性/商品热度得分

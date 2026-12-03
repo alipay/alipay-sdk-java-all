@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ExaminationEventParam extends AlipayObject {
 
-	private static final long serialVersionUID = 1296856295452154285L;
+	private static final long serialVersionUID = 1229888431631491381L;
 
 	/**
 	 * 预约时间信息

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayTradeIndfinsolCreditQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7618248795251549335L;
+	private static final long serialVersionUID = 1575719359379935736L;
 
 	/** 
 	 * 银行卡账户

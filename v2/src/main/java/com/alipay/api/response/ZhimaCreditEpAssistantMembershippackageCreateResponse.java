@@ -16,7 +16,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class ZhimaCreditEpAssistantMembershippackageCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6713239949483517123L;
+	private static final long serialVersionUID = 2651186125626358964L;
 
 	/** 
 	 * 会员包生效时间

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.fund.authorize.uni.modify request
  * 
  * @author auto create
- * @since 1.0, 2025-09-08 13:37:38
+ * @since 1.0, 2026-12-01 00:07:36
  */
 public class AlipayFundAuthorizeUniModifyRequest implements AlipayRequest<AlipayFundAuthorizeUniModifyResponse> {
 

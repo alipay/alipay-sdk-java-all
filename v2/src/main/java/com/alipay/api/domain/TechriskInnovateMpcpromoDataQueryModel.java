@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class TechriskInnovateMpcpromoDataQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7524916841291384234L;
+	private static final long serialVersionUID = 5559754673387177949L;
 
 	/**
 	 * 物品的唯一id

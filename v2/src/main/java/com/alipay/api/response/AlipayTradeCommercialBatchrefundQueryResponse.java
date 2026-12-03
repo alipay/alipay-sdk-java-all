@@ -12,11 +12,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.trade.commercial.batchrefund.query response.
  * 
  * @author auto create
- * @since 1.0, 2026-11-11 09:33:01
+ * @since 1.0, 2026-11-26 11:02:58
  */
 public class AlipayTradeCommercialBatchrefundQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1297474914513379911L;
+	private static final long serialVersionUID = 4249979468942944591L;
 
 	/** 
 	 * 实际退款金额，已成功明细的退款金额之和，单位：元

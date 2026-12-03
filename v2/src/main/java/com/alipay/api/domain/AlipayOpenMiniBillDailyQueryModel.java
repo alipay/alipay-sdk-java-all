@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 每日结算明细账单查询
  *
  * @author auto create
- * @since 1.0, 2026-11-09 10:48:47
+ * @since 1.0, 2026-12-01 13:47:51
  */
 public class AlipayOpenMiniBillDailyQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3256462436579444195L;
+	private static final long serialVersionUID = 2832437329743398958L;
 
 	/**
 	 * 分页页码，从1开始

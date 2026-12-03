@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class KoubeiContentContentinfoDeleteResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3177542796638545322L;
+	private static final long serialVersionUID = 2461493856666661471L;
 
 	/** 
 	 * 口碑内容的唯一id

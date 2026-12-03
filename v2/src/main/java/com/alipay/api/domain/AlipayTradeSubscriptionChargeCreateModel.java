@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 订阅收费创建
  *
  * @author auto create
- * @since 1.0, 2026-10-08 16:42:58
+ * @since 1.0, 2026-12-02 16:38:00
  */
 public class AlipayTradeSubscriptionChargeCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8629157277385544139L;
+	private static final long serialVersionUID = 6291834777924316617L;
 
 	/**
 	 * 收费类型

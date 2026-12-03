@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOfflineSmddVisitLimitQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7136999961761923976L;
+	private static final long serialVersionUID = 3262137563661444477L;
 
 	/** 
 	 * true:禁止

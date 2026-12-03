@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.offline.provider.smid.coilpaydescription.query request
  * 
  * @author auto create
- * @since 1.0, 2026-01-30 16:29:03
+ * @since 1.0, 2026-11-27 14:42:24
  */
 public class AlipayOfflineProviderSmidCoilpaydescriptionQueryRequest implements AlipayRequest<AlipayOfflineProviderSmidCoilpaydescriptionQueryResponse> {
 

@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 商品查询
  *
  * @author auto create
- * @since 1.0, 2026-11-20 11:59:11
+ * @since 1.0, 2026-12-01 14:13:04
  */
 public class AlipayTradeProductQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6638319717777874522L;
+	private static final long serialVersionUID = 2848794132248458554L;
 
 	/**
 	 * 商品id，通过创建接口获取
@@ -29,6 +29,12 @@ public class AlipayTradeProductQueryModel extends AlipayObject {
 	@ApiField("string")
 	private List<String> queryOptions;
 
+	/**
+	 * 二级商户ID
+	 */
+	@ApiField("smid")
+	private String smid;
+
 	public String getProductId() {
 		return this.productId;
 	}
@@ -41,6 +47,13 @@ public class AlipayTradeProductQueryModel extends AlipayObject {
 	}
 	public void setQueryOptions(List<String> queryOptions) {
 		this.queryOptions = queryOptions;
+	}
+
+	public String getSmid() {
+		return this.smid;
+	}
+	public void setSmid(String smid) {
+		this.smid = smid;
 	}
 
 }

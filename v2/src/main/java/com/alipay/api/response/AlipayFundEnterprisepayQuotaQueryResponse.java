@@ -11,11 +11,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.fund.enterprisepay.quota.query response.
  * 
  * @author auto create
- * @since 1.0, 2025-08-13 15:07:41
+ * @since 1.0, 2026-12-01 00:07:38
  */
 public class AlipayFundEnterprisepayQuotaQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5155369534179878382L;
+	private static final long serialVersionUID = 5747123617887322838L;
 
 	/** 
 	 * 额度详情信息列表

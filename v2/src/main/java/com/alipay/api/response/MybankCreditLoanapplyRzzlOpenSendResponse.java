@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class MybankCreditLoanapplyRzzlOpenSendResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7312551966746686475L;
+	private static final long serialVersionUID = 8194164156234832577L;
 
 	
 

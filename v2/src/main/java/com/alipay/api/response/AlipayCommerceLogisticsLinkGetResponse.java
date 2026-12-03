@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceLogisticsLinkGetResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1146646542277199254L;
+	private static final long serialVersionUID = 7889811629568154663L;
 
 	/** 
 	 * 根据请求logistics_wallet_open返回

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ReceiptQuoteInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 2213478525823398921L;
+	private static final long serialVersionUID = 6599612998441829262L;
 
 	/**
 	 * The base currency

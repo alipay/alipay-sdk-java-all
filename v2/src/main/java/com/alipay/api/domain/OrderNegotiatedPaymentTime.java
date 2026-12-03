@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class OrderNegotiatedPaymentTime extends AlipayObject {
 
-	private static final long serialVersionUID = 6689828275264649114L;
+	private static final long serialVersionUID = 6444816956845438657L;
 
 	/**
 	 * 租期。标识第几期，起始值为1，需保证编号递增

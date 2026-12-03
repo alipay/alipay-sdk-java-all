@@ -11,7 +11,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.commerce.nfcmarketing.cashback.query request
  * 
  * @author auto create
- * @since 1.0, 2026-11-07 19:53:00
+ * @since 1.0, 2026-11-29 10:32:56
  */
 public class AlipayCommerceNfcmarketingCashbackQueryRequest implements AlipayRequest<AlipayCommerceNfcmarketingCashbackQueryResponse> {
 

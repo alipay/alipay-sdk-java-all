@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class ZhimaCreditEpBusinesslocationQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1655451137381231118L;
+	private static final long serialVersionUID = 5321575245898898825L;
 
 	/** 
 	 * 商户地理位置信息列表

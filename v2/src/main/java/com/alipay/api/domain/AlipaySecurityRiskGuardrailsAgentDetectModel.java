@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipaySecurityRiskGuardrailsAgentDetectModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8154192633289843174L;
+	private static final long serialVersionUID = 1622636513657875369L;
 
 	/**
 	 * agent标识

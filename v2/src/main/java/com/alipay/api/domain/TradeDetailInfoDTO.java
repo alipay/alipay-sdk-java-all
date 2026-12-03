@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class TradeDetailInfoDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 3365121756589916157L;
+	private static final long serialVersionUID = 7541683484658786217L;
 
 	/**
 	 * 交易发生时间

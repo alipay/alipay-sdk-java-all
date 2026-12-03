@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class CrossBorderEcomShopDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 6557625931881773532L;
+	private static final long serialVersionUID = 1392253318151428122L;
 
 	/**
 	 * 主营类目

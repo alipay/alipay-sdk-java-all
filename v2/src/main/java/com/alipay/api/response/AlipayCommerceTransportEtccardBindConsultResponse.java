@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.transport.etccard.bind.consult response.
  * 
  * @author auto create
- * @since 1.0, 2026-07-06 19:37:57
+ * @since 1.0, 2026-12-01 00:05:28
  */
 public class AlipayCommerceTransportEtccardBindConsultResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2898378592467731768L;
+	private static final long serialVersionUID = 3618294144271265493L;
 
 	/** 
 	 * 资格校验结果

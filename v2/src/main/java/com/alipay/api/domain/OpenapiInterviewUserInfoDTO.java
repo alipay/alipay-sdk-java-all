@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class OpenapiInterviewUserInfoDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 3474968736345416334L;
+	private static final long serialVersionUID = 8667315512746846177L;
 
 	/**
 	 * 候选人教育经历文字描述，限制150字之内

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DynamicRentBillingRuleDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 1398998644417635297L;
+	private static final long serialVersionUID = 5119428918686397357L;
 
 	/**
 	 * 多阶段必填

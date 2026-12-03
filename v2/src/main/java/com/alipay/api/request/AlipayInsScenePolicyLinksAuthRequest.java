@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.ins.scene.policy.links.auth request
  * 
  * @author auto create
- * @since 1.0, 2026-11-18 16:53:01
+ * @since 1.0, 2026-11-24 16:13:01
  */
 public class AlipayInsScenePolicyLinksAuthRequest implements AlipayRequest<AlipayInsScenePolicyLinksAuthResponse> {
 

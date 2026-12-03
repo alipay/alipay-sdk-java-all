@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayEcoMedicalcareCommonTpcardNotifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4139189468135598391L;
+	private static final long serialVersionUID = 6719966424368892986L;
 
 	/**
 	 * 模板样式信息中的底部动作

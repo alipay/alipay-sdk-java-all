@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceLogisticsFreightflowTraderesultQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5633595978678184262L;
+	private static final long serialVersionUID = 8242613254272386733L;
 
 	/**
 	 * 如果biz_scene是转账场景，则传入转账申请时候的幂等号

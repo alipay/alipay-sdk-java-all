@@ -11,11 +11,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.trade.crowd.consult response.
  * 
  * @author auto create
- * @since 1.0, 2026-10-10 21:42:59
+ * @since 1.0, 2026-12-01 00:07:45
  */
 public class AlipayTradeCrowdConsultResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5477869218777897498L;
+	private static final long serialVersionUID = 3894939789955383463L;
 
 	/** 
 	 * 淘宝的活动id列表

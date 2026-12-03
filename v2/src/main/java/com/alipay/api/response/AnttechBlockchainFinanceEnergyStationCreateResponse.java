@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AnttechBlockchainFinanceEnergyStationCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6747268998765422829L;
+	private static final long serialVersionUID = 4258386337535982822L;
 
 	/** 
 	 * 站点实体ID

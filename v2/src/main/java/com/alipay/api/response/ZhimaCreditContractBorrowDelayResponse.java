@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class ZhimaCreditContractBorrowDelayResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6297892947118168186L;
+	private static final long serialVersionUID = 5346263789458151382L;
 
 	
 

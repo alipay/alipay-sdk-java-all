@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceRetailBenefitmaterialCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5365974285751971468L;
+	private static final long serialVersionUID = 2534228837549337776L;
 
 	/**
 	 * 素材feeds版URL，feeds已废弃

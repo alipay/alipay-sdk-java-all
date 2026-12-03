@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class PoiListDayVo extends AlipayObject {
 
-	private static final long serialVersionUID = 6179625631968678212L;
+	private static final long serialVersionUID = 5271224552465583966L;
 
 	/**
 	 * 第几天

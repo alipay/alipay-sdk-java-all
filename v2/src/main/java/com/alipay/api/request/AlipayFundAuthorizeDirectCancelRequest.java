@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.fund.authorize.direct.cancel request
  * 
  * @author auto create
- * @since 1.0, 2024-04-29 16:16:59
+ * @since 1.0, 2026-12-01 00:07:36
  */
 public class AlipayFundAuthorizeDirectCancelRequest implements AlipayRequest<AlipayFundAuthorizeDirectCancelResponse> {
 

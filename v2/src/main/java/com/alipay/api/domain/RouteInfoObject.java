@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RouteInfoObject extends AlipayObject {
 
-	private static final long serialVersionUID = 4567197331618656674L;
+	private static final long serialVersionUID = 3278765279863958571L;
 
 	/**
 	 * 衔接地铁情况,包含地铁信息

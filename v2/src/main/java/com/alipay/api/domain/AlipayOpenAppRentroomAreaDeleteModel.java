@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayOpenAppRentroomAreaDeleteModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8664796785584214181L;
+	private static final long serialVersionUID = 1393548288622941928L;
 
 	/**
 	 * 支付宝平台生成的小区ID列表

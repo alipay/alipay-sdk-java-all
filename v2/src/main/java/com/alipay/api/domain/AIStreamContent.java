@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AIStreamContent extends AlipayObject {
 
-	private static final long serialVersionUID = 5543268564329797999L;
+	private static final long serialVersionUID = 8281959386612171798L;
 
 	/**
 	 * 卡片类型

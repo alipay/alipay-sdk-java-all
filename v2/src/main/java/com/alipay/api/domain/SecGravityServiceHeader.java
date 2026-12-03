@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SecGravityServiceHeader extends AlipayObject {
 
-	private static final long serialVersionUID = 6555493863899342484L;
+	private static final long serialVersionUID = 1146179433526318923L;
 
 	/**
 	 * 用于追踪异构系统间唯一服务调用的traceId

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DatadigitalAnttechEnergyPowerinputQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7516836167992953227L;
+	private static final long serialVersionUID = 6726629916517437987L;
 
 	/**
 	 * 蚂蚁数科服务产品码，找蚂蚁数科运营同学获取

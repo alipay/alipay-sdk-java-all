@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ReferralJobInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7371293691792788576L;
+	private static final long serialVersionUID = 1581826845631718964L;
 
 	/**
 	 * 学历要求

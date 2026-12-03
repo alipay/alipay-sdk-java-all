@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.fund.wallet.depositorder.create response.
  * 
  * @author auto create
- * @since 1.0, 2026-05-21 15:32:49
+ * @since 1.0, 2026-12-01 00:07:42
  */
 public class AlipayFundWalletDepositorderCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7769312169979588124L;
+	private static final long serialVersionUID = 2769263715239153525L;
 
 	/** 
 	 * 内部单据

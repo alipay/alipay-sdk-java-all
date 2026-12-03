@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BankCardSimpleInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1265272389216153531L;
+	private static final long serialVersionUID = 5746785347122998847L;
 
 	/**
 	 * 银行卡code

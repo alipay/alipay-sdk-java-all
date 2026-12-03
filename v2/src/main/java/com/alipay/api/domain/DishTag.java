@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DishTag extends AlipayObject {
 
-	private static final long serialVersionUID = 3217652588424795833L;
+	private static final long serialVersionUID = 3663467426276753838L;
 
 	/**
 	 * 标签类型 : 如"菜属性"，"菜推荐"

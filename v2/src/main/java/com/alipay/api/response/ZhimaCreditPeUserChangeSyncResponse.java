@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class ZhimaCreditPeUserChangeSyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8642291448556831596L;
+	private static final long serialVersionUID = 2437187156424174442L;
 
 	/** 
 	 * 用于标记支付宝用户在应用下的唯一标识

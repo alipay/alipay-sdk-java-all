@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class VoucherBalanceRechargeInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6688751689426576765L;
+	private static final long serialVersionUID = 2376161448915689315L;
 
 	/**
 	 * 支付宝余额充值金额

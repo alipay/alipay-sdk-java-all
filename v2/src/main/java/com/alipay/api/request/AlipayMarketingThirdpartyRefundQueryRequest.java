@@ -11,7 +11,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.marketing.thirdparty.refund.query request
  * 
  * @author auto create
- * @since 1.0, 2026-09-15 10:47:56
+ * @since 1.0, 2026-11-23 16:17:58
  */
 public class AlipayMarketingThirdpartyRefundQueryRequest implements AlipayRequest<AlipayMarketingThirdpartyRefundQueryResponse> {
 

@@ -9,11 +9,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.trade.credit.goods.confirm response.
  * 
  * @author auto create
- * @since 1.0, 2025-09-30 17:12:40
+ * @since 1.0, 2026-11-26 19:37:57
  */
 public class AlipayTradeCreditGoodsConfirmResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2427844992975721443L;
+	private static final long serialVersionUID = 1387747541323187774L;
 
 	/** 
 	 * 信用服务订单号。

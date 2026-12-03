@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class TrafficCardInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7599459856785293371L;
+	private static final long serialVersionUID = 3677286445765599999L;
 
 	/**
 	 * 乘车卡标题

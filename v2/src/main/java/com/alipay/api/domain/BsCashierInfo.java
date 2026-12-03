@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BsCashierInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 5878846844159813148L;
+	private static final long serialVersionUID = 8539575511866415661L;
 
 	/**
 	 * 门店的收银类型

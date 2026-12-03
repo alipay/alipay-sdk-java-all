@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: ant.merchant.expand.shop.modify response.
  * 
  * @author auto create
- * @since 1.0, 2026-10-26 23:12:56
+ * @since 1.0, 2026-12-01 10:21:16
  */
 public class AntMerchantExpandShopModifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7291866734416848939L;
+	private static final long serialVersionUID = 1728246741224613564L;
 
 	/** 
 	 * 申请单id

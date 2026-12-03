@@ -11,11 +11,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.data.dataservice.ad.productreportdata.query response.
  * 
  * @author auto create
- * @since 1.0, 2026-10-23 09:53:00
+ * @since 1.0, 2026-11-30 16:16:40
  */
 public class AlipayDataDataserviceAdProductreportdataQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2687739669249932486L;
+	private static final long serialVersionUID = 4681718134264519123L;
 
 	/** 
 	 * null

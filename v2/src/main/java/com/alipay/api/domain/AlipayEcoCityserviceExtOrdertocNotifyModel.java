@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEcoCityserviceExtOrdertocNotifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5546198574599687441L;
+	private static final long serialVersionUID = 4866938588597956938L;
 
 	/**
 	 * 光华平台服务编码

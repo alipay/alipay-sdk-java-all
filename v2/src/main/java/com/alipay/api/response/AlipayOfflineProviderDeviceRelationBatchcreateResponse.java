@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.offline.provider.device.relation.batchcreate response.
  * 
  * @author auto create
- * @since 1.0, 2026-06-10 11:07:55
+ * @since 1.0, 2026-11-27 14:43:18
  */
 public class AlipayOfflineProviderDeviceRelationBatchcreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3678339716834394792L;
+	private static final long serialVersionUID = 8132568427939147566L;
 
 	/** 
 	 * 新增设备数量

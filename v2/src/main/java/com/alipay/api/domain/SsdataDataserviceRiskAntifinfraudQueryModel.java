@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SsdataDataserviceRiskAntifinfraudQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2178826231644944433L;
+	private static final long serialVersionUID = 8515671396165566698L;
 
 	/**
 	 * 行为发生时的Apdid值

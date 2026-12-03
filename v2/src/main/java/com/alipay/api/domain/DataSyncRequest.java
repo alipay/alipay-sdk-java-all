@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DataSyncRequest extends AlipayObject {
 
-	private static final long serialVersionUID = 4328641351486864756L;
+	private static final long serialVersionUID = 6288682496868397511L;
 
 	/**
 	 * 业务唯一键，格式为tenant_type_id

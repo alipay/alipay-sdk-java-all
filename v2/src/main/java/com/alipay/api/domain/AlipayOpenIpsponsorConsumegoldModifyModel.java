@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOpenIpsponsorConsumegoldModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3343276312491946433L;
+	private static final long serialVersionUID = 4813699615575245434L;
 
 	/**
 	 * 蚂蚁统一会员OPEN ID

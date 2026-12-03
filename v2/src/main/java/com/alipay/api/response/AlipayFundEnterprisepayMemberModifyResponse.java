@@ -7,11 +7,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.fund.enterprisepay.member.modify response.
  * 
  * @author auto create
- * @since 1.0, 2025-08-14 11:27:37
+ * @since 1.0, 2026-12-01 00:07:38
  */
 public class AlipayFundEnterprisepayMemberModifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6295886842937994194L;
+	private static final long serialVersionUID = 7287562976671221551L;
 
 	
 

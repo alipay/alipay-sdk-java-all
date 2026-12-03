@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayInsAutoBenefitCheckavailableResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8429129936551414599L;
+	private static final long serialVersionUID = 4851499867464936563L;
 
 	/** 
 	 * 是否可以使用，0-否，1-是

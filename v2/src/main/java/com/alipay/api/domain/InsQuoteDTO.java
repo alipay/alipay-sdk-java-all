@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class InsQuoteDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 3669613372255764614L;
+	private static final long serialVersionUID = 1322693711788125292L;
 
 	/**
 	 * 基础保障额度，单位：分

@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class EnergyAggrElectricUserInfoDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 5797481287282416381L;
+	private static final long serialVersionUID = 1223628589981435324L;
 
 	/**
 	 * 详细地址

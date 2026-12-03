@@ -11,11 +11,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.open.app.openid.openidtouid.batchquery response.
  * 
  * @author auto create
- * @since 1.0, 2025-09-08 10:23:21
+ * @since 1.0, 2026-11-24 16:15:22
  */
 public class AlipayOpenAppOpenidOpenidtouidBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2437993294347458559L;
+	private static final long serialVersionUID = 3238447151335722327L;
 
 	/** 
 	 * 不合法的openid列表

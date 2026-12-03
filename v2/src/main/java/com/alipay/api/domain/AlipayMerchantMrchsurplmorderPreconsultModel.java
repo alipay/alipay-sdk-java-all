@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayMerchantMrchsurplmorderPreconsultModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5591538698193477422L;
+	private static final long serialVersionUID = 5623378493971832281L;
 
 	/**
 	 * LinkedMall入驻的业务ID

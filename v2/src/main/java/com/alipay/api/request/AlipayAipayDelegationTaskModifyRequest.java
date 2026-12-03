@@ -11,7 +11,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.aipay.delegation.task.modify request
  * 
  * @author auto create
- * @since 1.0, 2026-09-07 14:27:52
+ * @since 1.0, 2026-12-01 10:38:02
  */
 public class AlipayAipayDelegationTaskModifyRequest implements AlipayRequest<AlipayAipayDelegationTaskModifyResponse> {
 

@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class WorkSchedulePlan extends AlipayObject {
 
-	private static final long serialVersionUID = 4226931317842746716L;
+	private static final long serialVersionUID = 6168562661668745132L;
 
 	/**
 	 * 扩展参数，json格式，由双方约定取值

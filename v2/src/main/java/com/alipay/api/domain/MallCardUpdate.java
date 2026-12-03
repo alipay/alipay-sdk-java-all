@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MallCardUpdate extends AlipayObject {
 
-	private static final long serialVersionUID = 8672782415227862738L;
+	private static final long serialVersionUID = 4469482634314319264L;
 
 	/**
 	 * 资金卡余额，单位：元，精确到小数点后两位。

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class LogisticsSnVerifyFailDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 1664415313176542326L;
+	private static final long serialVersionUID = 4518342199187335572L;
 
 	/**
 	 * 失败原因

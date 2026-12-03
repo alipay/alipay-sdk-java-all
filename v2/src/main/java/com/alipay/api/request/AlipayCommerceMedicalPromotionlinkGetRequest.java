@@ -11,7 +11,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.commerce.medical.promotionlink.get request
  * 
  * @author auto create
- * @since 1.0, 2026-11-21 17:23:41
+ * @since 1.0, 2026-11-27 17:48:02
  */
 public class AlipayCommerceMedicalPromotionlinkGetRequest implements AlipayRequest<AlipayCommerceMedicalPromotionlinkGetResponse> {
 

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AccountQuotaDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 8857128949433719445L;
+	private static final long serialVersionUID = 3484586161131846645L;
 
 	/**
 	 * 周期内的额度上限

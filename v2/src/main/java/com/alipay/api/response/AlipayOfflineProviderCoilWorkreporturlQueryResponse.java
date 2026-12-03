@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.offline.provider.coil.workreporturl.query response.
  * 
  * @author auto create
- * @since 1.0, 2026-01-30 16:31:21
+ * @since 1.0, 2026-11-27 14:44:35
  */
 public class AlipayOfflineProviderCoilWorkreporturlQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7481862412288558548L;
+	private static final long serialVersionUID = 5448285461329519861L;
 
 	/** 
 	 * 报表文件对应的日期，值同请求传参中的report_date字段

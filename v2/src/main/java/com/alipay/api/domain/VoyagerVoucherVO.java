@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class VoyagerVoucherVO extends AlipayObject {
 
-	private static final long serialVersionUID = 1862456417215751834L;
+	private static final long serialVersionUID = 8258347838544888226L;
 
 	/**
 	 * 生效时间，时间戳

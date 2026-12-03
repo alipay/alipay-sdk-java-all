@@ -11,7 +11,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: xinghe.lendassist.carfin.expressappointment.query request
  * 
  * @author auto create
- * @since 1.0, 2026-06-04 15:37:54
+ * @since 1.0, 2026-11-25 11:23:01
  */
 public class XingheLendassistCarfinExpressappointmentQueryRequest implements AlipayRequest<XingheLendassistCarfinExpressappointmentQueryResponse> {
 

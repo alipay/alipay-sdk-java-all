@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class OpenapiInterviewJobInfoDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 5743546862134882579L;
+	private static final long serialVersionUID = 7128787143382672765L;
 
 	/**
 	 * 岗位描述

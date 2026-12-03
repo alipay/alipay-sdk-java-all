@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.commerce.ec.recyclinginvoice.order.create request
  * 
  * @author auto create
- * @since 1.0, 2026-09-16 14:02:53
+ * @since 1.0, 2026-11-24 11:03:02
  */
 public class AlipayCommerceEcRecyclinginvoiceOrderCreateRequest implements AlipayRequest<AlipayCommerceEcRecyclinginvoiceOrderCreateResponse> {
 

@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 设备关联信息创建
  *
  * @author auto create
- * @since 1.0, 2026-06-10 11:05:04
+ * @since 1.0, 2026-11-27 14:43:18
  */
 public class AlipayOfflineProviderDeviceRelationBatchcreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6189484174352161242L;
+	private static final long serialVersionUID = 3232329653494969947L;
 
 	/**
 	 * 设备关联信息列表

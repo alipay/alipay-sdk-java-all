@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * null
  *
  * @author auto create
- * @since 1.0, 2026-10-14 16:27:59
+ * @since 1.0, 2026-11-27 15:02:59
  */
 public class UrlItem extends AlipayObject {
 
-	private static final long serialVersionUID = 3196522177377852136L;
+	private static final long serialVersionUID = 1585796555379851214L;
 
 	/**
 	 * 附件 ID
@@ -36,6 +36,18 @@ public class UrlItem extends AlipayObject {
 	 */
 	@ApiField("nurl")
 	private String nurl;
+
+	/**
+	 * 原图URL
+	 */
+	@ApiField("origin_url")
+	private String originUrl;
+
+	/**
+	 * 隐私图URL
+	 */
+	@ApiField("priv_url")
+	private String privUrl;
 
 	/**
 	 * 是否带签名
@@ -81,6 +93,20 @@ public class UrlItem extends AlipayObject {
 	}
 	public void setNurl(String nurl) {
 		this.nurl = nurl;
+	}
+
+	public String getOriginUrl() {
+		return this.originUrl;
+	}
+	public void setOriginUrl(String originUrl) {
+		this.originUrl = originUrl;
+	}
+
+	public String getPrivUrl() {
+		return this.privUrl;
+	}
+	public void setPrivUrl(String privUrl) {
+		this.privUrl = privUrl;
 	}
 
 	public Boolean getSigned() {

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RoboRoutingPoint extends AlipayObject {
 
-	private static final long serialVersionUID = 2839222253536913572L;
+	private static final long serialVersionUID = 8839549188495615227L;
 
 	/**
 	 * 点位信息

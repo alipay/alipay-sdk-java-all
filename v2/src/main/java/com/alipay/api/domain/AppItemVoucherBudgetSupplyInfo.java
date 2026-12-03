@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AppItemVoucherBudgetSupplyInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 5578483243726617351L;
+	private static final long serialVersionUID = 8538948256645344481L;
 
 	/**
 	 * 【描述】营销资金预算类型

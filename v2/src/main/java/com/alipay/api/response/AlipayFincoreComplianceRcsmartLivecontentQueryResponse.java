@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayFincoreComplianceRcsmartLivecontentQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2338996316341467768L;
+	private static final long serialVersionUID = 5424267468684646824L;
 
 	/** 
 	 * 直播信息列表

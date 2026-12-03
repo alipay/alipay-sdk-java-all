@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AcmeKeyConfig extends AlipayObject {
 
-	private static final long serialVersionUID = 3764661124699253523L;
+	private static final long serialVersionUID = 4231164583729795277L;
 
 	/**
 	 * key详情

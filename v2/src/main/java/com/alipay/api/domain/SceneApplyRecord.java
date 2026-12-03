@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SceneApplyRecord extends AlipayObject {
 
-	private static final long serialVersionUID = 2532625324544848856L;
+	private static final long serialVersionUID = 4825612429325225983L;
 
 	/**
 	 * 生效时间 格式 yyyy-MM-dd HH:mm:ss

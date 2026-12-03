@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayContentLifeaccountCertificateSubmitResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7773411691324878627L;
+	private static final long serialVersionUID = 4556251369535376863L;
 
 	
 

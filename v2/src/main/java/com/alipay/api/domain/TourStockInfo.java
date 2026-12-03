@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class TourStockInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 8465233196466174549L;
+	private static final long serialVersionUID = 7616217646672587841L;
 
 	/**
 	 * 库存日期，格式为YYYY-MM-DD

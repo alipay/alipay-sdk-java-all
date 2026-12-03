@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class OfflineLaborProjectRegistRecord extends AlipayObject {
 
-	private static final long serialVersionUID = 1473431192665684188L;
+	private static final long serialVersionUID = 7641434637177829322L;
 
 	/**
 	 * 用户支付宝账号

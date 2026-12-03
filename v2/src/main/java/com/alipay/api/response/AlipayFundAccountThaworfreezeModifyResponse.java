@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.fund.account.thaworfreeze.modify response.
  * 
  * @author auto create
- * @since 1.0, 2024-09-05 11:56:03
+ * @since 1.0, 2026-12-01 00:07:36
  */
 public class AlipayFundAccountThaworfreezeModifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6417221645745151812L;
+	private static final long serialVersionUID = 7255896682361714944L;
 
 	/** 
 	 * 淘宝uid

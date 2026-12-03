@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SignActivityDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 8871842643241145882L;
+	private static final long serialVersionUID = 7496496534816776916L;
 
 	/**
 	 * 活动结束时间

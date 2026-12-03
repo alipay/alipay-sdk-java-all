@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CheckPointVO extends AlipayObject {
 
-	private static final long serialVersionUID = 5764772699758287914L;
+	private static final long serialVersionUID = 1182676721485366849L;
 
 	/**
 	 * 检查点是否通过

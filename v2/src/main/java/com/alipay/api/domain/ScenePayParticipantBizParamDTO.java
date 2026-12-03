@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ScenePayParticipantBizParamDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 2248185179651838222L;
+	private static final long serialVersionUID = 4778826953955596943L;
 
 	/**
 	 * 由各业务场景定义，具体参考场景解决方案接入文档

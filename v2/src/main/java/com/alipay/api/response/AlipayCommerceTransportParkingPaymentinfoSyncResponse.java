@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.transport.parking.paymentinfo.sync response.
  * 
  * @author auto create
- * @since 1.0, 2026-11-16 11:57:58
+ * @since 1.0, 2026-11-23 20:12:59
  */
 public class AlipayCommerceTransportParkingPaymentinfoSyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7388264988988621172L;
+	private static final long serialVersionUID = 2884731396948596975L;
 
 	/** 
 	 * 具体错误码

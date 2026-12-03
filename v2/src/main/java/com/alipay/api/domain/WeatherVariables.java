@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class WeatherVariables extends AlipayObject {
 
-	private static final long serialVersionUID = 8628463138549158493L;
+	private static final long serialVersionUID = 3846179262213149327L;
 
 	/**
 	 * 体感温度，单位：°C。

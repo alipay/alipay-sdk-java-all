@@ -9,11 +9,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.transport.etc.settlement.apply response.
  * 
  * @author auto create
- * @since 1.0, 2026-02-26 10:52:43
+ * @since 1.0, 2026-12-01 00:05:27
  */
 public class AlipayCommerceTransportEtcSettlementApplyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3758167822652924987L;
+	private static final long serialVersionUID = 7696278325315452669L;
 
 	/** 
 	 * 行程描述：行程号xxx

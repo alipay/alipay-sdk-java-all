@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceLogisticsInvoiceIstdwaybillQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6783168843721477684L;
+	private static final long serialVersionUID = 3274144631417115176L;
 
 	/**
 	 * 即时配送公司编码

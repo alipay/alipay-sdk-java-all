@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayCommerceTransportServiceRecommendModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2438126919925214825L;
+	private static final long serialVersionUID = 8352984838776512397L;
 
 	/**
 	 * 卡号，选填。未传或未查到不影响按issue_id推荐；issue_id与card_no至少传一项。

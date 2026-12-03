@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 车场业务归属模型
  *
  * @author auto create
- * @since 1.0, 2024-08-12 14:48:17
+ * @since 1.0, 2026-11-23 20:03:35
  */
 public class BusinessItem extends AlipayObject {
 
-	private static final long serialVersionUID = 1557491967193821196L;
+	private static final long serialVersionUID = 7439188284665855447L;
 
 	/**
 	 * 业务归属appid
@@ -20,7 +20,7 @@ public class BusinessItem extends AlipayObject {
 	private String businessAppid;
 
 	/**
-	 * 业务收款pid，business_type为AGREEMENT_PAY时，此参数必传
+	 * 业务收款PID
 	 */
 	@ApiField("business_payee_id")
 	private String businessPayeeId;
@@ -32,8 +32,7 @@ public class BusinessItem extends AlipayObject {
 	private String businessPid;
 
 	/**
-	 * 业务类型ONLINE_PAY(在线缴费) 、AGREEMENT_PAY(无感停车)
-DEVICE_ONLINE_PAY(车机在线缴费)
+	 * 业务类型
 	 */
 	@ApiField("business_type")
 	private String businessType;

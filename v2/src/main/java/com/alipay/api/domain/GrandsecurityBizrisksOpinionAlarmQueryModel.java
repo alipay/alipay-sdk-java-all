@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class GrandsecurityBizrisksOpinionAlarmQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7654789642122815954L;
+	private static final long serialVersionUID = 5343894534844823553L;
 
 	/**
 	 * 具体项目参数

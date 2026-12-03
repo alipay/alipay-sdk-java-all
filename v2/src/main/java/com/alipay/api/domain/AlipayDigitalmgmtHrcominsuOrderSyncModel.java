@@ -11,11 +11,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 订单同步
  *
  * @author auto create
- * @since 1.0, 2026-07-09 17:57:52
+ * @since 1.0, 2026-11-23 10:58:02
  */
 public class AlipayDigitalmgmtHrcominsuOrderSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2396148325254625326L;
+	private static final long serialVersionUID = 6741337844164994769L;
 
 	/**
 	 * 支付宝UID

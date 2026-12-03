@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RareNameEncodeInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1351342887216639479L;
+	private static final long serialVersionUID = 2264978674915229332L;
 
 	/**
 	 * 枚举值: PUA,UNICODE

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RainyPraviteTestForUploadComplexInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 8574126141459777147L;
+	private static final long serialVersionUID = 7188939811632967744L;
 
 	/**
 	 * 支付宝用户的demo。

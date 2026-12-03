@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenPublicQrcodeCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5841194418284673699L;
+	private static final long serialVersionUID = 6888927292629269638L;
 
 	/** 
 	 * 二维码图片地址，可跳转到实际图片

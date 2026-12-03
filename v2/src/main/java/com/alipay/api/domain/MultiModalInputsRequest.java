@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class MultiModalInputsRequest extends AlipayObject {
 
-	private static final long serialVersionUID = 8661123661387745233L;
+	private static final long serialVersionUID = 7117227449129532366L;
 
 	/**
 	 * 当前对话音频信息

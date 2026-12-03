@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ZolozIdentificationCustomerEnrollcertifyQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7874836984737475177L;
+	private static final long serialVersionUID = 6794246442755176595L;
 
 	/**
 	 * 业务单据号，用于核对和排查

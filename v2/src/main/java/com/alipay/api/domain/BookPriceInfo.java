@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BookPriceInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 8468475656198634231L;
+	private static final long serialVersionUID = 4899948895421716626L;
 
 	/**
 	 * 书籍原价。单位元，最多两位小数。收费书籍必填

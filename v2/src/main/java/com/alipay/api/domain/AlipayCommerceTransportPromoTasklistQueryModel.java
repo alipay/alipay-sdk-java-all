@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 查询用户是否有添加到首页任务
  *
  * @author auto create
- * @since 1.0, 2024-09-04 16:17:53
+ * @since 1.0, 2026-11-26 15:57:18
  */
 public class AlipayCommerceTransportPromoTasklistQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2162724863483534238L;
+	private static final long serialVersionUID = 6562535112444974253L;
 
 	/**
 	 * 用于标记支付宝用户在应用下的唯一标识

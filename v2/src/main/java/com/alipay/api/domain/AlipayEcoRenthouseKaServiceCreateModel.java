@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEcoRenthouseKaServiceCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6644248574112572113L;
+	private static final long serialVersionUID = 3738389983936152775L;
 
 	/**
 	 * 地址-对应在网关注册时候的接口标识

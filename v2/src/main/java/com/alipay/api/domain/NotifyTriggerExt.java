@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class NotifyTriggerExt extends AlipayObject {
 
-	private static final long serialVersionUID = 3613137311645693479L;
+	private static final long serialVersionUID = 6611774877167549929L;
 
 	/**
 	 * 是否默认值

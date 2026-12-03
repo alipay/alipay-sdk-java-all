@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 用户报名添首活动
  *
  * @author auto create
- * @since 1.0, 2024-09-04 19:39:16
+ * @since 1.0, 2026-11-26 15:58:03
  */
 public class AlipayCommerceTransportPromoTasksignupTriggerModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6678889452451617734L;
+	private static final long serialVersionUID = 1437765257264935824L;
 
 	/**
 	 * 用于标记支付宝用户在应用下的唯一标识

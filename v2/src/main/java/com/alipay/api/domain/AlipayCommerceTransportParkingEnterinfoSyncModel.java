@@ -11,11 +11,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 停车入场信息同步接口
  *
  * @author auto create
- * @since 1.0, 2025-09-23 15:22:14
+ * @since 1.0, 2026-11-23 20:07:19
  */
 public class AlipayCommerceTransportParkingEnterinfoSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8437848416655533362L;
+	private static final long serialVersionUID = 1825762995754711223L;
 
 	/**
 	 * 是否启用车牌代扣状态查询功能，true为启用，false为停用
@@ -110,7 +110,7 @@ public class AlipayCommerceTransportParkingEnterinfoSyncModel extends AlipayObje
 	private String plateColor;
 
 	/**
-	 * 车牌号（支持加密格式）
+	 * 车牌号
 	 */
 	@ApiField("plate_no")
 	private String plateNo;
@@ -119,9 +119,7 @@ public class AlipayCommerceTransportParkingEnterinfoSyncModel extends AlipayObje
 	 * 停车服务页面地址。
 1、服务商停车服务页面地址必须是支付宝小程序URL（无需转换https），详见：https://opendocs.alipay.com/support/01rb18#URL%20%E6%A0%BC%E5%BC%8F
 
-2、若服务商没有服务链接，可传输支付宝停车官方小程序的服务链接：alipays://platformapi/startapp?appId=2021001102642986&page=pages%2Fparking-fee%2Findex
-
-3、若此次对接的是无感支付，则服务链接传输为：alipays://platformapi/startapp?appId=2021001102642986&page=%2Fpages%2Fparking-bill%2Findex
+2、若此次对接的是无感支付，则服务链接传输为：alipays://platformapi/startapp?appId=2021001102642986&page=%2Fpages%2Fparking-bill%2Findex
 	 */
 	@ApiField("service_url")
 	private String serviceUrl;

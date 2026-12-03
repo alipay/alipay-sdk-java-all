@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.transport.etcenterprise.invoicetitle.query response.
  * 
  * @author auto create
- * @since 1.0, 2025-12-19 14:03:05
+ * @since 1.0, 2026-12-01 00:05:29
  */
 public class AlipayCommerceTransportEtcenterpriseInvoicetitleQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6329673228764699626L;
+	private static final long serialVersionUID = 3659326158564143166L;
 
 	/** 
 	 * 购方单位地址

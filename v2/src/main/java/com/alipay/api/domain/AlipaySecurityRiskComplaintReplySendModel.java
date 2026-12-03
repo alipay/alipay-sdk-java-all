@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipaySecurityRiskComplaintReplySendModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7693229552282278779L;
+	private static final long serialVersionUID = 6843118573385867363L;
 
 	/**
 	 * 本次进行留言回复的投诉id(主表主键)

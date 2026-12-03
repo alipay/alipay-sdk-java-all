@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.fund.enterprisepay.group.query response.
  * 
  * @author auto create
- * @since 1.0, 2025-08-13 15:07:40
+ * @since 1.0, 2026-12-01 00:07:38
  */
 public class AlipayFundEnterprisepayGroupQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6265365722811889436L;
+	private static final long serialVersionUID = 3399728566744584169L;
 
 	/** 
 	 * 企业签约账户ID

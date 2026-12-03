@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MedicalRegisterButtonPopInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6485129179648187693L;
+	private static final long serialVersionUID = 7227686394313521311L;
 
 	/**
 	 * 取消按钮文本

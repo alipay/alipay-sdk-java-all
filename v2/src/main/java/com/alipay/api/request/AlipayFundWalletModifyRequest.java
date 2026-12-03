@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.fund.wallet.modify request
  * 
  * @author auto create
- * @since 1.0, 2025-12-05 10:57:42
+ * @since 1.0, 2026-12-01 00:07:43
  */
 public class AlipayFundWalletModifyRequest implements AlipayRequest<AlipayFundWalletModifyResponse> {
 

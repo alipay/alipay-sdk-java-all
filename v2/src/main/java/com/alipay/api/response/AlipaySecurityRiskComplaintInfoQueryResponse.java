@@ -16,7 +16,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipaySecurityRiskComplaintInfoQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1417322963783295956L;
+	private static final long serialVersionUID = 4151849863763325115L;
 
 	/** 
 	 * 投诉凭证图片信息，afts可访问url形式

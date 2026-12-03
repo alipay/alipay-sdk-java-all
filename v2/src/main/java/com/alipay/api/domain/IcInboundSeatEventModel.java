@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class IcInboundSeatEventModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3883664591646844133L;
+	private static final long serialVersionUID = 2123686636868758143L;
 
 	/**
 	 * 事件发生时间，1970年以来的毫秒数

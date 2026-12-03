@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayCommerceCareerOpenbaseIntentionBatchconsultModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3696566671964886753L;
+	private static final long serialVersionUID = 6629185118274672542L;
 
 	/**
 	 * null

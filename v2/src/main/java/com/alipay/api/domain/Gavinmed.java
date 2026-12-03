@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class Gavinmed extends AlipayObject {
 
-	private static final long serialVersionUID = 3649763772794238193L;
+	private static final long serialVersionUID = 7431848934645513657L;
 
 	/**
 	 * 复杂类型嵌入

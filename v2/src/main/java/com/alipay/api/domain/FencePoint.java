@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class FencePoint extends AlipayObject {
 
-	private static final long serialVersionUID = 5165356459834476348L;
+	private static final long serialVersionUID = 6546489167352416524L;
 
 	/**
 	 * 维度

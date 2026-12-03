@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class TapPayInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1751292431448354624L;
+	private static final long serialVersionUID = 8131443289565682482L;
 
 	/**
 	 * 碰一下支付的支付介质类型，标识当前支付为碰一下支付

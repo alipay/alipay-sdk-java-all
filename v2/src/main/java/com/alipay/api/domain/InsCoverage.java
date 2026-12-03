@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class InsCoverage extends AlipayObject {
 
-	private static final long serialVersionUID = 6691173967738126745L;
+	private static final long serialVersionUID = 7488398614586371187L;
 
 	/**
 	 * 险种名称

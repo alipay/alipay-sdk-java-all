@@ -9,11 +9,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.fund.bail.operation.deposit.create response.
  * 
  * @author auto create
- * @since 1.0, 2023-09-03 23:11:46
+ * @since 1.0, 2026-12-01 00:07:36
  */
 public class AlipayFundBailOperationDepositCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7329799255629216533L;
+	private static final long serialVersionUID = 1643638962754576326L;
 
 	/** 
 	 * 保证金协议号

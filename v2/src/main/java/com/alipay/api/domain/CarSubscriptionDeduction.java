@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CarSubscriptionDeduction extends AlipayObject {
 
-	private static final long serialVersionUID = 3546839736645724183L;
+	private static final long serialVersionUID = 1615159252384618297L;
 
 	/**
 	 * 车辆押金扣款（元）

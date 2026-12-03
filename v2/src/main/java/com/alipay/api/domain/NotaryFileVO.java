@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class NotaryFileVO extends AlipayObject {
 
-	private static final long serialVersionUID = 5713526536393968268L;
+	private static final long serialVersionUID = 5887762782411924781L;
 
 	/**
 	 * 文件http地址

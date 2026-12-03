@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AntfortuneStockMiniappMetaCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5824126185558693551L;
+	private static final long serialVersionUID = 6117596833764949551L;
 
 	/**
 	 * 蚂蚁展业平台生成的应用id

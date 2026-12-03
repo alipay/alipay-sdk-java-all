@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayMerchantSolcreditserviceprodDeductionorderRefundModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7271189274912679567L;
+	private static final long serialVersionUID = 2317989983812362268L;
 
 	/**
 	 * 退款金额(单位元)，最多2位小数

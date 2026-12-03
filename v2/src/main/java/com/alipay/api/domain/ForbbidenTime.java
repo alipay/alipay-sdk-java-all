@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ForbbidenTime extends AlipayObject {
 
-	private static final long serialVersionUID = 3332284877447577716L;
+	private static final long serialVersionUID = 5241664839935875382L;
 
 	/**
 	 * 不可用日期区间，仅支持到天

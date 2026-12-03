@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class DataSecCheckContent extends AlipayObject {
 
-	private static final long serialVersionUID = 3829895849694994611L;
+	private static final long serialVersionUID = 1753681383333357341L;
 
 	/**
 	 * 文本或图片对应的请求唯一值，用于标识文本或图片内容

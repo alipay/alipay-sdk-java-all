@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayEbppJfexportBillkeyQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6752588245216248436L;
+	private static final long serialVersionUID = 3654283492995354375L;
 
 	/** 
 	 * 返回的户号信息列表

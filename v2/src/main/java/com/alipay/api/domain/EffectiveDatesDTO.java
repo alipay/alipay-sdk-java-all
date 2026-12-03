@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class EffectiveDatesDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 2769738239418138823L;
+	private static final long serialVersionUID = 7419932453619135254L;
 
 	/**
 	 * 价格日期 yyyyMMdd

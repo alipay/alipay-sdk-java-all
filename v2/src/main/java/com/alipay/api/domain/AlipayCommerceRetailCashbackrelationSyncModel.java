@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 分众返现活动投放计划商品关系同步
  *
  * @author auto create
- * @since 1.0, 2026-11-06 16:56:12
+ * @since 1.0, 2026-11-24 16:53:01
  */
 public class AlipayCommerceRetailCashbackrelationSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4441659278557351528L;
+	private static final long serialVersionUID = 8324629285927791365L;
 
 	/**
 	 * 批次ID

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AnttechNftPoapTenantQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4289215481694471612L;
+	private static final long serialVersionUID = 5188387726851955417L;
 
 	/**
 	 * 用户ID

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MedicalAppSceneMsgSendArg extends AlipayObject {
 
-	private static final long serialVersionUID = 3561775259314393157L;
+	private static final long serialVersionUID = 8884235326723512761L;
 
 	/**
 	 * 键

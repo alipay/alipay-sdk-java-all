@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayMerchantJujibaovoucherVerifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2319823112998431318L;
+	private static final long serialVersionUID = 5861894266651395848L;
 
 	/**
 	 * 移动核销入参根节点

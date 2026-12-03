@@ -16,7 +16,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayUserDtbankcustDailydiscountuserQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7247697696438558491L;
+	private static final long serialVersionUID = 8165673127537555648L;
 
 	/** 
 	 * 当前活动状态

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ObfBillStandardAcceptanceRequest extends AlipayObject {
 
-	private static final long serialVersionUID = 3522412659895744638L;
+	private static final long serialVersionUID = 7235859712939759226L;
 
 	/**
 	 * 分摊规则-一次性计收/按时长分摊

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class Condition extends AlipayObject {
 
-	private static final long serialVersionUID = 3234695155444229596L;
+	private static final long serialVersionUID = 6269784145117942731L;
 
 	/**
 	 * 字段名称，目前支持以下字段：

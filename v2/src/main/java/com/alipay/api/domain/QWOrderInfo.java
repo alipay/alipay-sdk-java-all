@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class QWOrderInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 3489643842634789962L;
+	private static final long serialVersionUID = 1679119534415214372L;
 
 	/**
 	 * 支付宝uid

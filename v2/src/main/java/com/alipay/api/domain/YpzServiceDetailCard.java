@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class YpzServiceDetailCard extends AlipayObject {
 
-	private static final long serialVersionUID = 6469432445893765395L;
+	private static final long serialVersionUID = 1243382532777884862L;
 
 	/**
 	 * 主按钮文案

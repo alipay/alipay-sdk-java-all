@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AttachmentInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 3746859357528639616L;
+	private static final long serialVersionUID = 4472455822449979326L;
 
 	/**
 	 * 支付宝返回的图片在文件存储平台的标识

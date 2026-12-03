@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BsEnrollParticipantExtInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7466954265133639949L;
+	private static final long serialVersionUID = 1419888296526239179L;
 
 	/**
 	 * 门店地址信息

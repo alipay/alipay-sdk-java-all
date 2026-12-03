@@ -14,7 +14,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class ZhimaCreditEpCertificationQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3739172396768817827L;
+	private static final long serialVersionUID = 2151737476628928514L;
 
 	/** 
 	 * 代理人提交认证时的扫脸时间

@@ -11,7 +11,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.trade.commercial.batchrefund.query request
  * 
  * @author auto create
- * @since 1.0, 2026-11-11 09:33:01
+ * @since 1.0, 2026-11-26 11:02:58
  */
 public class AlipayTradeCommercialBatchrefundQueryRequest implements AlipayRequest<AlipayTradeCommercialBatchrefundQueryResponse> {
 

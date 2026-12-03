@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayIserviceCcmCrmOneaudioQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6818167117741338617L;
+	private static final long serialVersionUID = 3281581327986492673L;
 
 	/** 
 	 * 通话ID

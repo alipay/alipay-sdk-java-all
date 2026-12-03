@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEcoMycarMaintainShopDeleteModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8774611487845473672L;
+	private static final long serialVersionUID = 8452386697279942442L;
 
 	/**
 	 * 外部门店编号（与shop_id二选一，不能都为空）

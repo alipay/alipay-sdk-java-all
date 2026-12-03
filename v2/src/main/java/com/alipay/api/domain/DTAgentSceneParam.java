@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class DTAgentSceneParam extends AlipayObject {
 
-	private static final long serialVersionUID = 7692159677349264326L;
+	private static final long serialVersionUID = 5574449236522129251L;
 
 	/**
 	 * 自定义业务参数

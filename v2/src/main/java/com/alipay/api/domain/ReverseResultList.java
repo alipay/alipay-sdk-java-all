@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ReverseResultList extends AlipayObject {
 
-	private static final long serialVersionUID = 2379223337339487282L;
+	private static final long serialVersionUID = 5151196953169615714L;
 
 	/**
 	 * 对应入参的 data_id

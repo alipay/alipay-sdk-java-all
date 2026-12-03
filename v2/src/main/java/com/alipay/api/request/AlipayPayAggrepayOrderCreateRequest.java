@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.pay.aggrepay.order.create request
  * 
  * @author auto create
- * @since 1.0, 2026-06-24 17:55:22
+ * @since 1.0, 2026-12-01 00:07:45
  */
 public class AlipayPayAggrepayOrderCreateRequest implements AlipayRequest<AlipayPayAggrepayOrderCreateResponse> {
 

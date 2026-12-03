@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceTransportAirticketOrderSyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1818383981331173676L;
+	private static final long serialVersionUID = 5783575149142969379L;
 
 	/** 
 	 * 订单修改时间，与请求入参的modified_time保持一致

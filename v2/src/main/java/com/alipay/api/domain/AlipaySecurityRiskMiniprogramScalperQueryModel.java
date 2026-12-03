@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipaySecurityRiskMiniprogramScalperQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5649178412331412592L;
+	private static final long serialVersionUID = 2563644314197934552L;
 
 	/**
 	 * 银行卡号，如无法提供，可填写为空值（null）

@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AntlcNdaProtocolSignRecordExtDO extends AlipayObject {
 
-	private static final long serialVersionUID = 6212222956136251664L;
+	private static final long serialVersionUID = 1161738332999524933L;
 
 	/**
 	 * 上链存证实例ID

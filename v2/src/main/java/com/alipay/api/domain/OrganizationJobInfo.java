@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class OrganizationJobInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7868553313388812748L;
+	private static final long serialVersionUID = 4344117138732873254L;
 
 	/**
 	 * 岗位学历要求

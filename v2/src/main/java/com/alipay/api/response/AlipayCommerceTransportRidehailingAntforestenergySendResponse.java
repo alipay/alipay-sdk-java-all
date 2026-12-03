@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceTransportRidehailingAntforestenergySendResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4325283768534619383L;
+	private static final long serialVersionUID = 2331284198658419568L;
 
 	/** 
 	 * 发放能量总额

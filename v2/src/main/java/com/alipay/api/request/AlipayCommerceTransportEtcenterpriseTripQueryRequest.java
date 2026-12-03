@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.commerce.transport.etcenterprise.trip.query request
  * 
  * @author auto create
- * @since 1.0, 2025-04-29 21:57:25
+ * @since 1.0, 2026-12-01 00:05:29
  */
 public class AlipayCommerceTransportEtcenterpriseTripQueryRequest implements AlipayRequest<AlipayCommerceTransportEtcenterpriseTripQueryResponse> {
 

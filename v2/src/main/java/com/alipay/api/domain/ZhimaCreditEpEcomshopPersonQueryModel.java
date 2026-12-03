@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 国内电商店铺明细数据查询_法人入参
  *
  * @author auto create
- * @since 1.0, 2026-11-12 15:07:56
+ * @since 1.0, 2026-11-26 13:43:01
  */
 public class ZhimaCreditEpEcomshopPersonQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1615442373565375637L;
+	private static final long serialVersionUID = 4416454435588771972L;
 
 	/**
 	 * 授权编号

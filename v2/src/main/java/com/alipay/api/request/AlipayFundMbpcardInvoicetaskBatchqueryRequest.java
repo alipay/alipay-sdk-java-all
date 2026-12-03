@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.fund.mbpcard.invoicetask.batchquery request
  * 
  * @author auto create
- * @since 1.0, 2024-03-01 16:26:16
+ * @since 1.0, 2026-12-01 00:07:41
  */
 public class AlipayFundMbpcardInvoicetaskBatchqueryRequest implements AlipayRequest<AlipayFundMbpcardInvoicetaskBatchqueryResponse> {
 

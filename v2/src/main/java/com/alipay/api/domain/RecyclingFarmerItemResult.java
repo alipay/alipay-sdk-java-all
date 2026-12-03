@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RecyclingFarmerItemResult extends AlipayObject {
 
-	private static final long serialVersionUID = 6738451327733443651L;
+	private static final long serialVersionUID = 4344611152325475955L;
 
 	/**
 	 * 产粮记录ID

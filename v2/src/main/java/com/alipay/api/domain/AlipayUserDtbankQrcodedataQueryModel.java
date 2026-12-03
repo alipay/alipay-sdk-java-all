@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayUserDtbankQrcodedataQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3713348419388171134L;
+	private static final long serialVersionUID = 8271493947235164655L;
 
 	/**
 	 * 查询的数据日期

@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 客户信息查询
  *
  * @author auto create
- * @since 1.0, 2026-11-17 22:03:00
+ * @since 1.0, 2026-12-02 17:53:04
  */
 public class AnttechOceanbaseObglobalCustomercheckQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6743553777117837191L;
+	private static final long serialVersionUID = 1359122551123747449L;
 
 	/**
 	 * 客户名称

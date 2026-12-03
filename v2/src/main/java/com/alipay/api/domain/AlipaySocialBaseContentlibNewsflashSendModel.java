@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipaySocialBaseContentlibNewsflashSendModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1317188333424553246L;
+	private static final long serialVersionUID = 5297816845574149159L;
 
 	/**
 	 * 作者

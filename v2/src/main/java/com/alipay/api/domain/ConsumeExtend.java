@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ConsumeExtend extends AlipayObject {
 
-	private static final long serialVersionUID = 2338334582236744311L;
+	private static final long serialVersionUID = 2863455225666143144L;
 
 	/**
 	 * 是否支持圈店宝

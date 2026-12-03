@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class RepaymentPlanListPreview extends AlipayObject {
 
-	private static final long serialVersionUID = 1717695159318462117L;
+	private static final long serialVersionUID = 4319248445551155763L;
 
 	/**
 	 * 还款计划项详情列表

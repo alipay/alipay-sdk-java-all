@@ -11,11 +11,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 停车支付信息同步接口
  *
  * @author auto create
- * @since 1.0, 2026-10-21 20:46:20
+ * @since 1.0, 2026-11-23 20:12:57
  */
 public class AlipayCommerceTransportParkingPaymentinfoSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1697627842452568429L;
+	private static final long serialVersionUID = 3718179267416562744L;
 
 	/**
 	 * 支付宝交易号；
@@ -115,13 +115,7 @@ public class AlipayCommerceTransportParkingPaymentinfoSyncModel extends AlipayOb
 	private Date paymentTime;
 
 	/**
-	 * 支付方式；
-ALIPAY：支付宝
-WECHAT：微信
-CUQP：云闪付
-CASH：现金
-OTHER：其他渠道
-FREE: 免费
+	 * 支付方式
 	 */
 	@ApiField("payment_type")
 	private String paymentType;
@@ -145,7 +139,7 @@ FREE: 免费
 	private String plateColor;
 
 	/**
-	 * 车牌号（支持加密格式）
+	 * 车牌号
 	 */
 	@ApiField("plate_no")
 	private String plateNo;

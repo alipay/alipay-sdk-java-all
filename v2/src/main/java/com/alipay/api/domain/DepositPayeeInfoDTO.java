@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DepositPayeeInfoDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 4485293769433132791L;
+	private static final long serialVersionUID = 6326426333472258117L;
 
 	/**
 	 * 描述参与方信息的扩展属性，使用前请与支付宝工程师确认

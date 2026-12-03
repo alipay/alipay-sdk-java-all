@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceMedicalHomedoctorSignstatusSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5797422834892225124L;
+	private static final long serialVersionUID = 2769643716697696236L;
 
 	/**
 	 * 回传动作：SIGN_PROGRESS/TERMINATE_PROGRESS/RENEW_PROGRESS/MODIFY_PROGRESS

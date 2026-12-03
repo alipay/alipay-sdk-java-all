@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CollaborateTaskCompleteContent extends AlipayObject {
 
-	private static final long serialVersionUID = 4736316626471756271L;
+	private static final long serialVersionUID = 1596648555839891168L;
 
 	/**
 	 * 完成任务以后，反馈内容的类型。

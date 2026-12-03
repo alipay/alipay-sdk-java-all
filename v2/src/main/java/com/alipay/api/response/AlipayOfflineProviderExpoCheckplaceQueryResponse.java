@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOfflineProviderExpoCheckplaceQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6771391645444326446L;
+	private static final long serialVersionUID = 7424963465636614214L;
 
 	/** 
 	 * null

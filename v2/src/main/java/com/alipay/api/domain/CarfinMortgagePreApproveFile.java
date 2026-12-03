@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CarfinMortgagePreApproveFile extends AlipayObject {
 
-	private static final long serialVersionUID = 4526933998276359268L;
+	private static final long serialVersionUID = 6237697846172888513L;
 
 	/**
 	 * 文件路径

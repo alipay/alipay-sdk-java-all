@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class HealthServiceSku extends AlipayObject {
 
-	private static final long serialVersionUID = 7482859884254278761L;
+	private static final long serialVersionUID = 7591184626626226687L;
 
 	/**
 	 * 商家sku条形码

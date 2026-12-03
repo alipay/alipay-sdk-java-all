@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.digitalmgmt.hrcominsu.order.sync response.
  * 
  * @author auto create
- * @since 1.0, 2026-07-09 17:57:52
+ * @since 1.0, 2026-11-23 10:58:02
  */
 public class AlipayDigitalmgmtHrcominsuOrderSyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4154476363269769376L;
+	private static final long serialVersionUID = 4625115813359312673L;
 
 	/** 
 	 * 家空间统一订单号（并发冲突时为空，调用方可重试）

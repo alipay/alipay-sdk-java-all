@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.fund.bail.collection.finish response.
  * 
  * @author auto create
- * @since 1.0, 2024-07-04 17:31:54
+ * @since 1.0, 2026-12-01 00:07:36
  */
 public class AlipayFundBailCollectionFinishResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4318619337738645562L;
+	private static final long serialVersionUID = 2442165529578513932L;
 
 	/** 
 	 * 当result_code为FAIL时，对应的错误码

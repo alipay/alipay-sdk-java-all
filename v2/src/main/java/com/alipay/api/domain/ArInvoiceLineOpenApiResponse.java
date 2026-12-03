@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ArInvoiceLineOpenApiResponse extends AlipayObject {
 
-	private static final long serialVersionUID = 7242668281231169244L;
+	private static final long serialVersionUID = 1578438848829246758L;
 
 	/**
 	 * 含税金额

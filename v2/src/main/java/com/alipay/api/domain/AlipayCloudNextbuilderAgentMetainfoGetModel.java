@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCloudNextbuilderAgentMetainfoGetModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1863528195869394958L;
+	private static final long serialVersionUID = 7616613227864193987L;
 
 	/**
 	 * AI创作平台agentId

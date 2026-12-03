@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.transport.expressway.sign.querystatus response.
  * 
  * @author auto create
- * @since 1.0, 2026-06-08 15:02:56
+ * @since 1.0, 2026-12-01 00:05:30
  */
 public class AlipayCommerceTransportExpresswaySignQuerystatusResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6722974137169685581L;
+	private static final long serialVersionUID = 3193392714753431651L;
 
 	/** 
 	 * 支付宝车牌付代扣协议号，该协议号是经过车牌付业务域包装过的，只有该业务域能解析。

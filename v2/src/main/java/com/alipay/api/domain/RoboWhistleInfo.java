@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RoboWhistleInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 2894591867355618859L;
+	private static final long serialVersionUID = 6835624844674241432L;
 
 	/**
 	 * 是否有鸣笛能力，0无，1有

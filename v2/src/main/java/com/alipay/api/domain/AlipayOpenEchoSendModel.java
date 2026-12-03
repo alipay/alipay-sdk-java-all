@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOpenEchoSendModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7757799895938272628L;
+	private static final long serialVersionUID = 5385196387429937355L;
 
 	/**
 	 * city

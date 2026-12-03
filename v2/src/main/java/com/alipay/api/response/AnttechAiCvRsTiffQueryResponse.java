@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AnttechAiCvRsTiffQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5777458981793643497L;
+	private static final long serialVersionUID = 1421145438647782917L;
 
 	/** 
 	 * tiff瓦片图像的base64结果

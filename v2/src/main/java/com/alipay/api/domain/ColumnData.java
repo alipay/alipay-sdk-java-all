@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class ColumnData extends AlipayObject {
 
-	private static final long serialVersionUID = 8891617752986194172L;
+	private static final long serialVersionUID = 4669966756831618992L;
 
 	/**
 	 * 该类型表示一整行数据，为字符串列表。

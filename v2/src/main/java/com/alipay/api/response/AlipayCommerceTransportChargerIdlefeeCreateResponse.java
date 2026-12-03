@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceTransportChargerIdlefeeCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1772443525395352943L;
+	private static final long serialVersionUID = 1358978246369436462L;
 
 	/** 
 	 * 支付宝占位费订单号

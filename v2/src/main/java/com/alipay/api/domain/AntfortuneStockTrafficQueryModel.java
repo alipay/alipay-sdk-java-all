@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AntfortuneStockTrafficQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5333276999839512863L;
+	private static final long serialVersionUID = 4151439814483911717L;
 
 	/**
 	 * 机构标志

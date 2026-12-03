@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEbppCommunityRoomModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1239955812952943461L;
+	private static final long serialVersionUID = 4642825682612126488L;
 
 	/**
 	 * 小区短名, 创建小区时生成

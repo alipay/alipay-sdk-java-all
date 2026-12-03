@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * null
  *
  * @author auto create
- * @since 1.0, 2026-11-20 12:15:17
+ * @since 1.0, 2026-12-01 14:13:04
  */
 public class SubscriptionItem extends AlipayObject {
 
-	private static final long serialVersionUID = 2177357694235692162L;
+	private static final long serialVersionUID = 7176487744977162673L;
 
 	/**
 	 * 营销创建接口（alipay.trade.promotion.coupon.create）返回的优惠id，使用方式详见具体场景接入指南

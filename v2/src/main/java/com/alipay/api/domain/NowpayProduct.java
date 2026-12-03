@@ -10,11 +10,17 @@ import com.alipay.api.internal.mapping.ApiListField;
  * null
  *
  * @author auto create
- * @since 1.0, 2026-10-20 11:48:00
+ * @since 1.0, 2026-11-25 05:02:56
  */
 public class NowpayProduct extends AlipayObject {
 
-	private static final long serialVersionUID = 8711589916765744425L;
+	private static final long serialVersionUID = 7322635495578877749L;
+
+	/**
+	 * 商品是否开启抽佣
+	 */
+	@ApiField("commission_enabled")
+	private Boolean commissionEnabled;
 
 	/**
 	 * 创建时间，yyyy-MM-dd HH:mm:ss
@@ -76,6 +82,13 @@ public class NowpayProduct extends AlipayObject {
 	 */
 	@ApiField("record_status")
 	private String recordStatus;
+
+	public Boolean getCommissionEnabled() {
+		return this.commissionEnabled;
+	}
+	public void setCommissionEnabled(Boolean commissionEnabled) {
+		this.commissionEnabled = commissionEnabled;
+	}
 
 	public String getGmtCreate() {
 		return this.gmtCreate;

@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayMicropayOrderGetResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2352246457697494784L;
+	private static final long serialVersionUID = 6144627748666559763L;
 
 	/** 
 	 * 冻结订单详情
