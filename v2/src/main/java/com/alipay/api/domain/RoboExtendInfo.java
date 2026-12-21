@@ -17,7 +17,7 @@ type	类型描述	扩展属性
  */
 public class RoboExtendInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4175378969436894537L;
+	private static final long serialVersionUID = 1214254995118754465L;
 
 	/**
 	 * 补充属性key

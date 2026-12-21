@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayFundAccountThaworfreezeModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3578557316654453396L;
+	private static final long serialVersionUID = 7489995492881918993L;
 
 	/**
 	 * 场景码

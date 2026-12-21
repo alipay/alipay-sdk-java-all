@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCloudCloudbaseHttpscerthostingDomainproviderQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6512429893478865534L;
+	private static final long serialVersionUID = 2544782863779241558L;
 
 	/** 
 	 * DNS服务提供商列表

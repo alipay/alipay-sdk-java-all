@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayUserAccountOperatorLogonpasswordVerifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5884761283611125177L;
+	private static final long serialVersionUID = 4687979741754412599L;
 
 	/**
 	 * 场景码

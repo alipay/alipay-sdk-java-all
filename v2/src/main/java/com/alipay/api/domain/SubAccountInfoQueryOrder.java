@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SubAccountInfoQueryOrder extends AlipayObject {
 
-	private static final long serialVersionUID = 5826419588341927733L;
+	private static final long serialVersionUID = 5884844525871572768L;
 
 	/**
 	 * 开户申请时获取到的受理单号

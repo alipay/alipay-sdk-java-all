@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayInsUnderwriteClaimReportQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6584723849783827928L;
+	private static final long serialVersionUID = 3678987917682111522L;
 
 	/** 
 	 * 案件信息

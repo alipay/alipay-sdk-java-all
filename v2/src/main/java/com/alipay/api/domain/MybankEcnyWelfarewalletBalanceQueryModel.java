@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MybankEcnyWelfarewalletBalanceQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1586772276199133751L;
+	private static final long serialVersionUID = 4373449998686472235L;
 
 	/**
 	 * 固定为STKJ，商通科技简称

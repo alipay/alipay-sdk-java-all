@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class InsClaimOverdueBizData extends AlipayObject {
 
-	private static final long serialVersionUID = 6691777575483275323L;
+	private static final long serialVersionUID = 2895292622926616784L;
 
 	/**
 	 * 买家手机号

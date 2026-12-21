@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class FreightFlowAllowedAccount extends AlipayObject {
 
-	private static final long serialVersionUID = 3393645762215566729L;
+	private static final long serialVersionUID = 7856145945855381835L;
 
 	/**
 	 * 入金通知场景下代表付款方的户名

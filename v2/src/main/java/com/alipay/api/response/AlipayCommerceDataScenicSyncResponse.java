@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceDataScenicSyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2319116961747449665L;
+	private static final long serialVersionUID = 1821132153819416419L;
 
 	/** 
 	 * 当前景区进见状态的说明

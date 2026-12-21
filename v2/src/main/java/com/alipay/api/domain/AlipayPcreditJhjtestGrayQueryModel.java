@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayPcreditJhjtestGrayQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3189541957645442317L;
+	private static final long serialVersionUID = 5129989294581323167L;
 
 	/**
 	 * 11

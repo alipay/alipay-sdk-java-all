@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 商户地址信息
  *
  * @author auto create
- * @since 1.0, 2024-01-31 11:07:14
+ * @since 1.0, 2026-12-08 20:15:35
  */
 public class AddressInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 8624395569334417735L;
+	private static final long serialVersionUID = 5556316141648591738L;
 
 	/**
 	 * 地址。商户详细经营地址或人员所在地点

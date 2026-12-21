@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class MallMergeCartRequestDto extends AlipayObject {
 
-	private static final long serialVersionUID = 4375297858771693512L;
+	private static final long serialVersionUID = 3554316112185552317L;
 
 	/**
 	 * app_code，用于合并购物车

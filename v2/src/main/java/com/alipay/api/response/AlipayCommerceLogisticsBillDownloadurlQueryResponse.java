@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceLogisticsBillDownloadurlQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1861167736158645924L;
+	private static final long serialVersionUID = 8111919322152555236L;
 
 	/** 
 	 * 当账单可获取时，返回账单下载地址链接，获取链接后300秒后未下载，链接地址失效。

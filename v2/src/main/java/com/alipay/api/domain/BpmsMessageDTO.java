@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class BpmsMessageDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 4568579333484624179L;
+	private static final long serialVersionUID = 1374484426529649935L;
 
 	/**
 	 * bpms消息体

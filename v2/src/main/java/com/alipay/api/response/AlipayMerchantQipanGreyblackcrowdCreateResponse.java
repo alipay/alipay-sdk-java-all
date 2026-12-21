@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayMerchantQipanGreyblackcrowdCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8317318517364474578L;
+	private static final long serialVersionUID = 6899327432328768896L;
 
 	/** 
 	 * 支付宝人群code

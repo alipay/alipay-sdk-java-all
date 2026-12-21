@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 场景钱包收款码链接生成
  *
  * @author auto create
- * @since 1.0, 2024-08-26 11:13:02
+ * @since 1.0, 2026-12-04 14:24:06
  */
 public class AlipayFundWalletCollectioncodeCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7231489723837919389L;
+	private static final long serialVersionUID = 7583121237462293728L;
 
 	/**
 	 * 回跳链接，从收款码页面回跳的地址

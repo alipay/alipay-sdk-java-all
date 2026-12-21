@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class FuelItemLabelCreateInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1738165252355197322L;
+	private static final long serialVersionUID = 8434925893992464367L;
 
 	/**
 	 * 标签key

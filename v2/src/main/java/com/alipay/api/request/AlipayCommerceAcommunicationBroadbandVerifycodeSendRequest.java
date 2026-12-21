@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.commerce.acommunication.broadband.verifycode.send request
  * 
  * @author auto create
- * @since 1.0, 2025-10-10 16:52:39
+ * @since 1.0, 2026-12-14 14:08:19
  */
 public class AlipayCommerceAcommunicationBroadbandVerifycodeSendRequest implements AlipayRequest<AlipayCommerceAcommunicationBroadbandVerifycodeSendResponse> {
 

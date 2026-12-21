@@ -11,7 +11,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: datadigital.aics.dtresource.openapiall.transfer request
  * 
  * @author auto create
- * @since 1.0, 2026-11-20 10:48:51
+ * @since 1.0, 2026-12-10 14:43:03
  */
 public class DatadigitalAicsDtresourceOpenapiallTransferRequest implements AlipayRequest<DatadigitalAicsDtresourceOpenapiallTransferResponse> {
 

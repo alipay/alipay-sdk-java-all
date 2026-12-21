@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AftAifinFireeyeOcrImageQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3694781897232544549L;
+	private static final long serialVersionUID = 3122597691734619169L;
 
 	/**
 	 * 用于ocr识别请求图片的BASE64编码

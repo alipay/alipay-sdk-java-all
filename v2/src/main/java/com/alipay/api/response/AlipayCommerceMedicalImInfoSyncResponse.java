@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.medical.im.info.sync response.
  * 
  * @author auto create
- * @since 1.0, 2026-06-05 17:57:54
+ * @since 1.0, 2026-12-18 14:53:04
  */
 public class AlipayCommerceMedicalImInfoSyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2362327614857489963L;
+	private static final long serialVersionUID = 3836136995937221416L;
 
 	/** 
 	 * 结果数据

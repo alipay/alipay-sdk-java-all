@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MybankCreditSupplychainTradePrerepayplanQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3123679264169815517L;
+	private static final long serialVersionUID = 4196411766741282447L;
 
 	/**
 	 * ISV 身份信息

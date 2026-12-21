@@ -7,11 +7,17 @@ import com.alipay.api.internal.mapping.ApiField;
  * 用户信息
  *
  * @author auto create
- * @since 1.0, 2025-11-19 10:43:58
+ * @since 1.0, 2026-12-17 15:32:05
  */
 public class TaxUserDto extends AlipayObject {
 
-	private static final long serialVersionUID = 6898566123669297441L;
+	private static final long serialVersionUID = 1248734783221476849L;
+
+	/**
+	 * After the user associated with this ID enables GlobalPass authorization, it serves as the identifier for user information within the cross-business membership and points system under Ant International's cross-border scenarios.
+	 */
+	@ApiField("gp_one_id")
+	private String gpOneId;
 
 	/**
 	 * 用户Id
@@ -36,6 +42,13 @@ public class TaxUserDto extends AlipayObject {
 	 */
 	@ApiField("user_name")
 	private TaxUserNameDto userName;
+
+	public String getGpOneId() {
+		return this.gpOneId;
+	}
+	public void setGpOneId(String gpOneId) {
+		this.gpOneId = gpOneId;
+	}
 
 	public String getPayeeUserOpenId() {
 		return this.payeeUserOpenId;

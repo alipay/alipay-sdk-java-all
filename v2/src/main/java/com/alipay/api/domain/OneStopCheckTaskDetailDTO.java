@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class OneStopCheckTaskDetailDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 4295897691472784619L;
+	private static final long serialVersionUID = 8833545665469536388L;
 
 	/**
 	 * 应用信息

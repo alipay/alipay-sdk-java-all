@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.data.dataservice.adcampaign.plan.createormodify request
  * 
  * @author auto create
- * @since 1.0, 2026-10-20 19:41:32
+ * @since 1.0, 2026-12-18 17:53:00
  */
 public class AlipayDataDataserviceAdcampaignPlanCreateormodifyRequest implements AlipayRequest<AlipayDataDataserviceAdcampaignPlanCreateormodifyResponse> {
 

@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.ebpp.community.thirdpartycommunity.create response.
  * 
  * @author auto create
- * @since 1.0, 2026-11-02 14:03:01
+ * @since 1.0, 2026-12-12 11:13:03
  */
 public class AlipayEbppCommunityThirdpartycommunityCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2173249534536853475L;
+	private static final long serialVersionUID = 3832711235697618464L;
 
 	/** 
 	 * 行业内部生成的物业小区编号

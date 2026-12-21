@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class OrderDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 1477579111771955791L;
+	private static final long serialVersionUID = 4667872925335115847L;
 
 	/**
 	 * 订单明细的应用唯一标识（16位纯数字），指商家的app_id。

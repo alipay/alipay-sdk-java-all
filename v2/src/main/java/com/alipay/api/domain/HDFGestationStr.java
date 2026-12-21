@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class HDFGestationStr extends AlipayObject {
 
-	private static final long serialVersionUID = 7538485139717535699L;
+	private static final long serialVersionUID = 6135835697398375541L;
 
 	/**
 	 * 添加时间

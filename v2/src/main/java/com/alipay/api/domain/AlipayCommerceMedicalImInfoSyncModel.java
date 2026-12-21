@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * ISV消息同步
  *
  * @author auto create
- * @since 1.0, 2026-06-05 17:57:54
+ * @since 1.0, 2026-12-18 14:53:04
  */
 public class AlipayCommerceMedicalImInfoSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5216414642495771585L;
+	private static final long serialVersionUID = 7232181716475581259L;
 
 	/**
 	 * SAAS履约单ID

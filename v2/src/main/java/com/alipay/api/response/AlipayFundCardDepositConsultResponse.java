@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayFundCardDepositConsultResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3146535333417177377L;
+	private static final long serialVersionUID = 6198355181382127776L;
 
 	/** 
 	 * 凭证号

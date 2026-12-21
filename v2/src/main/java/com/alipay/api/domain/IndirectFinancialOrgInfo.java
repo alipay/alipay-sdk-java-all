@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class IndirectFinancialOrgInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 3225854441272596289L;
+	private static final long serialVersionUID = 5416193242855358835L;
 
 	/**
 	 * 金融机构许可证图片，最多五张（使用图片上传接口）

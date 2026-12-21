@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AntMerchantExpandEcoNfcCheckResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2221944679892862761L;
+	private static final long serialVersionUID = 4683267987459737529L;
 
 	/** 
 	 * ture 可以绑定  false 不可以绑定

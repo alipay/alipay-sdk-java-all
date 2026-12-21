@@ -11,7 +11,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: datadigital.aics.dtcontrol.dispatchtoskillgroup.query request
  * 
  * @author auto create
- * @since 1.0, 2026-11-20 10:48:55
+ * @since 1.0, 2026-12-09 21:58:05
  */
 public class DatadigitalAicsDtcontrolDispatchtoskillgroupQueryRequest implements AlipayRequest<DatadigitalAicsDtcontrolDispatchtoskillgroupQueryResponse> {
 

@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 支用状态通知
  *
  * @author auto create
- * @since 1.0, 2026-07-23 09:48:54
+ * @since 1.0, 2026-12-08 10:12:11
  */
 public class XingheLendassistCarfinLendapplystatusNotifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2187221343883691354L;
+	private static final long serialVersionUID = 4527444476886851692L;
 
 	/**
 	 * 协议文件列表
@@ -56,6 +56,18 @@ public class XingheLendassistCarfinLendapplystatusNotifyModel extends AlipayObje
 	 */
 	@ApiField("guarantee_inst")
 	private CarfinGuaranteeInst guaranteeInst;
+
+	/**
+	 * 联合贷方案描述
+	 */
+	@ApiField("joint_loan_desc")
+	private String jointLoanDesc;
+
+	/**
+	 * 是否联合贷
+	 */
+	@ApiField("joint_loan_flag")
+	private Boolean jointLoanFlag;
 
 	/**
 	 * 支用申请单号
@@ -185,6 +197,20 @@ public class XingheLendassistCarfinLendapplystatusNotifyModel extends AlipayObje
 	}
 	public void setGuaranteeInst(CarfinGuaranteeInst guaranteeInst) {
 		this.guaranteeInst = guaranteeInst;
+	}
+
+	public String getJointLoanDesc() {
+		return this.jointLoanDesc;
+	}
+	public void setJointLoanDesc(String jointLoanDesc) {
+		this.jointLoanDesc = jointLoanDesc;
+	}
+
+	public Boolean getJointLoanFlag() {
+		return this.jointLoanFlag;
+	}
+	public void setJointLoanFlag(Boolean jointLoanFlag) {
+		this.jointLoanFlag = jointLoanFlag;
 	}
 
 	public String getLendApplyNo() {

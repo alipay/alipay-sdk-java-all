@@ -11,11 +11,23 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.medical.servicepackage.grantbyphoneno.create response.
  * 
  * @author auto create
- * @since 1.0, 2026-08-27 10:42:52
+ * @since 1.0, 2026-12-15 11:33:03
  */
 public class AlipayCommerceMedicalServicepackageGrantbyphonenoCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6478725882389794283L;
+	private static final long serialVersionUID = 3661934594175347665L;
+
+	/** 
+	 * 支付宝用户的唯一ID
+	 */
+	@ApiField("open_id")
+	private String openId;
+
+	/** 
+	 * 外部唯一单号
+	 */
+	@ApiField("out_unique_biz_no")
+	private String outUniqueBizNo;
 
 	/** 
 	 * null
@@ -30,6 +42,26 @@ public class AlipayCommerceMedicalServicepackageGrantbyphonenoCreateResponse ext
 	@ApiField("unique_biz_no")
 	private String uniqueBizNo;
 
+	/** 
+	 * 支付宝用户的userId
+	 */
+	@ApiField("user_id")
+	private String userId;
+
+	public void setOpenId(String openId) {
+		this.openId = openId;
+	}
+	public String getOpenId( ) {
+		return this.openId;
+	}
+
+	public void setOutUniqueBizNo(String outUniqueBizNo) {
+		this.outUniqueBizNo = outUniqueBizNo;
+	}
+	public String getOutUniqueBizNo( ) {
+		return this.outUniqueBizNo;
+	}
+
 	public void setSubUniqueBizInfoList(List<UniqueBizInfo> subUniqueBizInfoList) {
 		this.subUniqueBizInfoList = subUniqueBizInfoList;
 	}
@@ -42,6 +74,13 @@ public class AlipayCommerceMedicalServicepackageGrantbyphonenoCreateResponse ext
 	}
 	public String getUniqueBizNo( ) {
 		return this.uniqueBizNo;
+	}
+
+	public void setUserId(String userId) {
+		this.userId = userId;
+	}
+	public String getUserId( ) {
+		return this.userId;
 	}
 
 }

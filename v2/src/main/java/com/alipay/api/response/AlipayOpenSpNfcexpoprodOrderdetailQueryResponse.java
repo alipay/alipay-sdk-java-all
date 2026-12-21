@@ -11,11 +11,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.open.sp.nfcexpoprod.orderdetail.query response.
  * 
  * @author auto create
- * @since 1.0, 2026-08-25 10:08:48
+ * @since 1.0, 2026-12-18 16:09:49
  */
 public class AlipayOpenSpNfcexpoprodOrderdetailQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7816258348896559649L;
+	private static final long serialVersionUID = 4739931431578291679L;
 
 	/** 
 	 * null

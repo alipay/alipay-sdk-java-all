@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BizfundSettleInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1799449839563379966L;
+	private static final long serialVersionUID = 2773551389884162275L;
 
 	/**
 	 * 请款|账期 模式

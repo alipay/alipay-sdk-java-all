@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayMerchantQipanCrowduserDeleteModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7683748443135684883L;
+	private static final long serialVersionUID = 5581424275854155687L;
 
 	/**
 	 * 支付宝人群code

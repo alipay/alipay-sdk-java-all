@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.medical.trade.refund.query response.
  * 
  * @author auto create
- * @since 1.0, 2024-09-11 16:59:52
+ * @since 1.0, 2026-12-07 13:56:50
  */
 public class AlipayCommerceMedicalTradeRefundQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7346997523642352153L;
+	private static final long serialVersionUID = 5822813353226643765L;
 
 	/** 
 	 * 支付宝交易号

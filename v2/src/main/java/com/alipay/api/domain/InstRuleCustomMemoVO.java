@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class InstRuleCustomMemoVO extends AlipayObject {
 
-	private static final long serialVersionUID = 5145247952881388792L;
+	private static final long serialVersionUID = 5839581499978491512L;
 
 	/**
 	 * 备注要素

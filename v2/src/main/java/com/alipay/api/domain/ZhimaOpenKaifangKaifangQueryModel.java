@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ZhimaOpenKaifangKaifangQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3713536364264556393L;
+	private static final long serialVersionUID = 4715624472893497452L;
 
 	/**
 	 * 证件号

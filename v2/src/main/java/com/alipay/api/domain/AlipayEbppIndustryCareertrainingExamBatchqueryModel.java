@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEbppIndustryCareertrainingExamBatchqueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6787649892778955429L;
+	private static final long serialVersionUID = 2376639384374415777L;
 
 	/**
 	 * ● 湖南省全省:  430000  

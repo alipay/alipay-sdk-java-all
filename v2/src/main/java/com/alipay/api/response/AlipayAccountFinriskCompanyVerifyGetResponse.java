@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayAccountFinriskCompanyVerifyGetResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1887636842113465655L;
+	private static final long serialVersionUID = 1246311719857228298L;
 
 	/** 
 	 * 二代结果码

@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class KdsDishGroupInfoDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 5243272212743887254L;
+	private static final long serialVersionUID = 4469141952226749675L;
 
 	/**
 	 * 菜品制作耗时，单位分钟

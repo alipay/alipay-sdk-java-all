@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class HelloBikeMarketWord extends AlipayObject {
 
-	private static final long serialVersionUID = 5697176863784324886L;
+	private static final long serialVersionUID = 4471963272183183395L;
 
 	/**
 	 * 关键字

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayMarketingThirdpartyRefundQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3434559517515515359L;
+	private static final long serialVersionUID = 1526622851337867915L;
 
 	/**
 	 * 退款异常订单的结束时间，可选，格式 yyyy-MM-dd HH:mm:ss

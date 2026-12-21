@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AppletTaskDisplayVO extends AlipayObject {
 
-	private static final long serialVersionUID = 7172195197117113935L;
+	private static final long serialVersionUID = 3447967686926643493L;
 
 	/**
 	 * 显示的任务未完成时的按钮文本。

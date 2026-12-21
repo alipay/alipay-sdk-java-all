@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MybankEcnyWalletUnbindModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6789139341253781431L;
+	private static final long serialVersionUID = 6861985924723973621L;
 
 	/**
 	 * 绑定场景

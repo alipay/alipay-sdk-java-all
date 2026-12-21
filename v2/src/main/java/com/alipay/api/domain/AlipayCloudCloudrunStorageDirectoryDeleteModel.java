@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCloudCloudrunStorageDirectoryDeleteModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3879475629693352274L;
+	private static final long serialVersionUID = 7833873967725741635L;
 
 	/**
 	 * 要删除的文件名称

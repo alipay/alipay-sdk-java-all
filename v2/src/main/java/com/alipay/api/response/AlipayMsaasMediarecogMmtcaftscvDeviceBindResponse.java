@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayMsaasMediarecogMmtcaftscvDeviceBindResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3633952729864455235L;
+	private static final long serialVersionUID = 4864898793496482341L;
 
 	/** 
 	 * 设备注册是否成功

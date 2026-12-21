@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.ebpp.industry.offlinelabor.project.modify response.
  * 
  * @author auto create
- * @since 1.0, 2025-10-23 20:47:39
+ * @since 1.0, 2026-12-12 19:43:00
  */
 public class AlipayEbppIndustryOfflinelaborProjectModifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8836276991619465964L;
+	private static final long serialVersionUID = 5674341268957145322L;
 
 	/** 
 	 * 用户登记认证跳转地址

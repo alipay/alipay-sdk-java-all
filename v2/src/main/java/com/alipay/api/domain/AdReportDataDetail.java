@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 查询结果数据列表
  *
  * @author auto create
- * @since 1.0, 2026-10-22 15:19:11
+ * @since 1.0, 2026-12-03 21:26:21
  */
 public class AdReportDataDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 7532674832734139976L;
+	private static final long serialVersionUID = 4642527859389937548L;
 
 	/**
 	 * 查询素材数据，ALL层级透出
@@ -84,10 +84,17 @@ public class AdReportDataDetail extends AlipayObject {
 	private Long cost;
 
 	/**
-	 * 消费金额(单位:元)
+	 * 消费金额(单位:元)，精度：小数点后2位
 	 */
 	@ApiField("cost_format")
 	private String costFormat;
+
+	/**
+	 * 高精度消费金额，单位：元，精度：按实际位数展示
+当无投放未产生消费数据时，查询数据为空
+	 */
+	@ApiField("cost_high_precision")
+	private String costHighPrecision;
 
 	/**
 	 * 广告主为每次点击付出的费用成本(单位:元)，计算公式是：总消耗/点击量
@@ -369,6 +376,13 @@ public class AdReportDataDetail extends AlipayObject {
 	}
 	public void setCostFormat(String costFormat) {
 		this.costFormat = costFormat;
+	}
+
+	public String getCostHighPrecision() {
+		return this.costHighPrecision;
+	}
+	public void setCostHighPrecision(String costHighPrecision) {
+		this.costHighPrecision = costHighPrecision;
 	}
 
 	public String getCpc() {

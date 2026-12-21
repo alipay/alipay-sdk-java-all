@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CreditRateNoAuth extends AlipayObject {
 
-	private static final long serialVersionUID = 3786756595273841959L;
+	private static final long serialVersionUID = 5126864794928692122L;
 
 	/**
 	 * 信用等级名称

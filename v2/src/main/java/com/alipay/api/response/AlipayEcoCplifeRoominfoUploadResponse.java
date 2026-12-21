@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayEcoCplifeRoominfoUploadResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5763841223255167537L;
+	private static final long serialVersionUID = 8136548129311597333L;
 
 	/** 
 	 * 业主所在物业小区ID(支付宝平台唯一小区ID标示)

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceEducateSceneFacegroupQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1886662741453548588L;
+	private static final long serialVersionUID = 1154978873878753929L;
 
 	/** 
 	 * 学校人脸库ID

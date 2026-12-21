@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipaySocialAntforestPlantConsultModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2447941454238893666L;
+	private static final long serialVersionUID = 5878674527642358784L;
 
 	/**
 	 * 出账购买树种的账户id

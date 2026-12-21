@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayCloudTraasMpcmrchOrderModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8451719917913839868L;
+	private static final long serialVersionUID = 4343428199586747217L;
 
 	/**
 	 * 客户详情

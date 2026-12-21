@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class FDataJianTestOne extends AlipayObject {
 
-	private static final long serialVersionUID = 7594898874685366596L;
+	private static final long serialVersionUID = 2866372986766956897L;
 
 	/**
 	 * 用于标记支付宝用户在应用下的唯一标识

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ZhubUidTelPair extends AlipayObject {
 
-	private static final long serialVersionUID = 3428284157195344591L;
+	private static final long serialVersionUID = 4311211392283213658L;
 
 	/**
 	 * 支付宝用户open_id

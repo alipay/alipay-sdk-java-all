@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class IsvSkuItem extends AlipayObject {
 
-	private static final long serialVersionUID = 1334993981224175217L;
+	private static final long serialVersionUID = 4698286551955147113L;
 
 	/**
 	 * 报价过期时间

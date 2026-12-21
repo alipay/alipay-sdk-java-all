@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class InstallmentRepayPlanVO extends AlipayObject {
 
-	private static final long serialVersionUID = 3476749364572193223L;
+	private static final long serialVersionUID = 7251961275464344356L;
 
 	/**
 	 * 账单到期还款日

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ZhimaCreditPeLawsuitRecordGetModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3628228226531238676L;
+	private static final long serialVersionUID = 7645562579725181783L;
 
 	/**
 	 * 个人的身份证号

@@ -7,17 +7,23 @@ import com.alipay.api.internal.mapping.ApiField;
  * null
  *
  * @author auto create
- * @since 1.0, 2026-10-15 15:42:57
+ * @since 1.0, 2026-12-16 16:23:03
  */
 public class FollowupExecution extends AlipayObject {
 
-	private static final long serialVersionUID = 4348748992192511416L;
+	private static final long serialVersionUID = 4577424159512591173L;
 
 	/**
 	 * 本次确认的计费分钟数；处理中返回 null，未接通返回 0。
 	 */
 	@ApiField("billable_minutes")
 	private Long billableMinutes;
+
+	/**
+	 * 本次通话时长，单位秒。如果未拨打返回null
+	 */
+	@ApiField("call_duration")
+	private Long callDuration;
 
 	/**
 	 * 本次外呼执行结果标识，用于记录通话链路的执行事实，不表示接口调用成功或失败；接口处理异常统一通过平台标准错误码表达，具体取值以平台返回为准。
@@ -30,6 +36,12 @@ public class FollowupExecution extends AlipayObject {
 	 */
 	@ApiField("execution_no")
 	private String executionNo;
+
+	/**
+	 * 外拨电话任务执行失败原因
+	 */
+	@ApiField("fail_reason")
+	private String failReason;
 
 	/**
 	 * 本次拨打发起时间，采用 ISO 8601 格式。
@@ -52,11 +64,14 @@ public class FollowupExecution extends AlipayObject {
 	/**
 	 * 本次通话的结果结构；没有结果时返回空对象。返回值字段以业务线下对齐为准
 示例值: {
-  "summary": "外呼未接通（NO_ANSWER），按重拨策略安排下次呼叫。",
-  "resultValue": "联系不上",
-  "connectStatus": "NO_ANSWER",
-  "endReason": "CALL_RETRY_SCHEDULED",
-  "status": "SCHEDULED"
+  "taskState": "FINISHED",
+  "resultName": "确认可以结算",
+  "resultValue": "确认可以结算",
+  "endReason": "确认可以结算",
+  "summary": "雇主任逢龙对10月28日汪明昌机械厂普工任务结算沟通中明确回答\"可以啊\"，表示方便在快马APP上操作结算，未表示拒绝、无法结算、要求改约或转人工，按业务口径判定为\"确认可以结算\"，当日结算。",
+  "confidence": "0.95",
+  "needsHandoff": "false",
+  "keyInformation": "{\"is_today_pay\":\"当日结算\"}"
 }
 	 */
 	@ApiField("result_params")
@@ -67,6 +82,13 @@ public class FollowupExecution extends AlipayObject {
 	}
 	public void setBillableMinutes(Long billableMinutes) {
 		this.billableMinutes = billableMinutes;
+	}
+
+	public Long getCallDuration() {
+		return this.callDuration;
+	}
+	public void setCallDuration(Long callDuration) {
+		this.callDuration = callDuration;
 	}
 
 	public String getCallStatus() {
@@ -81,6 +103,13 @@ public class FollowupExecution extends AlipayObject {
 	}
 	public void setExecutionNo(String executionNo) {
 		this.executionNo = executionNo;
+	}
+
+	public String getFailReason() {
+		return this.failReason;
+	}
+	public void setFailReason(String failReason) {
+		this.failReason = failReason;
 	}
 
 	public String getOccurredAt() {

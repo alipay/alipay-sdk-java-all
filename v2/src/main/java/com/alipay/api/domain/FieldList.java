@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * null
  *
  * @author auto create
- * @since 1.0, 2026-11-25 21:20:20
+ * @since 1.0, 2026-12-02 21:23:01
  */
 public class FieldList extends AlipayObject {
 
-	private static final long serialVersionUID = 5379723386144873516L;
+	private static final long serialVersionUID = 5244828684493488192L;
 
 	/**
 	 * 姓名

@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayCommerceWithholdrepayorderWithholdplanModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8862174797318484968L;
+	private static final long serialVersionUID = 6678956597313527198L;
 
 	/**
 	 * 协议号

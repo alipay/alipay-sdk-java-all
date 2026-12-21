@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class MrchCrmUser extends AlipayObject {
 
-	private static final long serialVersionUID = 1653647765194756329L;
+	private static final long serialVersionUID = 1215738321728597163L;
 
 	/**
 	 * 用户身份信息密文，加密方式如下：

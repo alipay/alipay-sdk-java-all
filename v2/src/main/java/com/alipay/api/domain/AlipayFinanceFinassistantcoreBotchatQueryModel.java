@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayFinanceFinassistantcoreBotchatQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8847221236945367172L;
+	private static final long serialVersionUID = 6346144725781386489L;
 
 	/**
 	 * 会话中每一轮的标识

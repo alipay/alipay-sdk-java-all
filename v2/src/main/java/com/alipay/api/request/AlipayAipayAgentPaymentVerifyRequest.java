@@ -11,7 +11,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.aipay.agent.payment.verify request
  * 
  * @author auto create
- * @since 1.0, 2026-11-13 12:24:42
+ * @since 1.0, 2026-12-16 13:18:04
  */
 public class AlipayAipayAgentPaymentVerifyRequest implements AlipayRequest<AlipayAipayAgentPaymentVerifyResponse> {
 
@@ -19,7 +19,7 @@ public class AlipayAipayAgentPaymentVerifyRequest implements AlipayRequest<Alipa
 	private String apiVersion="1.0";
 
 	/** 
-	* A2A场景下商户拿到支付凭证向支付宝请求验证
+	* 校验 AI 付按量付费订单的支付凭证。
 	 */
 	private String bizContent;
 

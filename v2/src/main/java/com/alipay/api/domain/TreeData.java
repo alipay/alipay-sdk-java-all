@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class TreeData extends AlipayObject {
 
-	private static final long serialVersionUID = 2528182262158659181L;
+	private static final long serialVersionUID = 5868992717668955294L;
 
 	/**
 	 * 是否合种。true：是合种，false：不是合种

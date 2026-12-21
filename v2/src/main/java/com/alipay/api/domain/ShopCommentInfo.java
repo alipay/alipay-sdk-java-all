@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ShopCommentInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7388937582889169224L;
+	private static final long serialVersionUID = 1399732242176467515L;
 
 	/**
 	 * 店铺30天平均人气值

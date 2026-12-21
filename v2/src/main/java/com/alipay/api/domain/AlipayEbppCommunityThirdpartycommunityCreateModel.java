@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 物业缴费生态模式小区信息同步
  *
  * @author auto create
- * @since 1.0, 2026-11-02 14:00:06
+ * @since 1.0, 2026-12-12 11:08:46
  */
 public class AlipayEbppCommunityThirdpartycommunityCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5156271475875745913L;
+	private static final long serialVersionUID = 1177424129267839225L;
 
 	/**
 	 * 小区地址

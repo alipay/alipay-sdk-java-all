@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class ReceivableConfirmOrder extends AlipayObject {
 
-	private static final long serialVersionUID = 6711684149752455242L;
+	private static final long serialVersionUID = 4296248723167727425L;
 
 	/**
 	 * 合约号

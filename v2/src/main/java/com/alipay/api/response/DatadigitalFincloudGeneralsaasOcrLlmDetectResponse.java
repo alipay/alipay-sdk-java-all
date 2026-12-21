@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class DatadigitalFincloudGeneralsaasOcrLlmDetectResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3543641177712954735L;
+	private static final long serialVersionUID = 3725768884134929523L;
 
 	/** 
 	 * OCR识别单据号，计费依据，请保留以便排查问题。

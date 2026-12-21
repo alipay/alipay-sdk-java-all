@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class IoTBPaaSMerchantOrderInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7437642753369876664L;
+	private static final long serialVersionUID = 2535698529258794225L;
 
 	/**
 	 * 优惠活动信息列表

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CardDomainVO extends AlipayObject {
 
-	private static final long serialVersionUID = 5794228785223285474L;
+	private static final long serialVersionUID = 4483835494353553819L;
 
 	/**
 	 * 值域域名的描述值，固定为”金融”

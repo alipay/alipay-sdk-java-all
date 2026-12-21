@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayOpenAppYufanlingsanyaowuYufalingsanyaowuQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3488733216958848849L;
+	private static final long serialVersionUID = 4623865772465154216L;
 
 	/**
 	 * 省份编码，国标码

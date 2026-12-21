@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceMedicalRegisterRuleQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8666339435616246695L;
+	private static final long serialVersionUID = 7726987794316657994L;
 
 	/** 
 	 * true：命中规则

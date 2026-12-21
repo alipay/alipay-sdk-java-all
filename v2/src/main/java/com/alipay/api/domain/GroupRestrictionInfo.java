@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class GroupRestrictionInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6426682466972433597L;
+	private static final long serialVersionUID = 3417777757294377393L;
 
 	/**
 	 * 商品该做法最大选择份数

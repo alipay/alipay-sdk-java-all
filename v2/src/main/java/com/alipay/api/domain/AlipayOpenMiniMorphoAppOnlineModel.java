@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOpenMiniMorphoAppOnlineModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5158558624588449739L;
+	private static final long serialVersionUID = 4488332844276566964L;
 
 	/**
 	 * 闪蝶应用ID

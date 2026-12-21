@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayPcreditHuabeiPcreditbenefitFuncardassertReturnResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2155841553468391826L;
+	private static final long serialVersionUID = 6474599582946922135L;
 
 	/** 
 	 * 实际扣的花呗金个数，花呗金单位个

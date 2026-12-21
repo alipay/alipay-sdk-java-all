@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class UnitedVoucherDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 7163752879696134697L;
+	private static final long serialVersionUID = 1581968237648959172L;
 
 	/**
 	 * 券激活时间

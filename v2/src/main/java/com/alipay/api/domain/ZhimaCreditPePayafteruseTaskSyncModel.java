@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ZhimaCreditPePayafteruseTaskSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5468239624859284956L;
+	private static final long serialVersionUID = 6727485658117148291L;
 
 	/**
 	 * 实际业务动作的发生时间，比如任务完成的业务时间

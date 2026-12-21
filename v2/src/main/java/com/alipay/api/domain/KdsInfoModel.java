@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class KdsInfoModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8213269748168663558L;
+	private static final long serialVersionUID = 7266785761284819677L;
 
 	/**
 	 * 是否删除 false删除，true删除

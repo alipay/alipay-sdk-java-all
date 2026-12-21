@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class TestCaseDomain extends AlipayObject {
 
-	private static final long serialVersionUID = 2893253499691824867L;
+	private static final long serialVersionUID = 3488846461975957863L;
 
 	/**
 	 * ISV的测试节点

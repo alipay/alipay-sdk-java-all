@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class IndrISVImageDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 7871342128665933423L;
+	private static final long serialVersionUID = 2413878779455772443L;
 
 	/**
 	 * 图片格式，如JPG

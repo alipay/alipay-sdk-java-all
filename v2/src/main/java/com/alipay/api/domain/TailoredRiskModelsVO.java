@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class TailoredRiskModelsVO extends AlipayObject {
 
-	private static final long serialVersionUID = 7548946259781717778L;
+	private static final long serialVersionUID = 7715795454747113678L;
 
 	/**
 	 * 长租定制综合风险等级 (D1-D10)

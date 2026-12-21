@@ -11,11 +11,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.career.followup.execution.query response.
  * 
  * @author auto create
- * @since 1.0, 2026-10-15 15:42:57
+ * @since 1.0, 2026-12-16 16:23:03
  */
 public class AlipayCommerceCareerFollowupExecutionQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6272794684856878475L;
+	private static final long serialVersionUID = 3471346648576157487L;
 
 	/** 
 	 * 终态描述：status=ENDED 时必填(恒有值,回告仅随终态推送)。取值 ENDED=自然完成 / TIMEOUT=超时 / CANCELLED=客户取消(预留,当前抑制不推送) / REJECTED=执行域拒收。与 status/executionNo 正交。

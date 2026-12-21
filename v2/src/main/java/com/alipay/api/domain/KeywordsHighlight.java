@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class KeywordsHighlight extends AlipayObject {
 
-	private static final long serialVersionUID = 6382784914962323812L;
+	private static final long serialVersionUID = 6475287976641293664L;
 
 	/**
 	 * 将搜索关键字用<em>进行高亮显示

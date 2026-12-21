@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipaySocialQuestionnareGrayUpgradeModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5214542253776686723L;
+	private static final long serialVersionUID = 3528186163127867645L;
 
 	/**
 	 * 业务扩展字段

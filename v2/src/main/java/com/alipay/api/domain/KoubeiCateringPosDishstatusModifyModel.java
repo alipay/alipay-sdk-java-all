@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class KoubeiCateringPosDishstatusModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2469753951867491943L;
+	private static final long serialVersionUID = 8188122563542931781L;
 
 	/**
 	 * 需要改售卖状态的菜品id集合

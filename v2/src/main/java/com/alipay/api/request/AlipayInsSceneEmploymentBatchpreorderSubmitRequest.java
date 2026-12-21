@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.ins.scene.employment.batchpreorder.submit request
  * 
  * @author auto create
- * @since 1.0, 2026-07-17 10:32:55
+ * @since 1.0, 2026-12-17 13:48:04
  */
 public class AlipayInsSceneEmploymentBatchpreorderSubmitRequest implements AlipayRequest<AlipayInsSceneEmploymentBatchpreorderSubmitResponse> {
 

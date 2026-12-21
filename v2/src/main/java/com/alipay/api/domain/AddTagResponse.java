@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AddTagResponse extends AlipayObject {
 
-	private static final long serialVersionUID = 3373823715523634483L;
+	private static final long serialVersionUID = 1147989835882698921L;
 
 	/**
 	 * 批量打标接口返回值

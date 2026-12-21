@@ -7,11 +7,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.medical.fulfillment.sampletest.sync response.
  * 
  * @author auto create
- * @since 1.0, 2026-11-20 19:57:48
+ * @since 1.0, 2026-12-08 09:53:03
  */
 public class AlipayCommerceMedicalFulfillmentSampletestSyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5852376424899143672L;
+	private static final long serialVersionUID = 5192718937868832791L;
 
 	
 

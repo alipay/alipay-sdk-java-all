@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PowerInputPointDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 7846279694823616277L;
+	private static final long serialVersionUID = 6573842818539376464L;
 
 	/**
 	 * 实发功率数据对应的时间点。

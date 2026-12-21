@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class LocationInfoDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 4158277396375742876L;
+	private static final long serialVersionUID = 2714126444816866387L;
 
 	/**
 	 * 纬度

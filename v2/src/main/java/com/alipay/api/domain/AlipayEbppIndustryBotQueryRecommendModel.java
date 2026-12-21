@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 行业智能助理机器人继续问推荐
  *
  * @author auto create
- * @since 1.0, 2025-04-25 16:37:21
+ * @since 1.0, 2026-12-08 19:37:36
  */
 public class AlipayEbppIndustryBotQueryRecommendModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2137689582357671724L;
+	private static final long serialVersionUID = 3665689824316725899L;
 
 	/**
 	 * 在获取不到用户定位时，传递的兜底城市编码

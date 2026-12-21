@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CarfinMortgageFinancePostInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1154154882957962181L;
+	private static final long serialVersionUID = 6515729838925839551L;
 
 	/**
 	 * 收件人地址

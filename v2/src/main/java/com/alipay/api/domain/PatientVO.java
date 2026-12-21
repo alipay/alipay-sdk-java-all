@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PatientVO extends AlipayObject {
 
-	private static final long serialVersionUID = 1338111644115563418L;
+	private static final long serialVersionUID = 8751568267545992792L;
 
 	/**
 	 * 用于标记支付宝用户在应用下的唯一标识

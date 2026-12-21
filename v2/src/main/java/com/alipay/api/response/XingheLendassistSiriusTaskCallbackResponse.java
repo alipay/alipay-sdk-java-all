@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class XingheLendassistSiriusTaskCallbackResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2534769554896196446L;
+	private static final long serialVersionUID = 8866792928131575964L;
 
 	/** 
 	 * 天狼星业务id

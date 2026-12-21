@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SmartCityCommodityInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 2545586223218386716L;
+	private static final long serialVersionUID = 1741511572412132921L;
 
 	/**
 	 * 服务归属

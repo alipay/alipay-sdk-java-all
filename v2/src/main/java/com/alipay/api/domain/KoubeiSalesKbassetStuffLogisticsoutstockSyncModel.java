@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class KoubeiSalesKbassetStuffLogisticsoutstockSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4683395576634556332L;
+	private static final long serialVersionUID = 4725332369327396194L;
 
 	/**
 	 * 实际发货时间

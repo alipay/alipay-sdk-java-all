@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ZhimaCustomerGrowthOrderNotifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2537188266888719213L;
+	private static final long serialVersionUID = 4414641354691837654L;
 
 	/**
 	 * 本次获准访问的外部商户任务ID。

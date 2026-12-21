@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 投保保险的商户(企业)信息
  *
  * @author auto create
- * @since 1.0, 2023-10-27 15:59:57
+ * @since 1.0, 2026-12-17 13:47:14
  */
 public class InsCompany extends AlipayObject {
 
-	private static final long serialVersionUID = 4697143429911976693L;
+	private static final long serialVersionUID = 5275286343749854619L;
 
 	/**
 	 * 支付宝账号ID
@@ -41,6 +41,7 @@ public class InsCompany extends AlipayObject {
 	 * 证件类型
 社会信用编号 23
 身份证号 10
+其他 99
 	 */
 	@ApiField("cert_type")
 	private String certType;

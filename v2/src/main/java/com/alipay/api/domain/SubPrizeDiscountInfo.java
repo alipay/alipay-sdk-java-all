@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SubPrizeDiscountInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 5242454837615224967L;
+	private static final long serialVersionUID = 3558436851836469746L;
 
 	/**
 	 * 有门槛

@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AbilityPageQueryDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 5472574938182521133L;
+	private static final long serialVersionUID = 2719564685184929137L;
 
 	/**
 	 * 搜索运营列表的分页数据

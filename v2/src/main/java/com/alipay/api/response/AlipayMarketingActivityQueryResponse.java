@@ -19,11 +19,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.marketing.activity.query response.
  * 
  * @author auto create
- * @since 1.0, 2026-10-27 15:42:56
+ * @since 1.0, 2026-12-15 09:33:02
  */
 public class AlipayMarketingActivityQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7127476449826311447L;
+	private static final long serialVersionUID = 8594762197545383933L;
 
 	/** 
 	 * 活动基础信息

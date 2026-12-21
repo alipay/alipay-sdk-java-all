@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 好大夫附件链接批量查询服务
  *
  * @author auto create
- * @since 1.0, 2026-11-27 15:02:59
+ * @since 1.0, 2026-12-04 12:08:02
  */
 public class AlipayCommerceMedicalHdfAttachBatchqueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1888923828213584122L;
+	private static final long serialVersionUID = 3662936313696413422L;
 
 	/**
 	 * 源表

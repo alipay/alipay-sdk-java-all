@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayEcoMycarUnionmemberAccountQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1166821353772413339L;
+	private static final long serialVersionUID = 8756143833253261131L;
 
 	/** 
 	 * 权益凭证ID，无凭证类权益的情况下为空

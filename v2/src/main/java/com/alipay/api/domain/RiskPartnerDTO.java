@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RiskPartnerDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 6443673189374548937L;
+	private static final long serialVersionUID = 6715913187154188469L;
 
 	/**
 	 * 公司名称

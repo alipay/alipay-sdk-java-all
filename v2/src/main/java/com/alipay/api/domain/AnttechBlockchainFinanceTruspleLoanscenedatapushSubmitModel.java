@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AnttechBlockchainFinanceTruspleLoanscenedatapushSubmitModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2571996358344917221L;
+	private static final long serialVersionUID = 8535978993471194468L;
 
 	/**
 	 * 人民币:CNY

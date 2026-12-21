@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class EnterpriceSubsidyData extends AlipayObject {
 
-	private static final long serialVersionUID = 7222495952882222336L;
+	private static final long serialVersionUID = 6226727331184737126L;
 
 	/**
 	 * 证件号码

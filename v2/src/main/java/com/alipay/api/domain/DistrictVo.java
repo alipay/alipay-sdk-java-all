@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DistrictVo extends AlipayObject {
 
-	private static final long serialVersionUID = 6629128945811686742L;
+	private static final long serialVersionUID = 7749879691464675631L;
 
 	/**
 	 * 区县编码

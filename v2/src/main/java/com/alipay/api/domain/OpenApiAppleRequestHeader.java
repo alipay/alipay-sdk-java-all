@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class OpenApiAppleRequestHeader extends AlipayObject {
 
-	private static final long serialVersionUID = 5283815621859642593L;
+	private static final long serialVersionUID = 5882115172578188521L;
 
 	/**
 	 * 会话id，一般会在响应中带回给商户。

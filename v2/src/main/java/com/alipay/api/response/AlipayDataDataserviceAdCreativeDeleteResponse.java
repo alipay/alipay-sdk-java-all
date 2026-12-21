@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayDataDataserviceAdCreativeDeleteResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5585741924933736813L;
+	private static final long serialVersionUID = 1128385391268731215L;
 
 	/** 
 	 * 批量删除创意的响应

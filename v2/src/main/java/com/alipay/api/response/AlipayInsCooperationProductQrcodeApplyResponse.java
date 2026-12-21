@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayInsCooperationProductQrcodeApplyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5687982121131526996L;
+	private static final long serialVersionUID = 3819966356698461319L;
 
 	/** 
 	 * 快捷投保产品二维码图片链接URL

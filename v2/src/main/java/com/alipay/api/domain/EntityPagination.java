@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class EntityPagination extends AlipayObject {
 
-	private static final long serialVersionUID = 1722548648769319257L;
+	private static final long serialVersionUID = 5136741892634417426L;
 
 	/**
 	 * 当前页码

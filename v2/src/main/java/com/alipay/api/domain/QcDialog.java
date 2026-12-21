@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class QcDialog extends AlipayObject {
 
-	private static final long serialVersionUID = 5774696445683956775L;
+	private static final long serialVersionUID = 2795998878419727576L;
 
 	/**
 	 * 文本内容

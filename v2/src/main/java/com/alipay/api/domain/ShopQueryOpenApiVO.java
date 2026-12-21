@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 门店分页查询详情
  *
  * @author auto create
- * @since 1.0, 2025-05-20 20:21:31
+ * @since 1.0, 2026-12-08 20:15:35
  */
 public class ShopQueryOpenApiVO extends AlipayObject {
 
-	private static final long serialVersionUID = 5163774711167882716L;
+	private static final long serialVersionUID = 1543149946769182815L;
 
 	/**
 	 * 经营地址

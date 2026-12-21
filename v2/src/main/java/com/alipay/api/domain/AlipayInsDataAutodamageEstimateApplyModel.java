@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayInsDataAutodamageEstimateApplyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3115476524123913958L;
+	private static final long serialVersionUID = 4191467459758875659L;
 
 	/**
 	 * 车险商业险保单号

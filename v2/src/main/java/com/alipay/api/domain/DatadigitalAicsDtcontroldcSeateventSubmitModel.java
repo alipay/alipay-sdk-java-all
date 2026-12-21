@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DatadigitalAicsDtcontroldcSeateventSubmitModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8436261484872275658L;
+	private static final long serialVersionUID = 1485313622516163173L;
 
 	/**
 	 * 事件数据

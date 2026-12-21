@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.overseas.tax.taxdata.evaluate request
  * 
  * @author auto create
- * @since 1.0, 2026-11-30 14:51:29
+ * @since 1.0, 2026-12-17 15:33:02
  */
 public class AlipayOverseasTaxTaxdataEvaluateRequest implements AlipayRequest<AlipayOverseasTaxTaxdataEvaluateResponse> {
 

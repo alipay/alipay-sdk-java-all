@@ -11,7 +11,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.commerce.career.openbase.followup.create request
  * 
  * @author auto create
- * @since 1.0, 2026-10-21 13:57:58
+ * @since 1.0, 2026-12-16 16:23:04
  */
 public class AlipayCommerceCareerOpenbaseFollowupCreateRequest implements AlipayRequest<AlipayCommerceCareerOpenbaseFollowupCreateResponse> {
 

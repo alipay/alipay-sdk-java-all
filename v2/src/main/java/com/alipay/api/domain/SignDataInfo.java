@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class SignDataInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 8833858144291821672L;
+	private static final long serialVersionUID = 2746294335324463861L;
 
 	/**
 	 * 待签约数据编号，由外部系统定义，用于数据关联

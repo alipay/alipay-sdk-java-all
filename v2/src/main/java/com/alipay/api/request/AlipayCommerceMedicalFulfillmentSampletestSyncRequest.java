@@ -11,7 +11,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.commerce.medical.fulfillment.sampletest.sync request
  * 
  * @author auto create
- * @since 1.0, 2026-11-20 19:57:48
+ * @since 1.0, 2026-12-08 09:53:03
  */
 public class AlipayCommerceMedicalFulfillmentSampletestSyncRequest implements AlipayRequest<AlipayCommerceMedicalFulfillmentSampletestSyncResponse> {
 

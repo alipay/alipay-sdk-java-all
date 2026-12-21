@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayUserCertifyIdentifyFileQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2696572327211253595L;
+	private static final long serialVersionUID = 6257478761766549669L;
 
 	/** 
 	 * 文件的base64数据，一般情况是小于2M的

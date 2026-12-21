@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayOpenOperationOpenbizmockTestparameterQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2746647348839827276L;
+	private static final long serialVersionUID = 7691598111899586342L;
 
 	/**
 	 * 1

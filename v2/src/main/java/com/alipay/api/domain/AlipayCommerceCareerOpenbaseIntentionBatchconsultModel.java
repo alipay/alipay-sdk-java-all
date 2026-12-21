@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 意向雷达-批量咨询
  *
  * @author auto create
- * @since 1.0, 2026-10-08 19:12:57
+ * @since 1.0, 2026-12-07 10:33:03
  */
 public class AlipayCommerceCareerOpenbaseIntentionBatchconsultModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6629185118274672542L;
+	private static final long serialVersionUID = 7269825457931947592L;
 
 	/**
 	 * null

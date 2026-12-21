@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class WaybillInvoiceQueryIstd extends AlipayObject {
 
-	private static final long serialVersionUID = 8669346873733531737L;
+	private static final long serialVersionUID = 8136253892484571586L;
 
 	/**
 	 * 失败原因，需要传单个即时配送运单的驳回原因

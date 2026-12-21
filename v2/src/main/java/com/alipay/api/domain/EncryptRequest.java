@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class EncryptRequest extends AlipayObject {
 
-	private static final long serialVersionUID = 3515658483471575467L;
+	private static final long serialVersionUID = 1571362325418838368L;
 
 	/**
 	 * 加密参数

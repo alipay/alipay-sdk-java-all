@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ExternalCatePropertyValue extends AlipayObject {
 
-	private static final long serialVersionUID = 5651822379664267472L;
+	private static final long serialVersionUID = 1246261789894169918L;
 
 	/**
 	 * 所属属性ID

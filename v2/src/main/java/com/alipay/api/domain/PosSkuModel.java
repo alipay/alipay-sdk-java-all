@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PosSkuModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1334596726988723496L;
+	private static final long serialVersionUID = 8332916152574765419L;
 
 	/**
 	 * 餐盒费，除了删除，其他情况必传

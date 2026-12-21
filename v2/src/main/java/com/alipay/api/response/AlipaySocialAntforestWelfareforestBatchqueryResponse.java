@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipaySocialAntforestWelfareforestBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7533732683544489185L;
+	private static final long serialVersionUID = 2669423317616774717L;
 
 	/** 
 	 * 会返回当前系统日期的时间戳

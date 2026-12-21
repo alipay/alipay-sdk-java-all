@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayIserviceCognitiveOcrIdcardQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5416283116187731966L;
+	private static final long serialVersionUID = 8767471136194947878L;
 
 	/**
 	 * 身份证图片base64编码内容

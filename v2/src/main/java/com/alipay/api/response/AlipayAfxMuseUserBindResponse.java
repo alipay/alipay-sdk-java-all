@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayAfxMuseUserBindResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4325778384565568112L;
+	private static final long serialVersionUID = 8728489168839655865L;
 
 	/** 
 	 * muse 会话id

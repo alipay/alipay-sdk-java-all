@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RentTradeFundBillVO extends AlipayObject {
 
-	private static final long serialVersionUID = 5658512718493854671L;
+	private static final long serialVersionUID = 2289983934898957659L;
 
 	/**
 	 * 该支付工具类型所使用的金额

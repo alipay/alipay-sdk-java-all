@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class MybankEcnyEntwalletCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4867744442892524462L;
+	private static final long serialVersionUID = 1467234837886463587L;
 
 	/**
 	 * 实控人信息

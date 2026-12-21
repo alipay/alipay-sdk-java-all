@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class StarUidAmountRatioDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 7371779432823236187L;
+	private static final long serialVersionUID = 5179489871334796345L;
 
 	/**
 	 * 分佣比率，格式:xx%

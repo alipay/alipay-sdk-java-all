@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BankLogTransferFormNew extends AlipayObject {
 
-	private static final long serialVersionUID = 8259998562178393843L;
+	private static final long serialVersionUID = 7612693852773629765L;
 
 	/**
 	 * 充值金额

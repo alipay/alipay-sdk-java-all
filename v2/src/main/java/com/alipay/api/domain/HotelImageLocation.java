@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class HotelImageLocation extends AlipayObject {
 
-	private static final long serialVersionUID = 5836752964894963315L;
+	private static final long serialVersionUID = 8141997737787713258L;
 
 	/**
 	 * 图片描述

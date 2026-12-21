@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCloudCloudbaseMonitorAlarmruleDeleteModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5757172211473159313L;
+	private static final long serialVersionUID = 6415369782878911289L;
 
 	/**
 	 * 小程序云app ID

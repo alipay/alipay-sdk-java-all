@@ -14,7 +14,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayFinanceQuotationQuotetradeSymbolsQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1431156983373197832L;
+	private static final long serialVersionUID = 8844889823542878165L;
 
 	/** 
 	 * 股票的唯一代码：symbol=code.market

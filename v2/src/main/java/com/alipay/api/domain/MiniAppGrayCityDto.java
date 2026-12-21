@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MiniAppGrayCityDto extends AlipayObject {
 
-	private static final long serialVersionUID = 3687912996466117563L;
+	private static final long serialVersionUID = 3182689525821279253L;
 
 	/**
 	 * 城市编码

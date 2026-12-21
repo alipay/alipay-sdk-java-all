@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AliTrustRiskIdentify extends AlipayObject {
 
-	private static final long serialVersionUID = 4231832113685579165L;
+	private static final long serialVersionUID = 5788514228934954672L;
 
 	/**
 	 * 芝麻信用风险名单详情列表

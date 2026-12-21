@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 小程序商品修改接口
  *
  * @author auto create
- * @since 1.0, 2026-10-23 10:48:14
+ * @since 1.0, 2026-12-15 14:10:55
  */
 public class AlipayOpenAppLocalitemModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6417774354879326733L;
+	private static final long serialVersionUID = 1597816268469347537L;
 
 	/**
 	 * 店铺id

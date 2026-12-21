@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayBossFncPriceTaskCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3199165478588354969L;
+	private static final long serialVersionUID = 3738737227694292181L;
 
 	/** 
 	 * 结果码

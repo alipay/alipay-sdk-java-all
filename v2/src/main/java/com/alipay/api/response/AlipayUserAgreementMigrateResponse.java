@@ -7,11 +7,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.user.agreement.migrate response.
  * 
  * @author auto create
- * @since 1.0, 2024-03-01 14:30:19
+ * @since 1.0, 2026-12-10 19:33:02
  */
 public class AlipayUserAgreementMigrateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2439668345836557397L;
+	private static final long serialVersionUID = 2886382936663117162L;
 
 	
 

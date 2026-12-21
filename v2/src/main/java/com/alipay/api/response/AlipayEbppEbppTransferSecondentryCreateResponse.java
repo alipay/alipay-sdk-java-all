@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayEbppEbppTransferSecondentryCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5462878225397746675L;
+	private static final long serialVersionUID = 5195565169811931434L;
 
 	/** 
 	 * 落库流水自增主键（ebpp_second_entry_record.id），success=true 时必返。使用方式：调用方须持久化并与 request_id 建立映射，用于对账、SYSTEM_ERROR 重试判断与排障。纯数字串。

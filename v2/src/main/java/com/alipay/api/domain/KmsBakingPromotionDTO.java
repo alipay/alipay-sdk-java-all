@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class KmsBakingPromotionDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 3282751432926234118L;
+	private static final long serialVersionUID = 8837455734481582558L;
 
 	/**
 	 * 活动限制

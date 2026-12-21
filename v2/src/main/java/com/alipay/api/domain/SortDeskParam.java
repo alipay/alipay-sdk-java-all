@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SortDeskParam extends AlipayObject {
 
-	private static final long serialVersionUID = 1665958646817759838L;
+	private static final long serialVersionUID = 2551219597736322652L;
 
 	/**
 	 * 区域ID

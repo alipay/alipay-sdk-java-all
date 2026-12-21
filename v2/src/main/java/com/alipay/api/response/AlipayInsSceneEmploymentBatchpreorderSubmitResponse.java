@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.ins.scene.employment.batchpreorder.submit response.
  * 
  * @author auto create
- * @since 1.0, 2026-07-17 10:32:55
+ * @since 1.0, 2026-12-17 13:48:04
  */
 public class AlipayInsSceneEmploymentBatchpreorderSubmitResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1656391648166434247L;
+	private static final long serialVersionUID = 7327994919253379621L;
 
 	/** 
 	 * 外部幂等单号

@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 定向邀约-批量发送
  *
  * @author auto create
- * @since 1.0, 2026-10-08 09:47:54
+ * @since 1.0, 2026-12-07 10:33:03
  */
 public class AlipayCommerceCareerOpenbaseInvitationBatchsendModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3655932745193655986L;
+	private static final long serialVersionUID = 8717472233391991264L;
 
 	/**
 	 * null

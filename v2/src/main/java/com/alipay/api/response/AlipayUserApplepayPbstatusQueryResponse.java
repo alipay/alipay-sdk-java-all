@@ -14,7 +14,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayUserApplepayPbstatusQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4721672782142126889L;
+	private static final long serialVersionUID = 6234755331336536549L;
 
 	/** 
 	 * 卡状态列表

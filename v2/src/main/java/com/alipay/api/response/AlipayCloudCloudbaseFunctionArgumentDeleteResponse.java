@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCloudCloudbaseFunctionArgumentDeleteResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8852564588211964294L;
+	private static final long serialVersionUID = 7359114251281614897L;
 
 	/** 
 	 * 删除参数配置结果

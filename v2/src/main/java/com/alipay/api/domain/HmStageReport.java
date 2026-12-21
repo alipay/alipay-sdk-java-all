@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class HmStageReport extends AlipayObject {
 
-	private static final long serialVersionUID = 2753692915259424355L;
+	private static final long serialVersionUID = 4842353925293362219L;
 
 	/**
 	 * 活动ID

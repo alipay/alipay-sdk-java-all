@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 好大夫医生开通阿福报道信息查询
  *
  * @author auto create
- * @since 1.0, 2026-09-17 10:32:58
+ * @since 1.0, 2026-12-18 14:12:26
  */
 public class AlipayCommerceMedicalAfusigninQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6711797321217896938L;
+	private static final long serialVersionUID = 2442568128692388753L;
 
 	/**
 	 * 医生id

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CardPromoDO extends AlipayObject {
 
-	private static final long serialVersionUID = 1612329829284215369L;
+	private static final long serialVersionUID = 8559287378656374656L;
 
 	/**
 	 * 卡片Id

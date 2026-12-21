@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ApplyBizBudgetRequest extends AlipayObject {
 
-	private static final long serialVersionUID = 3543682768393481137L;
+	private static final long serialVersionUID = 8652471593342131982L;
 
 	/**
 	 * 预算申请金额

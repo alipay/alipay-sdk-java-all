@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BailAuthOrderDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 2148672488389553489L;
+	private static final long serialVersionUID = 6767312855675921676L;
 
 	/**
 	 * 保证金协议号

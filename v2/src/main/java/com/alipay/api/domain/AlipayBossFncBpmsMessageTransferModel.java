@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayBossFncBpmsMessageTransferModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6256668656563332785L;
+	private static final long serialVersionUID = 2148988368252141263L;
 
 	/**
 	 * bpms消息内容

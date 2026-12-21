@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class TuitionISVPoboPaymentResult extends AlipayObject {
 
-	private static final long serialVersionUID = 2415893452989528632L;
+	private static final long serialVersionUID = 2286216864424293548L;
 
 	/**
 	 * 交易号，刷卡后可能会返回

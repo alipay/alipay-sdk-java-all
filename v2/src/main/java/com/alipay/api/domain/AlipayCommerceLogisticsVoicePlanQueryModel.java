@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceLogisticsVoicePlanQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4187568842175713893L;
+	private static final long serialVersionUID = 7539599518267773552L;
 
 	/**
 	 * 投放计划ID

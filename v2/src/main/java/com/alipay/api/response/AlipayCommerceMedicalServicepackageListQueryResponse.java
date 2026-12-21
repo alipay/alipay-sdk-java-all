@@ -11,11 +11,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.medical.servicepackage.list.query response.
  * 
  * @author auto create
- * @since 1.0, 2026-11-09 11:43:02
+ * @since 1.0, 2026-12-18 14:33:04
  */
 public class AlipayCommerceMedicalServicepackageListQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3685869919365126283L;
+	private static final long serialVersionUID = 8459973192331951888L;
 
 	/** 
 	 * null

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayIserviceCliveConnectCloseModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4725159685488885384L;
+	private static final long serialVersionUID = 5229214848878235451L;
 
 	/**
 	 * 会话关闭原因

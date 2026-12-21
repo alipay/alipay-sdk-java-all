@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ContactFollower extends AlipayObject {
 
-	private static final long serialVersionUID = 5583959813964152155L;
+	private static final long serialVersionUID = 4458411476286984442L;
 
 	/**
 	 * 支付宝头像

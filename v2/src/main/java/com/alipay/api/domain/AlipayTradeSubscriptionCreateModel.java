@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 订阅创建
  *
  * @author auto create
- * @since 1.0, 2026-12-01 14:13:04
+ * @since 1.0, 2026-12-03 11:33:04
  */
 public class AlipayTradeSubscriptionCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2735766138539876399L;
+	private static final long serialVersionUID = 7644874597248244564L;
 
 	/**
 	 * CHECK_OUT_PAGE代表聚合收银模式，默认可不传

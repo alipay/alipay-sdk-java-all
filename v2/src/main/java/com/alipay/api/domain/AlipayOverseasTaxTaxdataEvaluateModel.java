@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 用户退税评估
  *
  * @author auto create
- * @since 1.0, 2025-11-19 10:43:58
+ * @since 1.0, 2026-12-17 15:32:05
  */
 public class AlipayOverseasTaxTaxdataEvaluateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3223264734847131598L;
+	private static final long serialVersionUID = 8567255517789573324L;
 
 	/**
 	 * 评估类型，可选值：
@@ -24,13 +24,13 @@ BY_UNIFIED_ID  统一Id
 	private String evaluationType;
 
 	/**
-	 * 实际退给用户的退税金额
+	 * 退税金额，数值，最多两位小数，例如人民币，单位为元 Example:1400.00
 	 */
 	@ApiField("final_refund_amount")
 	private String finalRefundAmount;
 
 	/**
-	 * 实际退给用户的币种(仅支持CNY )
+	 * 实际退给用户的币种
 	 */
 	@ApiField("final_refund_currency")
 	private String finalRefundCurrency;

@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 身份核验项目查询
  *
  * @author auto create
- * @since 1.0, 2026-11-11 09:48:01
+ * @since 1.0, 2026-12-12 19:43:00
  */
 public class AlipayEbppIndustryOfflinelaborProjectQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4733678991689477638L;
+	private static final long serialVersionUID = 7135799853282414129L;
 
 	/**
 	 * 服务商内部岗位 Id
@@ -37,6 +37,12 @@ public class AlipayEbppIndustryOfflinelaborProjectQueryModel extends AlipayObjec
 	 */
 	@ApiField("page_size")
 	private Long pageSize;
+
+	/**
+	 * 显示传入核验场景，不传默认为电子签约验证
+	 */
+	@ApiField("product_scene")
+	private String productScene;
 
 	/**
 	 * 服务商内部项目id
@@ -77,6 +83,13 @@ public class AlipayEbppIndustryOfflinelaborProjectQueryModel extends AlipayObjec
 	}
 	public void setPageSize(Long pageSize) {
 		this.pageSize = pageSize;
+	}
+
+	public String getProductScene() {
+		return this.productScene;
+	}
+	public void setProductScene(String productScene) {
+		this.productScene = productScene;
 	}
 
 	public String getProjectId() {

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipaySocialQuestionnareFatigueSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2826131416636969312L;
+	private static final long serialVersionUID = 3531683942778377645L;
 
 	/**
 	 * 异步问卷投递时间

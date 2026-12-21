@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AntMerchantExpandIndirectZftsettlecardDetectModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4598182119358222593L;
+	private static final long serialVersionUID = 2164977849237783655L;
 
 	/**
 	 * 卡户名

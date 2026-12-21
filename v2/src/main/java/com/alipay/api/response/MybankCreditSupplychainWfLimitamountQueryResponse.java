@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class MybankCreditSupplychainWfLimitamountQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1582916467236343427L;
+	private static final long serialVersionUID = 6229948489826218572L;
 
 	/** 
 	 * 是否准入

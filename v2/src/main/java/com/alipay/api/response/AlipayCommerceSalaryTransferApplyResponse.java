@@ -14,7 +14,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceSalaryTransferApplyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8831644396115594453L;
+	private static final long serialVersionUID = 7173276243628133173L;
 
 	/** 
 	 * 申请时间，申请成功时提供

@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 查询创意列表
  *
  * @author auto create
- * @since 1.0, 2026-11-12 22:27:13
+ * @since 1.0, 2026-12-18 17:36:11
  */
 public class AlipayDataDataserviceAdcampaignCreativeBatchqueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3685881767896612187L;
+	private static final long serialVersionUID = 4581858116275192147L;
 
 	/**
 	 * 创意状态

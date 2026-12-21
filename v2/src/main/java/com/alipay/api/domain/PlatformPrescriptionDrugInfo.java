@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PlatformPrescriptionDrugInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7733559873966781565L;
+	private static final long serialVersionUID = 5337686411794691389L;
 
 	/**
 	 * 给药途径，如"口服" 非枚举

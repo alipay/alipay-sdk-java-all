@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class FengdieSpaceListRespModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1583128434773221488L;
+	private static final long serialVersionUID = 7845622479849653643L;
 
 	/**
 	 * 当前VIP用户下面所有的空间详情列表

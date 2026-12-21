@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class IotCareWorkOrder extends AlipayObject {
 
-	private static final long serialVersionUID = 3823337751782985671L;
+	private static final long serialVersionUID = 7788417548397325942L;
 
 	/**
 	 * 用于标识是何种系列的设备

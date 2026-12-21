@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class PunchoutAccessProductAttrValueDto extends AlipayObject {
 
-	private static final long serialVersionUID = 5491836977549116234L;
+	private static final long serialVersionUID = 7256922827284488498L;
 
 	/**
 	 * attr_desc,用于punchout模式产品同步

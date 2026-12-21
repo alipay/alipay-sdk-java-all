@@ -14,7 +14,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayMarketingCardQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4282296792969776349L;
+	private static final long serialVersionUID = 7271198512785221516L;
 
 	/** 
 	 * 商户卡信息

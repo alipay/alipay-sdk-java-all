@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class CrowdSelectTagOpen extends AlipayObject {
 
-	private static final long serialVersionUID = 5276933234869449969L;
+	private static final long serialVersionUID = 1729845178121598376L;
 
 	/**
 	 * 分类的标签值列表

@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class TicketQRCode extends AlipayObject {
 
-	private static final long serialVersionUID = 5312575972839667788L;
+	private static final long serialVersionUID = 6396113366857548116L;
 
 	/**
 	 * 票 、码的描述

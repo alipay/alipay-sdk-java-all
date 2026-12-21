@@ -9,11 +9,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 修改支付券基本信息
  *
  * @author auto create
- * @since 1.0, 2025-10-22 20:09:41
+ * @since 1.0, 2026-12-14 20:21:42
  */
 public class AlipayMarketingActivityVoucherModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5826957479665486225L;
+	private static final long serialVersionUID = 5444856466878699778L;
 
 	/**
 	 * 活动基础信息

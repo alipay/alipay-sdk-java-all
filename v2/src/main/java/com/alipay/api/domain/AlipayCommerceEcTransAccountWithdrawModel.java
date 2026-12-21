@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceEcTransAccountWithdrawModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6838963352941492476L;
+	private static final long serialVersionUID = 1599833351458412645L;
 
 	/**
 	 * 资金专户账号

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class TaoKeRewardRecordDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 2273858696869316329L;
+	private static final long serialVersionUID = 1592683123543561477L;
 
 	/**
 	 * 达成交易的用户openId

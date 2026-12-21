@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BenefitDiscountInfoDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 3747735454682553383L;
+	private static final long serialVersionUID = 3357871797758378537L;
 
 	/**
 	 * discount_type=voucher，券ID

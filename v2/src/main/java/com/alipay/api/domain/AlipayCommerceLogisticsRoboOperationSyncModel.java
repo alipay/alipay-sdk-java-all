@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayCommerceLogisticsRoboOperationSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2517443437411579423L;
+	private static final long serialVersionUID = 2722984991574819868L;
 
 	/**
 	 * 接口调用方的渠道编码，由支付宝

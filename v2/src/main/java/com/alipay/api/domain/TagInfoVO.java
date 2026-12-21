@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class TagInfoVO extends AlipayObject {
 
-	private static final long serialVersionUID = 6452728455865877467L;
+	private static final long serialVersionUID = 5341171255827535125L;
 
 	/**
 	 * 标签code

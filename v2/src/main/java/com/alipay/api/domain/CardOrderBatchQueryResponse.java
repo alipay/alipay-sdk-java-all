@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CardOrderBatchQueryResponse extends AlipayObject {
 
-	private static final long serialVersionUID = 6257184896446766829L;
+	private static final long serialVersionUID = 5197931364732981452L;
 
 	/**
 	 * 卡关联的最新的售后单编号

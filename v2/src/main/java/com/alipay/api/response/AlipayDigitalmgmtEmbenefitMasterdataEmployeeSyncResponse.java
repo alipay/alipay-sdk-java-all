@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.digitalmgmt.embenefit.masterdata.employee.sync response.
  * 
  * @author auto create
- * @since 1.0, 2026-11-25 21:20:20
+ * @since 1.0, 2026-12-02 21:23:01
  */
 public class AlipayDigitalmgmtEmbenefitMasterdataEmployeeSyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8629992182761845413L;
+	private static final long serialVersionUID = 1846384788282328337L;
 
 	/** 
 	 * 本次导入人员信息失败总量

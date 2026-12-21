@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 好大夫处方状态同步
  *
  * @author auto create
- * @since 1.0, 2026-07-03 14:52:55
+ * @since 1.0, 2026-12-17 20:27:14
  */
 public class AlipayCommerceMedicalHdfRecipestatusSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7355267933349496389L;
+	private static final long serialVersionUID = 1541959466275552672L;
 
 	/**
 	 * 账号

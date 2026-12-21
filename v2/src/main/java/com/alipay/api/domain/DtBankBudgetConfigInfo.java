@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DtBankBudgetConfigInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 3582637453641218421L;
+	private static final long serialVersionUID = 7146943995287358625L;
 
 	/**
 	 * 每日预算类型

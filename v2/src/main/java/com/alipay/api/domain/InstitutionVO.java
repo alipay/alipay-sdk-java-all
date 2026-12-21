@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class InstitutionVO extends AlipayObject {
 
-	private static final long serialVersionUID = 2131469712631717362L;
+	private static final long serialVersionUID = 2138565268836919432L;
 
 	/**
 	 * 机构编码

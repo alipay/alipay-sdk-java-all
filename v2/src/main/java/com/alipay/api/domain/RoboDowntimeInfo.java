@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RoboDowntimeInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7659716745586571862L;
+	private static final long serialVersionUID = 1841717865488534829L;
 
 	/**
 	 * 停运结束时间

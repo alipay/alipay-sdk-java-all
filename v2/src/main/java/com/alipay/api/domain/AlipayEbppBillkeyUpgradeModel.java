@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEbppBillkeyUpgradeModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8522762127395799398L;
+	private static final long serialVersionUID = 4738875687975431251L;
 
 	/**
 	 * 原户号

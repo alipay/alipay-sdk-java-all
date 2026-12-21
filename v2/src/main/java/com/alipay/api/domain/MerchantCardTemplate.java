@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 商品
  *
  * @author auto create
- * @since 1.0, 2026-11-27 23:52:48
+ * @since 1.0, 2026-12-14 15:39:28
  */
 public class MerchantCardTemplate extends AlipayObject {
 
-	private static final long serialVersionUID = 1654723168862523968L;
+	private static final long serialVersionUID = 5318788335449442678L;
 
 	/**
 	 * 续充后是否自动延长有效期
@@ -101,6 +101,13 @@ public class MerchantCardTemplate extends AlipayObject {
 	 */
 	@ApiField("category_id")
 	private String categoryId;
+
+	/**
+	 * 履约限制
+	 */
+	@ApiListField("fulfillment_restrictions")
+	@ApiField("string")
+	private List<String> fulfillmentRestrictions;
 
 	/**
 	 * 履约类型，默认到店服务
@@ -375,6 +382,13 @@ public class MerchantCardTemplate extends AlipayObject {
 	}
 	public void setCategoryId(String categoryId) {
 		this.categoryId = categoryId;
+	}
+
+	public List<String> getFulfillmentRestrictions() {
+		return this.fulfillmentRestrictions;
+	}
+	public void setFulfillmentRestrictions(List<String> fulfillmentRestrictions) {
+		this.fulfillmentRestrictions = fulfillmentRestrictions;
 	}
 
 	public String getFulfillmentType() {

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AnttechNftSkuCustomizeQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3523682613827448274L;
+	private static final long serialVersionUID = 5758892124338798143L;
 
 	/** 
 	 * 发放状态：WAITING待发放，FINISHED发放完成，CANCEL审核返回失败，FAILED无法发放，RECYCLE藏品被回收

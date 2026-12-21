@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PassAccountNameHashRecordDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 6692591811329262629L;
+	private static final long serialVersionUID = 2662528164743748757L;
 
 	/**
 	 * account_name

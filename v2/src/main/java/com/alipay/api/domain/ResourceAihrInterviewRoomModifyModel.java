@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ResourceAihrInterviewRoomModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5269886991246264297L;
+	private static final long serialVersionUID = 7565385548681956717L;
 
 	/**
 	 * 面试间ID

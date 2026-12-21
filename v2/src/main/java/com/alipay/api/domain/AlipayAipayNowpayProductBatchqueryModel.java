@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 批量查询商品
  *
  * @author auto create
- * @since 1.0, 2026-11-25 05:02:56
+ * @since 1.0, 2026-12-18 14:54:58
  */
 public class AlipayAipayNowpayProductBatchqueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2553517916667984365L;
+	private static final long serialVersionUID = 8467572129789722684L;
 
 	/**
 	 * 外部平台资源归属账号

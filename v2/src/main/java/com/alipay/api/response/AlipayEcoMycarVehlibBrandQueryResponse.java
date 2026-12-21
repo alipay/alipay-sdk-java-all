@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayEcoMycarVehlibBrandQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6832959154288617368L;
+	private static final long serialVersionUID = 1123154566533873753L;
 
 	/** 
 	 * 品牌列表

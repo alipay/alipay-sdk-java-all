@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 撤销关联方合约审批
  *
  * @author auto create
- * @since 1.0, 2019-12-23 13:59:41
+ * @since 1.0, 2026-12-03 12:50:34
  */
 public class AlipayBossContractManagementCancelModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2862784332389216481L;
+	private static final long serialVersionUID = 4571953276812966763L;
 
 	/**
 	 * 访问接口的来源（如：采购系统-ALI_PURCHASE_SYSTEM）

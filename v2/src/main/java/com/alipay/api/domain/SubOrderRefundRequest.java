@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SubOrderRefundRequest extends AlipayObject {
 
-	private static final long serialVersionUID = 4267517818422386148L;
+	private static final long serialVersionUID = 8433816329494779571L;
 
 	/**
 	 * 子订单退款金额

@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceEcIndustryinvoiceOilconfigQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2249671459256665227L;
+	private static final long serialVersionUID = 4844875695551793481L;
 
 	/** 
 	 * 当前页实际返回的规则条数，无记录时为0。

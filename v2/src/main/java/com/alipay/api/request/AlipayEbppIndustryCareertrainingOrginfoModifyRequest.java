@@ -11,7 +11,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.ebpp.industry.careertraining.orginfo.modify request
  * 
  * @author auto create
- * @since 1.0, 2026-11-19 16:28:13
+ * @since 1.0, 2026-12-09 16:48:02
  */
 public class AlipayEbppIndustryCareertrainingOrginfoModifyRequest implements AlipayRequest<AlipayEbppIndustryCareertrainingOrginfoModifyResponse> {
 

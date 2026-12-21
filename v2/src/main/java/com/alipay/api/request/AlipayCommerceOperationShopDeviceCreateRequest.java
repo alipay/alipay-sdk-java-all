@@ -13,7 +13,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.commerce.operation.shop.device.create request
  * 
  * @author auto create
- * @since 1.0, 2026-09-07 11:32:14
+ * @since 1.0, 2026-12-07 11:38:04
  */
 public class AlipayCommerceOperationShopDeviceCreateRequest implements AlipayUploadRequest<AlipayCommerceOperationShopDeviceCreateResponse> {
 

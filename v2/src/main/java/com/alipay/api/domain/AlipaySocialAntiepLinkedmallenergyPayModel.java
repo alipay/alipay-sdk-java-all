@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipaySocialAntiepLinkedmallenergyPayModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3165227556361461893L;
+	private static final long serialVersionUID = 8516958157839619712L;
 
 	/**
 	 * 跳转商品链接时传递，有就透传回来，没有不用传

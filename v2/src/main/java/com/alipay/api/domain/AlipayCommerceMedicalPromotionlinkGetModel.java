@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 好大夫医带患小B模式获取报到码短链
  *
  * @author auto create
- * @since 1.0, 2026-11-27 17:48:02
+ * @since 1.0, 2026-12-18 13:56:41
  */
 public class AlipayCommerceMedicalPromotionlinkGetModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8443747331865319232L;
+	private static final long serialVersionUID = 6115232456847195754L;
 
 	/**
 	 * 好大夫医生ID

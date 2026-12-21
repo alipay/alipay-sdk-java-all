@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceMedicalFractalRagsearchQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1591397795615533312L;
+	private static final long serialVersionUID = 4142296835787642586L;
 
 	/** 
 	 * 请求信息，包含query, results, responseTime

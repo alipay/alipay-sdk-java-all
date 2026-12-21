@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AliTrustAlipayCert extends AlipayObject {
 
-	private static final long serialVersionUID = 8391854192455783274L;
+	private static final long serialVersionUID = 1371568198116349533L;
 
 	/**
 	 * 用户出生日期

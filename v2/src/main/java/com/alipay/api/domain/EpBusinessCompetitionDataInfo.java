@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class EpBusinessCompetitionDataInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1298492887424859579L;
+	private static final long serialVersionUID = 1469464972386589834L;
 
 	/**
 	 * 查询命中明细列表

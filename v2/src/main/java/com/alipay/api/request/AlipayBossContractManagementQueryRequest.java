@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.boss.contract.management.query request
  * 
  * @author auto create
- * @since 1.0, 2023-05-30 00:00:10
+ * @since 1.0, 2026-12-03 12:53:02
  */
 public class AlipayBossContractManagementQueryRequest implements AlipayRequest<AlipayBossContractManagementQueryResponse> {
 

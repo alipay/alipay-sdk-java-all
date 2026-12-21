@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class TourOrderSyncResponse extends AlipayObject {
 
-	private static final long serialVersionUID = 5523182397644551235L;
+	private static final long serialVersionUID = 2883165795429739956L;
 
 	/**
 	 * 用于标记支付宝用户在应用下的唯一标识。

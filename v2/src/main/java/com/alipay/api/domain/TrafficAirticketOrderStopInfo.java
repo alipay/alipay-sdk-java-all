@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class TrafficAirticketOrderStopInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1776615687672139135L;
+	private static final long serialVersionUID = 4885847968852821155L;
 
 	/**
 	 * 经停机场三字码

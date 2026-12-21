@@ -11,7 +11,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.commerce.educate.roster.dormitory.query request
  * 
  * @author auto create
- * @since 1.0, 2026-11-12 14:51:34
+ * @since 1.0, 2026-12-07 11:38:04
  */
 public class AlipayCommerceEducateRosterDormitoryQueryRequest implements AlipayRequest<AlipayCommerceEducateRosterDormitoryQueryResponse> {
 

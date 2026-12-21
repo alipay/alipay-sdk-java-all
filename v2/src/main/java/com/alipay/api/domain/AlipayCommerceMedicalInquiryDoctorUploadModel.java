@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 互联网医院医生基础数据同步
  *
  * @author auto create
- * @since 1.0, 2026-12-01 11:32:56
+ * @since 1.0, 2026-12-16 11:01:43
  */
 public class AlipayCommerceMedicalInquiryDoctorUploadModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4518226361313678489L;
+	private static final long serialVersionUID = 4539986871316837256L;
 
 	/**
 	 * 认证状态
@@ -78,6 +78,12 @@ public class AlipayCommerceMedicalInquiryDoctorUploadModel extends AlipayObject 
 	 */
 	@ApiField("doctor_name")
 	private String doctorName;
+
+	/**
+	 * 医生电话号码
+	 */
+	@ApiField("doctor_phone_number")
+	private String doctorPhoneNumber;
 
 	/**
 	 * 医生擅长领域
@@ -232,6 +238,13 @@ public class AlipayCommerceMedicalInquiryDoctorUploadModel extends AlipayObject 
 	}
 	public void setDoctorName(String doctorName) {
 		this.doctorName = doctorName;
+	}
+
+	public String getDoctorPhoneNumber() {
+		return this.doctorPhoneNumber;
+	}
+	public void setDoctorPhoneNumber(String doctorPhoneNumber) {
+		this.doctorPhoneNumber = doctorPhoneNumber;
 	}
 
 	public String getDoctorProficiency() {

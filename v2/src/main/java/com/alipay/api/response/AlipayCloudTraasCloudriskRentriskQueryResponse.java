@@ -16,7 +16,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCloudTraasCloudriskRentriskQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7673968715192593934L;
+	private static final long serialVersionUID = 1524349296692442562L;
 
 	/** 
 	 * 风险咨询事件ID

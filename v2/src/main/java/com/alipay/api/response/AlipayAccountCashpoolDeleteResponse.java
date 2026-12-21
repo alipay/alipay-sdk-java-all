@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayAccountCashpoolDeleteResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4881548686423961631L;
+	private static final long serialVersionUID = 6121251923369867513L;
 
 	
 

@@ -17,7 +17,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayUserAntstarshipHomeQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3718876868315636827L;
+	private static final long serialVersionUID = 8847857836351843877L;
 
 	/** 
 	 * 活动结束时间

@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PaymentItems extends AlipayObject {
 
-	private static final long serialVersionUID = 3577227374749596613L;
+	private static final long serialVersionUID = 7323475537566848571L;
 
 	/**
 	 * is goods allowed partial payment

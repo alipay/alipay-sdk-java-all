@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class EmployeeInsureDomainEvent extends AlipayObject {
 
-	private static final long serialVersionUID = 7243999884526133493L;
+	private static final long serialVersionUID = 5682868634724338732L;
 
 	/**
 	 * 投保雇员主体信息

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class EcgReportDatail extends AlipayObject {
 
-	private static final long serialVersionUID = 8723689164484619147L;
+	private static final long serialVersionUID = 6244744218735924273L;
 
 	/**
 	 * 年龄

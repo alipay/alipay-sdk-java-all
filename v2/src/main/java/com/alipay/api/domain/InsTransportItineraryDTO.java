@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class InsTransportItineraryDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 4762294865127255114L;
+	private static final long serialVersionUID = 7121833761565492151L;
 
 	/**
 	 * 到达具体地址

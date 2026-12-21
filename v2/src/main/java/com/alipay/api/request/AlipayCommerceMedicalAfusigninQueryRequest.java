@@ -11,7 +11,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.commerce.medical.afusignin.query request
  * 
  * @author auto create
- * @since 1.0, 2026-09-17 10:32:58
+ * @since 1.0, 2026-12-18 14:12:26
  */
 public class AlipayCommerceMedicalAfusigninQueryRequest implements AlipayRequest<AlipayCommerceMedicalAfusigninQueryResponse> {
 

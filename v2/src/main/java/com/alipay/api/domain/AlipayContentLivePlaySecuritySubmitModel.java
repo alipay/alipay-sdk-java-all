@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayContentLivePlaySecuritySubmitModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5513645479368798692L;
+	private static final long serialVersionUID = 3522252261435438752L;
 
 	/**
 	 * 支付宝直播id

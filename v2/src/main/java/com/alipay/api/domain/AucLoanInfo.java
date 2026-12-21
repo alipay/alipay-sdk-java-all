@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AucLoanInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 2359266259198977592L;
+	private static final long serialVersionUID = 2396623949993987982L;
 
 	/**
 	 * 资金利率

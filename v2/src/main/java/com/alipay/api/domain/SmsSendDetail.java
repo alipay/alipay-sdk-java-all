@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SmsSendDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 1529747483465758884L;
+	private static final long serialVersionUID = 8434889466132921744L;
 
 	/**
 	 * 短信内容。

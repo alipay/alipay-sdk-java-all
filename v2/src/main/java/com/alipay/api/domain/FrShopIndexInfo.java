@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class FrShopIndexInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4468342182852263819L;
+	private static final long serialVersionUID = 4445268457683696411L;
 
 	/**
 	 * 数据月份

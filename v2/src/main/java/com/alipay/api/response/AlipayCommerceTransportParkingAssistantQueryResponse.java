@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceTransportParkingAssistantQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1159316889925924198L;
+	private static final long serialVersionUID = 1677121655565698893L;
 
 	/** 
 	 * 停车助手服务状态；开通服务：

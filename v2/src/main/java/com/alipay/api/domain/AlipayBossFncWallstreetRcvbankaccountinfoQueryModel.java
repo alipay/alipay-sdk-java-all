@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayBossFncWallstreetRcvbankaccountinfoQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2556286785274511887L;
+	private static final long serialVersionUID = 4694251279856191653L;
 
 	/**
 	 * 币种编码

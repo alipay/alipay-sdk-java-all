@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipaySecurityRiskMobileactivityQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2517777486952148574L;
+	private static final long serialVersionUID = 4254216931585227439L;
 
 	/**
 	 * 账户绑定手机号

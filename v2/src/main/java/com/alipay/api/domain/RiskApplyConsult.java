@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RiskApplyConsult extends AlipayObject {
 
-	private static final long serialVersionUID = 8447629681989264331L;
+	private static final long serialVersionUID = 5738856171912839695L;
 
 	/**
 	 * 风险咨询时间

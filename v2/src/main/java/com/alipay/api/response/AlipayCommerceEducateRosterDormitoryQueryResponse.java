@@ -11,11 +11,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.educate.roster.dormitory.query response.
  * 
  * @author auto create
- * @since 1.0, 2026-11-12 14:51:34
+ * @since 1.0, 2026-12-07 11:38:04
  */
 public class AlipayCommerceEducateRosterDormitoryQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4791351514523594192L;
+	private static final long serialVersionUID = 1166115112427994243L;
 
 	/** 
 	 * null

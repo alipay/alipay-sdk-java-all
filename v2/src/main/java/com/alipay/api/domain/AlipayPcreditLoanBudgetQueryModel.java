@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayPcreditLoanBudgetQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8632917211325359754L;
+	private static final long serialVersionUID = 1838482199323184619L;
 
 	/**
 	 * 风险日利率

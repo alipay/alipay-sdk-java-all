@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayMobileBksigntokenVerifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5253661811494745667L;
+	private static final long serialVersionUID = 4821398496492321198L;
 
 	/** 
 	 * 返回值创建时间

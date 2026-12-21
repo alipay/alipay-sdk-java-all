@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceTransportRailwayCouponQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5436663144439937611L;
+	private static final long serialVersionUID = 6689663121342798672L;
 
 	/** 
 	 * null

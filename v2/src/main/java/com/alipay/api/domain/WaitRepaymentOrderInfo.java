@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class WaitRepaymentOrderInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 5324113138362925913L;
+	private static final long serialVersionUID = 6139893315874653146L;
 
 	/**
 	 * 垫资单id

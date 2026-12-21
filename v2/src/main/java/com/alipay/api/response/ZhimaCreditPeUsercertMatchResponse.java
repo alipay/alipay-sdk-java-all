@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class ZhimaCreditPeUsercertMatchResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3735534664613213697L;
+	private static final long serialVersionUID = 8252772845248924184L;
 
 	/** 
 	 * 仅命中时设置，值为身份证后六位，绝不返回完整证件号。

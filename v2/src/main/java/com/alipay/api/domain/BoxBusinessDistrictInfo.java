@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BoxBusinessDistrictInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7414954868246337579L;
+	private static final long serialVersionUID = 7515487845736473139L;
 
 	/**
 	 * 应用名

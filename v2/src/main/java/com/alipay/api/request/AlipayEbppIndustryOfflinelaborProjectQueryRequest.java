@@ -11,7 +11,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.ebpp.industry.offlinelabor.project.query request
  * 
  * @author auto create
- * @since 1.0, 2026-11-11 09:48:01
+ * @since 1.0, 2026-12-12 19:43:00
  */
 public class AlipayEbppIndustryOfflinelaborProjectQueryRequest implements AlipayRequest<AlipayEbppIndustryOfflinelaborProjectQueryResponse> {
 

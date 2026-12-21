@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEcoMycarDialogonlineAnswerPushModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7274226243782336345L;
+	private static final long serialVersionUID = 8698989481959618178L;
 
 	/**
 	 * 回复内容

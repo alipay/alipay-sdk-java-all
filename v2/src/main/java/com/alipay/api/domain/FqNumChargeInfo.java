@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class FqNumChargeInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 2289351797914899335L;
+	private static final long serialVersionUID = 4763774585359145569L;
 
 	/**
 	 * 分期数

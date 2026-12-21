@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class NSalesActivity extends AlipayObject {
 
-	private static final long serialVersionUID = 4756929491156349462L;
+	private static final long serialVersionUID = 3488388256818391745L;
 
 	/**
 	 * 卖进活动设备编号

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AxfEnumValueItem extends AlipayObject {
 
-	private static final long serialVersionUID = 5328467733986838584L;
+	private static final long serialVersionUID = 2847652814122592823L;
 
 	/**
 	 * 枚举值key

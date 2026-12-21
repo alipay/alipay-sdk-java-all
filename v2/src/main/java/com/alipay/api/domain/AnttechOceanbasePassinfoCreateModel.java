@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AnttechOceanbasePassinfoCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1881356971682738855L;
+	private static final long serialVersionUID = 5363241275156631152L;
 
 	/**
 	 * 通行证id，用户UID

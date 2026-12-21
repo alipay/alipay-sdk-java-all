@@ -16,11 +16,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.ec.industryinvoice.invoiceapply.query response.
  * 
  * @author auto create
- * @since 1.0, 2026-12-02 16:29:28
+ * @since 1.0, 2026-12-14 14:13:06
  */
 public class AlipayCommerceEcIndustryinvoiceInvoiceapplyQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8183464533742218734L;
+	private static final long serialVersionUID = 1185914977434912529L;
 
 	/** 
 	 * 附加要素列表
@@ -100,6 +100,12 @@ public class AlipayCommerceEcIndustryinvoiceInvoiceapplyQueryResponse extends Al
 	 */
 	@ApiField("invoice_date")
 	private Date invoiceDate;
+
+	/** 
+	 * 发票交付链接
+	 */
+	@ApiField("invoice_delivery_url")
+	private String invoiceDeliveryUrl;
 
 	/** 
 	 * 开票异常错误码
@@ -349,6 +355,13 @@ public class AlipayCommerceEcIndustryinvoiceInvoiceapplyQueryResponse extends Al
 	}
 	public Date getInvoiceDate( ) {
 		return this.invoiceDate;
+	}
+
+	public void setInvoiceDeliveryUrl(String invoiceDeliveryUrl) {
+		this.invoiceDeliveryUrl = invoiceDeliveryUrl;
+	}
+	public String getInvoiceDeliveryUrl( ) {
+		return this.invoiceDeliveryUrl;
 	}
 
 	public void setInvoiceFailCode(String invoiceFailCode) {

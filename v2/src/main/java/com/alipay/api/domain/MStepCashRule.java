@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MStepCashRule extends AlipayObject {
 
-	private static final long serialVersionUID = 1651234446438937519L;
+	private static final long serialVersionUID = 2212958956161459316L;
 
 	/**
 	 * 优惠金额(单位:分)

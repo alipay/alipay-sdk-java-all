@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayUserAccountTaobaoBindQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7119124469745655919L;
+	private static final long serialVersionUID = 2396729647452498498L;
 
 	/** 
 	 * 支付宝用户设置的头像

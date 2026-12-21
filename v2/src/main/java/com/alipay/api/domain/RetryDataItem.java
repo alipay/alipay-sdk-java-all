@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class RetryDataItem extends AlipayObject {
 
-	private static final long serialVersionUID = 5368653492578941356L;
+	private static final long serialVersionUID = 1191931393482411984L;
 
 	/**
 	 * 业务id

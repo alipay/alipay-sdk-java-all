@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class TipsDelivery extends AlipayObject {
 
-	private static final long serialVersionUID = 1352224575175548647L;
+	private static final long serialVersionUID = 8144141116139185992L;
 
 	/**
 	 * 收藏引导文案内容，不得超过14个字

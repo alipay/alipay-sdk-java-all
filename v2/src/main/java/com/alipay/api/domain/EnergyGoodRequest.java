@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class EnergyGoodRequest extends AlipayObject {
 
-	private static final long serialVersionUID = 1111623919596227729L;
+	private static final long serialVersionUID = 1656147793875558662L;
 
 	/**
 	 * 发放的能量

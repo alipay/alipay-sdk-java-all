@@ -11,7 +11,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.commerce.medical.servicepackage.list.query request
  * 
  * @author auto create
- * @since 1.0, 2026-11-09 11:43:02
+ * @since 1.0, 2026-12-18 14:33:04
  */
 public class AlipayCommerceMedicalServicepackageListQueryRequest implements AlipayRequest<AlipayCommerceMedicalServicepackageListQueryResponse> {
 

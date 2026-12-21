@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PubApiConnectorInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 5553919873246445137L;
+	private static final long serialVersionUID = 3349823661724421394L;
 
 	/**
 	 * 充电枪id

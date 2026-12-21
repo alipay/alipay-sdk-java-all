@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 发货物流信息
  *
  * @author auto create
- * @since 1.0, 2026-09-11 23:27:50
+ * @since 1.0, 2026-12-03 11:18:01
  */
 public class DistLogisticsInfoDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 5597793481325282778L;
+	private static final long serialVersionUID = 6387122674268578395L;
 
 	/**
 	 * 快递公司名称

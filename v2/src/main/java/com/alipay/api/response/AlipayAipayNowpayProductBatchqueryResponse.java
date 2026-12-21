@@ -11,11 +11,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.aipay.nowpay.product.batchquery response.
  * 
  * @author auto create
- * @since 1.0, 2026-11-25 05:02:56
+ * @since 1.0, 2026-12-18 14:54:58
  */
 public class AlipayAipayNowpayProductBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1697592228699169297L;
+	private static final long serialVersionUID = 2532176399316919514L;
 
 	/** 
 	 * null

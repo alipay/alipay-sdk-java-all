@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ActivityAuditDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 5632864362649613839L;
+	private static final long serialVersionUID = 5131326275424191861L;
 
 	/**
 	 * 审核id

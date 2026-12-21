@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.career.openbase.followup.create response.
  * 
  * @author auto create
- * @since 1.0, 2026-10-21 13:57:58
+ * @since 1.0, 2026-12-16 16:23:04
  */
 public class AlipayCommerceCareerOpenbaseFollowupCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8761818735928343245L;
+	private static final long serialVersionUID = 8162145376767873353L;
 
 	/** 
 	 * 平台任务号,按字符串处理,勿解析内部结构);用于回告与计费对账。查询、取消以 outBizNo 定位。

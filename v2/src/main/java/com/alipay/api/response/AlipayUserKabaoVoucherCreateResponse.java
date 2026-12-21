@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayUserKabaoVoucherCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3592347432754767285L;
+	private static final long serialVersionUID = 2626539422489288613L;
 
 	/** 
 	 * 错误信息

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class TagUrlInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7724815134671226924L;
+	private static final long serialVersionUID = 7534262977547173282L;
 
 	/**
 	 * nfc链接

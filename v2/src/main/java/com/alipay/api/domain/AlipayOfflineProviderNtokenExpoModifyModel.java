@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayOfflineProviderNtokenExpoModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3428126122984577458L;
+	private static final long serialVersionUID = 1183448351198762245L;
 
 	/**
 	 * 主活动头图

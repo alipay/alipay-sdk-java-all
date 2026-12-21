@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceIotMdeviceprodWhitelistQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2715321326122968875L;
+	private static final long serialVersionUID = 7783718785993243127L;
 
 	/**
 	 * 白名单所属应用的appID

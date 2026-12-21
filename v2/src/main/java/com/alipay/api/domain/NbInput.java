@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class NbInput extends AlipayObject {
 
-	private static final long serialVersionUID = 1145474973326552356L;
+	private static final long serialVersionUID = 6787613452494652717L;
 
 	/**
 	 * 变量名称

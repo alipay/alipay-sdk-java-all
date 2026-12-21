@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BeaconTemplate extends AlipayObject {
 
-	private static final long serialVersionUID = 7256475784728666276L;
+	private static final long serialVersionUID = 7266875945889489772L;
 
 	/**
 	 * 模板参数信息

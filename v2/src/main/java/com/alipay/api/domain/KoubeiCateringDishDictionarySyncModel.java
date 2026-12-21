@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class KoubeiCateringDishDictionarySyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3813371311676886377L;
+	private static final long serialVersionUID = 1553243474516289973L;
 
 	/**
 	 * 业务字典类型. 定义如下: 

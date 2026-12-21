@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AgentWelcomeCardDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 1414137975283957514L;
+	private static final long serialVersionUID = 2352672664273376167L;
 
 	/**
 	 * 智能体名称

@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 碰点餐物料铺设回传送审
  *
  * @author auto create
- * @since 1.0, 2026-11-23 14:47:58
+ * @since 1.0, 2026-12-15 11:02:09
  */
 public class AlipayOpenSpNordermaterialsapplyMaterialsrecordSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3129678815327814396L;
+	private static final long serialVersionUID = 4383813223775963521L;
 
 	/**
 	 * 门店提报/一次性场景必填

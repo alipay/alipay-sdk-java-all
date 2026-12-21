@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceNfcmarketingCashbackQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8514911336637628826L;
+	private static final long serialVersionUID = 3411281176495753428L;
 
 	/**
 	 * 用户返现单全局业务编号

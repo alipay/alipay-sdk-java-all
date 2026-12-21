@@ -11,7 +11,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.open.sp.nfcexpoprod.orderdetail.query request
  * 
  * @author auto create
- * @since 1.0, 2026-08-25 10:08:48
+ * @since 1.0, 2026-12-18 16:09:49
  */
 public class AlipayOpenSpNfcexpoprodOrderdetailQueryRequest implements AlipayRequest<AlipayOpenSpNfcexpoprodOrderdetailQueryResponse> {
 

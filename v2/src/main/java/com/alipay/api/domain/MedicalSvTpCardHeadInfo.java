@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MedicalSvTpCardHeadInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7752656237838967916L;
+	private static final long serialVersionUID = 4187565125766939433L;
 
 	/**
 	 * 模板头部图标：开发者提供公网图片地址

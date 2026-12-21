@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class TransferCredentialq extends AlipayObject {
 
-	private static final long serialVersionUID = 6275971829366393583L;
+	private static final long serialVersionUID = 7127868727939861171L;
 
 	/**
 	 * 证件号码

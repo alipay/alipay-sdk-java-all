@@ -11,7 +11,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.commerce.medical.servicepackage.grantbyphoneno.create request
  * 
  * @author auto create
- * @since 1.0, 2026-08-27 10:42:52
+ * @since 1.0, 2026-12-15 11:33:03
  */
 public class AlipayCommerceMedicalServicepackageGrantbyphonenoCreateRequest implements AlipayRequest<AlipayCommerceMedicalServicepackageGrantbyphonenoCreateResponse> {
 

@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class ZolozAuthenticationCustomerFtokenConfirmModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1673242315526844717L;
+	private static final long serialVersionUID = 1436833941543192435L;
 
 	/**
 	 * ftoken信息

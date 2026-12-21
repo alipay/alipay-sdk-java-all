@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class ReverseOrderInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1841987547374645794L;
+	private static final long serialVersionUID = 7134473474444418381L;
 
 	/**
 	 * 渠道逆向订单ID

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOfflineProviderGroupmealOrderSyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8176119964134894329L;
+	private static final long serialVersionUID = 2389586988931889715L;
 
 	/** 
 	 * 订单同步成功后产生的支付宝订单号

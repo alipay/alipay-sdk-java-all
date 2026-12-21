@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayMarketingVoucherDeleteModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3719262743123582191L;
+	private static final long serialVersionUID = 8569839961789161872L;
 
 	/**
 	 * 支付宝用户的openid

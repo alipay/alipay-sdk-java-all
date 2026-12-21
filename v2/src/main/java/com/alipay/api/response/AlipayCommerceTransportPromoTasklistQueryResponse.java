@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.transport.promo.tasklist.query response.
  * 
  * @author auto create
- * @since 1.0, 2026-11-26 15:57:18
+ * @since 1.0, 2026-12-03 11:52:52
  */
 public class AlipayCommerceTransportPromoTasklistQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5139732117312814565L;
+	private static final long serialVersionUID = 4516647973228336874L;
 
 	/** 
 	 * 奖品名称

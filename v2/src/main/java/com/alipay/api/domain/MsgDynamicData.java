@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MsgDynamicData extends AlipayObject {
 
-	private static final long serialVersionUID = 3678913168633545373L;
+	private static final long serialVersionUID = 5368754565365842478L;
 
 	/**
 	 * 品牌名称

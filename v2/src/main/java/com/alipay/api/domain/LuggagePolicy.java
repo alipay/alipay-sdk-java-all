@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class LuggagePolicy extends AlipayObject {
 
-	private static final long serialVersionUID = 1493696136148367516L;
+	private static final long serialVersionUID = 5647461774518594812L;
 
 	/**
 	 * 航段编号

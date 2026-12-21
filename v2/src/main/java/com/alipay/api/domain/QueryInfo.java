@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 调用者基本信息
  *
  * @author auto create
- * @since 1.0, 2024-04-11 16:36:02
+ * @since 1.0, 2026-12-08 16:36:11
  */
 public class QueryInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6894763369111132979L;
+	private static final long serialVersionUID = 8322938779868673719L;
 
 	/**
 	 * 调用系统的appName
@@ -32,7 +32,7 @@ public class QueryInfo extends AlipayObject {
 	private String queryType;
 
 	/**
-	 * 使用者工号,为空可传 -1 或者不传
+	 * 使用者工号,与使用者工号二选一
 	 */
 	@ApiField("user_no")
 	private String userNo;

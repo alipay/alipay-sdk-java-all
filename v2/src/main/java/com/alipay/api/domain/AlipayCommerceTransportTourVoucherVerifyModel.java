@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceTransportTourVoucherVerifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6282258516486287294L;
+	private static final long serialVersionUID = 1238687743626439997L;
 
 	/**
 	 * 核销凭证的门店ID

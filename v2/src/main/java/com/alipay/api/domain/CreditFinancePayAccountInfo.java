@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CreditFinancePayAccountInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 3472417836144911691L;
+	private static final long serialVersionUID = 6128275889233328149L;
 
 	/**
 	 * 账号的扩展信息，String格式的json字符串

@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.career.openbase.invitation.batchsend response.
  * 
  * @author auto create
- * @since 1.0, 2026-10-08 09:47:54
+ * @since 1.0, 2026-12-07 10:33:03
  */
 public class AlipayCommerceCareerOpenbaseInvitationBatchsendResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7795439311734463679L;
+	private static final long serialVersionUID = 7264558585789298111L;
 
 	/** 
 	 * 平台批次号

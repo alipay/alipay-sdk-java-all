@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayUserDtbankDailybillQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7459728342393233959L;
+	private static final long serialVersionUID = 8816533634469338628L;
 
 	/** 
 	 * bill_download_url

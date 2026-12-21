@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class SubServiceKeyWordInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 5133236152494347964L;
+	private static final long serialVersionUID = 8184184166142321278L;
 
 	/**
 	 * 小程序名称

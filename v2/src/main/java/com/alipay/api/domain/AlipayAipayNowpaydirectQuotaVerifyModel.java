@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 直连模式核销次数或积分
  *
  * @author auto create
- * @since 1.0, 2026-09-29 11:17:55
+ * @since 1.0, 2026-12-18 14:54:58
  */
 public class AlipayAipayNowpaydirectQuotaVerifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1192492764416694966L;
+	private static final long serialVersionUID = 2291248979485466571L;
 
 	/**
 	 * 核销数量

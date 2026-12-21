@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RareNameInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 3822595298691638796L;
+	private static final long serialVersionUID = 7694524841412542983L;
 
 	/**
 	 * 姓名

@@ -9,11 +9,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.merchantcard.template.query response.
  * 
  * @author auto create
- * @since 1.0, 2026-12-01 15:28:02
+ * @since 1.0, 2026-12-14 16:03:03
  */
 public class AlipayCommerceMerchantcardTemplateQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8636536278585938833L;
+	private static final long serialVersionUID = 1853859933443935339L;
 
 	/** 
 	 * 卡信息

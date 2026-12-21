@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 商品模型，可以通过该参数一并创建商品信息
  *
  * @author auto create
- * @since 1.0, 2026-12-01 14:13:05
+ * @since 1.0, 2026-12-03 11:33:04
  */
 public class ProductData extends AlipayObject {
 
-	private static final long serialVersionUID = 1532149773598996151L;
+	private static final long serialVersionUID = 8527866397243746335L;
 
 	/**
 	 * 商品描述

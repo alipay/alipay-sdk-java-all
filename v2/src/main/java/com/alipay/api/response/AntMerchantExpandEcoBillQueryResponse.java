@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AntMerchantExpandEcoBillQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6744115446467615485L;
+	private static final long serialVersionUID = 1121636427837598481L;
 
 	/** 
 	 * 出账日期

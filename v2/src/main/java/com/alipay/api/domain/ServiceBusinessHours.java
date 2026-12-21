@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class ServiceBusinessHours extends AlipayObject {
 
-	private static final long serialVersionUID = 5428963491784412361L;
+	private static final long serialVersionUID = 1691264478647554793L;
 
 	/**
 	 * business_time对应的营业周期

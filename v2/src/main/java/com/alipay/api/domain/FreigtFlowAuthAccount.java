@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class FreigtFlowAuthAccount extends AlipayObject {
 
-	private static final long serialVersionUID = 5727335627648489368L;
+	private static final long serialVersionUID = 2827893777522567276L;
 
 	/**
 	 * 授权方账户名

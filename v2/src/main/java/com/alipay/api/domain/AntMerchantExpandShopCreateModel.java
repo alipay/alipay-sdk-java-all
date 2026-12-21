@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 蚂蚁店铺创建
  *
  * @author auto create
- * @since 1.0, 2026-10-26 21:24:00
+ * @since 1.0, 2026-12-08 20:15:42
  */
 public class AntMerchantExpandShopCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2895857434433931918L;
+	private static final long serialVersionUID = 7311458984527238478L;
 
 	/**
 	 * 门店结算卡信息。本业务当前只允许传入一张结算卡。 说明：本参数仅直付通业务使用，其余业务无需关注。
@@ -254,7 +254,7 @@ public class AntMerchantExpandShopCreateModel extends AlipayObject {
 	private String shopName;
 
 	/**
-	 * 门店经营类型，01表示直营，02表示加盟
+	 * 门店经营类型，01表示直营，02表示加盟，03混合经营
 	 */
 	@ApiField("shop_type")
 	private String shopType;

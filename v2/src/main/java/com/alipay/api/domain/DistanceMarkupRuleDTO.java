@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DistanceMarkupRuleDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 4488667978624835387L;
+	private static final long serialVersionUID = 7896544263536449784L;
 
 	/**
 	 * 超限距离，单位：km

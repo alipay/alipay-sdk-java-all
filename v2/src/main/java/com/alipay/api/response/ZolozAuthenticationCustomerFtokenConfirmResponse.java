@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class ZolozAuthenticationCustomerFtokenConfirmResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1185819197528154697L;
+	private static final long serialVersionUID = 1834433225848971286L;
 
 	/** 
 	 * 返回码

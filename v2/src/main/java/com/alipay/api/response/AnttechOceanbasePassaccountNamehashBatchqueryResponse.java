@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AnttechOceanbasePassaccountNamehashBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8478347427952766128L;
+	private static final long serialVersionUID = 1326842994726697847L;
 
 	/** 
 	 * 返回的账号信息

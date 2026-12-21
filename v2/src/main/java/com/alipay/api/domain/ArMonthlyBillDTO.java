@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ArMonthlyBillDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 5656847821178493811L;
+	private static final long serialVersionUID = 4791987683122966867L;
 
 	/**
 	 * 出账日

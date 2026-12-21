@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenSearchboxDowngradeSaveResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6197621165473241529L;
+	private static final long serialVersionUID = 3561222785125799471L;
 
 	
 

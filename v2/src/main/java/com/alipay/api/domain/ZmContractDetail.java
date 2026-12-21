@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class ZmContractDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 6842634977639818622L;
+	private static final long serialVersionUID = 1461318178189985634L;
 
 	/**
 	 * 取消的操作主体 用于区分是系统取消还是用户主动取消

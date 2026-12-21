@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayMarketingVoucherBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2629297793958617888L;
+	private static final long serialVersionUID = 2525652474162691848L;
 
 	/** 
 	 * 当前页

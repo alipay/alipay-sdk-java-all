@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class EcomStoreInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 3342328438458729587L;
+	private static final long serialVersionUID = 7595174549749754147L;
 
 	/**
 	 * 关联主播明细

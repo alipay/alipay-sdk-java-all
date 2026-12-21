@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class OpenSearchDocBO extends AlipayObject {
 
-	private static final long serialVersionUID = 1729927714586615795L;
+	private static final long serialVersionUID = 3821112134622839159L;
 
 	/**
 	 * 短摘要

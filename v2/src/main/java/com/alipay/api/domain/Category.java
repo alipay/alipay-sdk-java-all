@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class Category extends AlipayObject {
 
-	private static final long serialVersionUID = 8373964957195845926L;
+	private static final long serialVersionUID = 1744245655573117158L;
 
 	/**
 	 * 店铺分类ID集合

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RecycleMarketPriceCreateRequest extends AlipayObject {
 
-	private static final long serialVersionUID = 7198284747239936876L;
+	private static final long serialVersionUID = 4363379874116192824L;
 
 	/**
 	 * 用来描述回收商品的成色

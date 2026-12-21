@@ -7,17 +7,23 @@ import com.alipay.api.internal.mapping.ApiField;
  * 代扣协议迁移
  *
  * @author auto create
- * @since 1.0, 2024-03-01 14:30:19
+ * @since 1.0, 2026-12-10 17:18:26
  */
 public class AlipayUserAgreementMigrateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2672298527963311199L;
+	private static final long serialVersionUID = 7124797549453793133L;
 
 	/**
 	 * 支付宝系统中用以唯一标识用户签约记录的编号（用户签约成功后的协议号 ）
 	 */
 	@ApiField("agreement_no")
 	private String agreementNo;
+
+	/**
+	 * 协议对应的产品码
+	 */
+	@ApiField("personal_product_code")
+	private String personalProductCode;
 
 	/**
 	 * 需要迁移的目标商户应用id
@@ -42,6 +48,13 @@ public class AlipayUserAgreementMigrateModel extends AlipayObject {
 	}
 	public void setAgreementNo(String agreementNo) {
 		this.agreementNo = agreementNo;
+	}
+
+	public String getPersonalProductCode() {
+		return this.personalProductCode;
+	}
+	public void setPersonalProductCode(String personalProductCode) {
+		this.personalProductCode = personalProductCode;
 	}
 
 	public String getTargetAppId() {

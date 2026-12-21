@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayEcoCplifeRooominfoQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7241742128115618861L;
+	private static final long serialVersionUID = 1562236842947845925L;
 
 	/** 
 	 * 符合条件的小区房屋信息列表.

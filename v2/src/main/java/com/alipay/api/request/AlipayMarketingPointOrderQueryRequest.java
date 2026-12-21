@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.marketing.point.order.query request
  * 
  * @author auto create
- * @since 1.0, 2026-11-04 21:12:59
+ * @since 1.0, 2026-12-14 17:33:06
  */
 public class AlipayMarketingPointOrderQueryRequest implements AlipayRequest<AlipayMarketingPointOrderQueryResponse> {
 

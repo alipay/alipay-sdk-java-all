@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class KbdishCookPriceInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 3873313911411357557L;
+	private static final long serialVersionUID = 2683747289381758672L;
 
 	/**
 	 * 菜单id

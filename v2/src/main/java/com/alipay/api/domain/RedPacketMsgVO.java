@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RedPacketMsgVO extends AlipayObject {
 
-	private static final long serialVersionUID = 2736159919872919187L;
+	private static final long serialVersionUID = 4871641293693743649L;
 
 	/**
 	 * 红包ID

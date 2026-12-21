@@ -12,7 +12,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class HDFRecordBase extends AlipayObject {
 
-	private static final long serialVersionUID = 8138657945818847237L;
+	private static final long serialVersionUID = 1641145872647472535L;
 
 	/**
 	 * 单位厘米

@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: zhima.credit.pe.user.order.sync response.
  * 
  * @author auto create
- * @since 1.0, 2026-08-28 10:27:51
+ * @since 1.0, 2026-12-15 13:55:20
  */
 public class ZhimaCreditPeUserOrderSyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2816333964745828779L;
+	private static final long serialVersionUID = 1569728397758584544L;
 
 	/** 
 	 * 芝麻信用服务业务订单号

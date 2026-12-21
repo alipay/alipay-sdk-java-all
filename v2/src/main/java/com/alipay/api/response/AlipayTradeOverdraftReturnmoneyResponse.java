@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayTradeOverdraftReturnmoneyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7456152497125412325L;
+	private static final long serialVersionUID = 4485399922255182156L;
 
 	/** 
 	 * 汇率（仅跨境追款执行成功后返回）

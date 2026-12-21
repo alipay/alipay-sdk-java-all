@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 随访二维码创建
  *
  * @author auto create
- * @since 1.0, 2026-09-17 10:37:54
+ * @since 1.0, 2026-12-18 15:19:50
  */
 public class AlipayCommerceMedicalHdfFollowupimgCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1448537788889936881L;
+	private static final long serialVersionUID = 8584334788748796471L;
 
 	/**
 	 * 医生科室

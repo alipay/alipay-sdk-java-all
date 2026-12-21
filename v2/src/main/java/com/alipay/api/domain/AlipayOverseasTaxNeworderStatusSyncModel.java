@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOverseasTaxNeworderStatusSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4538695282775292353L;
+	private static final long serialVersionUID = 1757848874147366757L;
 
 	/**
 	 * 纸质退税单号

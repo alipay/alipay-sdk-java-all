@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 签约进度节点（action=SIGN_PROGRESS 时必传）
  *
  * @author auto create
- * @since 1.0, 2026-11-22 12:32:57
+ * @since 1.0, 2026-12-17 12:45:11
  */
 public class HomedoctorSignProgressInfoDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 2891982742195463141L;
+	private static final long serialVersionUID = 1258237989268631834L;
 
 	/**
 	 * 分配医生ID

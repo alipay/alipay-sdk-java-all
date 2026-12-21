@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class TechriskTechriskTtYOnlineResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4283969636763138775L;
+	private static final long serialVersionUID = 7642341822238244899L;
 
 	/** 
 	 * 1

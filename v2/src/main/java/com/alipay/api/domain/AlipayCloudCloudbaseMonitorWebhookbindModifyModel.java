@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCloudCloudbaseMonitorWebhookbindModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6274925434313324897L;
+	private static final long serialVersionUID = 8393782556245331431L;
 
 	/**
 	 * 绑定ID

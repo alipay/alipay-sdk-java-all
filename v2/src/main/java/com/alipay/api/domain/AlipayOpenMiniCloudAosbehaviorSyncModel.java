@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOpenMiniCloudAosbehaviorSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7641542476761569881L;
+	private static final long serialVersionUID = 2746914443456779485L;
 
 	/**
 	 * 行为类型

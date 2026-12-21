@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ConsultFailReason extends AlipayObject {
 
-	private static final long serialVersionUID = 6848882229656138158L;
+	private static final long serialVersionUID = 8162534658188171583L;
 
 	/**
 	 * 咨询失败原因枚举编码

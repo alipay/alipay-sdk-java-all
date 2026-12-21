@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayDataDataserviceAdMateriallibraryDeleteResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1532772716559365211L;
+	private static final long serialVersionUID = 4725834148189229317L;
 
 	/** 
 	 * 成功删除的个数

@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class SkuCalendarStockListVO extends AlipayObject {
 
-	private static final long serialVersionUID = 4814524735685674353L;
+	private static final long serialVersionUID = 6478948236938653385L;
 
 	/**
 	 * 日历价格对象列表，记录一段时间的价格信息

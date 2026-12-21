@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class TuitionRefundRoyaltyInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7772176818249237172L;
+	private static final long serialVersionUID = 4123145223952693999L;
 
 	/**
 	 * 退分账金额，单位元

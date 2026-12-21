@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.commerce.transport.promo.tasksignup.trigger request
  * 
  * @author auto create
- * @since 1.0, 2026-11-26 15:58:03
+ * @since 1.0, 2026-12-03 14:32:14
  */
 public class AlipayCommerceTransportPromoTasksignupTriggerRequest implements AlipayRequest<AlipayCommerceTransportPromoTasksignupTriggerResponse> {
 

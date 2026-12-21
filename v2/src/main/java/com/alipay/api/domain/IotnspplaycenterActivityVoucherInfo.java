@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class IotnspplaycenterActivityVoucherInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7437167673118481959L;
+	private static final long serialVersionUID = 5353811875716831121L;
 
 	/**
 	 * 商品LOGO地址。

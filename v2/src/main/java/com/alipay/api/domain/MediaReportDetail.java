@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MediaReportDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 3598457858154212151L;
+	private static final long serialVersionUID = 7779283577384164947L;
 
 	/**
 	 * 广告位id，如：2023xxxxxxx

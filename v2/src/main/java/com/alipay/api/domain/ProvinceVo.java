@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class ProvinceVo extends AlipayObject {
 
-	private static final long serialVersionUID = 3657838515545835542L;
+	private static final long serialVersionUID = 4892782642362814377L;
 
 	/**
 	 * null

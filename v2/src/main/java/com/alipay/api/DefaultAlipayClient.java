@@ -25,7 +25,7 @@ public class DefaultAlipayClient extends AbstractAlipayClient {
     private ConcurrentHashMap<String, X509Certificate> alipayPublicCertMap;
 
     /**
-     * 推荐使用AlipayConfig统一配置参数对象初始化SDK
+     * 推荐使用 AlipayConfig 初始化 SDK。签名类型取自本地配置，默认为 RSA2。
      *
      * @param alipayConfig 配置参数
      */
@@ -54,18 +54,24 @@ public class DefaultAlipayClient extends AbstractAlipayClient {
         setCustomizedHttpClient(alipayConfig.getCustomizedHttpClient());
     }
 
+    /** @deprecated 默认使用 RSA（SHA-1）。请改用 {@link #DefaultAlipayClient(AlipayConfig)} 并配置 RSA2。 */
+    @Deprecated
     public DefaultAlipayClient(String serverUrl, String appId, String privateKey) {
         super(serverUrl, appId, null, null, null);
         this.privateKey = privateKey;
         this.signer = new DefaultSigner(privateKey);
     }
 
+    /** @deprecated 默认使用 RSA（SHA-1）。请改用 {@link #DefaultAlipayClient(AlipayConfig)} 并配置 RSA2。 */
+    @Deprecated
     public DefaultAlipayClient(String serverUrl, String appId, String privateKey, String format) {
         super(serverUrl, appId, format, null, null);
         this.privateKey = privateKey;
         this.signer = new DefaultSigner(privateKey);
     }
 
+    /** @deprecated 默认使用 RSA（SHA-1）。请改用 {@link #DefaultAlipayClient(AlipayConfig)} 并配置 RSA2。 */
+    @Deprecated
     public DefaultAlipayClient(String serverUrl, String appId, String privateKey, String format,
                                String charset) {
         super(serverUrl, appId, format, charset, null);
@@ -73,6 +79,8 @@ public class DefaultAlipayClient extends AbstractAlipayClient {
         this.signer = new DefaultSigner(privateKey);
     }
 
+    /** @deprecated 默认使用 RSA（SHA-1）。请改用 {@link #DefaultAlipayClient(AlipayConfig)} 并配置 RSA2。 */
+    @Deprecated
     public DefaultAlipayClient(String serverUrl, String appId, String privateKey, String format,
                                String charset, String alipayPublicKey) {
         super(serverUrl, appId, format, charset, null);

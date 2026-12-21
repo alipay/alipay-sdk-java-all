@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class YunTaskTemplateInfoDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 4859712351885496683L;
+	private static final long serialVersionUID = 1295893146947164361L;
 
 	/**
 	 * 小程序id

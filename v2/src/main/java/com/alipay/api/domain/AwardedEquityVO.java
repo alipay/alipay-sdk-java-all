@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AwardedEquityVO extends AlipayObject {
 
-	private static final long serialVersionUID = 8299128218521243134L;
+	private static final long serialVersionUID = 8118246786234946867L;
 
 	/**
 	 * 预算类型

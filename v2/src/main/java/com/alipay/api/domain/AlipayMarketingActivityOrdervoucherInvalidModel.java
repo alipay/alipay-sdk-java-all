@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayMarketingActivityOrdervoucherInvalidModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1539777793945466818L;
+	private static final long serialVersionUID = 2571334528151367256L;
 
 	/**
 	 * 优惠券活动id

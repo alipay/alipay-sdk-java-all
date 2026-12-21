@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class KoubeiMerchantRole extends AlipayObject {
 
-	private static final long serialVersionUID = 2488242997412773539L;
+	private static final long serialVersionUID = 7241813936525461142L;
 
 	/**
 	 * 员工数量

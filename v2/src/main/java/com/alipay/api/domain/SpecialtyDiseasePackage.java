@@ -10,11 +10,23 @@ import com.alipay.api.internal.mapping.ApiListField;
  * null
  *
  * @author auto create
- * @since 1.0, 2026-11-09 11:43:02
+ * @since 1.0, 2026-12-18 14:33:04
  */
 public class SpecialtyDiseasePackage extends AlipayObject {
 
-	private static final long serialVersionUID = 6715156179448785274L;
+	private static final long serialVersionUID = 4487986689148195788L;
+
+	/**
+	 * 交付方式
+	 */
+	@ApiField("delivery_method")
+	private String deliveryMethod;
+
+	/**
+	 * 医生团队ID
+	 */
+	@ApiField("doctor_team_id")
+	private String doctorTeamId;
 
 	/**
 	 * 履约有效天数
@@ -70,6 +82,20 @@ public class SpecialtyDiseasePackage extends AlipayObject {
 	 */
 	@ApiField("service_package_price")
 	private Long servicePackagePrice;
+
+	public String getDeliveryMethod() {
+		return this.deliveryMethod;
+	}
+	public void setDeliveryMethod(String deliveryMethod) {
+		this.deliveryMethod = deliveryMethod;
+	}
+
+	public String getDoctorTeamId() {
+		return this.doctorTeamId;
+	}
+	public void setDoctorTeamId(String doctorTeamId) {
+		this.doctorTeamId = doctorTeamId;
+	}
 
 	public Long getFulfillmentValidDays() {
 		return this.fulfillmentValidDays;

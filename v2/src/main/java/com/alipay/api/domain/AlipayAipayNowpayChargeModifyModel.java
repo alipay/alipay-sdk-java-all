@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 启停收费能力
  *
  * @author auto create
- * @since 1.0, 2026-09-02 00:42:50
+ * @since 1.0, 2026-12-18 14:54:58
  */
 public class AlipayAipayNowpayChargeModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5854714424993314444L;
+	private static final long serialVersionUID = 7612561556884154956L;
 
 	/**
 	 * 修改类型，ENABLE/DISABLE

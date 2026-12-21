@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayPcreditHuabeiAffinitycardPreconsultModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1519648659185534729L;
+	private static final long serialVersionUID = 2881477356821261927L;
 
 	/**
 	 * 账号类型

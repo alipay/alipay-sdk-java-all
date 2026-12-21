@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MemberOpenInfoModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3213191924439624581L;
+	private static final long serialVersionUID = 3652182234641974986L;
 
 	/**
 	 * 开卡连接，必须http、https开头

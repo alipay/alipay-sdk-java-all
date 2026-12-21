@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * AI跟进-创建任务
  *
  * @author auto create
- * @since 1.0, 2026-10-21 13:57:58
+ * @since 1.0, 2026-12-16 16:23:04
  */
 public class AlipayCommerceCareerOpenbaseFollowupCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2315285347998298673L;
+	private static final long serialVersionUID = 5143443478649392948L;
 
 	/**
 	 * 由支付宝的对接人提供的 版本ID标识
@@ -54,6 +54,12 @@ public class AlipayCommerceCareerOpenbaseFollowupCreateModel extends AlipayObjec
 	 */
 	@ApiField("plan_id")
 	private String planId;
+
+	/**
+	 * 执行策略扩展变量，类型为 Map<String, String>，键和值均为字符串。具体支持的字段及其含义，参考子对象的值。
+	 */
+	@ApiField("strategy_json")
+	private FollowupStrategyJson strategyJson;
 
 	public String getArtifactId() {
 		return this.artifactId;
@@ -102,6 +108,13 @@ public class AlipayCommerceCareerOpenbaseFollowupCreateModel extends AlipayObjec
 	}
 	public void setPlanId(String planId) {
 		this.planId = planId;
+	}
+
+	public FollowupStrategyJson getStrategyJson() {
+		return this.strategyJson;
+	}
+	public void setStrategyJson(FollowupStrategyJson strategyJson) {
+		this.strategyJson = strategyJson;
 	}
 
 }

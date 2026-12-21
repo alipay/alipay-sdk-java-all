@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class ZhimaCreditEpFreedepositInitializeResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3619331326159744682L;
+	private static final long serialVersionUID = 3264865715389841722L;
 
 	/** 
 	 * 免押额度业务流水号，每次业务唯一。

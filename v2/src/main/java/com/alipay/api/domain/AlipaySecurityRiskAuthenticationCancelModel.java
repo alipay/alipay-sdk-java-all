@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipaySecurityRiskAuthenticationCancelModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1326944167188587596L;
+	private static final long serialVersionUID = 2638772357758341257L;
 
 	/**
 	 * 身份认证场景信息

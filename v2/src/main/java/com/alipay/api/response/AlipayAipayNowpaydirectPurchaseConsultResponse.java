@@ -11,11 +11,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.aipay.nowpaydirect.purchase.consult response.
  * 
  * @author auto create
- * @since 1.0, 2026-09-29 13:37:54
+ * @since 1.0, 2026-12-18 14:54:58
  */
 public class AlipayAipayNowpaydirectPurchaseConsultResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8541422362945142911L;
+	private static final long serialVersionUID = 7563324113359585796L;
 
 	/** 
 	 * 收费能力状态

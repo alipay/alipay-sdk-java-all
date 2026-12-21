@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class LotteryType extends AlipayObject {
 
-	private static final long serialVersionUID = 3611222588563654775L;
+	private static final long serialVersionUID = 4467974393374162739L;
 
 	/**
 	 * 彩种ID

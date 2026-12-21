@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 终止调度
  *
  * @author auto create
- * @since 1.0, 2026-11-20 10:48:53
+ * @since 1.0, 2026-12-09 20:33:03
  */
 public class DatadigitalAicsDtcontrolDispatchterminateCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7262711536319228981L;
+	private static final long serialVersionUID = 8887577317294798699L;
 
 	/**
 	 * 坐席id

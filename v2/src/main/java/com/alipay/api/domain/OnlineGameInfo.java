@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class OnlineGameInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 5519663498371688123L;
+	private static final long serialVersionUID = 6441151523932177583L;
 
 	/**
 	 * 赛事类型

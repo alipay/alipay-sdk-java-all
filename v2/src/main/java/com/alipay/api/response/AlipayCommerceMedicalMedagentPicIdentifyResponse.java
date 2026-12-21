@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceMedicalMedagentPicIdentifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4358478633353597582L;
+	private static final long serialVersionUID = 8837211273747312949L;
 
 	/** 
 	 * 图片内容坐标信息

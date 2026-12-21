@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayPcreditHuabeiPcreditbenefitHuabeijinPreconsultResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6382286778437887355L;
+	private static final long serialVersionUID = 2336679755949964713L;
 
 	/** 
 	 * 包含了花呗金反活动信息，如活动id，开始时间结束时间，反花呗金比例等

@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class LifeServiceRoom extends AlipayObject {
 
-	private static final long serialVersionUID = 7663481118466727444L;
+	private static final long serialVersionUID = 3518524137366821325L;
 
 	/**
 	 * 三方场地id

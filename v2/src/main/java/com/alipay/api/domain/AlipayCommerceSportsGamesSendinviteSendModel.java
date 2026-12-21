@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceSportsGamesSendinviteSendModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5763761153984438417L;
+	private static final long serialVersionUID = 5376329947855436423L;
 
 	/**
 	 * 业务类型

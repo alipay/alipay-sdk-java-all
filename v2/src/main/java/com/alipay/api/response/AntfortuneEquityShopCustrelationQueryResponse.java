@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AntfortuneEquityShopCustrelationQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2241665892884119987L;
+	private static final long serialVersionUID = 6784861917746385911L;
 
 	/** 
 	 * 用户关注商户pid对应的财富号的时间

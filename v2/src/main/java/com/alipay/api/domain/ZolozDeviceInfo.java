@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ZolozDeviceInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4274999123495439829L;
+	private static final long serialVersionUID = 4327437124473645912L;
 
 	/**
 	 * 客户端设备指纹

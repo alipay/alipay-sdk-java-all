@@ -11,7 +11,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.aipay.nowpay.quota.refresh request
  * 
  * @author auto create
- * @since 1.0, 2026-09-02 00:47:52
+ * @since 1.0, 2026-12-18 14:54:59
  */
 public class AlipayAipayNowpayQuotaRefreshRequest implements AlipayRequest<AlipayAipayNowpayQuotaRefreshResponse> {
 

@@ -11,7 +11,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.digitalmgmt.embenefit.welfare.userinfo.query request
  * 
  * @author auto create
- * @since 1.0, 2026-11-26 10:11:21
+ * @since 1.0, 2026-12-14 19:05:51
  */
 public class AlipayDigitalmgmtEmbenefitWelfareUserinfoQueryRequest implements AlipayRequest<AlipayDigitalmgmtEmbenefitWelfareUserinfoQueryResponse> {
 

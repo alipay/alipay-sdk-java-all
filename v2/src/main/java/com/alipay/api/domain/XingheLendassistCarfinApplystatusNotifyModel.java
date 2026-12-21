@@ -11,11 +11,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 车金融订单状态通知接口
  *
  * @author auto create
- * @since 1.0, 2026-05-15 17:15:30
+ * @since 1.0, 2026-12-08 10:12:06
  */
 public class XingheLendassistCarfinApplystatusNotifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3748667724293765487L;
+	private static final long serialVersionUID = 5721312624752152731L;
 
 	/**
 	 * 星河侧唯一业务编号
@@ -84,6 +84,18 @@ true/false
 	 */
 	@ApiField("identity_verified")
 	private Boolean identityVerified;
+
+	/**
+	 * 联合贷描述
+	 */
+	@ApiField("joint_loan_desc")
+	private String jointLoanDesc;
+
+	/**
+	 * 是否联合贷
+	 */
+	@ApiField("joint_loan_flag")
+	private Boolean jointLoanFlag;
 
 	/**
 	 * 放款金额，单位分
@@ -295,6 +307,20 @@ CANCEL_SUC: 取消成功（适用于客户确定放弃的场景，机构侧后�
 	}
 	public void setIdentityVerified(Boolean identityVerified) {
 		this.identityVerified = identityVerified;
+	}
+
+	public String getJointLoanDesc() {
+		return this.jointLoanDesc;
+	}
+	public void setJointLoanDesc(String jointLoanDesc) {
+		this.jointLoanDesc = jointLoanDesc;
+	}
+
+	public Boolean getJointLoanFlag() {
+		return this.jointLoanFlag;
+	}
+	public void setJointLoanFlag(Boolean jointLoanFlag) {
+		this.jointLoanFlag = jointLoanFlag;
 	}
 
 	public Long getLoanAmt() {

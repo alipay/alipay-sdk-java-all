@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 广告代理商投放数据查询
  *
  * @author auto create
- * @since 1.0, 2026-10-22 15:19:11
+ * @since 1.0, 2026-12-03 21:26:32
  */
 public class AlipayDataDataserviceAdAgentreportdataQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2746121435914462862L;
+	private static final long serialVersionUID = 1599277446257795616L;
 
 	/**
 	 * 登录用户支付宝统一ID,2088开头字符串,代理商自身PID。

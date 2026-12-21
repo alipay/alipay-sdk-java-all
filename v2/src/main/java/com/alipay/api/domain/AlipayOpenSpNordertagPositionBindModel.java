@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayOpenSpNordertagPositionBindModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7765377482721685455L;
+	private static final long serialVersionUID = 8817747245527347734L;
 
 	/**
 	 * 物料编号，若和碰一下链接同时传入，以物料编号为准

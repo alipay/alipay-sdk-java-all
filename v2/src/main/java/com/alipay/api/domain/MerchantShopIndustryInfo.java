@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 门店行业信息
  *
  * @author auto create
- * @since 1.0, 2024-07-11 23:23:14
+ * @since 1.0, 2026-12-08 20:15:34
  */
 public class MerchantShopIndustryInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7422826279239843844L;
+	private static final long serialVersionUID = 5647444761691971911L;
 
 	/**
 	 * 行业信息CODE

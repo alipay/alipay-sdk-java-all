@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.trade.page.pay response.
  * 
  * @author auto create
- * @since 1.0, 2026-07-06 21:58:02
+ * @since 1.0, 2026-12-11 10:38:05
  */
 public class AlipayTradePagePayResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5384122918517894326L;
+	private static final long serialVersionUID = 7172469234557839694L;
 
 	/** 
 	 * 商户原始订单号，最大长度限制32位

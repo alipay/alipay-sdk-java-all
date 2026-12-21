@@ -9,11 +9,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 协议文件
  *
  * @author auto create
- * @since 1.0, 2026-10-30 16:08:27
+ * @since 1.0, 2026-12-08 10:12:11
  */
 public class AgreementFile extends AlipayObject {
 
-	private static final long serialVersionUID = 8144935353623899585L;
+	private static final long serialVersionUID = 8628634499449759329L;
 
 	/**
 	 * 星河协议编号（唯一）

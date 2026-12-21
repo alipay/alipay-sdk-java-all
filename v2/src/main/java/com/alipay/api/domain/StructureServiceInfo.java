@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class StructureServiceInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 2552182881483542554L;
+	private static final long serialVersionUID = 8734919495313481258L;
 
 	/**
 	 * 是否提供酒精饮料

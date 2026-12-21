@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.marketing.point.order.query response.
  * 
  * @author auto create
- * @since 1.0, 2026-11-04 21:12:59
+ * @since 1.0, 2026-12-14 17:33:06
  */
 public class AlipayMarketingPointOrderQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5722753351814416119L;
+	private static final long serialVersionUID = 1532135197669745381L;
 
 	/** 
 	 * 订单发奖状态，发奖成功：SUCCESS，未发奖：NOT_AWARDED
@@ -40,6 +40,8 @@ public class AlipayMarketingPointOrderQueryResponse extends AlipayResponse {
 
 	/** 
 	 * 处理中：PROCESSING ； 处理完成 ：COMPLETED
+<hr/>
+处理中的情况下请持续轮询，直到处理完成: COMPLETED 再根据发奖状态 处理退回还是实际抵扣积分
 	 */
 	@ApiField("order_status")
 	private String orderStatus;

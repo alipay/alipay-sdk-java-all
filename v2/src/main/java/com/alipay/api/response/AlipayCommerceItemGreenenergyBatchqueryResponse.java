@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceItemGreenenergyBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7849846186745986844L;
+	private static final long serialVersionUID = 3424232454648748432L;
 
 	/** 
 	 * 能量领取流水

@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayEbppIndustryJobResumesubmiturlGetModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4215191376981923412L;
+	private static final long serialVersionUID = 3164389146483149337L;
 
 	/**
 	 * 机构同步给岗位后返回的jobId

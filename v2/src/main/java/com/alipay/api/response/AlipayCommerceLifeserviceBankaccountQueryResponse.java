@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceLifeserviceBankaccountQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3595872649556463773L;
+	private static final long serialVersionUID = 2147348342162167194L;
 
 	/** 
 	 * 开设账户的银行名称

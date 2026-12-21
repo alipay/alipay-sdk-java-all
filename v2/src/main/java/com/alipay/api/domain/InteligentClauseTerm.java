@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class InteligentClauseTerm extends AlipayObject {
 
-	private static final long serialVersionUID = 5125449648944137336L;
+	private static final long serialVersionUID = 6582467367679998116L;
 
 	/**
 	 * 说明描述内容

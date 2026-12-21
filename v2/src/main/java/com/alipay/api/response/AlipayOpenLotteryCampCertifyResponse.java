@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenLotteryCampCertifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2325966587396835583L;
+	private static final long serialVersionUID = 3378591925614486839L;
 
 	
 

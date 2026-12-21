@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class InstallmentPlan extends AlipayObject {
 
-	private static final long serialVersionUID = 8522846482634417357L;
+	private static final long serialVersionUID = 8824846143386997629L;
 
 	/**
 	 * 分期还款日、分期到期日

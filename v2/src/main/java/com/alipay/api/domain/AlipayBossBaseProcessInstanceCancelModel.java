@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayBossBaseProcessInstanceCancelModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3571715886734619293L;
+	private static final long serialVersionUID = 5253336348755972944L;
 
 	/**
 	 * 备注

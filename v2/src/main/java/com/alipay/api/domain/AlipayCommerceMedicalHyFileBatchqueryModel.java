@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 互医批量获取文件信息
  *
  * @author auto create
- * @since 1.0, 2026-08-31 16:07:53
+ * @since 1.0, 2026-12-17 14:10:52
  */
 public class AlipayCommerceMedicalHyFileBatchqueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4797363896347981132L;
+	private static final long serialVersionUID = 6274836883177165429L;
 
 	/**
 	 * null

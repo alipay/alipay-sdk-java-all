@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ReimbursementPolicy extends AlipayObject {
 
-	private static final long serialVersionUID = 5665239981868283774L;
+	private static final long serialVersionUID = 4321924954319649383L;
 
 	/**
 	 * 航段编号（-1为打包说明）

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AestheticData extends AlipayObject {
 
-	private static final long serialVersionUID = 1354769389435758313L;
+	private static final long serialVersionUID = 3211878148427265137L;
 
 	/**
 	 * 返回执行信息，包括成功和错误

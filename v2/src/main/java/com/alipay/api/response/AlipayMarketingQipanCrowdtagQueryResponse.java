@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayMarketingQipanCrowdtagQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2497699868995317973L;
+	private static final long serialVersionUID = 6546492966276451572L;
 
 	/** 
 	 * 棋盘开放圈选查询标签值返回

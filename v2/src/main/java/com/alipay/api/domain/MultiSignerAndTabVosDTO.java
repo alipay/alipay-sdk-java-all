@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class MultiSignerAndTabVosDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 8878428331775898287L;
+	private static final long serialVersionUID = 4636117154194824828L;
 
 	/**
 	 * ture表示自动签署，false表示手动签署。不传默认false

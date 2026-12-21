@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCloudCloudpromoAgentUserModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5796654543726378391L;
+	private static final long serialVersionUID = 2599988696244349397L;
 
 	/**
 	 * 用户证件

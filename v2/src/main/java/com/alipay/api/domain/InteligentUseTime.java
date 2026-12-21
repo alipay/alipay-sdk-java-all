@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class InteligentUseTime extends AlipayObject {
 
-	private static final long serialVersionUID = 6758286573886715154L;
+	private static final long serialVersionUID = 5513362772966782821L;
 
 	/**
 	 * 券可用时段时间维度，目前支持周(W)

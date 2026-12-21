@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PrePayOperationInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7726671681455488753L;
+	private static final long serialVersionUID = 3428649955423793365L;
 
 	/**
 	 * 运营场景码

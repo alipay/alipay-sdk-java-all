@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayMarketingToolFengdieSpaceBatchqueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4797757189467236391L;
+	private static final long serialVersionUID = 4439133968378894289L;
 
 	/**
 	 * 当前页数，默认为1

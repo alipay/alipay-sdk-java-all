@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 营业时间段，例如表达10-12点
  *
  * @author auto create
- * @since 1.0, 2025-05-20 20:21:29
+ * @since 1.0, 2026-12-08 20:15:35
  */
 public class ComplexBusinessTimePeriod extends AlipayObject {
 
-	private static final long serialVersionUID = 7246118778871666866L;
+	private static final long serialVersionUID = 1554421584322483279L;
 
 	/**
 	 * 关门时间 格式：HH:mm

@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 统一收单下单并支付页面接口
  *
  * @author auto create
- * @since 1.0, 2026-07-06 21:58:02
+ * @since 1.0, 2026-12-11 00:14:00
  */
 public class AlipayTradePagePayModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5332669122985457835L;
+	private static final long serialVersionUID = 3467568396466578152L;
 
 	/**
 	 * 签约参数，支付后签约场景使用

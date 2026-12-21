@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 店铺扩展信息，key-value键值对
  *
  * @author auto create
- * @since 1.0, 2023-12-10 22:29:10
+ * @since 1.0, 2026-12-08 20:15:34
  */
 public class ShopExtInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 3892136843366619314L;
+	private static final long serialVersionUID = 2484191623788234192L;
 
 	/**
 	 * KV数据对的key，表示该kv对象表示什么含义。

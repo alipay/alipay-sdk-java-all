@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOpenSpMcpAuditSubmitModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3652786693295639547L;
+	private static final long serialVersionUID = 8734146919213299992L;
 
 	/**
 	 * MCP能力编码code

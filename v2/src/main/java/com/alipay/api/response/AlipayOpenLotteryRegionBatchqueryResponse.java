@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenLotteryRegionBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6444374287682744999L;
+	private static final long serialVersionUID = 6759715476226689933L;
 
 	/** 
 	 * 商家入驻专区列表

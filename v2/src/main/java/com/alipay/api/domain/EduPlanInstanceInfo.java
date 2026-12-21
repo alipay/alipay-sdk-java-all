@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class EduPlanInstanceInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6725573597866566271L;
+	private static final long serialVersionUID = 2525748249349436967L;
 
 	/**
 	 * 任务编号

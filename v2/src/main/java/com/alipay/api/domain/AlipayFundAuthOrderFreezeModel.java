@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 资金预授权冻结接口
  *
  * @author auto create
- * @since 1.0, 2024-12-04 12:05:08
+ * @since 1.0, 2026-12-16 16:13:09
  */
 public class AlipayFundAuthOrderFreezeModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4392295238979834576L;
+	private static final long serialVersionUID = 7476696116569473297L;
 
 	/**
 	 * 需要冻结的金额，单位为：元（人民币），精确到小数点后两位。

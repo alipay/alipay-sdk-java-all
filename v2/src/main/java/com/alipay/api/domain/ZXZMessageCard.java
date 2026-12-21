@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ZXZMessageCard extends AlipayObject {
 
-	private static final long serialVersionUID = 6462656969383678452L;
+	private static final long serialVersionUID = 1679254338543715368L;
 
 	/**
 	 * 详细内容，详情请看文档 《openapi标准化接口》 4.2

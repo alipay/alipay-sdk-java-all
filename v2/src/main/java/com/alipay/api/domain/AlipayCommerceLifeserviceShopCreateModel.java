@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 安心生活门店创建
  *
  * @author auto create
- * @since 1.0, 2026-10-26 17:52:58
+ * @since 1.0, 2026-12-07 17:23:06
  */
 public class AlipayCommerceLifeserviceShopCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7393225244949382584L;
+	private static final long serialVersionUID = 7536571367424598114L;
 
 	/**
 	 * 授权委托书图片osskey
@@ -92,6 +92,12 @@ public class AlipayCommerceLifeserviceShopCreateModel extends AlipayObject {
 	 */
 	@ApiField("shop_category_name")
 	private String shopCategoryName;
+
+	/**
+	 * 蚂蚁门店id，已有蚂蚁门店可填写关联升级
+	 */
+	@ApiField("shop_id")
+	private String shopId;
 
 	/**
 	 * 门店名称
@@ -198,6 +204,13 @@ public class AlipayCommerceLifeserviceShopCreateModel extends AlipayObject {
 	}
 	public void setShopCategoryName(String shopCategoryName) {
 		this.shopCategoryName = shopCategoryName;
+	}
+
+	public String getShopId() {
+		return this.shopId;
+	}
+	public void setShopId(String shopId) {
+		this.shopId = shopId;
 	}
 
 	public String getShopName() {

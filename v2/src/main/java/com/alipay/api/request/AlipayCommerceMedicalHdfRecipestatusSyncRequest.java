@@ -11,7 +11,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.commerce.medical.hdf.recipestatus.sync request
  * 
  * @author auto create
- * @since 1.0, 2026-07-03 14:52:55
+ * @since 1.0, 2026-12-17 20:27:14
  */
 public class AlipayCommerceMedicalHdfRecipestatusSyncRequest implements AlipayRequest<AlipayCommerceMedicalHdfRecipestatusSyncResponse> {
 

@@ -11,7 +11,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.commerce.career.openbase.invitation.batchsend request
  * 
  * @author auto create
- * @since 1.0, 2026-10-08 09:47:54
+ * @since 1.0, 2026-12-07 10:33:03
  */
 public class AlipayCommerceCareerOpenbaseInvitationBatchsendRequest implements AlipayRequest<AlipayCommerceCareerOpenbaseInvitationBatchsendResponse> {
 

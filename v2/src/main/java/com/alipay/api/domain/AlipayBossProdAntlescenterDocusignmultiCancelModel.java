@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayBossProdAntlescenterDocusignmultiCancelModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2129823569358619663L;
+	private static final long serialVersionUID = 7363372338127564464L;
 
 	/**
 	 * 业务单据号

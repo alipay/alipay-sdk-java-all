@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AvatarAsianAssetVO extends AlipayObject {
 
-	private static final long serialVersionUID = 8676677771348788182L;
+	private static final long serialVersionUID = 4392222753583386762L;
 
 	/**
 	 * 额外参数

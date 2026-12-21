@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 联系人信息
  *
  * @author auto create
- * @since 1.0, 2025-07-08 19:12:23
+ * @since 1.0, 2026-12-08 20:15:34
  */
 public class ContactInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4118875578299381947L;
+	private static final long serialVersionUID = 1373398326859335944L;
 
 	/**
 	 * 电子邮箱
@@ -54,7 +54,7 @@ public class ContactInfo extends AlipayObject {
 	private List<String> tag;
 
 	/**
-	 * 联系人类型，取值范围：LEGAL_PERSON：法人；CONTROLLER：实际控制人；AGENT：代理人；OTHER：其他
+	 * 联系人类型，取值范围：LEGAL_PERSON：法人；CONTROLLER：实际控制人；AGENT：代理人；OTHER：其他；MANAGER：经理
 	 */
 	@ApiField("type")
 	private String type;

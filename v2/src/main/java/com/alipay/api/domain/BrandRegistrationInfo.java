@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class BrandRegistrationInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6245169873576162324L;
+	private static final long serialVersionUID = 8592515485967292966L;
 
 	/**
 	 * 商标有效期(结束日期)

@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayInsDataHospitalQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1424393716411183639L;
+	private static final long serialVersionUID = 6725123413154836882L;
 
 	/** 
 	 * 名称相似度Top10的医院

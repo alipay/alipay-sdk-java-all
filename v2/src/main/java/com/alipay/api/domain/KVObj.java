@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class KVObj extends AlipayObject {
 
-	private static final long serialVersionUID = 4619288761768137232L;
+	private static final long serialVersionUID = 8469596788957151199L;
 
 	/**
 	 * KV模型的key

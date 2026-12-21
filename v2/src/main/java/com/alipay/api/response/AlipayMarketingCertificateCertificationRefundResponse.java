@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayMarketingCertificateCertificationRefundResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4387523925297482959L;
+	private static final long serialVersionUID = 4781481422885717373L;
 
 	/** 
 	 * 撤销核销结果列表

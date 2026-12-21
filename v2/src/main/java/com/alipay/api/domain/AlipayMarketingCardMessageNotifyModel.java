@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayMarketingCardMessageNotifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8114675233569971855L;
+	private static final long serialVersionUID = 1845646885774474273L;
 
 	/**
 	 * 消息通知详情，包含消息通知需要的信息，map 格式存储。

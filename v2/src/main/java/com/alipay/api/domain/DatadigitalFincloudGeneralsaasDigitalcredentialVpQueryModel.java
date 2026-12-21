@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DatadigitalFincloudGeneralsaasDigitalcredentialVpQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6859642949191334754L;
+	private static final long serialVersionUID = 6221711118728814838L;
 
 	/**
 	 * 数字凭证初始化接口返回的certify_id，用于查询加密VP。

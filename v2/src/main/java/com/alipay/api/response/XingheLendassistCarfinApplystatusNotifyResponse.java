@@ -7,11 +7,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: xinghe.lendassist.carfin.applystatus.notify response.
  * 
  * @author auto create
- * @since 1.0, 2026-11-26 16:32:01
+ * @since 1.0, 2026-12-08 10:13:06
  */
 public class XingheLendassistCarfinApplystatusNotifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2874645475992127758L;
+	private static final long serialVersionUID = 2144132366542369951L;
 
 	
 

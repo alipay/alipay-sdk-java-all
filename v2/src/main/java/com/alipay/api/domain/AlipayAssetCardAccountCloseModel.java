@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayAssetCardAccountCloseModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1119257996472698533L;
+	private static final long serialVersionUID = 1253438653129592568L;
 
 	/**
 	 * 资产id

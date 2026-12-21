@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MerchantInvoiceInfoKt extends AlipayObject {
 
-	private static final long serialVersionUID = 5787316646173945797L;
+	private static final long serialVersionUID = 8472153863172375517L;
 
 	/**
 	 * 是否接受电子发票 true/false

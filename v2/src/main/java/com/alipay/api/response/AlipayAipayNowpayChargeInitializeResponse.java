@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.aipay.nowpay.charge.initialize response.
  * 
  * @author auto create
- * @since 1.0, 2026-11-25 05:02:56
+ * @since 1.0, 2026-12-18 14:54:58
  */
 public class AlipayAipayNowpayChargeInitializeResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3732145629245615723L;
+	private static final long serialVersionUID = 2231913539918997877L;
 
 	/** 
 	 * 配置入口二维码

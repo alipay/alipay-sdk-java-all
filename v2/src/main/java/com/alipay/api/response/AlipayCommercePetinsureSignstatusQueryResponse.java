@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommercePetinsureSignstatusQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4349939721768268879L;
+	private static final long serialVersionUID = 7175984912193856392L;
 
 	/** 
 	 * 签约状态

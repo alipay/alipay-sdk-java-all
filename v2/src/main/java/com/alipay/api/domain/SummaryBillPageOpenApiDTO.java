@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class SummaryBillPageOpenApiDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 5755486457616634812L;
+	private static final long serialVersionUID = 8175286486522739931L;
 
 	/**
 	 * 当前页数

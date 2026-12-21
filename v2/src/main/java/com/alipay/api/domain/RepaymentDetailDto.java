@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RepaymentDetailDto extends AlipayObject {
 
-	private static final long serialVersionUID = 5521576349779527712L;
+	private static final long serialVersionUID = 3671615958364153914L;
 
 	/**
 	 * 交易订单号

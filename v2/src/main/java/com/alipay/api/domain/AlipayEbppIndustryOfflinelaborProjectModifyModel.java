@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 安心登记卡线下用工项目修改
  *
  * @author auto create
- * @since 1.0, 2025-10-23 20:47:39
+ * @since 1.0, 2026-12-12 19:43:00
  */
 public class AlipayEbppIndustryOfflinelaborProjectModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4463825815552891771L;
+	private static final long serialVersionUID = 7296554374742662427L;
 
 	/**
 	 * 学历要求
@@ -50,6 +50,12 @@ public class AlipayEbppIndustryOfflinelaborProjectModifyModel extends AlipayObje
 	 */
 	@ApiField("job_type")
 	private String jobType;
+
+	/**
+	 * 显示传入核验场景，不传默认为电子签约验证
+	 */
+	@ApiField("product_scene")
+	private String productScene;
 
 	/**
 	 * 服务商内部项目 Id
@@ -103,6 +109,13 @@ public class AlipayEbppIndustryOfflinelaborProjectModifyModel extends AlipayObje
 	}
 	public void setJobType(String jobType) {
 		this.jobType = jobType;
+	}
+
+	public String getProductScene() {
+		return this.productScene;
+	}
+	public void setProductScene(String productScene) {
+		this.productScene = productScene;
 	}
 
 	public String getProjectId() {

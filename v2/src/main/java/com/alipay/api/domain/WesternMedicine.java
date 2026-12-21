@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class WesternMedicine extends AlipayObject {
 
-	private static final long serialVersionUID = 6158769956268217296L;
+	private static final long serialVersionUID = 8335743737631819739L;
 
 	/**
 	 * null

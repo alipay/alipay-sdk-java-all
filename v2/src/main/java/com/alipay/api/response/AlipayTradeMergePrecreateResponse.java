@@ -11,11 +11,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.trade.merge.precreate response.
  * 
  * @author auto create
- * @since 1.0, 2026-09-21 15:42:54
+ * @since 1.0, 2026-12-17 16:32:36
  */
 public class AlipayTradeMergePrecreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1676467446172523149L;
+	private static final long serialVersionUID = 1493586314547739199L;
 
 	/** 
 	 * 合并子订单中所有订单的预创建结果

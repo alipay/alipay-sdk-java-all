@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class FixVoucherInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4764822145492933835L;
+	private static final long serialVersionUID = 7527349647496183826L;
 
 	/**
 	 * 面额，每张代金券可以抵扣的金额。

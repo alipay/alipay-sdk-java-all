@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayFundCouponWufuAipictureQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3527817624442683432L;
+	private static final long serialVersionUID = 4184777982527862751L;
 
 	/**
 	 * 蚂蚁统一开放id

@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayCommerceMerchantcardBookingshopSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5191413373158249811L;
+	private static final long serialVersionUID = 1825811828551756879L;
 
 	/**
 	 * 预约时间间隔【stockFetchType=sync时必填】

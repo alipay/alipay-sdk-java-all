@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MybankPaymentTradeQrcodeDeleteModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7436564644454314648L;
+	private static final long serialVersionUID = 7795944931582965469L;
 
 	/**
 	 * 加密token

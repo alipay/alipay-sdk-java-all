@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class VoucherDeductThresholdInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 5144981458662186536L;
+	private static final long serialVersionUID = 5493233174472367875L;
 
 	/**
 	 * 自定义门槛描述

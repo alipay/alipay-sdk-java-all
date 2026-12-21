@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PromoterDeleteInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1656493467427986133L;
+	private static final long serialVersionUID = 6317699527622443526L;
 
 	/**
 	 * 处理结果描述

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayFundFlexiblestaffingInsuresignApplyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2177753377369629662L;
+	private static final long serialVersionUID = 2787269524212473942L;
 
 	/** 
 	 * 签约企业支付宝账号id

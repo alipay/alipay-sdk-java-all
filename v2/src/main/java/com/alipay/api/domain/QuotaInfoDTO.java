@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class QuotaInfoDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 3433763345522516565L;
+	private static final long serialVersionUID = 3445878682259931854L;
 
 	/**
 	 * 总限额

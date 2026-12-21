@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CnAccountDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 6658823151952584854L;
+	private static final long serialVersionUID = 8194527783676186128L;
 
 	/**
 	 * 跨境游营销机构Id

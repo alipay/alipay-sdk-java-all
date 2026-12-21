@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AudioValueRequest extends AlipayObject {
 
-	private static final long serialVersionUID = 3389925757251146214L;
+	private static final long serialVersionUID = 5878453479473214111L;
 
 	/**
 	 * aftsid，为蚂蚁中间件afts返回

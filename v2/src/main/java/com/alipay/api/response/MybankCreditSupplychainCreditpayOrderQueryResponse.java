@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class MybankCreditSupplychainCreditpayOrderQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7536297692446942873L;
+	private static final long serialVersionUID = 6148185423111788575L;
 
 	/** 
 	 * 每页的条目数量

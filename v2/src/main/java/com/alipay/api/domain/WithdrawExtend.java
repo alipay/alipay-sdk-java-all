@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class WithdrawExtend extends AlipayObject {
 
-	private static final long serialVersionUID = 5264687117523181597L;
+	private static final long serialVersionUID = 5511167355679286356L;
 
 	/**
 	 * 专项金额，单位：元（人民币）

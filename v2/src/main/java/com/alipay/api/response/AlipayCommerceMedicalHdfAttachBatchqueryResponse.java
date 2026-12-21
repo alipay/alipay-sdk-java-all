@@ -11,11 +11,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.medical.hdf.attach.batchquery response.
  * 
  * @author auto create
- * @since 1.0, 2026-11-27 15:02:59
+ * @since 1.0, 2026-12-04 12:08:02
  */
 public class AlipayCommerceMedicalHdfAttachBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3581773887892928226L;
+	private static final long serialVersionUID = 8896698797256285379L;
 
 	/** 
 	 * null

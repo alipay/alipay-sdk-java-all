@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceYuntaskWhitetestTriggerResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3157332461342511266L;
+	private static final long serialVersionUID = 3886381877815758547L;
 
 	
 

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayUserApplepayOtpSendModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8756359819417645799L;
+	private static final long serialVersionUID = 6695521226667841796L;
 
 	/**
 	 * 卡id(由固定前缀+32位数字构成)

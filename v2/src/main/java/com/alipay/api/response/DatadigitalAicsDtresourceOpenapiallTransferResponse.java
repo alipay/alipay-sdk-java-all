@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: datadigital.aics.dtresource.openapiall.transfer response.
  * 
  * @author auto create
- * @since 1.0, 2026-11-20 10:48:51
+ * @since 1.0, 2026-12-10 14:43:03
  */
 public class DatadigitalAicsDtresourceOpenapiallTransferResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4229259988449894896L;
+	private static final long serialVersionUID = 4655431366457743471L;
 
 	/** 
 	 * 业务数据

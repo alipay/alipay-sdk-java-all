@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 价格查询
  *
  * @author auto create
- * @since 1.0, 2026-12-01 14:13:04
+ * @since 1.0, 2026-12-03 11:33:04
  */
 public class AlipayTradePriceQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4585373996865213564L;
+	private static final long serialVersionUID = 2168828954792843977L;
 
 	/**
 	 * 价格id

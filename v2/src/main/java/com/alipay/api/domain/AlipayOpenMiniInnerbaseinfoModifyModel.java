@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 多端小程序-修改基本信息
  *
  * @author auto create
- * @since 1.0, 2021-10-09 10:16:54
+ * @since 1.0, 2026-12-08 16:38:03
  */
 public class AlipayOpenMiniInnerbaseinfoModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1858675465782861713L;
+	private static final long serialVersionUID = 3537714464277394535L;
 
 	/**
 	 * 应用别名，简称

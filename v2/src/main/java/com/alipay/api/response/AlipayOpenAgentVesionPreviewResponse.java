@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenAgentVesionPreviewResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6627685884198982239L;
+	private static final long serialVersionUID = 8728931888533742487L;
 
 	/** 
 	 * 二维码预览链接

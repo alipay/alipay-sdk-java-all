@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayPayAppBainaPrizeQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2294487746563747898L;
+	private static final long serialVersionUID = 3489432519181369869L;
 
 	/**
 	 * 下单url的extJson参数中获取，key= activityId,此接口带回

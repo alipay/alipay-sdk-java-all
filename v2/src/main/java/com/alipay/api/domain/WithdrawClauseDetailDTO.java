@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class WithdrawClauseDetailDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 6783918237489934852L;
+	private static final long serialVersionUID = 4295969561757238226L;
 
 	/**
 	 * 金额

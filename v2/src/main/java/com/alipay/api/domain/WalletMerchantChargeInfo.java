@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class WalletMerchantChargeInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4811526823917446697L;
+	private static final long serialVersionUID = 1278159223915586426L;
 
 	/**
 	 * 收费场景id

@@ -11,7 +11,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.aipay.nowpay.purchase.consult request
  * 
  * @author auto create
- * @since 1.0, 2026-09-02 20:12:53
+ * @since 1.0, 2026-12-18 14:54:58
  */
 public class AlipayAipayNowpayPurchaseConsultRequest implements AlipayRequest<AlipayAipayNowpayPurchaseConsultResponse> {
 

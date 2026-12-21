@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayPayPaysharingprodSharepeerpayApplyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7165744125443694856L;
+	private static final long serialVersionUID = 7279321132127366542L;
 
 	/** 
 	 * 支付宝好友分享代付链接

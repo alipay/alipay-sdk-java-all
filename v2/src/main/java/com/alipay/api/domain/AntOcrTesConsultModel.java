@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AntOcrTesConsultModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7246463774235683577L;
+	private static final long serialVersionUID = 8666969892664536176L;
 
 	/**
 	 * 1

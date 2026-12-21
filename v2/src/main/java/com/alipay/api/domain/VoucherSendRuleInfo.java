@@ -1,19 +1,28 @@
 package com.alipay.api.domain;
 
 import java.util.Date;
+import java.util.List;
 
 import com.alipay.api.AlipayObject;
 import com.alipay.api.internal.mapping.ApiField;
+import com.alipay.api.internal.mapping.ApiListField;
 
 /**
  * 发券规则
  *
  * @author auto create
- * @since 1.0, 2025-09-23 19:29:13
+ * @since 1.0, 2026-12-11 19:19:13
  */
 public class VoucherSendRuleInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 3261337335781344777L;
+	private static final long serialVersionUID = 1544963292555518953L;
+
+	/**
+	 * 棋盘人群编码，只有选定的人群可以发放该券
+	 */
+	@ApiListField("crowd_code_list")
+	@ApiField("string")
+	private List<String> crowdCodeList;
 
 	/**
 	 * 设置此字段，允许指定单天最大发券数量。
@@ -92,6 +101,13 @@ public class VoucherSendRuleInfo extends AlipayObject {
 	 */
 	@ApiField("real_name_limit")
 	private Boolean realNameLimit;
+
+	public List<String> getCrowdCodeList() {
+		return this.crowdCodeList;
+	}
+	public void setCrowdCodeList(List<String> crowdCodeList) {
+		this.crowdCodeList = crowdCodeList;
+	}
 
 	public Long getMaxQuantityByDay() {
 		return this.maxQuantityByDay;

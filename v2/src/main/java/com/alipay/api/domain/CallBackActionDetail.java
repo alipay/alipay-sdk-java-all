@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CallBackActionDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 5839815268547841546L;
+	private static final long serialVersionUID = 8234526213482958711L;
 
 	/**
 	 * 发起语音外呼动作程序编码

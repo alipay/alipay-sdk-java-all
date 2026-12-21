@@ -10,7 +10,7 @@ import com.alipay.api.AlipayObject;
  */
 public class AlipayMerchantGroupThirdcodeCloseModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5125969518492449397L;
+	private static final long serialVersionUID = 6685833863582851552L;
 
 	
 

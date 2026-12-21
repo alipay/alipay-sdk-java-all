@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class MybankMarketingCampaignPrizeListConsultResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4288154192751224575L;
+	private static final long serialVersionUID = 1567455315652897622L;
 
 	/** 
 	 * 可用的奖品列表

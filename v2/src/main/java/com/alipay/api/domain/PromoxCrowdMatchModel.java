@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PromoxCrowdMatchModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6147444936223294723L;
+	private static final long serialVersionUID = 7722575993917894993L;
 
 	/**
 	 * 客群码

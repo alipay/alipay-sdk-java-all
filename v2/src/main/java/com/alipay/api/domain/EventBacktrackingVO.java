@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class EventBacktrackingVO extends AlipayObject {
 
-	private static final long serialVersionUID = 7659257646762781694L;
+	private static final long serialVersionUID = 3348242273545423633L;
 
 	/**
 	 * 支付宝内容ID

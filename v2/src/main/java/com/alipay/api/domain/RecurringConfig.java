@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 循环计价配置，用于订阅等场景
  *
  * @author auto create
- * @since 1.0, 2026-12-01 14:13:05
+ * @since 1.0, 2026-12-03 11:33:04
  */
 public class RecurringConfig extends AlipayObject {
 
-	private static final long serialVersionUID = 3311262787647262588L;
+	private static final long serialVersionUID = 1562953749793874645L;
 
 	/**
 	 * 计价周期单位，和interval_count组合使用

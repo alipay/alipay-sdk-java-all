@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.medical.afusignin.query response.
  * 
  * @author auto create
- * @since 1.0, 2026-09-17 10:32:58
+ * @since 1.0, 2026-12-18 14:12:26
  */
 public class AlipayCommerceMedicalAfusigninQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1813763954789858213L;
+	private static final long serialVersionUID = 1673946683163348764L;
 
 	/** 
 	 * 智能体头像链接

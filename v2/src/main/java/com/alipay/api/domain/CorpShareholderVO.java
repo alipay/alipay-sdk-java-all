@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class CorpShareholderVO extends AlipayObject {
 
-	private static final long serialVersionUID = 6712414346136627214L;
+	private static final long serialVersionUID = 2816677384185487931L;
 
 	/**
 	 * 出资时间

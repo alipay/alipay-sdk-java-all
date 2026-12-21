@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayFundMbpcardFileUploadResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8545951333867672736L;
+	private static final long serialVersionUID = 5118514823848428511L;
 
 	/** 
 	 * 影像文件存储平台的标识

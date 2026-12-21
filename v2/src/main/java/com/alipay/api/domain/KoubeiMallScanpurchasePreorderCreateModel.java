@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class KoubeiMallScanpurchasePreorderCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6361932934255295142L;
+	private static final long serialVersionUID = 2776485278336636732L;
 
 	/**
 	 * 业务场景码，分类：PURCHASE_CODE（扫码购场景）

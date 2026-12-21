@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class KoubeiCateringKmsBakingBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4363976193946655254L;
+	private static final long serialVersionUID = 5364665332662155263L;
 
 	/** 
 	 * 烘焙商品销量预测

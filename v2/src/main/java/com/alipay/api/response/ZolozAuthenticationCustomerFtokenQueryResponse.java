@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class ZolozAuthenticationCustomerFtokenQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6793914466631768135L;
+	private static final long serialVersionUID = 8436977682562339278L;
 
 	/** 
 	 * 年龄是否在指定范围内，未指定范围则返回空，true/false

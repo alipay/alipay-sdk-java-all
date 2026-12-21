@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayEbppInvoiceFinancialBlockchainBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5244997873493618754L;
+	private static final long serialVersionUID = 3511976666456343249L;
 
 	/** 
 	 * 发票列表

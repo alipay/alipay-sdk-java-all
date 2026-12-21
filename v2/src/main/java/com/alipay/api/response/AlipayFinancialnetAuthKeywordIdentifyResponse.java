@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayFinancialnetAuthKeywordIdentifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3864285822441644887L;
+	private static final long serialVersionUID = 2467673937946156537L;
 
 	/** 
 	 * T代表下属的账号都是泛金融账号

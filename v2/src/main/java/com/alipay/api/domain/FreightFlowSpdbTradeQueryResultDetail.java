@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class FreightFlowSpdbTradeQueryResultDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 1624464633899884121L;
+	private static final long serialVersionUID = 2812968681971681845L;
 
 	/**
 	 * 摘要

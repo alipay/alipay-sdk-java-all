@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class OverdueDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 3633326243746855971L;
+	private static final long serialVersionUID = 7534596157856594523L;
 
 	/**
 	 * 逾期的天数

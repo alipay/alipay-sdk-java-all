@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CloudDomain extends AlipayObject {
 
-	private static final long serialVersionUID = 7437245971977623241L;
+	private static final long serialVersionUID = 2194731834467238984L;
 
 	/**
 	 * 目标CNAME地址

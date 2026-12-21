@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SplitInfoE extends AlipayObject {
 
-	private static final long serialVersionUID = 2114517583143347135L;
+	private static final long serialVersionUID = 5446477925333825913L;
 
 	/**
 	 * 原始期数/月

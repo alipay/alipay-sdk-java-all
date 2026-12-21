@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.merchantcard.template.modify response.
  * 
  * @author auto create
- * @since 1.0, 2026-12-01 15:33:03
+ * @since 1.0, 2026-12-14 15:58:07
  */
 public class AlipayCommerceMerchantcardTemplateModifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1757319969295352255L;
+	private static final long serialVersionUID = 5147179334731312341L;
 
 	/** 
 	 * 卡ID

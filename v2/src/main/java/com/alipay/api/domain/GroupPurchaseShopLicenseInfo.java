@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class GroupPurchaseShopLicenseInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 3749374761335634488L;
+	private static final long serialVersionUID = 2666843179974933599L;
 
 	/**
 	 * 证件到期时间

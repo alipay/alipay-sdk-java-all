@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayCommerceEcEmployeeBatchcreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6572623753872669822L;
+	private static final long serialVersionUID = 7281257794941173883L;
 
 	/**
 	 * 批量添加的员工信息列表

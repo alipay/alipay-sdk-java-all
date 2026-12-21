@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayMsaasMediarecogMmtcaftscvTemplateVerifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7859928442531114552L;
+	private static final long serialVersionUID = 8661638377935389437L;
 
 	/** 
 	 * 模板识别精确度(单位 %)

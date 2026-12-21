@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AnttechAiCvRsTiffQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8445324783614812212L;
+	private static final long serialVersionUID = 1311845662475969127L;
 
 	/**
 	 * tiff文件路径

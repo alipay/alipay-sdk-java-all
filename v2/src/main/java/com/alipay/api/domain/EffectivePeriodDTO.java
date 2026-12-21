@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class EffectivePeriodDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 4638969743646528358L;
+	private static final long serialVersionUID = 8217651731789827193L;
 
 	/**
 	 * 配送范围生效结束时间

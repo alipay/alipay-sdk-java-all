@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ZmEpBondRatingInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7823186428698126663L;
+	private static final long serialVersionUID = 3852519711258555521L;
 
 	/**
 	 * 发行人名称

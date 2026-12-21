@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ResourceAihrInterviewProcessQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4188655463226323373L;
+	private static final long serialVersionUID = 5367418414952956197L;
 
 	/**
 	 * 固定值，对应系统租户

@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class LubUnifiedShopListQueryItem extends AlipayObject {
 
-	private static final long serialVersionUID = 7581962525887296155L;
+	private static final long serialVersionUID = 2148328459763387588L;
 
 	/**
 	 * 品牌ID

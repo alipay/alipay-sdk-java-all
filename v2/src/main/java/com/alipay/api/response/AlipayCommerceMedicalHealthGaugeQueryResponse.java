@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceMedicalHealthGaugeQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4337614638754244988L;
+	private static final long serialVersionUID = 2552144137913175567L;
 
 	/** 
 	 * 自测量表列表

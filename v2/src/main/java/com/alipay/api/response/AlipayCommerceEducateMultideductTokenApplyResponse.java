@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceEducateMultideductTokenApplyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5273698836275877651L;
+	private static final long serialVersionUID = 8735138189835562891L;
 
 	/** 
 	 * 校园支付token。用于跳转小程序开通或查询用户开通状态

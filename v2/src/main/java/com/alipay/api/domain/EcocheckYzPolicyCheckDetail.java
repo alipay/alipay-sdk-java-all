@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class EcocheckYzPolicyCheckDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 1886562831393939256L;
+	private static final long serialVersionUID = 3287918658737117589L;
 
 	/**
 	 * 小程序id

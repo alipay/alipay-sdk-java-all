@@ -9,11 +9,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * null
  *
  * @author auto create
- * @since 1.0, 2026-10-28 11:07:59
+ * @since 1.0, 2026-12-03 17:48:04
  */
 public class OpPromoInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4222581922999625471L;
+	private static final long serialVersionUID = 2694121481767744652L;
 
 	/**
 	 * 优惠数量

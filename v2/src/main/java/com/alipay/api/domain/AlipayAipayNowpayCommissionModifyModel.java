@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 存量商品抽佣修改
  *
  * @author auto create
- * @since 1.0, 2026-11-24 21:32:59
+ * @since 1.0, 2026-12-18 14:54:58
  */
 public class AlipayAipayNowpayCommissionModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2517727885673877276L;
+	private static final long serialVersionUID = 4496174726696712579L;
 
 	/**
 	 * 商品是否开启抽佣

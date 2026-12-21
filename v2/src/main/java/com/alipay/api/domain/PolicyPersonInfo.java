@@ -7,11 +7,17 @@ import com.alipay.api.internal.mapping.ApiField;
  * 保单干系人列表
  *
  * @author auto create
- * @since 1.0, 2026-09-10 10:42:56
+ * @since 1.0, 2026-12-10 10:12:41
  */
 public class PolicyPersonInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1276212137215636383L;
+	private static final long serialVersionUID = 5337588596857354248L;
+
+	/**
+	 * 出生日期 yyyy-MM-dd
+	 */
+	@ApiField("birthday")
+	private String birthday;
 
 	/**
 	 * 干系人证件号
@@ -25,6 +31,12 @@ public class PolicyPersonInfo extends AlipayObject {
 	 */
 	@ApiField("cert_type")
 	private String certType;
+
+	/**
+	 * 性别 M男  F女
+	 */
+	@ApiField("gender")
+	private String gender;
 
 	/**
 	 * 干系人姓名
@@ -57,6 +69,13 @@ INSURED  被保人
 	@ApiField("relation_to_holder")
 	private String relationToHolder;
 
+	public String getBirthday() {
+		return this.birthday;
+	}
+	public void setBirthday(String birthday) {
+		this.birthday = birthday;
+	}
+
 	public String getCertNo() {
 		return this.certNo;
 	}
@@ -69,6 +88,13 @@ INSURED  被保人
 	}
 	public void setCertType(String certType) {
 		this.certType = certType;
+	}
+
+	public String getGender() {
+		return this.gender;
+	}
+	public void setGender(String gender) {
+		this.gender = gender;
 	}
 
 	public String getName() {

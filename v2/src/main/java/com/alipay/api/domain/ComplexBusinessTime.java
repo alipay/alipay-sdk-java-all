@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 复杂营业时间，支持一天多字段
  *
  * @author auto create
- * @since 1.0, 2025-05-20 20:21:29
+ * @since 1.0, 2026-12-08 20:15:35
  */
 public class ComplexBusinessTime extends AlipayObject {
 
-	private static final long serialVersionUID = 1772995549747981148L;
+	private static final long serialVersionUID = 5867863534837136362L;
 
 	/**
 	 * 营业时间段，支持多个时间段，例如08:00-11:00，14:00-16:00

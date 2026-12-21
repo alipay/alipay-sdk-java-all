@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayBossOrderDiagnosisGetModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2192983491646256786L;
+	private static final long serialVersionUID = 2368744622862838545L;
 
 	/**
 	 * 返回的具体的结果信息，选填

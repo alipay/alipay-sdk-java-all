@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class FsFundRelationDetailForm extends AlipayObject {
 
-	private static final long serialVersionUID = 5817342723247584865L;
+	private static final long serialVersionUID = 1686997872247918479L;
 
 	/**
 	 * 出资金额是否允许上浮，默认允许true

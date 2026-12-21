@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceRecycleMerchantassetRecordBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7392922417817549979L;
+	private static final long serialVersionUID = 4564117496827938677L;
 
 	/** 
 	 * 资金账号

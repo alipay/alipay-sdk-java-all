@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceEdasEcodataSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8498396986999995217L;
+	private static final long serialVersionUID = 5784784651477572758L;
 
 	/**
 	 * 数据场景代码

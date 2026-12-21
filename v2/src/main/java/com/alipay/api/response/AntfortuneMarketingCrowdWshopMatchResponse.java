@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AntfortuneMarketingCrowdWshopMatchResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3363665974491183124L;
+	private static final long serialVersionUID = 4139786581363238114L;
 
 	/** 
 	 * 用户是否匹配人群，枚举值：true/false

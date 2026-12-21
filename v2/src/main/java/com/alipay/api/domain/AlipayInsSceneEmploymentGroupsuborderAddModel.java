@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 灵活用工团单录入子单
  *
  * @author auto create
- * @since 1.0, 2023-10-25 16:28:54
+ * @since 1.0, 2026-12-15 17:22:53
  */
 public class AlipayInsSceneEmploymentGroupsuborderAddModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1416542354293989283L;
+	private static final long serialVersionUID = 1516315269153495135L;
 
 	/**
 	 * 员工信息，员工列表

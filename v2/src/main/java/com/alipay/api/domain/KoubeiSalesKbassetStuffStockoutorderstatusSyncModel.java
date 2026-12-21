@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class KoubeiSalesKbassetStuffStockoutorderstatusSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3742378217617235169L;
+	private static final long serialVersionUID = 4525374394851519714L;
 
 	/**
 	 * erp订单号

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayInsDataHospitalQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2167868429373287194L;
+	private static final long serialVersionUID = 4795756126544352198L;
 
 	/**
 	 * 医院所在的地市名称

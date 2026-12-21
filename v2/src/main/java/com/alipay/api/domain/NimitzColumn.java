@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class NimitzColumn extends AlipayObject {
 
-	private static final long serialVersionUID = 2466651177967599898L;
+	private static final long serialVersionUID = 1545492733852355295L;
 
 	/**
 	 * 列数据

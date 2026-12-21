@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceEdasEcodataSyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6148266428124783392L;
+	private static final long serialVersionUID = 6874796522719981163L;
 
 	/** 
 	 * 创建的数据内容ID

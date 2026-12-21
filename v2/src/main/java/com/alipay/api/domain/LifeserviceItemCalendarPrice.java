@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class LifeserviceItemCalendarPrice extends AlipayObject {
 
-	private static final long serialVersionUID = 5677396136715647112L;
+	private static final long serialVersionUID = 2794392917293572997L;
 
 	/**
 	 * 按日期定价。如果和星期定价冲突，以日期定价为准。

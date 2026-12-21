@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 商品明细列表。用于描述本次收款关联的商品或服务明细。
  *
  * @author auto create
- * @since 1.0, 2026-11-12 15:43:02
+ * @since 1.0, 2026-12-03 15:43:03
  */
 public class SaasGoodsDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 5573227334828324738L;
+	private static final long serialVersionUID = 6318478222448679298L;
 
 	/**
 	 * 支付宝定义的统一商品编号

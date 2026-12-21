@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 保险域内企业员工模型
  *
  * @author auto create
- * @since 1.0, 2026-07-17 10:30:27
+ * @since 1.0, 2026-12-15 17:22:52
  */
 public class InsEmployee extends AlipayObject {
 
-	private static final long serialVersionUID = 5731636993942853873L;
+	private static final long serialVersionUID = 7461895658152736873L;
 
 	/**
 	 * 证件名称
@@ -38,6 +38,12 @@ public class InsEmployee extends AlipayObject {
 	private String job;
 
 	/**
+	 * 职业代码
+	 */
+	@ApiField("job_code")
+	private String jobCode;
+
+	/**
 	 * 职业级别。 第一级：1 第二级：2 ...
 	 */
 	@ApiField("job_level")
@@ -60,6 +66,24 @@ public class InsEmployee extends AlipayObject {
 	 */
 	@ApiField("phone")
 	private String phone;
+
+	/**
+	 * 职业一级分类，不同渠道方和保司，分类标准可能不同，根据实际约定传值
+	 */
+	@ApiField("position_level_one")
+	private String positionLevelOne;
+
+	/**
+	 * 职业三级分类，不同渠道方和保司，分类标准可能不同，根据实际约定传值
+	 */
+	@ApiField("position_level_three")
+	private String positionLevelThree;
+
+	/**
+	 * 职业二级分类，不同渠道方和保司，分类标准可能不同，根据实际约定传值
+	 */
+	@ApiField("position_level_two")
+	private String positionLevelTwo;
 
 	public String getCertName() {
 		return this.certName;
@@ -89,6 +113,13 @@ public class InsEmployee extends AlipayObject {
 		this.job = job;
 	}
 
+	public String getJobCode() {
+		return this.jobCode;
+	}
+	public void setJobCode(String jobCode) {
+		this.jobCode = jobCode;
+	}
+
 	public String getJobLevel() {
 		return this.jobLevel;
 	}
@@ -115,6 +146,27 @@ public class InsEmployee extends AlipayObject {
 	}
 	public void setPhone(String phone) {
 		this.phone = phone;
+	}
+
+	public String getPositionLevelOne() {
+		return this.positionLevelOne;
+	}
+	public void setPositionLevelOne(String positionLevelOne) {
+		this.positionLevelOne = positionLevelOne;
+	}
+
+	public String getPositionLevelThree() {
+		return this.positionLevelThree;
+	}
+	public void setPositionLevelThree(String positionLevelThree) {
+		this.positionLevelThree = positionLevelThree;
+	}
+
+	public String getPositionLevelTwo() {
+		return this.positionLevelTwo;
+	}
+	public void setPositionLevelTwo(String positionLevelTwo) {
+		this.positionLevelTwo = positionLevelTwo;
 	}
 
 }

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceOperationTimescardRefundApplyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7144453513684662485L;
+	private static final long serialVersionUID = 6413716934261484637L;
 
 	/**
 	 * 次卡id

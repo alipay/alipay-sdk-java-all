@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayFundJointaccountDepositplanDetailQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1412484832598178894L;
+	private static final long serialVersionUID = 1268814275976248699L;
 
 	/** 
 	 * 资金计划列表

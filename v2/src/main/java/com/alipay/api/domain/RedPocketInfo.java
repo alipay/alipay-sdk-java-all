@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RedPocketInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 2387839371613391144L;
+	private static final long serialVersionUID = 1663219697215696955L;
 
 	/**
 	 * 红包id

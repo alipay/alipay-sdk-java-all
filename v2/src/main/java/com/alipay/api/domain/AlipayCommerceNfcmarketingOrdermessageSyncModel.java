@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceNfcmarketingOrdermessageSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2685947422772961416L;
+	private static final long serialVersionUID = 3864135315169451741L;
 
 	/**
 	 * 订单或退款状态原值

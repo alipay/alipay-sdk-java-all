@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AutoMktTouchExtendInfoEntry extends AlipayObject {
 
-	private static final long serialVersionUID = 7563754212719137679L;
+	private static final long serialVersionUID = 5547181125612621173L;
 
 	/**
 	 * 扩展信息元素的Key值。

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayBossFncPriceTaskCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7246779172261643318L;
+	private static final long serialVersionUID = 4721488636515584253L;
 
 	/**
 	 * 系统名称/开放平台appId

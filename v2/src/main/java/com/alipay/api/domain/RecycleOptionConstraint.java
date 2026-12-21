@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class RecycleOptionConstraint extends AlipayObject {
 
-	private static final long serialVersionUID = 4166722516848579811L;
+	private static final long serialVersionUID = 7879391937424712166L;
 
 	/**
 	 * 受影响问题code

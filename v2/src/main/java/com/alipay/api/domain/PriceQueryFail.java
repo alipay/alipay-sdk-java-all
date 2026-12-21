@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PriceQueryFail extends AlipayObject {
 
-	private static final long serialVersionUID = 8861438338291385919L;
+	private static final long serialVersionUID = 6511156262254674525L;
 
 	/**
 	 * 价格

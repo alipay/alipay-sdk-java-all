@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class GFAOpenAPIOuterTaxInfoDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 1876583373684281822L;
+	private static final long serialVersionUID = 5516669751347937291L;
 
 	/**
 	 * 外部计税传入税种类别，非必传

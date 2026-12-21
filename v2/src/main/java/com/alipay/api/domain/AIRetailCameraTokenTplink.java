@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AIRetailCameraTokenTplink extends AlipayObject {
 
-	private static final long serialVersionUID = 2372843222147951219L;
+	private static final long serialVersionUID = 4765665796733364119L;
 
 	/**
 	 * tplink的ak信息

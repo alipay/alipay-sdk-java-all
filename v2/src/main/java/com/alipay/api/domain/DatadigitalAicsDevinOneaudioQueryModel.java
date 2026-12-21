@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DatadigitalAicsDevinOneaudioQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5677839173727137961L;
+	private static final long serialVersionUID = 3426493829731153898L;
 
 	/**
 	 * acid，从通话记录获取

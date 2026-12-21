@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class KbdishTabInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7178265314716676322L;
+	private static final long serialVersionUID = 5231542573319827223L;
 
 	/**
 	 * 餐台所属餐区的id

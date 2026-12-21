@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayEbppIndustryBillNettingRefundModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3315641415351277618L;
+	private static final long serialVersionUID = 2395443984246255746L;
 
 	/**
 	 * 支付宝流水号。

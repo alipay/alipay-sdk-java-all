@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BreakCostsInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 5649968873915769532L;
+	private static final long serialVersionUID = 6321741876455172371L;
 
 	/**
 	 * 卡到期后是否收取违约金，默认01

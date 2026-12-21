@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class GPSLocationInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 5233952346327249169L;
+	private static final long serialVersionUID = 5319494335189312557L;
 
 	/**
 	 * 1.0

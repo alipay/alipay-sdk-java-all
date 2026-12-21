@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 星云资源服务查询接口
  *
  * @author auto create
- * @since 1.0, 2026-11-20 10:48:51
+ * @since 1.0, 2026-12-10 14:43:03
  */
 public class DatadigitalAicsDtresourceOpenapiallTransferModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3663217344481632664L;
+	private static final long serialVersionUID = 4142936421414533246L;
 
 	/**
 	 * 服务功能

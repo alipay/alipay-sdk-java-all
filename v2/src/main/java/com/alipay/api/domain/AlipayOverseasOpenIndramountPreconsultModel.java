@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOverseasOpenIndramountPreconsultModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4859513194199695189L;
+	private static final long serialVersionUID = 3517382639421163785L;
 
 	/**
 	 * 原金额

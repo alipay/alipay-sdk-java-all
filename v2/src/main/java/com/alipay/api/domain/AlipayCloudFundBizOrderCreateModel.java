@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayCloudFundBizOrderCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2339694859242651977L;
+	private static final long serialVersionUID = 3418523213961393973L;
 
 	/**
 	 * 订单金额

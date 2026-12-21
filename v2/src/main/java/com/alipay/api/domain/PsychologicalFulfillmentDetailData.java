@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PsychologicalFulfillmentDetailData extends AlipayObject {
 
-	private static final long serialVersionUID = 4352413691186795794L;
+	private static final long serialVersionUID = 7884879344761946624L;
 
 	/**
 	 * 预约开始时间

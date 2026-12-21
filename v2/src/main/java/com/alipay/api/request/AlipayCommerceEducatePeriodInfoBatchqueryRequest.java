@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.commerce.educate.period.info.batchquery request
  * 
  * @author auto create
- * @since 1.0, 2025-06-09 10:02:29
+ * @since 1.0, 2026-12-07 11:33:01
  */
 public class AlipayCommerceEducatePeriodInfoBatchqueryRequest implements AlipayRequest<AlipayCommerceEducatePeriodInfoBatchqueryResponse> {
 

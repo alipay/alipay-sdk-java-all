@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ReservationTimeUnit extends AlipayObject {
 
-	private static final long serialVersionUID = 4582672233712314647L;
+	private static final long serialVersionUID = 6126313655684192124L;
 
 	/**
 	 * 时间，格式HH:mm

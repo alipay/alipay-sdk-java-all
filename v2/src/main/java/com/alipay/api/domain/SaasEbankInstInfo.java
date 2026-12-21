@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SaasEbankInstInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4635924114429719798L;
+	private static final long serialVersionUID = 5231197158812998812L;
 
 	/**
 	 * 银行机构编码

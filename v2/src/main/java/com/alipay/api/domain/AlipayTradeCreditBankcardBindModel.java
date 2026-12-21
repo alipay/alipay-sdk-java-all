@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayTradeCreditBankcardBindModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8645198199721627859L;
+	private static final long serialVersionUID = 2417464854521942536L;
 
 	/**
 	 * 已签约协议号，当redirection_data为空时，此项必填

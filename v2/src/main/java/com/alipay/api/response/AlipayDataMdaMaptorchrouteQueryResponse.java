@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayDataMdaMaptorchrouteQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2171737289958361751L;
+	private static final long serialVersionUID = 6832578195522237478L;
 
 	/** 
 	 * 火炬传递路线

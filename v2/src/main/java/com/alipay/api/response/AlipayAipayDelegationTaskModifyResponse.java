@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.aipay.delegation.task.modify response.
  * 
  * @author auto create
- * @since 1.0, 2026-12-01 10:38:02
+ * @since 1.0, 2026-12-10 11:42:14
  */
 public class AlipayAipayDelegationTaskModifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4134959527268859248L;
+	private static final long serialVersionUID = 3883143159675275659L;
 
 	/** 
 	 * 获取签名后的业务数据

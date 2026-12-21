@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class UnStandardBrandAddInfoOpenApi extends AlipayObject {
 
-	private static final long serialVersionUID = 1194956966352391748L;
+	private static final long serialVersionUID = 7722167165452982569L;
 
 	/**
 	 * UN_STANDARD_E-COMMERCE：电商非标

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ScheduleInfoDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 7262995978612156672L;
+	private static final long serialVersionUID = 3534268748491211275L;
 
 	/**
 	 * 时间段类型的调度的每天开始时间点

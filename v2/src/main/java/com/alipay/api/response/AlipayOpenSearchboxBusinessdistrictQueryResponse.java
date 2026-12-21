@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenSearchboxBusinessdistrictQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2373164348648295776L;
+	private static final long serialVersionUID = 8215541571824373641L;
 
 	/** 
 	 * 商圈信息

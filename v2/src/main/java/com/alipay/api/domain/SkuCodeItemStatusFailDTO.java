@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SkuCodeItemStatusFailDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 1727533911294325959L;
+	private static final long serialVersionUID = 6217385929795334361L;
 
 	/**
 	 * 描述信息

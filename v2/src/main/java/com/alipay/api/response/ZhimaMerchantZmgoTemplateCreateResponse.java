@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class ZhimaMerchantZmgoTemplateCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6717764754334573463L;
+	private static final long serialVersionUID = 8524128218526413415L;
 
 	/** 
 	 * 芝麻GO模板号

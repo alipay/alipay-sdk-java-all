@@ -11,11 +11,18 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 根据手机号发放服务包
  *
  * @author auto create
- * @since 1.0, 2026-08-27 10:42:52
+ * @since 1.0, 2026-12-15 11:33:03
  */
 public class AlipayCommerceMedicalServicepackageGrantbyphonenoCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4591952363715827692L;
+	private static final long serialVersionUID = 7323898156283857891L;
+
+	/**
+	 * null
+	 */
+	@ApiListField("beneficiary_user_info_list")
+	@ApiField("beneficiary_user_info")
+	private List<BeneficiaryUserInfo> beneficiaryUserInfoList;
 
 	/**
 	 * 证件号
@@ -101,6 +108,13 @@ public class AlipayCommerceMedicalServicepackageGrantbyphonenoCreateModel extend
 	 */
 	@ApiField("user_start_time")
 	private Date userStartTime;
+
+	public List<BeneficiaryUserInfo> getBeneficiaryUserInfoList() {
+		return this.beneficiaryUserInfoList;
+	}
+	public void setBeneficiaryUserInfoList(List<BeneficiaryUserInfo> beneficiaryUserInfoList) {
+		this.beneficiaryUserInfoList = beneficiaryUserInfoList;
+	}
 
 	public String getCertNo() {
 		return this.certNo;

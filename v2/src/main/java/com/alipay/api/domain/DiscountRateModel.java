@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DiscountRateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6532634924258913484L;
+	private static final long serialVersionUID = 7686888997478995662L;
 
 	/**
 	 * 折扣方式

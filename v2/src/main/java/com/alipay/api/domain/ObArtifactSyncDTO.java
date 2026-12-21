@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class ObArtifactSyncDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 2339671578332942991L;
+	private static final long serialVersionUID = 1647659928259134566L;
 
 	/**
 	 * 制品全称

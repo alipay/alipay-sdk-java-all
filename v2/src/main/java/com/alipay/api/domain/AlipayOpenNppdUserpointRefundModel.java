@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOpenNppdUserpointRefundModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1524193798279323515L;
+	private static final long serialVersionUID = 2493516371524266441L;
 
 	/**
 	 * 原始扣积分的请求ID

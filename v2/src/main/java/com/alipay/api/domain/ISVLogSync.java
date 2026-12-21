@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ISVLogSync extends AlipayObject {
 
-	private static final long serialVersionUID = 1682787815338678345L;
+	private static final long serialVersionUID = 5125556541324854877L;
 
 	/**
 	 * 应用名

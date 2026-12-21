@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenSearchSubservicekeywordQuerystatusResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2368862566832422817L;
+	private static final long serialVersionUID = 7889831299873323837L;
 
 	/** 
 	 * 关键词工单审核状态返回值

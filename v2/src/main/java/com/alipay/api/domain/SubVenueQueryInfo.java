@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class SubVenueQueryInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 3132252989743932587L;
+	private static final long serialVersionUID = 7342218368148533471L;
 
 	/**
 	 * 入场要求

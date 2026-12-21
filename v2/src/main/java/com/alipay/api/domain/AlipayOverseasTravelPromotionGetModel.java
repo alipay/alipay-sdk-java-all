@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayOverseasTravelPromotionGetModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7271212292279874695L;
+	private static final long serialVersionUID = 3587826489328625843L;
 
 	/**
 	 * 蚂蚁LBS基础设施定义的商圈码列表

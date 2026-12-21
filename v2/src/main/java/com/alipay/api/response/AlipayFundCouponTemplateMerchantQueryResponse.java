@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayFundCouponTemplateMerchantQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4746541127946773681L;
+	private static final long serialVersionUID = 2432541244328779627L;
 
 	/** 
 	 * 是否有下一页

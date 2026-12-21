@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class EpAdminPenaltyPunishDetailsInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 8892764575442152758L;
+	private static final long serialVersionUID = 3142787391777411537L;
 
 	/**
 	 * 类别

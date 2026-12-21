@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ItemCreateFailInfoDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 6832885548971693812L;
+	private static final long serialVersionUID = 5189846881782669366L;
 
 	/**
 	 * 提示信息

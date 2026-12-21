@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayFundTransGroupfundsBatchCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7637152642812196889L;
+	private static final long serialVersionUID = 3691822455464378341L;
 
 	/**
 	 * 当前创建批次的支付宝用户ID

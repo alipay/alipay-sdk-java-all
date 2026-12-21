@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AnttechBlockchainFinanceAssetDevicelistQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5269543619927292626L;
+	private static final long serialVersionUID = 4493298418582799961L;
 
 	/** 
 	 * 查询的设备信息列表，为空表示未查询到结果。

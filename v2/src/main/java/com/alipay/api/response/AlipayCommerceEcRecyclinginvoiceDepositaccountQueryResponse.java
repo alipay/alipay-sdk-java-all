@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceEcRecyclinginvoiceDepositaccountQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1134485126457331372L;
+	private static final long serialVersionUID = 3846545258911823977L;
 
 	/** 
 	 * INIT：当前未开通；`SUCCESS`：当前已开通。表示账户当前状态。

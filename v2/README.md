@@ -44,7 +44,7 @@ Alipay SDK for Java让您不用复杂编程即可访支付宝开放平台开放�
 
 ```java
 import com.alipay.api.AlipayClient;
-import com.alipay.api.CertAlipayRequest;
+import com.alipay.api.AlipayConfig;
 import com.alipay.api.DefaultAlipayClient;
 import com.alipay.api.domain.AlipayOpenOperationOpenbizmockBizQueryModel;
 import com.alipay.api.request.AlipayOpenOperationOpenbizmockBizQueryRequest;
@@ -70,8 +70,8 @@ public class Main {
         }
     }
 
-    private static CertAlipayRequest getClientParams() {
-        CertAlipayRequest certParams = new CertAlipayRequest();
+    private static AlipayConfig getClientParams() {
+        AlipayConfig certParams = new AlipayConfig();
         certParams.setServerUrl("https://openapi.alipay.com/gateway.do");
         //请更换为您的AppId
         certParams.setAppId("2019091767145019");
@@ -82,7 +82,7 @@ public class Main {
         certParams.setFormat("json");
         certParams.setSignType("RSA2");
         //请更换为您的应用公钥证书文件路径
-        certParams.setCertPath("/home/foo/appCertPublicKey_2019091767145019.crt");
+        certParams.setAppCertPath("/home/foo/appCertPublicKey_2019091767145019.crt");
         //请更换您的支付宝公钥证书文件路径
         certParams.setAlipayPublicCertPath("/home/foo/alipayCertPublicKey_RSA2.crt");
         //更换为支付宝根证书文件路径
@@ -100,6 +100,26 @@ public class Main {
     }
 }
 ```
+
+## 选择签名和验签算法
+
+新接入请使用 `AlipayConfig`，签名类型默认是 `RSA2`（SHA-256）。通知验签时，从商户本地配置获取预期算法和支付宝公钥或证书。报文中的 `sign_type` 不能决定本地验签算法。
+
+以下示例适用于按 V1 规则组装待验签内容的证书模式通知。传入参数副本，以保留原始通知。
+
+```java
+AlipayConfig config = getClientParams();
+boolean verified = com.alipay.api.internal.util.AlipaySignature.rsaCertCheckV1(
+    new java.util.HashMap<>(params), config.getAlipayPublicCertPath(),
+    config.getCharset(), config.getSignType());
+if (!verified) {
+    throw new SecurityException("通知验签失败");
+}
+```
+
+公钥模式请使用带 `signType` 的 `rsaCheckV1` 或 `rsaCheckV2`。V1 排除 `sign` 和 `sign_type`，V2 仅排除 `sign`，请按产品约定选择。直接验证 RSA2 原文可使用 `rsa256CheckContent`。
+
+未指定签名类型的旧字符串构造方法和上述旧验签重载仍使用 RSA（SHA-1）。迁移前请确认应用签名配置，验签失败或抛出异常时停止处理。
 
 ## 快速排查
 当response.isSuccess()返回false时，您可通过日志查看trace_id。trace_id可提供给支付宝技术支持用于问题的快速排查

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class StandardFacePutInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 8424661391989139697L;
+	private static final long serialVersionUID = 5126446133666372574L;
 
 	/**
 	 * 入库失败错误码

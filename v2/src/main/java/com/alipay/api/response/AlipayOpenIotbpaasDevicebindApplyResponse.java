@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenIotbpaasDevicebindApplyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2754878425552799882L;
+	private static final long serialVersionUID = 4813376899296351317L;
 
 	/** 
 	 * 绑定信息

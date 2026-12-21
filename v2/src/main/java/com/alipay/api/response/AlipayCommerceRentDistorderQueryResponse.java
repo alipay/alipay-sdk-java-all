@@ -15,11 +15,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.rent.distorder.query response.
  * 
  * @author auto create
- * @since 1.0, 2026-09-11 23:27:50
+ * @since 1.0, 2026-12-03 11:18:01
  */
 public class AlipayCommerceRentDistorderQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3711836541845867925L;
+	private static final long serialVersionUID = 6183868763564758154L;
 
 	/** 
 	 * 是否租三免一订单
@@ -125,6 +125,12 @@ INIT(初始)、AUTHORIZED(已授权)、FINISH(完成)、CLOSED(关闭);
 	 */
 	@ApiField("logistics_info")
 	private DistLogisticsInfoDTO logisticsInfo;
+
+	/** 
+	 * 商户备注
+	 */
+	@ApiField("merchant_memo")
+	private String merchantMemo;
 
 	/** 
 	 * 首期租金支付时间 
@@ -279,6 +285,13 @@ INIT(初始)、AUTHORIZED(已授权)、FINISH(完成)、CLOSED(关闭);
 	}
 	public DistLogisticsInfoDTO getLogisticsInfo( ) {
 		return this.logisticsInfo;
+	}
+
+	public void setMerchantMemo(String merchantMemo) {
+		this.merchantMemo = merchantMemo;
+	}
+	public String getMerchantMemo( ) {
+		return this.merchantMemo;
 	}
 
 	public void setPayTime(Date payTime) {

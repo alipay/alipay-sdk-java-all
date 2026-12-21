@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ViewStyleInfoModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8699458325741284657L;
+	private static final long serialVersionUID = 7332946429985581421L;
 
 	/**
 	 * 背景色

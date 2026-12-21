@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class OpenApiRoleInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1193511319621124255L;
+	private static final long serialVersionUID = 8472372977261653233L;
 
 	/**
 	 * 角色类型

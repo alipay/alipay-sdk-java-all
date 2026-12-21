@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class KnxAuthDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 6873988685265967354L;
+	private static final long serialVersionUID = 4876861619368541222L;
 
 	/**
 	 * 用户授权内容

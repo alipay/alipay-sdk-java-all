@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.ins.scene.employment.groupendorse.append request
  * 
  * @author auto create
- * @since 1.0, 2026-06-05 13:31:06
+ * @since 1.0, 2026-12-15 17:23:03
  */
 public class AlipayInsSceneEmploymentGroupendorseAppendRequest implements AlipayRequest<AlipayInsSceneEmploymentGroupendorseAppendResponse> {
 

@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 订单详情查询
  *
  * @author auto create
- * @since 1.0, 2026-08-25 10:08:48
+ * @since 1.0, 2026-12-18 16:09:49
  */
 public class AlipayOpenSpNfcexpoprodOrderdetailQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6317585595943391888L;
+	private static final long serialVersionUID = 3164743275786216492L;
 
 	/**
 	 * 物料编号

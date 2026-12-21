@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayDigitalopUcdpApecreativeMaterialSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5549594988269962771L;
+	private static final long serialVersionUID = 8215295647962826127L;
 
 	/**
 	 * 创建类型，1为只要根据风格合图，2为根据风格和布局合图

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MybankCreditSupplychainWfRepaymentamtQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5249286969938791983L;
+	private static final long serialVersionUID = 3594762685686561392L;
 
 	/**
 	 * 场景码，固定，WF提前收款个人

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayFinancialnetAuthUserInnerCertifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2135258499951867574L;
+	private static final long serialVersionUID = 7781371657678784598L;
 
 	/**
 	 * 浙江省杭州市地区编码

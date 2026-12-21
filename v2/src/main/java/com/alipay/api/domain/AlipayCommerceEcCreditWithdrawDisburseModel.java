@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayCommerceEcCreditWithdrawDisburseModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1492791778568766124L;
+	private static final long serialVersionUID = 2888718361464812923L;
 
 	/**
 	 * 关联的取款申请明细列表

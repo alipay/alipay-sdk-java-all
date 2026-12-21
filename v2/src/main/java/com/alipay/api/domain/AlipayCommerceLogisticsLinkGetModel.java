@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 获取物流业务场景链接
  *
  * @author auto create
- * @since 1.0, 2026-11-12 11:37:58
+ * @since 1.0, 2026-12-07 14:38:03
  */
 public class AlipayCommerceLogisticsLinkGetModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2814519211844473887L;
+	private static final long serialVersionUID = 5624442737997983668L;
 
 	/**
 	 * 小件员和驿站结算的支付宝账号

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class HuanxuTradeAccountserviceCardCertifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1174694318381556671L;
+	private static final long serialVersionUID = 7514487779211923382L;
 
 	/**
 	 * 银行卡信息

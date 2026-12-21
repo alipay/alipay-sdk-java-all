@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * AI跟进-任务和执行流水查询
  *
  * @author auto create
- * @since 1.0, 2026-10-15 15:42:57
+ * @since 1.0, 2026-12-16 16:23:03
  */
 public class AlipayCommerceCareerFollowupExecutionQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4191536877692734398L;
+	private static final long serialVersionUID = 8793163883673445759L;
 
 	/**
 	 * 实际外呼明细 ID。传入时仅查询该任务下的这一条通话明细；不传时返回该任务的全部已结束明细。

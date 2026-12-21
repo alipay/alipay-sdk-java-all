@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class ChunkConfig extends AlipayObject {
 
-	private static final long serialVersionUID = 1245545848764818833L;
+	private static final long serialVersionUID = 7343139829158193639L;
 
 	/**
 	 * 分段长度，单位tokens

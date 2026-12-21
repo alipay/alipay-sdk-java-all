@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RentFundAuthFreezeInfoVO extends AlipayObject {
 
-	private static final long serialVersionUID = 5175521314851944781L;
+	private static final long serialVersionUID = 1653885414761153857L;
 
 	/**
 	 * 预授权冻结单号

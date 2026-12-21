@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MybankCreditSupplychainCloudfundSubaccountQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3877529354832717912L;
+	private static final long serialVersionUID = 1195465818218223281L;
 
 	/**
 	 * 云资金账户号

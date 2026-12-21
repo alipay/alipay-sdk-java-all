@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceEcRecyclinginvoiceSupportingmaterialsQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8473966978929912981L;
+	private static final long serialVersionUID = 8453163599792712269L;
 
 	/**
 	 * 发票产品ID，传值为当前订单对应的发票产品编号，必须为已开通产品，可调用反向企业（商户）信息查询接口查询

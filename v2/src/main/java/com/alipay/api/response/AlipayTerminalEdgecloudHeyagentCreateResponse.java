@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayTerminalEdgecloudHeyagentCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5551583935255435659L;
+	private static final long serialVersionUID = 6413277817939666475L;
 
 	/** 
 	 * 本次绘话的ID

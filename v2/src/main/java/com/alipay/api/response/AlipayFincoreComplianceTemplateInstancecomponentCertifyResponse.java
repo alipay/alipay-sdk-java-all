@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayFincoreComplianceTemplateInstancecomponentCertifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6562573821691251636L;
+	private static final long serialVersionUID = 7379174635317525762L;
 
 	/** 
 	 * refreshToken

@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 担保商户签约入驻
  *
  * @author auto create
- * @since 1.0, 2026-05-20 13:43:39
+ * @since 1.0, 2026-12-16 21:55:47
  */
 public class AntMerchantEscrowApplyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6116592959927131959L;
+	private static final long serialVersionUID = 5557958951456246251L;
 
 	/**
 	 * 经营信息

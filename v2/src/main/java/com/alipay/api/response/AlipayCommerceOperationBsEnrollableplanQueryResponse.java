@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceOperationBsEnrollableplanQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2822512117216488836L;
+	private static final long serialVersionUID = 6869143493382919814L;
 
 	/** 
 	 * 可报名计划列表

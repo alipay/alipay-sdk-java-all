@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AdVoucherPrizeDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 1141973228335452125L;
+	private static final long serialVersionUID = 2874881959361696957L;
 
 	/**
 	 * 推荐过期时间

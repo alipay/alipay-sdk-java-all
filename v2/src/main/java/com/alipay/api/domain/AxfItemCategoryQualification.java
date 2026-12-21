@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AxfItemCategoryQualification extends AlipayObject {
 
-	private static final long serialVersionUID = 8765693541288231711L;
+	private static final long serialVersionUID = 5647138341412923167L;
 
 	/**
 	 * 通过支付宝文件上传接口上传获取文件id

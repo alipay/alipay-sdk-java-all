@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class RoboDiscountInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 3836228922372316445L;
+	private static final long serialVersionUID = 5596244642462156451L;
 
 	/**
 	 * 金额，单位：分

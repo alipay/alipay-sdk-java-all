@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenMiniMiniappLayerBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3761563558272942535L;
+	private static final long serialVersionUID = 4791532532932942841L;
 
 	/** 
 	 * 有礼投放活动列表

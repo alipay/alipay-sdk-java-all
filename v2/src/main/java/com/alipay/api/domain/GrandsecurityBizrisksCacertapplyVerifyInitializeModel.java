@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class GrandsecurityBizrisksCacertapplyVerifyInitializeModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8781974839987799834L;
+	private static final long serialVersionUID = 7348269777634562542L;
 
 	/**
 	 * 业务唯一 ID，业务侧可传的标识业务的唯一流水号

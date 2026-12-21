@@ -16,7 +16,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayPayApplepayTransactionBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5618927429831994688L;
+	private static final long serialVersionUID = 8793574721546494667L;
 
 	/** 
 	 * 时间戳

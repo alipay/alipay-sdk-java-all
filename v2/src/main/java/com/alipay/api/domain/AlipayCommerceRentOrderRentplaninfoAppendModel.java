@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayCommerceRentOrderRentplaninfoAppendModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2112541648937336523L;
+	private static final long serialVersionUID = 7333448489764384144L;
 
 	/**
 	 * 取消续租信息

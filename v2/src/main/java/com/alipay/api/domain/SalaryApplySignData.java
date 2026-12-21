@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SalaryApplySignData extends AlipayObject {
 
-	private static final long serialVersionUID = 6862436229224825127L;
+	private static final long serialVersionUID = 7262473439386927898L;
 
 	/**
 	 * 授权平台的appId

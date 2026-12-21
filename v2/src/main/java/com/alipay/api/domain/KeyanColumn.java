@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class KeyanColumn extends AlipayObject {
 
-	private static final long serialVersionUID = 1244397388924913327L;
+	private static final long serialVersionUID = 4821596465815849737L;
 
 	/**
 	 * 密码

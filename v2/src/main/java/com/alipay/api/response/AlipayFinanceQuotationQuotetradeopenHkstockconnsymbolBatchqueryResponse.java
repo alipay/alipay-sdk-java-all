@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayFinanceQuotationQuotetradeopenHkstockconnsymbolBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7478833888886829546L;
+	private static final long serialVersionUID = 1211285856397815487L;
 
 	/** 
 	 * 港股通静态数据响应信息

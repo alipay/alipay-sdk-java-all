@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayFundTransOrderCloseResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2727998296841189416L;
+	private static final long serialVersionUID = 2443496873443943426L;
 
 	/** 
 	 * 支付宝转账单据号，查询失败不返回。

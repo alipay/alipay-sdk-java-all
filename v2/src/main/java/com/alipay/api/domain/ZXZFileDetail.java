@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ZXZFileDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 8539219637852446893L;
+	private static final long serialVersionUID = 5186355691484916561L;
 
 	/**
 	 * 文件id

@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 医生服务包列表查询
  *
  * @author auto create
- * @since 1.0, 2026-11-09 11:43:02
+ * @since 1.0, 2026-12-18 14:33:04
  */
 public class AlipayCommerceMedicalServicepackageListQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3364625945244957889L;
+	private static final long serialVersionUID = 3852793693188218182L;
 
 	/**
 	 * 是否过滤标识

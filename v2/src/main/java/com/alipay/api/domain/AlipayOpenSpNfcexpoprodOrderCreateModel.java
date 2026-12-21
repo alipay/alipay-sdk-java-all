@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 线圈订单创建接口
  *
  * @author auto create
- * @since 1.0, 2026-08-25 10:12:51
+ * @since 1.0, 2026-12-18 17:28:10
  */
 public class AlipayOpenSpNfcexpoprodOrderCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6572486444537765943L;
+	private static final long serialVersionUID = 3795343796922736391L;
 
 	/**
 	 * 订单的描述文案，长度不要超过256个字符

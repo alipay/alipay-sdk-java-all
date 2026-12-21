@@ -14,7 +14,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceAcommunicationCrowdMatchResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8639375656163249524L;
+	private static final long serialVersionUID = 6871463899268815111L;
 
 	/** 
 	 * 匹配成功的人群标签列表

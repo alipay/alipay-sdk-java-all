@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ViolationEvent extends AlipayObject {
 
-	private static final long serialVersionUID = 8336194274667857832L;
+	private static final long serialVersionUID = 4591219793458185729L;
 
 	/**
 	 * 商家是否可以申诉

@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class GrasslandCertDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 2817148325146159138L;
+	private static final long serialVersionUID = 2862345495993546513L;
 
 	/**
 	 * 证书生成时间

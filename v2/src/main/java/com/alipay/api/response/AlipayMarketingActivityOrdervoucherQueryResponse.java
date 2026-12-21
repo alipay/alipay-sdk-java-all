@@ -24,11 +24,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.marketing.activity.ordervoucher.query response.
  * 
  * @author auto create
- * @since 1.0, 2026-10-27 15:42:55
+ * @since 1.0, 2026-12-14 13:38:04
  */
 public class AlipayMarketingActivityOrdervoucherQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2137363593975622385L;
+	private static final long serialVersionUID = 4819766568391856455L;
 
 	/** 
 	 * 活动基础信息

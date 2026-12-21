@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayTradeSubscriptionEnableCloseResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3413652245529918954L;
+	private static final long serialVersionUID = 1854638153446886267L;
 
 	/** 
 	 * 申请关闭时间

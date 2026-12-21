@@ -7,11 +7,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.marketing.activity.voucher.modify response.
  * 
  * @author auto create
- * @since 1.0, 2025-10-22 21:17:40
+ * @since 1.0, 2026-12-15 09:33:02
  */
 public class AlipayMarketingActivityVoucherModifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2164859529117636941L;
+	private static final long serialVersionUID = 3858435724297284661L;
 
 	
 

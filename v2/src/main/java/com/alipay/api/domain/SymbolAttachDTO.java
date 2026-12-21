@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SymbolAttachDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 2143645237162261321L;
+	private static final long serialVersionUID = 4168255726566151659L;
 
 	/**
 	 * ETF全称名称

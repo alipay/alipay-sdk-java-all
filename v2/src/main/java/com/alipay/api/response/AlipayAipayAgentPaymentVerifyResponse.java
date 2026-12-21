@@ -8,14 +8,14 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.aipay.agent.payment.verify response.
  * 
  * @author auto create
- * @since 1.0, 2026-11-13 12:24:42
+ * @since 1.0, 2026-12-16 13:18:04
  */
 public class AlipayAipayAgentPaymentVerifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2614319792869313359L;
+	private static final long serialVersionUID = 4279337115292498915L;
 
 	/** 
-	 * 支付凭证是否有效
+	 * 原 API 场景表示支付凭证是否有效。WEB 订单仅在本次校验并核销成功时返回 true；已核销返回 false。WAF 只有收到 true 才可放行本次访问，调用失败或超时不得放行，无需再调用履约接口。
 	 */
 	@ApiField("active")
 	private Boolean active;
@@ -33,13 +33,13 @@ public class AlipayAipayAgentPaymentVerifyResponse extends AlipayResponse {
 	private String outTradeNo;
 
 	/** 
-	 * 卖家自定义的resourceId
+	 * 原 API 场景按原规则返回的资源标识。WEB 订单不返回此字段，由服务端使用请求中的 resource_url 校验资源。
 	 */
 	@ApiField("resource_id")
 	private String resourceId;
 
 	/** 
-	 * 支付宝交易号，交易的唯一标识
+	 * 本次校验的交易号，与支付结果返回的 trade_no 一致。
 	 */
 	@ApiField("trade_no")
 	private String tradeNo;

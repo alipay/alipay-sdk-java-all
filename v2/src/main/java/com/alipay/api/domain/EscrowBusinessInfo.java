@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 商家经营信息
  *
  * @author auto create
- * @since 1.0, 2026-03-24 16:11:54
+ * @since 1.0, 2026-12-16 21:55:47
  */
 public class EscrowBusinessInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7345761573671282656L;
+	private static final long serialVersionUID = 7893894385285521232L;
 
 	/**
 	 * 网站类型，取值：PC_WEB、MOBILE_WEB

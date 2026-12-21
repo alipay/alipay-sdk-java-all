@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class LudLegalPersonInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 2779834622941182466L;
+	private static final long serialVersionUID = 2596654815658722263L;
 
 	/**
 	 * 法人身份证反面图片URL

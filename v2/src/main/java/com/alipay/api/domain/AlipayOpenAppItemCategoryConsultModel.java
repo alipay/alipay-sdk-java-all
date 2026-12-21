@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOpenAppItemCategoryConsultModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7413955697162759141L;
+	private static final long serialVersionUID = 4623827416383343789L;
 
 	/**
 	 * 商品的图片ID；获取方式：商品主图&子图&详情图

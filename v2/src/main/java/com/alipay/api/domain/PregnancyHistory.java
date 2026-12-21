@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PregnancyHistory extends AlipayObject {
 
-	private static final long serialVersionUID = 7218926394393633779L;
+	private static final long serialVersionUID = 8225467846547948927L;
 
 	/**
 	 * 末次月经时间

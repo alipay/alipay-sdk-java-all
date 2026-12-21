@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class QualificationConsultInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 2411348937932873889L;
+	private static final long serialVersionUID = 1632261556513314776L;
 
 	/**
 	 * 实体ID

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayDigitalmgmtHrcampuscoreEntrySyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1747686675244715712L;
+	private static final long serialVersionUID = 1613485975763715915L;
 
 	/** 
 	 * 入职表单号

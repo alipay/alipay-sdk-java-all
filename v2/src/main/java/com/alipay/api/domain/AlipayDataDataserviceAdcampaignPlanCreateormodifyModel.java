@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 计划新增或修改
  *
  * @author auto create
- * @since 1.0, 2026-07-29 11:15:28
+ * @since 1.0, 2026-12-18 17:51:08
  */
 public class AlipayDataDataserviceAdcampaignPlanCreateormodifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2629934612492313938L;
+	private static final long serialVersionUID = 2792297561376489822L;
 
 	/**
 	 * 计划日预算，单位元【人民币】

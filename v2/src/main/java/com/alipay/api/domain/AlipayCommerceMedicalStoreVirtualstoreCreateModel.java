@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 创建虚拟门店
  *
  * @author auto create
- * @since 1.0, 2026-10-08 19:52:56
+ * @since 1.0, 2026-12-08 17:08:02
  */
 public class AlipayCommerceMedicalStoreVirtualstoreCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6848389892585713739L;
+	private static final long serialVersionUID = 4596914751646251311L;
 
 	/**
 	 * 渠道

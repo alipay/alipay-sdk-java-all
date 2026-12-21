@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOverseasRemitWithdrawNotifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1886137417839438112L;
+	private static final long serialVersionUID = 7249348798411118843L;
 
 	/**
 	 * APS定义的机构ID

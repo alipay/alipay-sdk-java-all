@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class QAChatDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 7789356742229594837L;
+	private static final long serialVersionUID = 7621325614828279628L;
 
 	/**
 	 * 机器人回答详情

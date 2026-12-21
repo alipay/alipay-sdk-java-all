@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CommonPrizeVo extends AlipayObject {
 
-	private static final long serialVersionUID = 5577657563648829964L;
+	private static final long serialVersionUID = 8313689744563853437L;
 
 	/**
 	 * 奖品描述

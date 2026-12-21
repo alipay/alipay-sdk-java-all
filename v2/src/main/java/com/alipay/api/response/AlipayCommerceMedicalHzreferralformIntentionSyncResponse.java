@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceMedicalHzreferralformIntentionSyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4598931454992587888L;
+	private static final long serialVersionUID = 4355325243599824667L;
 
 	/** 
 	 * 转诊单状态的同步

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenSpNordermaterialsapplyShopCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4251467978351796168L;
+	private static final long serialVersionUID = 3776666122489625998L;
 
 	/** 
 	 * 返回门店单标识

@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class CateringStoreInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 8557769355291992773L;
+	private static final long serialVersionUID = 4741618871443461634L;
 
 	/**
 	 * 门店营业时间；门店营业时间与服务营业时间二选一必填

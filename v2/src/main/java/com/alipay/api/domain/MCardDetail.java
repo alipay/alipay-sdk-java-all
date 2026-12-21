@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MCardDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 8421188568377448218L;
+	private static final long serialVersionUID = 3777382974111829755L;
 
 	/**
 	 * 储值卡可用余额

@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class TourPackageInfoDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 3497582857788454133L;
+	private static final long serialVersionUID = 2448253127746323984L;
 
 	/**
 	 * 出发时间

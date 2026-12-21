@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class DatadigitalFincloudFinsaasBcmPageparamQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7786215287828455274L;
+	private static final long serialVersionUID = 8522414537969933554L;
 
 	/** 
 	 * 页面阶段所需的参数

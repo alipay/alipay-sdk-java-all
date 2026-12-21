@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ApprovalItinerary extends AlipayObject {
 
-	private static final long serialVersionUID = 1481925252665255118L;
+	private static final long serialVersionUID = 3394416865582186445L;
 
 	/**
 	 * 到达城市

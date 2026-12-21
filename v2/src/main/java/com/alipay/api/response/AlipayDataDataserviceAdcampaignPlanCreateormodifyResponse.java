@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.data.dataservice.adcampaign.plan.createormodify response.
  * 
  * @author auto create
- * @since 1.0, 2026-10-20 19:41:32
+ * @since 1.0, 2026-12-18 17:53:00
  */
 public class AlipayDataDataserviceAdcampaignPlanCreateormodifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7544727747979341346L;
+	private static final long serialVersionUID = 7818618318862162776L;
 
 	/** 
 	 * 计划ID，唯一键

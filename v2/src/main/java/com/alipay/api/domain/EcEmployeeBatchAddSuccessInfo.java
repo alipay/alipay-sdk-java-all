@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class EcEmployeeBatchAddSuccessInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1742564162247791675L;
+	private static final long serialVersionUID = 1191349828834628959L;
 
 	/**
 	 * 证件号

@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenPublicLifeMsgRecallResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5243228936529532354L;
+	private static final long serialVersionUID = 4867617466653592711L;
 
 	
 

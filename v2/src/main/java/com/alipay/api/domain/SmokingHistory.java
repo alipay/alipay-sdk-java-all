@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SmokingHistory extends AlipayObject {
 
-	private static final long serialVersionUID = 6187237345539971887L;
+	private static final long serialVersionUID = 8871655727761877284L;
 
 	/**
 	 * 日吸烟量（支）

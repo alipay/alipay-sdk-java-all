@@ -7,17 +7,23 @@ import com.alipay.api.internal.mapping.ApiField;
  * 运营商宽带创建订单
  *
  * @author auto create
- * @since 1.0, 2026-10-23 13:48:16
+ * @since 1.0, 2026-12-16 20:00:28
  */
 public class AlipayCommerceAcommunicationDistributionBroadbandCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5442361776956943576L;
+	private static final long serialVersionUID = 2856812341661138123L;
 
 	/**
 	 * 活动ID
 	 */
 	@ApiField("active_id")
 	private String activeId;
+
+	/**
+	 * 活动名称
+	 */
+	@ApiField("active_name")
+	private String activeName;
 
 	/**
 	 * 地址详情
@@ -102,6 +108,13 @@ public class AlipayCommerceAcommunicationDistributionBroadbandCreateModel extend
 	}
 	public void setActiveId(String activeId) {
 		this.activeId = activeId;
+	}
+
+	public String getActiveName() {
+		return this.activeName;
+	}
+	public void setActiveName(String activeName) {
+		this.activeName = activeName;
 	}
 
 	public String getAddressDetail() {

@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class MedicalRegisterButtonExtInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6198818936656487355L;
+	private static final long serialVersionUID = 4767555239492423131L;
 
 	/**
 	 * 医院联系电话列表，每项为一个电话号码字符串。

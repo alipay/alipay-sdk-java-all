@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.trade.saas.fund.confirm response.
  * 
  * @author auto create
- * @since 1.0, 2026-11-10 21:28:00
+ * @since 1.0, 2026-12-04 11:43:01
  */
 public class AlipayTradeSaasFundConfirmResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5846288283554859594L;
+	private static final long serialVersionUID = 6115879646821378919L;
 
 	/** 
 	 * Fundds已受理的超额部分自动退款金额，单位为元；等额认款时为0.00。

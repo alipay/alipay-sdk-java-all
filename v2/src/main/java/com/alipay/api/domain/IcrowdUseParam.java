@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class IcrowdUseParam extends AlipayObject {
 
-	private static final long serialVersionUID = 1297369157244284791L;
+	private static final long serialVersionUID = 4426484327761318197L;
 
 	/**
 	 * 接口上下文

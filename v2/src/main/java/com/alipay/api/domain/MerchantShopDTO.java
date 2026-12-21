@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MerchantShopDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 2871919933615333738L;
+	private static final long serialVersionUID = 8625484665411297586L;
 
 	/**
 	 * 门店名称，最长不超过256个字符。

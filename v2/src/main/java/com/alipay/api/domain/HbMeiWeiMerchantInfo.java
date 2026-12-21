@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class HbMeiWeiMerchantInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4477536947385545864L;
+	private static final long serialVersionUID = 5762353473839816769L;
 
 	/**
 	 * 商户门店logo地址

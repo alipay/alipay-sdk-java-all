@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AntfortuneStockPortfolioDeleteResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4254357382563527161L;
+	private static final long serialVersionUID = 7233394511854234836L;
 
 	
 

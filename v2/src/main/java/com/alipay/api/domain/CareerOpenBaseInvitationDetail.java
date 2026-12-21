@@ -7,14 +7,15 @@ import com.alipay.api.internal.mapping.ApiField;
  * null
  *
  * @author auto create
- * @since 1.0, 2026-10-08 09:47:54
+ * @since 1.0, 2026-12-07 10:33:03
  */
 public class CareerOpenBaseInvitationDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 8731559996123951131L;
+	private static final long serialVersionUID = 4262827125566451337L;
 
 	/**
-	 * 使用SM4算法加密后的手机号密文
+	 * SM4加密后的手机号密文</br>
+注意：接入前请联系平台对接人获取应用对应的 SM4 密钥。将手机号按SM4/CBC/PKCS5Padding 加密，初始化向量（IV）使用 16 字节全零。将加密得到的原始密文字节做标准 Base64 编码后直接填入请求字段。
 	 */
 	@ApiField("encrypted_mobile")
 	private String encryptedMobile;

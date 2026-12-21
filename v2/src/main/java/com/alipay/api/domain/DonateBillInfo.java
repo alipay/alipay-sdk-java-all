@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DonateBillInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1361794319492621158L;
+	private static final long serialVersionUID = 4295135232848543469L;
 
 	/**
 	 * 日期格式 yyyy-MM-dd HH:mm:ss

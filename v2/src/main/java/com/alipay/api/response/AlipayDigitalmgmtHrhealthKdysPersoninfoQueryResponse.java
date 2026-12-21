@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayDigitalmgmtHrhealthKdysPersoninfoQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6241274315327816459L;
+	private static final long serialVersionUID = 8138729887444127937L;
 
 	/** 
 	 * 出生日期，yyyy-MM-dd格式

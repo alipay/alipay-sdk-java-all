@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.trade.pre.query request
  * 
  * @author auto create
- * @since 1.0, 2026-11-25 16:09:00
+ * @since 1.0, 2026-12-17 11:13:04
  */
 public class AlipayTradePreQueryRequest implements AlipayRequest<AlipayTradePreQueryResponse> {
 

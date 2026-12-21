@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MedicalInsuredCityList extends AlipayObject {
 
-	private static final long serialVersionUID = 1166374271697811833L;
+	private static final long serialVersionUID = 7546944484852133265L;
 
 	/**
 	 * 参保地城市编码(国标)

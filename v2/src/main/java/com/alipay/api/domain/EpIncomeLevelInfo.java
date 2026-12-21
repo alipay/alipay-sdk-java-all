@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class EpIncomeLevelInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 5383196853425447812L;
+	private static final long serialVersionUID = 6525861261328442759L;
 
 	/**
 	 * 企业18位统一社会信用代码

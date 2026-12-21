@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AnttechNftBlessBodhileafSubmitModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5332548161369369363L;
+	private static final long serialVersionUID = 3839778912816596899L;
 
 	/**
 	 * 通过 OAuth 授权流程获取，用于解析用户 openUserId

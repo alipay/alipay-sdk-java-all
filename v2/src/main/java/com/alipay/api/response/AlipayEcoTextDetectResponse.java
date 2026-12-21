@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayEcoTextDetectResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1635651765642691641L;
+	private static final long serialVersionUID = 4555438273294139726L;
 
 	/** 
 	 * 检测结果

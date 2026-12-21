@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RoboTimeSlot extends AlipayObject {
 
-	private static final long serialVersionUID = 2774769672635614823L;
+	private static final long serialVersionUID = 5116269352741269129L;
 
 	/**
 	 * 结束时间

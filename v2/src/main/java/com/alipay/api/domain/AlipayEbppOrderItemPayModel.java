@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEbppOrderItemPayModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5485316158894185348L;
+	private static final long serialVersionUID = 2273874463187499639L;
 
 	/**
 	 * 支付宝侧对预下单订单项的唯一标识

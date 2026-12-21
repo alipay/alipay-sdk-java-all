@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOverseasTravelShopSyncresultQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2866173597515296481L;
+	private static final long serialVersionUID = 4381839784156275966L;
 
 	/**
 	 * 外部店铺ID

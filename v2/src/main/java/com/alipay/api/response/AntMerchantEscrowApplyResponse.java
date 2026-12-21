@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: ant.merchant.escrow.apply response.
  * 
  * @author auto create
- * @since 1.0, 2026-05-29 00:06:21
+ * @since 1.0, 2026-12-16 21:58:05
  */
 public class AntMerchantEscrowApplyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3864748482669958415L;
+	private static final long serialVersionUID = 5515468166471521458L;
 
 	/** 
 	 * 支付宝受理单号，基于商户+外部请求号做唯一性校验

@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class RegisterHospitalInfoDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 1762115224319754769L;
+	private static final long serialVersionUID = 3778935184786169315L;
 
 	/**
 	 * 医院地址

@@ -14,7 +14,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayInsSceneCouponSendResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3552786665835124497L;
+	private static final long serialVersionUID = 8317748897736146622L;
 
 	/** 
 	 * 发奖凭证

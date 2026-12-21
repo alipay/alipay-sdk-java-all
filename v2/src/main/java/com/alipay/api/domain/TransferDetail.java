@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class TransferDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 3569477342353744662L;
+	private static final long serialVersionUID = 4897364814575728634L;
 
 	/**
 	 * 转出金额，单位为元

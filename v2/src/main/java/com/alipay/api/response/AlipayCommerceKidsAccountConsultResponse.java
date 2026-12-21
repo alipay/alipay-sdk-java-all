@@ -17,7 +17,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceKidsAccountConsultResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8322644828732281759L;
+	private static final long serialVersionUID = 8113252282118321887L;
 
 	/** 
 	 * 是否满足开户条件

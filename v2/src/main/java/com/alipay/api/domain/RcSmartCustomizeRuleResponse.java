@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RcSmartCustomizeRuleResponse extends AlipayObject {
 
-	private static final long serialVersionUID = 6685741752126733982L;
+	private static final long serialVersionUID = 3613517412388599315L;
 
 	/**
 	 * 创建返回结果

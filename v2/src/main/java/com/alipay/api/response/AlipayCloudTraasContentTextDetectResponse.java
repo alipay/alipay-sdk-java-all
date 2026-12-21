@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCloudTraasContentTextDetectResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7793273597754688153L;
+	private static final long serialVersionUID = 1162358683296623332L;
 
 	/** 
 	 * 唯一请求ID

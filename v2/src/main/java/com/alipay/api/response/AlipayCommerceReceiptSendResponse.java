@@ -16,7 +16,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceReceiptSendResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8394162159122122275L;
+	private static final long serialVersionUID = 4678563592537958563L;
 
 	/** 
 	 * 商品列表中有对应的环保类型时，需要返回

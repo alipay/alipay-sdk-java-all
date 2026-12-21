@@ -516,7 +516,8 @@ public class AlipaySignature {
     }
 
     /**
-     * 如果是RSA签名，请调用此方法进行验签
+     * 使用历史 RSA（SHA-1）算法验签。
+     * @deprecated 请使用 {@link #rsaCheckV1(Map, String, String, String)}，从本地配置传入 RSA2。
      *
      * @param params    待验签的从支付宝接收到的参数Map
      * @param publicKey 支付宝公钥
@@ -524,6 +525,7 @@ public class AlipaySignature {
      * @return true：验签通过；false：验签不通过
      * @throws AlipayApiException
      */
+    @Deprecated
     public static boolean rsaCheckV1(Map<String, String> params, String publicKey,
                                      String charset) throws AlipayApiException {
         String sign = params.get("sign");
@@ -532,6 +534,8 @@ public class AlipaySignature {
         return rsaCheckContent(content, sign, publicKey, charset);
     }
 
+    /** @deprecated 固定使用 RSA（SHA-1）。请使用 {@link #rsaCertCheckV1(Map, String, String, String)}，从本地配置传入 RSA2。 */
+    @Deprecated
     public static boolean rsaCertCheckV1(Map<String, String> params, String alipayPublicCertPath,
                                          String charset) throws AlipayApiException {
         String publicKey = getAlipayPublicKey(alipayPublicCertPath);
@@ -544,7 +548,7 @@ public class AlipaySignature {
      * @param params    待验签的从支付宝接收到的参数Map
      * @param publicKey 支付宝公钥
      * @param charset   参数内容编码集
-     * @param signType  指定采用的签名方式，RSA或RSA2
+     * @param signType  从本地可信配置读取的签名方式，推荐 RSA2
      * @return true：验签通过；false：验签不通过
      * @throws AlipayApiException
      */
@@ -562,6 +566,8 @@ public class AlipaySignature {
         return rsaCheckV1(params, publicKey, charset, signType);
     }
 
+    /** @deprecated 固定使用 RSA（SHA-1）。请使用 {@link #rsaCheckV2(Map, String, String, String)}，从本地配置传入 RSA2。 */
+    @Deprecated
     public static boolean rsaCheckV2(Map<String, String> params, String publicKey,
                                      String charset) throws AlipayApiException {
         String sign = params.get("sign");
@@ -570,12 +576,15 @@ public class AlipaySignature {
         return rsaCheckContent(content, sign, publicKey, charset);
     }
 
+    /** @deprecated 固定使用 RSA（SHA-1）。请使用 {@link #rsaCertCheckV2(Map, String, String, String)}，从本地配置传入 RSA2。 */
+    @Deprecated
     public static boolean rsaCertCheckV2(Map<String, String> params, String alipayPublicCertPath,
                                          String charset) throws AlipayApiException {
         String publicKey = getAlipayPublicKey(alipayPublicCertPath);
         return rsaCheckV2(params, publicKey, charset);
     }
 
+    /** signType 从本地可信配置读取，推荐 RSA2。报文中的 sign_type 仅作为待签名内容的一部分。 */
     public static boolean rsaCheckV2(Map<String, String> params, String publicKey,
                                      String charset, String signType) throws AlipayApiException {
         String sign = params.get("sign");
@@ -609,6 +618,11 @@ public class AlipaySignature {
         return AsymmetricManager.getByName("RSA2").verify(content, charset, publicKey, sign);
     }
 
+    /**
+     * @deprecated 固定使用 RSA（SHA-1）。RSA2 请使用 {@link #rsa256CheckContent(String, String, String, String)}
+     * 或调用 {@link #rsaCheck(String, String, String, String, String)} 显式传入本地配置的签名类型。
+     */
+    @Deprecated
     public static boolean rsaCheckContent(String content, String sign, String publicKey,
                                           String charset) throws AlipayApiException {
 
@@ -638,7 +652,9 @@ public class AlipaySignature {
      * @param isDecrypt       是否解密
      * @return 解密后明文，验签失败则异常抛出
      * @throws AlipayApiException
+     * @deprecated 验签使用 RSA（SHA-1）。请使用带 signType 的重载，从本地配置传入 RSA2。
      */
+    @Deprecated
     public static String checkSignAndDecrypt(Map<String, String> params, String alipayPublicKey,
                                              String cusPrivateKey, boolean isCheckSign,
                                              boolean isDecrypt) throws AlipayApiException {

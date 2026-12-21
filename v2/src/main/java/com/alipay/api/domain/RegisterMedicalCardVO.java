@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RegisterMedicalCardVO extends AlipayObject {
 
-	private static final long serialVersionUID = 5737566657787682317L;
+	private static final long serialVersionUID = 7855389677226179181L;
 
 	/**
 	 * 已脱敏的患者证件号码。

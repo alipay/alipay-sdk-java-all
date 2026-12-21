@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.marketing.activity.voucher.create response.
  * 
  * @author auto create
- * @since 1.0, 2026-06-18 09:42:57
+ * @since 1.0, 2026-12-15 09:33:02
  */
 public class AlipayMarketingActivityVoucherCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4795214141951292479L;
+	private static final long serialVersionUID = 7446814692297759928L;
 
 	/** 
 	 * 活动id

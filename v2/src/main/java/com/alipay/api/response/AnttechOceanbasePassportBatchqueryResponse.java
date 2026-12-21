@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AnttechOceanbasePassportBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3736965116155717514L;
+	private static final long serialVersionUID = 7466425718186363428L;
 
 	/** 
 	 * 通行证列表

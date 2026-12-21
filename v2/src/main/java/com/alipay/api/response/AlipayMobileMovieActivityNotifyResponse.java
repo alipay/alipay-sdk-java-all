@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayMobileMovieActivityNotifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2271894513339483375L;
+	private static final long serialVersionUID = 3478818577981617773L;
 
 	/** 
 	 * 是否成功

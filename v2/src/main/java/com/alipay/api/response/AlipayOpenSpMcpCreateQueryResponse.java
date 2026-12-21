@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenSpMcpCreateQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8367835414981361943L;
+	private static final long serialVersionUID = 6192236325938151835L;
 
 	/** 
 	 * MCP能力编码code

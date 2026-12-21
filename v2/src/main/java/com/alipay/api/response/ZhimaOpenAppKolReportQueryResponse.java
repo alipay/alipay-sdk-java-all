@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class ZhimaOpenAppKolReportQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8229892221637299227L;
+	private static final long serialVersionUID = 4314221639829598855L;
 
 	/** 
 	 * null

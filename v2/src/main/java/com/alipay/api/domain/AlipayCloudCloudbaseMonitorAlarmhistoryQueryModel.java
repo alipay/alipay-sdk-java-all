@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCloudCloudbaseMonitorAlarmhistoryQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4325285291597475612L;
+	private static final long serialVersionUID = 1891255134677829149L;
 
 	/**
 	 * 报警级别

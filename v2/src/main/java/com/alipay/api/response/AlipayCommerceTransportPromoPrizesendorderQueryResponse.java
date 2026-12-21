@@ -11,11 +11,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.transport.promo.prizesendorder.query response.
  * 
  * @author auto create
- * @since 1.0, 2026-11-26 15:58:34
+ * @since 1.0, 2026-12-03 14:32:08
  */
 public class AlipayCommerceTransportPromoPrizesendorderQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2566836349495543632L;
+	private static final long serialVersionUID = 7731995738277874125L;
 
 	/** 
 	 * 发奖列表信息

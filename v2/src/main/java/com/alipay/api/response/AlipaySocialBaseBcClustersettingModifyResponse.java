@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipaySocialBaseBcClustersettingModifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8165236899439978582L;
+	private static final long serialVersionUID = 5633842661543853826L;
 
 	
 

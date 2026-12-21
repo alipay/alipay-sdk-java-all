@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class UserRiskPrediction extends AlipayObject {
 
-	private static final long serialVersionUID = 6714571558958363949L;
+	private static final long serialVersionUID = 6261464485666497313L;
 
 	/**
 	 * 用户绑定手机号被二次放号风险等级。

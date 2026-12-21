@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayBossFncGfmdmMerchantCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6476165141368787125L;
+	private static final long serialVersionUID = 4772289679996155274L;
 
 	/**
 	 * B类客商填写统一信用编码，C类客商填写个人身份证

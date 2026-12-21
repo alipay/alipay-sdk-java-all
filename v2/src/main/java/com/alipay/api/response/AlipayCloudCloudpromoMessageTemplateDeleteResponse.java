@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCloudCloudpromoMessageTemplateDeleteResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3195697913287989399L;
+	private static final long serialVersionUID = 1455892746899849851L;
 
 	/** 
 	 * 短信模板Code

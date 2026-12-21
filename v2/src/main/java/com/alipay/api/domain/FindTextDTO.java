@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class FindTextDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 6459612742717915279L;
+	private static final long serialVersionUID = 6293115342637537533L;
 
 	/**
 	 * 文案内容列表

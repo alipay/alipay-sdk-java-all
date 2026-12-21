@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayPcreditLoanHonorBankcardtokenGetResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4349796634469211943L;
+	private static final long serialVersionUID = 4627945412883151187L;
 
 	/** 
 	 * 查询银行卡列表token

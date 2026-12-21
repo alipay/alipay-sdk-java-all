@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AvatarHumanTaskResultDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 4385513224955415361L;
+	private static final long serialVersionUID = 4757667143391911633L;
 
 	/**
 	 * 视频时长，单位秒

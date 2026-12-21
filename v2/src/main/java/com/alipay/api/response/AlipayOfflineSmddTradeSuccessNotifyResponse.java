@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOfflineSmddTradeSuccessNotifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7383649756151496593L;
+	private static final long serialVersionUID = 6837862167591528754L;
 
 	
 

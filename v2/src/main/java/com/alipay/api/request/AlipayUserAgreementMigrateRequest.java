@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.user.agreement.migrate request
  * 
  * @author auto create
- * @since 1.0, 2024-03-01 14:30:19
+ * @since 1.0, 2026-12-10 19:33:02
  */
 public class AlipayUserAgreementMigrateRequest implements AlipayRequest<AlipayUserAgreementMigrateResponse> {
 

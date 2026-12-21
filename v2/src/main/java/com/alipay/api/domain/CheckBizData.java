@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CheckBizData extends AlipayObject {
 
-	private static final long serialVersionUID = 4828922411551255256L;
+	private static final long serialVersionUID = 4347187584653866328L;
 
 	/**
 	 * 人脸比对id

@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 社区服务
  *
  * @author auto create
- * @since 1.0, 2024-07-30 15:02:11
+ * @since 1.0, 2026-12-12 11:08:46
  */
 public class CommunityService extends AlipayObject {
 
-	private static final long serialVersionUID = 3395947894631532317L;
+	private static final long serialVersionUID = 3236815977147175388L;
 
 	/**
 	 * 跳转至服务商物业户号查询服务地址
@@ -36,6 +36,12 @@ public class CommunityService extends AlipayObject {
 	 */
 	@ApiField("out_bill_url")
 	private String outBillUrl;
+
+	/**
+	 * 预缴开通开关
+	 */
+	@ApiField("prepay_enabled")
+	private Boolean prepayEnabled;
 
 	/**
 	 * 当前小区开通办理业务
@@ -69,6 +75,13 @@ public class CommunityService extends AlipayObject {
 	}
 	public void setOutBillUrl(String outBillUrl) {
 		this.outBillUrl = outBillUrl;
+	}
+
+	public Boolean getPrepayEnabled() {
+		return this.prepayEnabled;
+	}
+	public void setPrepayEnabled(Boolean prepayEnabled) {
+		this.prepayEnabled = prepayEnabled;
 	}
 
 	public String getServiceType() {

@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 轧差退款
  *
  * @author auto create
- * @since 1.0, 2019-10-10 18:22:03
+ * @since 1.0, 2026-12-16 14:44:14
  */
 public class MybankCreditSupplychainTradeNettingRefundModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6683249199239124417L;
+	private static final long serialVersionUID = 5413333396466141547L;
 
 	/**
 	 * 买家信息
@@ -39,10 +39,28 @@ ipRoleId_yyyymmddhhmmss_8位uniqId
 	private String outRefundNo;
 
 	/**
+	 * 付款账户（如：铁塔收款支付宝账户）
+	 */
+	@ApiField("pay_account")
+	private Account payAccount;
+
+	/**
+	 * 收款账户（如：ISV 网商内部还款专户）
+	 */
+	@ApiField("rcv_account")
+	private Account rcvAccount;
+
+	/**
 	 * 账款退款金额,单位元。
 	 */
 	@ApiField("refund_amount")
 	private String refundAmount;
+
+	/**
+	 * 退款类型；ROUTE_REFUND=铁塔原路退款，不传按通用轧差退款处理
+	 */
+	@ApiField("refund_type")
+	private String refundType;
 
 	/**
 	 * 幂等编号，用于幂等控制，格式：机构ipRoleId_yyyymmddhhmmss_8位uniqId
@@ -96,11 +114,32 @@ ipRoleId_yyyymmddhhmmss_8位uniqId
 		this.outRefundNo = outRefundNo;
 	}
 
+	public Account getPayAccount() {
+		return this.payAccount;
+	}
+	public void setPayAccount(Account payAccount) {
+		this.payAccount = payAccount;
+	}
+
+	public Account getRcvAccount() {
+		return this.rcvAccount;
+	}
+	public void setRcvAccount(Account rcvAccount) {
+		this.rcvAccount = rcvAccount;
+	}
+
 	public String getRefundAmount() {
 		return this.refundAmount;
 	}
 	public void setRefundAmount(String refundAmount) {
 		this.refundAmount = refundAmount;
+	}
+
+	public String getRefundType() {
+		return this.refundType;
+	}
+	public void setRefundType(String refundType) {
+		this.refundType = refundType;
 	}
 
 	public String getRequestId() {

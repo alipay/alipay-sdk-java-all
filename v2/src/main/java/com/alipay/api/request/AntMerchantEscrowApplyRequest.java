@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: ant.merchant.escrow.apply request
  * 
  * @author auto create
- * @since 1.0, 2026-05-29 00:06:21
+ * @since 1.0, 2026-12-16 21:58:05
  */
 public class AntMerchantEscrowApplyRequest implements AlipayRequest<AntMerchantEscrowApplyResponse> {
 

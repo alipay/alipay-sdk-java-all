@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.boss.contract.management.cancel response.
  * 
  * @author auto create
- * @since 1.0, 2023-09-04 00:01:04
+ * @since 1.0, 2026-12-03 12:53:02
  */
 public class AlipayBossContractManagementCancelResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2218614151289492213L;
+	private static final long serialVersionUID = 6816169693875363488L;
 
 	/** 
 	 * 撤销操作提示

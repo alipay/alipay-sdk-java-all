@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayOpenPublicMessageQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8514926197484957344L;
+	private static final long serialVersionUID = 4523782794818385337L;
 
 	/**
 	 * 消息id集，最多传入20个message_id。

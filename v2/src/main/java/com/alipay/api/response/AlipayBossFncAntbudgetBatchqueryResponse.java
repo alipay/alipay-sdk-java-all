@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayBossFncAntbudgetBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2764368521886263777L;
+	private static final long serialVersionUID = 5317579942324561466L;
 
 	/** 
 	 * 当前页码

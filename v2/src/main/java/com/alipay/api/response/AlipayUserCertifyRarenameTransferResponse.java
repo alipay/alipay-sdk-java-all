@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayUserCertifyRarenameTransferResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4741174617756812612L;
+	private static final long serialVersionUID = 1722315314351915983L;
 
 	/** 
 	 * 结果姓名列表，多个姓名之间用逗号分隔。

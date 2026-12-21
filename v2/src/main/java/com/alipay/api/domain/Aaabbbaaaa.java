@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class Aaabbbaaaa extends AlipayObject {
 
-	private static final long serialVersionUID = 6161255718162589291L;
+	private static final long serialVersionUID = 4492797286191242254L;
 
 	/**
 	 * ceshi

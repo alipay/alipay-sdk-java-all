@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.boss.contract.management.cancel request
  * 
  * @author auto create
- * @since 1.0, 2023-09-04 00:01:04
+ * @since 1.0, 2026-12-03 12:53:02
  */
 public class AlipayBossContractManagementCancelRequest implements AlipayRequest<AlipayBossContractManagementCancelResponse> {
 

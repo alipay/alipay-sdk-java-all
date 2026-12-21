@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RiskNotifyExtInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 3612666838533559317L;
+	private static final long serialVersionUID = 6156818476321411357L;
 
 	/**
 	 * 同步的消息ID

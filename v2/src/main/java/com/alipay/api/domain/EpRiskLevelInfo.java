@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class EpRiskLevelInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 5631519482219176716L;
+	private static final long serialVersionUID = 8692418495671882473L;
 
 	/**
 	 * 企业18位统一社会信用代码

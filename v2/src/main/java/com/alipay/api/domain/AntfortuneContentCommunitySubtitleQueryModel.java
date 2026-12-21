@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AntfortuneContentCommunitySubtitleQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6759799415996837155L;
+	private static final long serialVersionUID = 4851749571975919992L;
 
 	/**
 	 * 10s内字幕文本，最多1000个字

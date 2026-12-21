@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ScheduleShiftItem extends AlipayObject {
 
-	private static final long serialVersionUID = 5651869531496292448L;
+	private static final long serialVersionUID = 5324316812657361478L;
 
 	/**
 	 * 班次序号（可关联排班表得到具体工作计划，0表示休息）

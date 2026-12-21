@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayMarketingActivityDeductConsultResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8455467924553772976L;
+	private static final long serialVersionUID = 8431589912385549644L;
 
 	/** 
 	 * 最优券叠加总优惠金额，单位为元

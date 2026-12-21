@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RecyleBlackAddress extends AlipayObject {
 
-	private static final long serialVersionUID = 8493525625424783178L;
+	private static final long serialVersionUID = 8321126139245932184L;
 
 	/**
 	 * 详细地址

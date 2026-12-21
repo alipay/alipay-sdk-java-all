@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceAirXfgDsgModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2394947875181795197L;
+	private static final long serialVersionUID = 5443943527117777724L;
 
 	/**
 	 * 用户年龄

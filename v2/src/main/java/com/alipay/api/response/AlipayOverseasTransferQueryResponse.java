@@ -9,11 +9,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.overseas.transfer.query response.
  * 
  * @author auto create
- * @since 1.0, 2025-12-30 14:42:42
+ * @since 1.0, 2026-12-16 10:23:12
  */
 public class AlipayOverseasTransferQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6655251711755637462L;
+	private static final long serialVersionUID = 7178629679198298121L;
 
 	/** 
 	 * 收款人附属信息

@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayCommerceMedicalInsuranceAdvancepaySyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5396468249867369743L;
+	private static final long serialVersionUID = 7634719883715455552L;
 
 	/**
 	 * 本次追加的垫付金额，单位：元

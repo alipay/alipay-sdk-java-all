@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceTransportPromotionRecommendQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7389454913615519348L;
+	private static final long serialVersionUID = 1818165988427171598L;
 
 	/** 
 	 * 使用优惠的门槛金额

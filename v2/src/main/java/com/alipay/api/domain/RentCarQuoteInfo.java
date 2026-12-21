@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RentCarQuoteInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 5321696273862318823L;
+	private static final long serialVersionUID = 3855367343221764541L;
 
 	/**
 	 * spu下报价排序

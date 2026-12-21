@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayBossFncGfsettleprodBillinvoiceQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8656187386314776923L;
+	private static final long serialVersionUID = 1671822592663868425L;
 
 	/**
 	 * 申请单聚合id

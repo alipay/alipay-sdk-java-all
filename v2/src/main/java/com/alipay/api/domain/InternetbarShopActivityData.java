@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class InternetbarShopActivityData extends AlipayObject {
 
-	private static final long serialVersionUID = 5114794265623813941L;
+	private static final long serialVersionUID = 1897946162951792111L;
 
 	/**
 	 * 历史活跃线圈总数

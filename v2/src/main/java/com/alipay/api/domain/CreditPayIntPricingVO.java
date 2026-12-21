@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class CreditPayIntPricingVO extends AlipayObject {
 
-	private static final long serialVersionUID = 3859635381636245116L;
+	private static final long serialVersionUID = 5329951997852869144L;
 
 	/**
 	 * 实际日利率，百分比形式

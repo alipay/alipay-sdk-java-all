@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class KoubeiShopMallCardQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5541934572281679444L;
+	private static final long serialVersionUID = 5277566975427126235L;
 
 	/** 
 	 * 商圈发行的会员卡信息

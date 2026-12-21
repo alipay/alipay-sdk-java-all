@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenSearchAppkeywordApplyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3674236644858474692L;
+	private static final long serialVersionUID = 3197421596899643234L;
 
 	/** 
 	 * 提报之后的后台审核工单的id

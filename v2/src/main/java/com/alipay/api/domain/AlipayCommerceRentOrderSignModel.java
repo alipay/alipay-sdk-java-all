@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 租赁订单签约
  *
  * @author auto create
- * @since 1.0, 2026-08-19 14:55:53
+ * @since 1.0, 2026-12-15 10:10:29
  */
 public class AlipayCommerceRentOrderSignModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7191527549192518881L;
+	private static final long serialVersionUID = 3477434932977558561L;
 
 	/**
 	 * 芝麻信用拓展信息

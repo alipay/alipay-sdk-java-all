@@ -11,7 +11,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.pay.app.operation.promo.trigger request
  * 
  * @author auto create
- * @since 1.0, 2026-10-28 11:07:59
+ * @since 1.0, 2026-12-03 17:48:04
  */
 public class AlipayPayAppOperationPromoTriggerRequest implements AlipayRequest<AlipayPayAppOperationPromoTriggerResponse> {
 

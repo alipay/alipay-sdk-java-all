@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 支付券联合营销发奖接口
  *
  * @author auto create
- * @since 1.0, 2026-10-28 11:07:59
+ * @since 1.0, 2026-12-03 17:48:04
  */
 public class AlipayPayAppOperationPromoTriggerModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4131741183316763813L;
+	private static final long serialVersionUID = 7477772988437144428L;
 
 	/**
 	 * 手机号MD5加密结果

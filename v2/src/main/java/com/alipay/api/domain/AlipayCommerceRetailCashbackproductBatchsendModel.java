@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayCommerceRetailCashbackproductBatchsendModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4529533859383153547L;
+	private static final long serialVersionUID = 5615461244175215989L;
 
 	/**
 	 * 操作类型

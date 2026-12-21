@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayEcoActivityRecycleSendResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6357576459371278913L;
+	private static final long serialVersionUID = 7138359455388472479L;
 
 	/** 
 	 * 发放的能量总额，单位克: g

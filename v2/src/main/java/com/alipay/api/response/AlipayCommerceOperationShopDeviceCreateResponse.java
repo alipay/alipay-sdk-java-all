@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.operation.shop.device.create response.
  * 
  * @author auto create
- * @since 1.0, 2026-09-07 11:32:14
+ * @since 1.0, 2026-12-07 11:38:04
  */
 public class AlipayCommerceOperationShopDeviceCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2323327332163895295L;
+	private static final long serialVersionUID = 8719819984524786738L;
 
 	/** 
 	 * 受理成功时返回，可用于问题排查和对账

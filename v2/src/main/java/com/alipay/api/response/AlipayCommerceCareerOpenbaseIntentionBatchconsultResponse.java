@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.career.openbase.intention.batchconsult response.
  * 
  * @author auto create
- * @since 1.0, 2026-10-08 19:12:57
+ * @since 1.0, 2026-12-07 10:33:03
  */
 public class AlipayCommerceCareerOpenbaseIntentionBatchconsultResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8725886667196181269L;
+	private static final long serialVersionUID = 2751141256876399755L;
 
 	/** 
 	 * 意向雷达平台生成的批次号

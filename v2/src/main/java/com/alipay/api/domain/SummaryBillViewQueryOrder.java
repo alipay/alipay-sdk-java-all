@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class SummaryBillViewQueryOrder extends AlipayObject {
 
-	private static final long serialVersionUID = 6188617385518665918L;
+	private static final long serialVersionUID = 8476187142523253279L;
 
 	/**
 	 * 合约号

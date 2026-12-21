@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CommonTag extends AlipayObject {
 
-	private static final long serialVersionUID = 2898951641698121243L;
+	private static final long serialVersionUID = 2252881794225449611L;
 
 	/**
 	 * 点评热度

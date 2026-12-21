@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOverseasTaxTaxdataQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4614139224825571984L;
+	private static final long serialVersionUID = 3153791281712613984L;
 
 	/** 
 	 * 最终退税金额，单位为元

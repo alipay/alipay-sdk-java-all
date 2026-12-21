@@ -7,11 +7,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.eco.mycar.rentcar.jvorder.sync response.
  * 
  * @author auto create
- * @since 1.0, 2026-10-15 10:42:19
+ * @since 1.0, 2026-12-10 15:15:47
  */
 public class AlipayEcoMycarRentcarJvorderSyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8842657783738996448L;
+	private static final long serialVersionUID = 6883267433757732936L;
 
 	
 

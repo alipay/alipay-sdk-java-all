@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayTradeMerchantCreditModifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8634551385442541613L;
+	private static final long serialVersionUID = 2313723755275549795L;
 
 	/** 
 	 * 当前最大信用额度

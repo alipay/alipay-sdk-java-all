@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceTransportTravelRecordQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2529243338253925222L;
+	private static final long serialVersionUID = 2751495722444722821L;
 
 	/** 
 	 * 用户乘车记录数据，按日期分类

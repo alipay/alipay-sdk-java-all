@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AnttechAiCvUaAsyncQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2857949554863414687L;
+	private static final long serialVersionUID = 8124254564789427542L;
 
 	/**
 	 * 业务接入在m2平台申请的接入appid

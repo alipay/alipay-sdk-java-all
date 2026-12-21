@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayMpointprodBenefitDetailGetResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2171936532637969796L;
+	private static final long serialVersionUID = 3349358176513447433L;
 
 	/** 
 	 * 权益详情列表

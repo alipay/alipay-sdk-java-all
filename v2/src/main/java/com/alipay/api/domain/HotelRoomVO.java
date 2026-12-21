@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class HotelRoomVO extends AlipayObject {
 
-	private static final long serialVersionUID = 7141347718628259193L;
+	private static final long serialVersionUID = 6577873726193532682L;
 
 	/**
 	 * 楼栋

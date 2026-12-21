@@ -14,7 +14,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOverseasOpenSchoolQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1431511337176449953L;
+	private static final long serialVersionUID = 8145415947379439182L;
 
 	/** 
 	 * 留学汇款对isv返回结果

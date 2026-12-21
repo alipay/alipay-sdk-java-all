@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 店铺经营时间
  *
  * @author auto create
- * @since 1.0, 2023-12-10 22:31:23
+ * @since 1.0, 2026-12-08 20:15:35
  */
 public class ShopBusinessTime extends AlipayObject {
 
-	private static final long serialVersionUID = 8325424292511593117L;
+	private static final long serialVersionUID = 7561632139728736991L;
 
 	/**
 	 * 关门时间 格式：HH:mm

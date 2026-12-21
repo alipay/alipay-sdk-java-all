@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ConsumerLoanTriggerActionExtInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 8866499594951999811L;
+	private static final long serialVersionUID = 5763112794958189579L;
 
 	/**
 	 * 触发事件中的动作类型，REPAY代表用户发生了还款

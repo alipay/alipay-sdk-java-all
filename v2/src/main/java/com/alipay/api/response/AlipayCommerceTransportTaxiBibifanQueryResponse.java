@@ -16,7 +16,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceTransportTaxiBibifanQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8182354376161256712L;
+	private static final long serialVersionUID = 2514544531472626753L;
 
 	/** 
 	 * 司机匹配的支付宝账户 现在暂时为伪uid

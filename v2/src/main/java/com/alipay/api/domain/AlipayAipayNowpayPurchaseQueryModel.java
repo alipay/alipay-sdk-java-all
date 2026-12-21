@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 查询购买结果
  *
  * @author auto create
- * @since 1.0, 2026-11-09 10:27:58
+ * @since 1.0, 2026-12-18 14:54:59
  */
 public class AlipayAipayNowpayPurchaseQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4831294169538665469L;
+	private static final long serialVersionUID = 4684192613163928463L;
 
 	/**
 	 * 平台买家标识

@@ -14,7 +14,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOfflineMarketShopBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4225997153982136439L;
+	private static final long serialVersionUID = 3127587484797882828L;
 
 	/** 
 	 * 当前页码

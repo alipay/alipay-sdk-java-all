@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenMiniIcpMediaUploadResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8519981431462797144L;
+	private static final long serialVersionUID = 1623451296732587214L;
 
 	/** 
 	 * 申请备案时填写的文件材料凭证ID

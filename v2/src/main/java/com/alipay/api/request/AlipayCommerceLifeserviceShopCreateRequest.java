@@ -11,7 +11,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.commerce.lifeservice.shop.create request
  * 
  * @author auto create
- * @since 1.0, 2026-10-26 17:52:58
+ * @since 1.0, 2026-12-07 17:23:06
  */
 public class AlipayCommerceLifeserviceShopCreateRequest implements AlipayRequest<AlipayCommerceLifeserviceShopCreateResponse> {
 

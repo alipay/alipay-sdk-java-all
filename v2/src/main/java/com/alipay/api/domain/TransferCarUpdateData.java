@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class TransferCarUpdateData extends AlipayObject {
 
-	private static final long serialVersionUID = 1663232499894145152L;
+	private static final long serialVersionUID = 6647514657424519186L;
 
 	/**
 	 * 活动结束时间

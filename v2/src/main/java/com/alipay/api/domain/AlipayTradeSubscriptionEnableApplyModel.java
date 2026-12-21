@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 订阅功能开通申请接口
  *
  * @author auto create
- * @since 1.0, 2026-12-01 14:13:05
+ * @since 1.0, 2026-12-03 11:33:05
  */
 public class AlipayTradeSubscriptionEnableApplyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1698625975475775294L;
+	private static final long serialVersionUID = 3324481952894461327L;
 
 	/**
 	 * 操作对象

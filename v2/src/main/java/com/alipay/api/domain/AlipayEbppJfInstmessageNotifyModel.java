@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEbppJfInstmessageNotifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6639292772864356147L;
+	private static final long serialVersionUID = 7738444217554974692L;
 
 	/**
 	 * 地址

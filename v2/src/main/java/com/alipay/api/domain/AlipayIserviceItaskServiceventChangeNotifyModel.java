@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayIserviceItaskServiceventChangeNotifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8149193533471239284L;
+	private static final long serialVersionUID = 2616746183248961772L;
 
 	/**
 	 * 用户的标识数据，可以是手机号码、身份证号等

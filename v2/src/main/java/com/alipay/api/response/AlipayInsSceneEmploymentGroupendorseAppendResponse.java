@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.ins.scene.employment.groupendorse.append response.
  * 
  * @author auto create
- * @since 1.0, 2026-06-05 13:31:06
+ * @since 1.0, 2026-12-15 17:23:03
  */
 public class AlipayInsSceneEmploymentGroupendorseAppendResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7856979113157422161L;
+	private static final long serialVersionUID = 2494221576398575447L;
 
 	/** 
 	 * 外部业务号

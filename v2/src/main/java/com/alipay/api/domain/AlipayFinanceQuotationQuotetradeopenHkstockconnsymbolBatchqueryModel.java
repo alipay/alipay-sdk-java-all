@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayFinanceQuotationQuotetradeopenHkstockconnsymbolBatchqueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2197514343544693696L;
+	private static final long serialVersionUID = 6431688793694894173L;
 
 	/**
 	 * 表示支持港股通的市场类型，沪港通合深港通

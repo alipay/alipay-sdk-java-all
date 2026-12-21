@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 分页查询广告投放实体
  *
  * @author auto create
- * @since 1.0, 2026-07-16 16:28:57
+ * @since 1.0, 2026-12-03 21:00:46
  */
 public class AlipayDataDataserviceAdentitylibraryServiceentityBatchqueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3381545171564491193L;
+	private static final long serialVersionUID = 4832798566349237969L;
 
 	/**
 	 * 当前页的页码

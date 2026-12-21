@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class RainyComplexTypesTheFourteen extends AlipayObject {
 
-	private static final long serialVersionUID = 4257665468924667633L;
+	private static final long serialVersionUID = 2556392913871727461L;
 
 	/**
 	 * case

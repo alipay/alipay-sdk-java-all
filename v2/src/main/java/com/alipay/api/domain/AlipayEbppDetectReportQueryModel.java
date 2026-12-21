@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEbppDetectReportQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1392291148167774999L;
+	private static final long serialVersionUID = 8427274899817119719L;
 
 	/**
 	 * 业务类型

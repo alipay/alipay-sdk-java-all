@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BeneficialEntity extends AlipayObject {
 
-	private static final long serialVersionUID = 5774869144976181864L;
+	private static final long serialVersionUID = 6421226758579845896L;
 
 	/**
 	 * 证件有效期开始日,格式（yyyy-MM-dd）

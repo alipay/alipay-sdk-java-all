@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SignInPrizeConfig extends AlipayObject {
 
-	private static final long serialVersionUID = 1195987216386514235L;
+	private static final long serialVersionUID = 1353277364261923333L;
 
 	/**
 	 * 中奖频率限制

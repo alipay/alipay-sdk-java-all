@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 电子围栏信息
  *
  * @author auto create
- * @since 1.0, 2024-05-06 16:53:20
+ * @since 1.0, 2026-12-17 14:23:51
  */
 public class FenceInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 2357747851581227347L;
+	private static final long serialVersionUID = 1862829938397576332L;
 
 	/**
 	 * 电子围栏中心点纬度

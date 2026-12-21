@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayOpenMiniMarketReceivedConsultModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3823824891934812973L;
+	private static final long serialVersionUID = 1194928914447516719L;
 
 	/**
 	 * 投放活动id

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class KoubeiCateringCookConditionBatchqueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8452486686935353973L;
+	private static final long serialVersionUID = 6496837651373586463L;
 
 	/**
 	 * 商户的支付宝user_id. 商户授权后,isv能获得

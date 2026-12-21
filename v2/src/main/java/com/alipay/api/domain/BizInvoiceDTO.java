@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class BizInvoiceDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 2378961851391313253L;
+	private static final long serialVersionUID = 7285948944569124785L;
 
 	/**
 	 * 发票金额

@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 门店行业资质
  *
  * @author auto create
- * @since 1.0, 2026-04-16 10:22:12
+ * @since 1.0, 2026-12-08 20:15:34
  */
 public class ShopIndustryLicense extends AlipayObject {
 
-	private static final long serialVersionUID = 5637596627853665891L;
+	private static final long serialVersionUID = 5631936226858711733L;
 
 	/**
 	 * 证件过期时间

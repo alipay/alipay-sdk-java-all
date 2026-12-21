@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayIserviceCsbenchmngScenechangeNotifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4724912657248839296L;
+	private static final long serialVersionUID = 3387227956299287613L;
 
 	/**
 	 * ServiceSceneBasicVO

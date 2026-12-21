@@ -11,7 +11,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.commerce.medical.hdf.attach.batchquery request
  * 
  * @author auto create
- * @since 1.0, 2026-11-27 15:02:59
+ * @since 1.0, 2026-12-04 12:08:02
  */
 public class AlipayCommerceMedicalHdfAttachBatchqueryRequest implements AlipayRequest<AlipayCommerceMedicalHdfAttachBatchqueryResponse> {
 

@@ -16,7 +16,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceAcommunicationDiscountPhoneRecommendResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8546885512786755522L;
+	private static final long serialVersionUID = 1766797367259369297L;
 
 	/** 
 	 * 用户手机号

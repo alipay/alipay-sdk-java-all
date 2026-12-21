@@ -16,7 +16,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayUserDeloauthDetailQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8393567995817848676L;
+	private static final long serialVersionUID = 1536459696412559417L;
 
 	/** 
 	 * 解除授权明细列表

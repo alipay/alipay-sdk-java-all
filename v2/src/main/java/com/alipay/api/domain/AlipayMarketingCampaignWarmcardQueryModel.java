@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayMarketingCampaignWarmcardQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3785719459798486595L;
+	private static final long serialVersionUID = 2666263273725854573L;
 
 	/**
 	 * 春暖花开活动场景码

@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CreditBankTraining extends AlipayObject {
 
-	private static final long serialVersionUID = 8612545873985976167L;
+	private static final long serialVersionUID = 3726322438769356534L;
 
 	/**
 	 * 获取时间，格式yyyy-mm-dd HH:mm:ss

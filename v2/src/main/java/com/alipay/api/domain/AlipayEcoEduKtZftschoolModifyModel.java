@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayEcoEduKtZftschoolModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6333226857172996952L;
+	private static final long serialVersionUID = 7832218721689566667L;
 
 	/**
 	 * 商户结算卡信息。本业务当前只允许传入一张结算卡

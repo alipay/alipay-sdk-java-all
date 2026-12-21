@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 结算卡信息
  *
  * @author auto create
- * @since 1.0, 2025-09-11 14:39:06
+ * @since 1.0, 2026-12-08 20:15:42
  */
 public class SettleCardInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 3629552668227184341L;
+	private static final long serialVersionUID = 6111691579875964613L;
 
 	/**
 	 * 开户支行名

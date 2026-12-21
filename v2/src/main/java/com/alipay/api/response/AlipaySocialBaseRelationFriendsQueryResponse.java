@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipaySocialBaseRelationFriendsQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5111511363932769772L;
+	private static final long serialVersionUID = 2596996358368687356L;
 
 	/** 
 	 * 好友列表数据

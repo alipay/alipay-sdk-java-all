@@ -11,11 +11,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 租赁计划信息
  *
  * @author auto create
- * @since 1.0, 2026-09-11 23:27:50
+ * @since 1.0, 2026-12-03 11:18:01
  */
 public class DistRentPlanInfoDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 6332432762662391443L;
+	private static final long serialVersionUID = 2525764844916417577L;
 
 	/**
 	 * null

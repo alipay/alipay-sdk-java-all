@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.aipay.nowpay.quota.verify response.
  * 
  * @author auto create
- * @since 1.0, 2026-09-28 15:52:55
+ * @since 1.0, 2026-12-18 14:54:59
  */
 public class AlipayAipayNowpayQuotaVerifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5379825944145352548L;
+	private static final long serialVersionUID = 7727967584598938734L;
 
 	/** 
 	 * 消费流水标识

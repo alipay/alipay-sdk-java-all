@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CustomerDefineDeductRule extends AlipayObject {
 
-	private static final long serialVersionUID = 2761847996459551446L;
+	private static final long serialVersionUID = 8295167321924926712L;
 
 	/**
 	 * 自定义优惠规则描述

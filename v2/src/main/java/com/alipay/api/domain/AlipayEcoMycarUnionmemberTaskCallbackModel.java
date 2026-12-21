@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEcoMycarUnionmemberTaskCallbackModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8231294911815178436L;
+	private static final long serialVersionUID = 5666548571297482266L;
 
 	/**
 	 * 操作类型Code，支持的操作类型咨询支持接入的BD/解决方案

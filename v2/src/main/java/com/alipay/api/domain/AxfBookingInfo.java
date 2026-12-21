@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AxfBookingInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 5572347573467231272L;
+	private static final long serialVersionUID = 3761471359519291413L;
 
 	/**
 	 * 预约创建时间 yyyy-MM-dd HH:mm:ss

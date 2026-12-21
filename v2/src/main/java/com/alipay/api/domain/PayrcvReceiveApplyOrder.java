@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PayrcvReceiveApplyOrder extends AlipayObject {
 
-	private static final long serialVersionUID = 8457827973325148564L;
+	private static final long serialVersionUID = 8621313588696754485L;
 
 	/**
 	 * yyyymmdd :   20261028

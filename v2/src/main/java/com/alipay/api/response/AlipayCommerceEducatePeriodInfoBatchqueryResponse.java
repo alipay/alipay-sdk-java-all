@@ -11,11 +11,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.educate.period.info.batchquery response.
  * 
  * @author auto create
- * @since 1.0, 2025-06-09 10:02:29
+ * @since 1.0, 2026-12-07 11:33:01
  */
 public class AlipayCommerceEducatePeriodInfoBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2722355586169658182L;
+	private static final long serialVersionUID = 4793738171858221834L;
 
 	/** 
 	 * 课时列表

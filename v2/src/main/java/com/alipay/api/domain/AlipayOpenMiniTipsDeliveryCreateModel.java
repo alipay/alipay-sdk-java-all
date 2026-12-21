@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOpenMiniTipsDeliveryCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2484439521966975384L;
+	private static final long serialVersionUID = 5423187416519164322L;
 
 	/**
 	 * 收藏引导文案内容，不得超过14个字

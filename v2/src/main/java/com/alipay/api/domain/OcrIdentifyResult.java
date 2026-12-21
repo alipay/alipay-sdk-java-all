@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class OcrIdentifyResult extends AlipayObject {
 
-	private static final long serialVersionUID = 2392588925225391581L;
+	private static final long serialVersionUID = 5875757472474628177L;
 
 	/**
 	 * 当识别驾驶证时，返回家庭住址；

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SportsWhiteItem extends AlipayObject {
 
-	private static final long serialVersionUID = 7427371232528459581L;
+	private static final long serialVersionUID = 3824167638785231463L;
 
 	/**
 	 * 绑定状态 BIND 已绑定 / UNBIND 未绑定

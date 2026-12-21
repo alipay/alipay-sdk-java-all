@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class ZolozIdentificationCustomerCertifyzhubQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2357622894749428918L;
+	private static final long serialVersionUID = 4824197492252677739L;
 
 	/** 
 	 * 是否为攻击

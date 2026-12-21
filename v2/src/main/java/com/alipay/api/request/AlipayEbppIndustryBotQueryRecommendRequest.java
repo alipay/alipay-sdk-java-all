@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.ebpp.industry.bot.query.recommend request
  * 
  * @author auto create
- * @since 1.0, 2025-04-25 16:37:26
+ * @since 1.0, 2026-12-08 19:38:03
  */
 public class AlipayEbppIndustryBotQueryRecommendRequest implements AlipayRequest<AlipayEbppIndustryBotQueryRecommendResponse> {
 

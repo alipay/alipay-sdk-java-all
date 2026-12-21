@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayBossProdAntlescenterDocusignmultiCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1329573819687442812L;
+	private static final long serialVersionUID = 8314963669326567767L;
 
 	/**
 	 * 申请人工号

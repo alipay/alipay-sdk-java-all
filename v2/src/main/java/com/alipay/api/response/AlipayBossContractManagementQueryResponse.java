@@ -9,11 +9,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.boss.contract.management.query response.
  * 
  * @author auto create
- * @since 1.0, 2023-05-30 00:00:10
+ * @since 1.0, 2026-12-03 12:53:02
  */
 public class AlipayBossContractManagementQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6328772239485978254L;
+	private static final long serialVersionUID = 4189935881491727116L;
 
 	/** 
 	 * 查询结果

@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AmountTypeData extends AlipayObject {
 
-	private static final long serialVersionUID = 8653226893611168612L;
+	private static final long serialVersionUID = 6891159664555859682L;
 
 	/**
 	 * 累计类型为金额类型的累计名称。为必传入参。

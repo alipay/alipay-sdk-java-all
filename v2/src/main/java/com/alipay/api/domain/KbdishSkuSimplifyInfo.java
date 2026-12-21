@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class KbdishSkuSimplifyInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1516431133426869623L;
+	private static final long serialVersionUID = 1599354312863224294L;
 
 	/**
 	 * 加料组列表

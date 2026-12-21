@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceEdasMemoryQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4367129332925849241L;
+	private static final long serialVersionUID = 3788659345188265748L;
 
 	/** 
 	 * null

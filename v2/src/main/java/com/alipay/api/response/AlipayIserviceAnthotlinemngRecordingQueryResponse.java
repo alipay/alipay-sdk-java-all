@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayIserviceAnthotlinemngRecordingQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1596116253461973113L;
+	private static final long serialVersionUID = 5381191392385919763L;
 
 	/** 
 	 * 录音文件详情列表

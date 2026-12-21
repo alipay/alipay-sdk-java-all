@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 标签命中查询
  *
  * @author auto create
- * @since 1.0, 2026-11-16 14:32:59
+ * @since 1.0, 2026-12-17 11:05:07
  */
 public class AlipayCommerceTransportPaymentLabelQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3884843859588944538L;
+	private static final long serialVersionUID = 1479514126448233695L;
 
 	/**
 	 * 标签类型枚举,本期固定 LOW_PAYMENT(低支付力人群)

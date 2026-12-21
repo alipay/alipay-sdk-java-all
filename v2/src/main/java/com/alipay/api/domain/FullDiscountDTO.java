@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class FullDiscountDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 8741814158351872166L;
+	private static final long serialVersionUID = 4666891292587832357L;
 
 	/**
 	 * 折扣，如果有阶梯规则，则用英文逗号分隔

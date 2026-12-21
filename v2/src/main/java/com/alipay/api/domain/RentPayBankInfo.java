@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RentPayBankInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4526634412489182786L;
+	private static final long serialVersionUID = 4532699943727261224L;
 
 	/**
 	 * 收款账户开户人名称

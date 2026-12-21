@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MedicineAccessQualification extends AlipayObject {
 
-	private static final long serialVersionUID = 8195594642647253739L;
+	private static final long serialVersionUID = 5257367986166114878L;
 
 	/**
 	 * 医疗器械产品审批名称

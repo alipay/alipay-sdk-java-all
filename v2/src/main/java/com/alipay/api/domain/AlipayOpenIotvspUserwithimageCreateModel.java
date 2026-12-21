@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOpenIotvspUserwithimageCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3317245622125954132L;
+	private static final long serialVersionUID = 4841852217821572716L;
 
 	/**
 	 * false-不下发本地库

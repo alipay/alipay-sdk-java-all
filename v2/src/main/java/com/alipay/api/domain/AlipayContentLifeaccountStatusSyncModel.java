@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayContentLifeaccountStatusSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4447751664511682118L;
+	private static final long serialVersionUID = 5223886592167578976L;
 
 	/**
 	 * 账号最新状态，当前仅支持注销

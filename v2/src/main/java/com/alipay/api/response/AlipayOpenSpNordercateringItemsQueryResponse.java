@@ -11,11 +11,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.open.sp.nordercatering.items.query response.
  * 
  * @author auto create
- * @since 1.0, 2026-11-03 20:32:56
+ * @since 1.0, 2026-12-10 15:45:58
  */
 public class AlipayOpenSpNordercateringItemsQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5385523341766723967L;
+	private static final long serialVersionUID = 6721331757546471567L;
 
 	/** 
 	 * 品牌跳转链接

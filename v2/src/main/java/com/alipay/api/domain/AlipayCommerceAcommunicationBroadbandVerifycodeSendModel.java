@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceAcommunicationBroadbandVerifycodeSendModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1673516164648573757L;
+	private static final long serialVersionUID = 8645969353642496212L;
 
 	/**
 	 * 宽带办理联系电话

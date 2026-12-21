@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class VehSearchItem extends AlipayObject {
 
-	private static final long serialVersionUID = 3834338476836813472L;
+	private static final long serialVersionUID = 6454437295497699113L;
 
 	/**
 	 * 地址

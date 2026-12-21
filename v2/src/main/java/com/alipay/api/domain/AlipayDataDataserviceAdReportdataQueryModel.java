@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 广告投放数据通用查询
  *
  * @author auto create
- * @since 1.0, 2026-10-22 17:04:43
+ * @since 1.0, 2026-12-03 21:26:21
  */
 public class AlipayDataDataserviceAdReportdataQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7462191665966991385L;
+	private static final long serialVersionUID = 3768586625554175258L;
 
 	/**
 	 * 数据维度：

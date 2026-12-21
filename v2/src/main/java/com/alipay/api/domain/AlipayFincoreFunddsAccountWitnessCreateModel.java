@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayFincoreFunddsAccountWitnessCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1447441997831628664L;
+	private static final long serialVersionUID = 2748879874967473725L;
 
 	/**
 	 * COMPANY-公司，INDIVIDUAL-个人

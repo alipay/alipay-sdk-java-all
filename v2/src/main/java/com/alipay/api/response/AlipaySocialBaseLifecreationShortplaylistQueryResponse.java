@@ -11,11 +11,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.social.base.lifecreation.shortplaylist.query response.
  * 
  * @author auto create
- * @since 1.0, 2026-09-04 23:37:49
+ * @since 1.0, 2026-12-11 13:34:50
  */
 public class AlipaySocialBaseLifecreationShortplaylistQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8193398958392114475L;
+	private static final long serialVersionUID = 2824951961938345433L;
 
 	/** 
 	 * 剧目列表

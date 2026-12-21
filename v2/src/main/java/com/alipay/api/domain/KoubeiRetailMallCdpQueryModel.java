@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class KoubeiRetailMallCdpQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5886411483642525145L;
+	private static final long serialVersionUID = 6529566811718288269L;
 
 	/**
 	 * 商圈id

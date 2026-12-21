@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ApmobileAppPermissionReportIndexDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 5499468419547994911L;
+	private static final long serialVersionUID = 7847121682217526148L;
 
 	/**
 	 * 版本号

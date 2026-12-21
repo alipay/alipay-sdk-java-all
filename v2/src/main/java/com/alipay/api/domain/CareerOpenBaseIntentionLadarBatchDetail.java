@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * null
  *
  * @author auto create
- * @since 1.0, 2026-10-08 19:12:57
+ * @since 1.0, 2026-12-07 10:33:03
  */
 public class CareerOpenBaseIntentionLadarBatchDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 4758131463842467357L;
+	private static final long serialVersionUID = 4426775521571456899L;
 
 	/**
 	 * 使用SM4算法加密后的身份证号密文

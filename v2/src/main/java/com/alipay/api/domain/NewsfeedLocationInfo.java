@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class NewsfeedLocationInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4241761153359723252L;
+	private static final long serialVersionUID = 4443121331495973339L;
 
 	/**
 	 * 地理信息

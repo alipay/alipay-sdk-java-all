@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class CertDomainProvider extends AlipayObject {
 
-	private static final long serialVersionUID = 8116458867334911263L;
+	private static final long serialVersionUID = 4533413748235622882L;
 
 	/**
 	 * acme需要的key列表

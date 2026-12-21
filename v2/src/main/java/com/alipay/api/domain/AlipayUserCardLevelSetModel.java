@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayUserCardLevelSetModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3721684873349842742L;
+	private static final long serialVersionUID = 8455937496752642742L;
 
 	/**
 	 * 卡等级配置

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayEcoSignflowsUrlQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4876249859614968635L;
+	private static final long serialVersionUID = 6859382436541326983L;
 
 	/** 
 	 * 预览短链地址（30天有效）

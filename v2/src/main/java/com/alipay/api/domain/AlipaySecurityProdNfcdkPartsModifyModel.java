@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipaySecurityProdNfcdkPartsModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5233144265631998617L;
+	private static final long serialVersionUID = 6539128368726179344L;
 
 	/**
 	 * 品牌编码

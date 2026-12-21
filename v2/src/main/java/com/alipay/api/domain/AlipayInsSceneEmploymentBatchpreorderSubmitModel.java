@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 场景保险用工场景批量预下单
  *
  * @author auto create
- * @since 1.0, 2026-07-17 10:30:27
+ * @since 1.0, 2026-12-17 13:47:14
  */
 public class AlipayInsSceneEmploymentBatchpreorderSubmitModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8191841536638318312L;
+	private static final long serialVersionUID = 3216659515373284196L;
 
 	/**
 	 * 被保人信息

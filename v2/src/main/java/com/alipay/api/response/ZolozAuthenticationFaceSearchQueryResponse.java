@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class ZolozAuthenticationFaceSearchQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5818896122481746685L;
+	private static final long serialVersionUID = 7333323245778566267L;
 
 	/** 
 	 * 搜索到的人脸候选集

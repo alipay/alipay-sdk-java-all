@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEbppEbppInstnoticeCheckavailableModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1714732638293762883L;
+	private static final long serialVersionUID = 6799152525714954738L;
 
 	/**
 	 * 流程的唯一标识，用来查询公告的执行状态，是否生效。

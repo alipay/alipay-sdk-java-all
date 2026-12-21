@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayTradeServiceRecommendbankQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8676743884368996634L;
+	private static final long serialVersionUID = 8191765715589287362L;
 
 	/** 
 	 * 推荐银行列表,包含iosSchama,安卓Schama等信息

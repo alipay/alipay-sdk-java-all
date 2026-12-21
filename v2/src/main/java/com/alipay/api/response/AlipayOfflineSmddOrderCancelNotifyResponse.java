@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOfflineSmddOrderCancelNotifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7675912293683462214L;
+	private static final long serialVersionUID = 5794654194713384365L;
 
 	
 

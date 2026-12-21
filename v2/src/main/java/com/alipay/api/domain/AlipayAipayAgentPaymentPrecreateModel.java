@@ -7,26 +7,26 @@ import com.alipay.api.internal.mapping.ApiField;
  * 按量付费预下单接口
  *
  * @author auto create
- * @since 1.0, 2026-11-13 13:55:03
+ * @since 1.0, 2026-12-16 13:18:04
  */
 public class AlipayAipayAgentPaymentPrecreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8391412416529145659L;
+	private static final long serialVersionUID = 1145116118693748327L;
 
 	/**
-	 * 接口付费金额，单位元
+	 * 接口付费金额，单位元，大于 0 且小于 50，最多 9 位小数，不支持科学计数法。未传 service_type 时必填；service_type=web 时不传，由支付宝按 URL 查询价格。
 	 */
 	@ApiField("amount")
 	private String amount;
 
 	/**
-	 * 仅支持CNY
+	 * 仅支持 CNY。service_type=web 时不传，由支付宝确定；原商户传价场景按原协议传入。
 	 */
 	@ApiField("currency")
 	private String currency;
 
 	/**
-	 * 商品/服务名称
+	 * 商品或服务名称。未传 service_type 时必填；service_type=web 时不传，由支付宝按 URL 查询。
 	 */
 	@ApiField("goods_name")
 	private String goodsName;
@@ -38,22 +38,34 @@ public class AlipayAipayAgentPaymentPrecreateModel extends AlipayObject {
 	private String memo;
 
 	/**
-	 * 商户自身订单号，用于幂等控制
+	 * 商户自身订单号，用于幂等控制，1～32 字符。WEB 场景由 WAF 为本次访问生成，同次预下单重试保持不变。
 	 */
 	@ApiField("out_trade_no")
 	private String outTradeNo;
 
 	/**
-	 * 支付截止时间，超过后禁止支付
+	 * 支付截止时间，带时区的 ISO 8601 格式。未传 service_type 时必填，超过后禁止支付；service_type=web 时不传，由支付宝确定。
 	 */
 	@ApiField("pay_before")
 	private String payBefore;
 
 	/**
-	 * 按量付费注册分配的服务id
+	 * service_type=web 时必填，其他场景不传。WAF 实际访问的外部完整 HTTP(S) URL，不含账号密码或 #片段；保留原始路径、转义和查询参数，不传回源地址。
+	 */
+	@ApiField("resource_url")
+	private String resourceUrl;
+
+	/**
+	 * 服务市场准入的服务标识。未传 service_type 时必填；service_type=web 时不传，由支付宝按 URL 查询。
 	 */
 	@ApiField("service_id")
 	private String serviceId;
+
+	/**
+	 * 网页按量付费传 web；原商户传价场景不传。本期仅支持小写 web。
+	 */
+	@ApiField("service_type")
+	private String serviceType;
 
 	public String getAmount() {
 		return this.amount;
@@ -97,11 +109,25 @@ public class AlipayAipayAgentPaymentPrecreateModel extends AlipayObject {
 		this.payBefore = payBefore;
 	}
 
+	public String getResourceUrl() {
+		return this.resourceUrl;
+	}
+	public void setResourceUrl(String resourceUrl) {
+		this.resourceUrl = resourceUrl;
+	}
+
 	public String getServiceId() {
 		return this.serviceId;
 	}
 	public void setServiceId(String serviceId) {
 		this.serviceId = serviceId;
+	}
+
+	public String getServiceType() {
+		return this.serviceType;
+	}
+	public void setServiceType(String serviceType) {
+		this.serviceType = serviceType;
 	}
 
 }
