@@ -14,7 +14,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayUserApplepayOtpresolutionmethodsQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4271574539874119374L;
+	private static final long serialVersionUID = 5727989947325265482L;
 
 	/** 
 	 * OpenApi的Otp校验方法负责对象

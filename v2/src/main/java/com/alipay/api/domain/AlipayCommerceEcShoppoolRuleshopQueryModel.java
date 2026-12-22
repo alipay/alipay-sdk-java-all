@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayCommerceEcShoppoolRuleshopQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5473797939513464455L;
+	private static final long serialVersionUID = 1763194191944424564L;
 
 	/**
 	 * 按门店所在省或市筛选。`province_id` 和 city_id 至少填一个，两个都填时须同时匹配。

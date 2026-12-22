@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class InsGroupOrderBatchDigest extends AlipayObject {
 
-	private static final long serialVersionUID = 3442956924853384814L;
+	private static final long serialVersionUID = 2556775471778817754L;
 
 	/**
 	 * 批次单号

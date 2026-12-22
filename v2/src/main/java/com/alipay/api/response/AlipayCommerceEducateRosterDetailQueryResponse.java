@@ -19,7 +19,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceEducateRosterDetailQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8723246424424612561L;
+	private static final long serialVersionUID = 1581153654214749846L;
 
 	/** 
 	 * 花名册是否绑定支付宝

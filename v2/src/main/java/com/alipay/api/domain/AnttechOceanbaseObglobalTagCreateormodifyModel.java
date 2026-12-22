@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AnttechOceanbaseObglobalTagCreateormodifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7144745239513298636L;
+	private static final long serialVersionUID = 6471951749177763142L;
 
 	/**
 	 * 标签操作请求体

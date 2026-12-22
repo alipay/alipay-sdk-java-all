@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayMerchantSolcreditserviceprodDeductionorderQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1457252715549873432L;
+	private static final long serialVersionUID = 4771116928513332184L;
 
 	/** 
 	 * 数据列表

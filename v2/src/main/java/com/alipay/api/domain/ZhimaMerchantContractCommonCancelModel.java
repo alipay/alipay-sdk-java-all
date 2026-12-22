@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ZhimaMerchantContractCommonCancelModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2654314152193649343L;
+	private static final long serialVersionUID = 6238128935419734642L;
 
 	/**
 	 * 合约单号

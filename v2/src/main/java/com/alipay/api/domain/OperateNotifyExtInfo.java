@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class OperateNotifyExtInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 3367522562714392944L;
+	private static final long serialVersionUID = 2191557728779519875L;
 
 	/**
 	 * 提前收款标识，提前收款场景下有值

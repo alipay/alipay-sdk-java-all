@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayDigitalmgmtHrhealthKdysPersoninfoQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4287231827767179151L;
+	private static final long serialVersionUID = 4798278238425958392L;
 
 	/**
 	 * 一般为带'-'的uuid

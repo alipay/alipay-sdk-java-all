@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayBossFncGfcreditcontrolRiskdetectionserviceQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6832879478765346393L;
+	private static final long serialVersionUID = 4696614796812879816L;
 
 	/**
 	 * 风险咨询服务请求

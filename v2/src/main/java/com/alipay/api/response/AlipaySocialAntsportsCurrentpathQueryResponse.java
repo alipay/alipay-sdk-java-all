@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipaySocialAntsportsCurrentpathQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1325523977997247183L;
+	private static final long serialVersionUID = 4743489822282269399L;
 
 	/** 
 	 * 运动数据今日已消费步数

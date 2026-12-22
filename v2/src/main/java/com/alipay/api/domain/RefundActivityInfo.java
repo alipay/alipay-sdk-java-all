@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class RefundActivityInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4615462168868922547L;
+	private static final long serialVersionUID = 2262939556226919214L;
 
 	/**
 	 * 待退款的活动id。

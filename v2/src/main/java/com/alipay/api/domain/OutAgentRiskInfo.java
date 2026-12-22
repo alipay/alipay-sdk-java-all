@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class OutAgentRiskInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4611389736189352794L;
+	private static final long serialVersionUID = 8363369287316332445L;
 
 	/**
 	 * 被委托方数量

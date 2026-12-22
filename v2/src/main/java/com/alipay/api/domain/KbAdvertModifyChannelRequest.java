@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class KbAdvertModifyChannelRequest extends AlipayObject {
 
-	private static final long serialVersionUID = 2171524162299176524L;
+	private static final long serialVersionUID = 3163944778562231736L;
 
 	/**
 	 * 渠道ID（渠道创建接口中，返回的channelID）

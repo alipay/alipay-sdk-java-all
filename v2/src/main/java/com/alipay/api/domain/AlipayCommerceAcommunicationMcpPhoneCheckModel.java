@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceAcommunicationMcpPhoneCheckModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5887575298747253932L;
+	private static final long serialVersionUID = 5571119479476748431L;
 
 	/**
 	 * 用于标记支付宝用户在应用下的唯一标识

@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayInsMarketingInscouponTriggerModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1472351743386297842L;
+	private static final long serialVersionUID = 4177957815678241987L;
 
 	/**
 	 * null

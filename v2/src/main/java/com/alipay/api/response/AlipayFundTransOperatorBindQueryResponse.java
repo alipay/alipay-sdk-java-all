@@ -14,7 +14,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayFundTransOperatorBindQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7612482183541427219L;
+	private static final long serialVersionUID = 4562576356187376268L;
 
 	/** 
 	 * true:已绑定

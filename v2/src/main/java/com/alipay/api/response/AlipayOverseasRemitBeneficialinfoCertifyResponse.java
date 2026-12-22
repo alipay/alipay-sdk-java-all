@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOverseasRemitBeneficialinfoCertifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5562187558266617244L;
+	private static final long serialVersionUID = 2853624686173212985L;
 
 	/** 
 	 * 是否有默认收款卡号

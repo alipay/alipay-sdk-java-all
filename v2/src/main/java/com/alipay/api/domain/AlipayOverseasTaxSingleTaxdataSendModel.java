@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOverseasTaxSingleTaxdataSendModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8514435836445978427L;
+	private static final long serialVersionUID = 2663664257262994653L;
 
 	/**
 	 * The Alipay user ID confirmed by the user and sent to the tax refund company in advance.

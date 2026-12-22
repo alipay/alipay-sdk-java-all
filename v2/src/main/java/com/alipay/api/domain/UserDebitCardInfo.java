@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class UserDebitCardInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 3653255186226644175L;
+	private static final long serialVersionUID = 1368513643217157842L;
 
 	/**
 	 * 借记卡户名

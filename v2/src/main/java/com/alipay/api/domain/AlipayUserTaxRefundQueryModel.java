@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayUserTaxRefundQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8729528597733368697L;
+	private static final long serialVersionUID = 5611299358344674461L;
 
 	/**
 	 * 二维码值

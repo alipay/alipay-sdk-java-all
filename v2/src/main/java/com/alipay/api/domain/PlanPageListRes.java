@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PlanPageListRes extends AlipayObject {
 
-	private static final long serialVersionUID = 8698572472374135325L;
+	private static final long serialVersionUID = 7875386697551486244L;
 
 	/**
 	 * 计划日预算。单位：元

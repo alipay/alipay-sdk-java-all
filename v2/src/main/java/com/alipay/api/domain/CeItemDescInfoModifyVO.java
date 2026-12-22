@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class CeItemDescInfoModifyVO extends AlipayObject {
 
-	private static final long serialVersionUID = 4174497347452416998L;
+	private static final long serialVersionUID = 5323356171745699214L;
 
 	/**
 	 * 商品详情描述文本（不超过2000字）。若接入商品详情页组件，将在详情页组件处透出。

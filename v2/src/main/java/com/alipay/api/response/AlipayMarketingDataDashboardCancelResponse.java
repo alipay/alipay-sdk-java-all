@@ -14,7 +14,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayMarketingDataDashboardCancelResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1837523394236252772L;
+	private static final long serialVersionUID = 6469547815168671641L;
 
 	/** 
 	 * 取消授权失败仪表盘列表

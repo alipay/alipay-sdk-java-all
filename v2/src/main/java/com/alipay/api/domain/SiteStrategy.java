@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class SiteStrategy extends AlipayObject {
 
-	private static final long serialVersionUID = 2449452479559821636L;
+	private static final long serialVersionUID = 5879252593314766425L;
 
 	/**
 	 * 点位距离，单位km

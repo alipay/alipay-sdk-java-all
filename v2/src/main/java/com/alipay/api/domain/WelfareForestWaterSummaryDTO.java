@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class WelfareForestWaterSummaryDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 1278289797749657251L;
+	private static final long serialVersionUID = 1474478897549817469L;
 
 	/**
 	 * 当前浇水量可种植多少颗对应的树

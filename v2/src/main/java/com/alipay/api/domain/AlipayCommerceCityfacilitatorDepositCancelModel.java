@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceCityfacilitatorDepositCancelModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2287489293967173676L;
+	private static final long serialVersionUID = 5311863411272621323L;
 
 	/**
 	 * 扩展字段，传递撤销的终端信息，原因等

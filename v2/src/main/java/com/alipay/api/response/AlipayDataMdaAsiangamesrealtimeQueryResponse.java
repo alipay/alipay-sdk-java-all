@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayDataMdaAsiangamesrealtimeQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8326847988865351253L;
+	private static final long serialVersionUID = 2384968734411325448L;
 
 	/** 
 	 * 今日亚运路线完成人数

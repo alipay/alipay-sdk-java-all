@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class OpenVoucherTradeFundDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 3838895539374884642L;
+	private static final long serialVersionUID = 8857963178693716698L;
 
 	/**
 	 * 金额，单位分

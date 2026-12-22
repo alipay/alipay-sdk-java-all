@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ConsultChargingOption extends AlipayObject {
 
-	private static final long serialVersionUID = 5174448561794568188L;
+	private static final long serialVersionUID = 8181546282611899643L;
 
 	/**
 	 * 档位类型

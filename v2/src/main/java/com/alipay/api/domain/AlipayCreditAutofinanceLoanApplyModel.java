@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCreditAutofinanceLoanApplyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5361574888318838442L;
+	private static final long serialVersionUID = 7559393733913319751L;
 
 	/**
 	 * 区域

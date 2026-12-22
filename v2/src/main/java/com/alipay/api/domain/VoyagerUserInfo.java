@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class VoyagerUserInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 2458855524249995156L;
+	private static final long serialVersionUID = 1679571232418431623L;
 
 	/**
 	 * Voyager对流量端分配的ID

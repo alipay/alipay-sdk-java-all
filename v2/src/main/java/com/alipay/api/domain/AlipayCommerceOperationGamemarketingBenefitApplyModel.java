@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayCommerceOperationGamemarketingBenefitApplyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3669495952816615334L;
+	private static final long serialVersionUID = 3231917289551269838L;
 
 	/**
 	 * 活动编码，由支付宝生成，给到合作伙伴

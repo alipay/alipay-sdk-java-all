@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipaySecurityProdIifaadidBioApplyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7337634121345236429L;
+	private static final long serialVersionUID = 8855629248197519575L;
 
 	/**
 	 * 业务请求的唯一流水ID

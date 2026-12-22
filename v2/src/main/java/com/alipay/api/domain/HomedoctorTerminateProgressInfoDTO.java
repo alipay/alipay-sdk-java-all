@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 解约进度节点（action=TERMINATE_PROGRESS 时必传）
  *
  * @author auto create
- * @since 1.0, 2026-12-17 12:45:11
+ * @since 1.0, 2026-12-21 19:18:06
  */
 public class HomedoctorTerminateProgressInfoDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 7237829324269657553L;
+	private static final long serialVersionUID = 7522752627699541689L;
 
 	/**
 	 * 拒绝原因（status=REJECTED 必传）

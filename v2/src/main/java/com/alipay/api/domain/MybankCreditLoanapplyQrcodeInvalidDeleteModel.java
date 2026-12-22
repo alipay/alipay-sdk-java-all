@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MybankCreditLoanapplyQrcodeInvalidDeleteModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1453448499163896472L;
+	private static final long serialVersionUID = 1688815953474448434L;
 
 	/**
 	 * 需要失效的二维码的加密 token 信息

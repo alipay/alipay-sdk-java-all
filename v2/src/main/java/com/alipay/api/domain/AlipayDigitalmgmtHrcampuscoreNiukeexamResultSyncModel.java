@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayDigitalmgmtHrcampuscoreNiukeexamResultSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1564155178252848651L;
+	private static final long serialVersionUID = 2392447246337255629L;
 
 	/**
 	 * 牛客回调参数请求对象

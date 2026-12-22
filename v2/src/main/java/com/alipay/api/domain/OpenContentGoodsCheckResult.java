@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class OpenContentGoodsCheckResult extends AlipayObject {
 
-	private static final long serialVersionUID = 8381175767119591676L;
+	private static final long serialVersionUID = 6629353233611443425L;
 
 	/**
 	 * 具体每项控货校验子项详情列表

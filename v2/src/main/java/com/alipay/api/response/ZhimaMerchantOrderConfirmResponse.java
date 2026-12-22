@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class ZhimaMerchantOrderConfirmResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4371443289369192462L;
+	private static final long serialVersionUID = 1826627267651529753L;
 
 	/** 
 	 * 支付宝buyer_open_id

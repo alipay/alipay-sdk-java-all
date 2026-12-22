@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayMsaasMediarecogMmtcaftscvManualfloorQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5695816219539957165L;
+	private static final long serialVersionUID = 6389574653636493818L;
 
 	/** 
 	 * 人工层视频信息

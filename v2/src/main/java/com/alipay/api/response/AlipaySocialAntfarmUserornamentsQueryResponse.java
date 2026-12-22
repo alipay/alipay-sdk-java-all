@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipaySocialAntfarmUserornamentsQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8838588756376456714L;
+	private static final long serialVersionUID = 4148313915679397926L;
 
 	/** 
 	 * 当前用户小鸡装扮信息

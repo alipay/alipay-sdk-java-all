@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class OrderStatusSyncConfirmationInfoDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 3632188387675269162L;
+	private static final long serialVersionUID = 7182546144446841783L;
 
 	/**
 	 * 当推送确认状态时，可传酒店确认号

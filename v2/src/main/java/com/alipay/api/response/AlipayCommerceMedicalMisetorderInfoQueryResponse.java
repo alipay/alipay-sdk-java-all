@@ -14,7 +14,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceMedicalMisetorderInfoQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6659743642253232673L;
+	private static final long serialVersionUID = 5794823555399893641L;
 
 	/** 
 	 * 人员证书编号，用于唯一标识证书。

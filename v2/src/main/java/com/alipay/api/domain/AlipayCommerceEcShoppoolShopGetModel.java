@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayCommerceEcShoppoolShopGetModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1576448233735142596L;
+	private static final long serialVersionUID = 3125259773843282682L;
 
 	/**
 	 * 企业id

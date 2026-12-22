@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayGotoneAckcodeVerifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6484957312494856922L;
+	private static final long serialVersionUID = 6588142263477614153L;
 
 	/** 
 	 * 返回结果

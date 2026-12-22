@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CounterpartyInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4447412677924121892L;
+	private static final long serialVersionUID = 8399612625199215755L;
 
 	/**
 	 * 与对手方近6个月资金往来金额等级

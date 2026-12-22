@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayInsSceneFlowcardBindcardNotifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4537744453748358414L;
+	private static final long serialVersionUID = 8156618248177997923L;
 
 	/**
 	 * 支付宝的服务记录编号

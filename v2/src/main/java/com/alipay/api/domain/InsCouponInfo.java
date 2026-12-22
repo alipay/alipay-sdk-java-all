@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class InsCouponInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 3817464145175282219L;
+	private static final long serialVersionUID = 3861167633211735742L;
 
 	/**
 	 * 权益关联的券id，权益查询接口返回的权益信息中有，使用该值传值

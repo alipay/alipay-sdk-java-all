@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayMerchantQipanCrowdQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1269474377329492164L;
+	private static final long serialVersionUID = 1742992991427273683L;
 
 	/**
 	 * 支付宝人群code

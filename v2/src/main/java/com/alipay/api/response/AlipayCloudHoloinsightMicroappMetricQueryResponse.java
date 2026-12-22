@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCloudHoloinsightMicroappMetricQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3839238642472321662L;
+	private static final long serialVersionUID = 2593842247612636925L;
 
 	/** 
 	 * 时序数据

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DialogueKeyWord extends AlipayObject {
 
-	private static final long serialVersionUID = 5686923529715394723L;
+	private static final long serialVersionUID = 6179844554349631485L;
 
 	/**
 	 * 高亮关键词位置-单句开始下标位置

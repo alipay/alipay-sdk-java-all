@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class TouchUvInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6545412911489656677L;
+	private static final long serialVersionUID = 3355312598893491286L;
 
 	/**
 	 * 线圈类型编码

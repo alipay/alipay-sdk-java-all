@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceOfflinelaborInsuranceUnsignModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4896273622973393323L;
+	private static final long serialVersionUID = 4525791888174362892L;
 
 	/**
 	 * 保险模式

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayTradeCustomsDeclareModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3239111275558654986L;
+	private static final long serialVersionUID = 7444818975876713372L;
 
 	/**
 	 * 报关金额，单位为人民币“元”，精确到小数点后2位。

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class HealthServiceItemSkuPropertyDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 4545166486662827389L;
+	private static final long serialVersionUID = 5417533282967313926L;
 
 	/**
 	 * SKU属性Key展示值

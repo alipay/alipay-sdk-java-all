@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.overseas.transfer.query request
  * 
  * @author auto create
- * @since 1.0, 2026-12-16 10:23:12
+ * @since 1.0, 2026-12-21 14:48:03
  */
 public class AlipayOverseasTransferQueryRequest implements AlipayRequest<AlipayOverseasTransferQueryResponse> {
 

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCloudCloudpromoTravelPartnerTriggerResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3267128341963527915L;
+	private static final long serialVersionUID = 4446937234881544851L;
 
 	/** 
 	 * 伴游状态，WAITING、OPEN、CLOSE

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayDataMdaWelfareagrealtimeQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2551779483832996736L;
+	private static final long serialVersionUID = 4116434738125151826L;
 
 	/** 
 	 * 今日完成火苗捐赠人数

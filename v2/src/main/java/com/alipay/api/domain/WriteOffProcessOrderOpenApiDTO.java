@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class WriteOffProcessOrderOpenApiDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 5586969718531728839L;
+	private static final long serialVersionUID = 8293499368793422695L;
 
 	/**
 	 * 外部这次请求传入的幂等号

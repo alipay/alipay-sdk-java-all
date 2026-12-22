@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class GroupFundDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 8665437367577659551L;
+	private static final long serialVersionUID = 7526917681464962378L;
 
 	/**
 	 * 明细金额

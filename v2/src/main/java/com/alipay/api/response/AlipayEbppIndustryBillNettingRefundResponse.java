@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayEbppIndustryBillNettingRefundResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1365366694437859686L;
+	private static final long serialVersionUID = 1572799759191284991L;
 
 	/** 
 	 * 回传支付宝流水号。

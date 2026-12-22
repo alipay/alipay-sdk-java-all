@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 铁路优惠券前置查询接口
  *
  * @author auto create
- * @since 1.0, 2026-08-11 16:47:49
+ * @since 1.0, 2026-12-22 11:31:22
  */
 public class AlipayCommerceTransportRailwayCouponQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2144426524367996286L;
+	private static final long serialVersionUID = 2835772331643817594L;
 
 	/**
 	 * 活动id

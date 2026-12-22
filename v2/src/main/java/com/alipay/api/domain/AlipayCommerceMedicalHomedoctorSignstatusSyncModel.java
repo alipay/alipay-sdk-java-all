@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 签约状态回传
  *
  * @author auto create
- * @since 1.0, 2026-12-17 12:45:11
+ * @since 1.0, 2026-12-21 19:18:06
  */
 public class AlipayCommerceMedicalHomedoctorSignstatusSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7298247472229222545L;
+	private static final long serialVersionUID = 3464828824218696999L;
 
 	/**
 	 * 回传动作：SIGN_PROGRESS/TERMINATE_PROGRESS/RENEW_PROGRESS/MODIFY_PROGRESS

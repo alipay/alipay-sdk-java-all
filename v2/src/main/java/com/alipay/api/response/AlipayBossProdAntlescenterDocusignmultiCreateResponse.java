@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayBossProdAntlescenterDocusignmultiCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1787348915241221684L;
+	private static final long serialVersionUID = 8737984492823548421L;
 
 	/** 
 	 * 签署任务流水号id，唯一流水id

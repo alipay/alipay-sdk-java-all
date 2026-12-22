@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SignRestrictInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 3648634763842783851L;
+	private static final long serialVersionUID = 6289593617211111523L;
 
 	/**
 	 * 产品码，支付宝定义的产品码

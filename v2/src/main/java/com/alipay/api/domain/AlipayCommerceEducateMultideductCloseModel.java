@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceEducateMultideductCloseModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7366876699993735869L;
+	private static final long serialVersionUID = 4461568899662569459L;
 
 	/**
 	 * 业务码

@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class DtBankInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7415585843187887475L;
+	private static final long serialVersionUID = 4527397479571341877L;
 
 	/**
 	 * 活动支持的银行机构列表

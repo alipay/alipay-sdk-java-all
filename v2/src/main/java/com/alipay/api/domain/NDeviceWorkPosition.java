@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class NDeviceWorkPosition extends AlipayObject {
 
-	private static final long serialVersionUID = 3389554318481954881L;
+	private static final long serialVersionUID = 1723439747172445173L;
 
 	/**
 	 * 当前作业人员所在位置纬度

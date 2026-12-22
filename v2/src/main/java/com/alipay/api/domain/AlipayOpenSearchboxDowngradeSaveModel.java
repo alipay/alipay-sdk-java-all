@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayOpenSearchboxDowngradeSaveModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5139847892597323698L;
+	private static final long serialVersionUID = 8536572585725557359L;
 
 	/**
 	 * 品牌介绍，5-15个中文字符。 小程序直达时不支持设置

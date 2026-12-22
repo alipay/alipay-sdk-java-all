@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class TaxiOrderDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 6869352346224358887L;
+	private static final long serialVersionUID = 8847594428583776938L;
 
 	/**
 	 * 订单金额-元

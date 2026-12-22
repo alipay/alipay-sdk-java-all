@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class WithdrawPrincipalDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 5317748347286161632L;
+	private static final long serialVersionUID = 5344389669566733517L;
 
 	/**
 	 * 可变ID

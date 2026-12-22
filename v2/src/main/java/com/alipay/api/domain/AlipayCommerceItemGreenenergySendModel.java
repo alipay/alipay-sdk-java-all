@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceItemGreenenergySendModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3678489386234742541L;
+	private static final long serialVersionUID = 3111583665164882219L;
 
 	/**
 	 * 支付宝用户uid

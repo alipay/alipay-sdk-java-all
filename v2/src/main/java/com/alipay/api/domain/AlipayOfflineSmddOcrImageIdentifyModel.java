@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOfflineSmddOcrImageIdentifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3133689357788317176L;
+	private static final long serialVersionUID = 2762125421257256766L;
 
 	/**
 	 * 图片地址

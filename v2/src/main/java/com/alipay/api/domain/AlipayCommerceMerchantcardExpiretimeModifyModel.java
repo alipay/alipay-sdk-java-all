@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceMerchantcardExpiretimeModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2459232162842336195L;
+	private static final long serialVersionUID = 8896985293171649766L;
 
 	/**
 	 * 安心付卡id

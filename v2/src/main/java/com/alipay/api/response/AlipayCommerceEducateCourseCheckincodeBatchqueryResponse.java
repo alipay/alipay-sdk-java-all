@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceEducateCourseCheckincodeBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5144138633789492791L;
+	private static final long serialVersionUID = 3318879918651532435L;
 
 	/** 
 	 * 课程签到码列表

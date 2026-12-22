@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class TagRuleItemDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 7875861933916857445L;
+	private static final long serialVersionUID = 4211276596913753797L;
 
 	/**
 	 * 字段类型+不唯一

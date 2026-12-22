@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceEducateAcademicEnrollmentDeleteResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4655389617986455637L;
+	private static final long serialVersionUID = 4262992233426684865L;
 
 	
 

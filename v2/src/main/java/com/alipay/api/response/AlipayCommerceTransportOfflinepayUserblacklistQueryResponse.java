@@ -14,7 +14,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceTransportOfflinepayUserblacklistQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4894732327261259148L;
+	private static final long serialVersionUID = 8586256852538886535L;
 
 	/** 
 	 * 黑名单用户ID

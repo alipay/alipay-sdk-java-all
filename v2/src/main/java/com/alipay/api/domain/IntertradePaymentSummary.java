@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class IntertradePaymentSummary extends AlipayObject {
 
-	private static final long serialVersionUID = 6625847711466828278L;
+	private static final long serialVersionUID = 7663215356598961667L;
 
 	/**
 	 * null

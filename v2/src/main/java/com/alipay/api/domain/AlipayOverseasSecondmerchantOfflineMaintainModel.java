@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOverseasSecondmerchantOfflineMaintainModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1477897513618351525L;
+	private static final long serialVersionUID = 3385166998914551143L;
 
 	/**
 	 * 联系人邮箱

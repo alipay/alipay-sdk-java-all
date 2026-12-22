@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AnttechMorseMarketingEquityCustbilldownloadtaskCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5779126645243582483L;
+	private static final long serialVersionUID = 4155876859761296552L;
 
 	/**
 	 * 账单交易开始结束时间yyyyMMdd 的格式

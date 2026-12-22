@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceCareerPrecisionleadQuotaQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2349145653394599458L;
+	private static final long serialVersionUID = 3617733329728516257L;
 
 	/** 
 	 * 当前商户所有有效配额下仍可打标的岗位数量，等于总额度减去已占用额度，单位为个。

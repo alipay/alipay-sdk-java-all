@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class EcEmployeeTitleFailed extends AlipayObject {
 
-	private static final long serialVersionUID = 8374974373139815627L;
+	private static final long serialVersionUID = 6693337415241538637L;
 
 	/**
 	 * 员工ID

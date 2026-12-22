@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AnttechMorseMarketingPayinstUserBatchsendResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1889661948977235184L;
+	private static final long serialVersionUID = 1465636356172136361L;
 
 	
 

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ChargerDiscountActivityQuota extends AlipayObject {
 
-	private static final long serialVersionUID = 1261757818162464366L;
+	private static final long serialVersionUID = 6693864264778599158L;
 
 	/**
 	 * 周期类型

@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class NbConversation extends AlipayObject {
 
-	private static final long serialVersionUID = 4324435532169677287L;
+	private static final long serialVersionUID = 4284821286234665152L;
 
 	/**
 	 * 创作者平台agentId

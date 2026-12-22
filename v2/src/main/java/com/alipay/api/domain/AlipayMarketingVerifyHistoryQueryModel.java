@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayMarketingVerifyHistoryQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5382364568292332356L;
+	private static final long serialVersionUID = 8699446687717524433L;
 
 	/**
 	 * 业务发生时间结束，格式：yyyyMMdd

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PlanRule extends AlipayObject {
 
-	private static final long serialVersionUID = 6271426799274141347L;
+	private static final long serialVersionUID = 2116239891245289357L;
 
 	/**
 	 * 当rule_type=FIXED 时,固定值有效

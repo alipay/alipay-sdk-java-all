@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayTradeSettleConfirmCancelResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5761652562268127726L;
+	private static final long serialVersionUID = 7624688849341618657L;
 
 	/** 
 	 * 原始确认结算时的请求号，对应于需要撤销的那笔请求

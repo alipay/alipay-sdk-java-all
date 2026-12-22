@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayInsSceneHealthSymptomQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7841311822632611841L;
+	private static final long serialVersionUID = 7661699294117525718L;
 
 	/**
 	 * 蚂蚁合约单号

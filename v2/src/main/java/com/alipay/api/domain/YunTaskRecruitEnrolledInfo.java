@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class YunTaskRecruitEnrolledInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6242593181654181136L;
+	private static final long serialVersionUID = 3169982315635326181L;
 
 	/**
 	 * 出资方LOGO

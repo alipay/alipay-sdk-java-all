@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AllergyHistory extends AlipayObject {
 
-	private static final long serialVersionUID = 1471888655865267814L;
+	private static final long serialVersionUID = 7233323949358923974L;
 
 	/**
 	 * 名称

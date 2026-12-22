@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BookingLimit extends AlipayObject {
 
-	private static final long serialVersionUID = 4145132655817338277L;
+	private static final long serialVersionUID = 1689699225994984312L;
 
 	/**
 	 * 餐饮政策

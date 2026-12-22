@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RentPickupShopInfoVO extends AlipayObject {
 
-	private static final long serialVersionUID = 4685472674136748114L;
+	private static final long serialVersionUID = 1785954715685377755L;
 
 	/**
 	 * 门店地址

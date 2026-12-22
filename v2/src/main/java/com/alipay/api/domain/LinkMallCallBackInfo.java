@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class LinkMallCallBackInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 2354967448582422139L;
+	private static final long serialVersionUID = 5468149717758979351L;
 
 	/**
 	 * 操作类型

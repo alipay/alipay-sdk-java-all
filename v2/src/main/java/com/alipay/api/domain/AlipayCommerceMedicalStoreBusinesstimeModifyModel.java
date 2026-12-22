@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayCommerceMedicalStoreBusinesstimeModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6764793252581746941L;
+	private static final long serialVersionUID = 1233968516294224579L;
 
 	/**
 	 * 门店营业时间

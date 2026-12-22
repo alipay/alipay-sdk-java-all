@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceOperationTerminalPowerbankorderInitializeResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5237568423353926982L;
+	private static final long serialVersionUID = 6878782173633683235L;
 
 	/** 
 	 * 同步订单记录初始化后返回的唯一Id。

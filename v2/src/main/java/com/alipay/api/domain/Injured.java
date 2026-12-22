@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class Injured extends AlipayObject {
 
-	private static final long serialVersionUID = 6251432391177942377L;
+	private static final long serialVersionUID = 7381981232348933263L;
 
 	/**
 	 * 姓名，须与证件上名称一致

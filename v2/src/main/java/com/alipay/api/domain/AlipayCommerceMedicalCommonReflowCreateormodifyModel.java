@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceMedicalCommonReflowCreateormodifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6897521552196496391L;
+	private static final long serialVersionUID = 2414979882924614565L;
 
 	/**
 	 * 69码（明细 barcode，取命中订单明细条码）

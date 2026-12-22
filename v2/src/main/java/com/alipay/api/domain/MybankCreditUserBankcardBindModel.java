@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MybankCreditUserBankcardBindModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6116235518424881627L;
+	private static final long serialVersionUID = 7115139112925198937L;
 
 	/**
 	 * 银行卡持有人的姓名

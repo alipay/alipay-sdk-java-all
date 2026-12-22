@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class MybankCreditGuaranteeWriteoffPayResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3633624447953169744L;
+	private static final long serialVersionUID = 4747369773215622316L;
 
 	/** 
 	 * 销账申请单号

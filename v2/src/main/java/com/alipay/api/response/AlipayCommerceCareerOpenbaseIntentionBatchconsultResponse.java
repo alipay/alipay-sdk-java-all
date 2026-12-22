@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceCareerOpenbaseIntentionBatchconsultResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2751141256876399755L;
+	private static final long serialVersionUID = 4229563874219691487L;
 
 	/** 
 	 * 意向雷达平台生成的批次号

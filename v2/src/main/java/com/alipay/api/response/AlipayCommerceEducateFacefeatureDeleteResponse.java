@@ -14,7 +14,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceEducateFacefeatureDeleteResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3388651648799378373L;
+	private static final long serialVersionUID = 5531885291746754498L;
 
 	/** 
 	 * 出库失败的faceId集合。

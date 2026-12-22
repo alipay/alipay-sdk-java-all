@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayMerchantPayforprivilegeCardbinactivityQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1887589943688244534L;
+	private static final long serialVersionUID = 2613895337786217795L;
 
 	/** 
 	 * 查询到的卡bin活动信息

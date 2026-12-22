@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RentCreditInfoVO extends AlipayObject {
 
-	private static final long serialVersionUID = 7243251799223494229L;
+	private static final long serialVersionUID = 2458549582681286399L;
 
 	/**
 	 * 芝麻外部类目

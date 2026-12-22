@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 面试状态为FINISHED 时返回，面试详情信息
  *
  * @author auto create
- * @since 1.0, 2026-11-16 13:58:01
+ * @since 1.0, 2026-12-22 15:08:04
  */
 public class InterviewDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 5289673815829658833L;
+	private static final long serialVersionUID = 7647332782256558159L;
 
 	/**
 	 * null

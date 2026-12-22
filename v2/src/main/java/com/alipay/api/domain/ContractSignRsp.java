@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ContractSignRsp extends AlipayObject {
 
-	private static final long serialVersionUID = 3446687272426128571L;
+	private static final long serialVersionUID = 4122238933424642945L;
 
 	/**
 	 * 用户id映射openId

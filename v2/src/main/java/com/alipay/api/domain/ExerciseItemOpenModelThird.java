@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ExerciseItemOpenModelThird extends AlipayObject {
 
-	private static final long serialVersionUID = 4131864363828695825L;
+	private static final long serialVersionUID = 4414377281135939632L;
 
 	/**
 	 * 健身项目简介

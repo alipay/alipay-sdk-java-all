@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ChinaMobileVoucher extends AlipayObject {
 
-	private static final long serialVersionUID = 8274937673794784472L;
+	private static final long serialVersionUID = 3336511314447181167L;
 
 	/**
 	 * 支付宝券操作消息中的操作时间

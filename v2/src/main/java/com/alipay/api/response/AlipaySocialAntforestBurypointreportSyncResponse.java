@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipaySocialAntforestBurypointreportSyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7627861696674739379L;
+	private static final long serialVersionUID = 4892178477366113982L;
 
 	/** 
 	 * 是否有访问

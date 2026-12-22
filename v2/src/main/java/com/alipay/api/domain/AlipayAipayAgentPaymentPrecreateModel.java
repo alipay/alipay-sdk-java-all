@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayAipayAgentPaymentPrecreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1145116118693748327L;
+	private static final long serialVersionUID = 3596331323925162858L;
 
 	/**
 	 * 接口付费金额，单位元，大于 0 且小于 50，最多 9 位小数，不支持科学计数法。未传 service_type 时必填；service_type=web 时不传，由支付宝按 URL 查询价格。

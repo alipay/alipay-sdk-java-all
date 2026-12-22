@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayIserviceCognitiveClassificationCategorySyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4732418681993412397L;
+	private static final long serialVersionUID = 2622869852769235693L;
 
 	/**
 	 * 业务编码

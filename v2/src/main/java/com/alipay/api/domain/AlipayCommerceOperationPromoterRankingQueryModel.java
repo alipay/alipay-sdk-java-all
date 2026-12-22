@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceOperationPromoterRankingQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2227853834384855398L;
+	private static final long serialVersionUID = 3531495984446391952L;
 
 	/**
 	 * 需要绑定的门店对映的pid

@@ -11,7 +11,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.commerce.career.jobinterview.query request
  * 
  * @author auto create
- * @since 1.0, 2026-11-16 13:58:01
+ * @since 1.0, 2026-12-22 15:08:04
  */
 public class AlipayCommerceCareerJobinterviewQueryRequest implements AlipayRequest<AlipayCommerceCareerJobinterviewQueryResponse> {
 

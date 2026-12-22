@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceEducateCreditbankUserQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8119451373895645767L;
+	private static final long serialVersionUID = 3165484531521786353L;
 
 	/** 
 	 * 学分银行id

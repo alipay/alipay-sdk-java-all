@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class EcActivityInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7263497584476162227L;
+	private static final long serialVersionUID = 6585565643297259346L;
 
 	/**
 	 * 活动唯一id

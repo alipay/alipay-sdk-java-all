@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 报告链接(status=COMPLETED 时返回)
  *
  * @author auto create
- * @since 1.0, 2026-11-16 13:58:01
+ * @since 1.0, 2026-12-22 15:08:04
  */
 public class ReportUrlItem extends AlipayObject {
 
-	private static final long serialVersionUID = 7842448969438282246L;
+	private static final long serialVersionUID = 7393511284483615469L;
 
 	/**
 	 * 报告文件类型

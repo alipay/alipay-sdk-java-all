@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayMarketingActivityOrdervoucherSettleResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1212153153926365552L;
+	private static final long serialVersionUID = 4678284589583312263L;
 
 	/** 
 	 * 用于查询结算单号

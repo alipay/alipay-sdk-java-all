@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class IntertradePaymentInvoice extends AlipayObject {
 
-	private static final long serialVersionUID = 1277655476437554239L;
+	private static final long serialVersionUID = 3174672895753118976L;
 
 	/**
 	 * 发票票面金额，单位为票面币种最小单位。

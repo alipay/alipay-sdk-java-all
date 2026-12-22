@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceIotDapplyOrderdeviceQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1635942644232556426L;
+	private static final long serialVersionUID = 7231892925637772931L;
 
 	/** 
 	 * 设备信息列表

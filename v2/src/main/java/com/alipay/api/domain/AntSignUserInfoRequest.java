@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AntSignUserInfoRequest extends AlipayObject {
 
-	private static final long serialVersionUID = 2114717472196159189L;
+	private static final long serialVersionUID = 1189468329431116196L;
 
 	/**
 	 * 授权签署方证件号码

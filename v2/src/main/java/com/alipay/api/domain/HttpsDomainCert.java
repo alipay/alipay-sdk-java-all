@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class HttpsDomainCert extends AlipayObject {
 
-	private static final long serialVersionUID = 3573982838957938617L;
+	private static final long serialVersionUID = 3648185482467983815L;
 
 	/**
 	 * 证书到期时间

@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayIserviceIsresourceGrpquerybyclvgrpidsQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8887739932391513594L;
+	private static final long serialVersionUID = 1543744997922462263L;
 
 	/**
 	 * 根据clv技能组id查询技能组信息

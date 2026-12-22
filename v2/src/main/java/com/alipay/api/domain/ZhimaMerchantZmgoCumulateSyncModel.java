@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ZhimaMerchantZmgoCumulateSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5479833118861593459L;
+	private static final long serialVersionUID = 1285542863317723818L;
 
 	/**
 	 * 芝麻go协议号，唯一标识一个芝麻go协议。

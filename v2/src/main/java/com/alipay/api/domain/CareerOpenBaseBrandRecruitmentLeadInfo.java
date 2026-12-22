@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CareerOpenBaseBrandRecruitmentLeadInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1338429128496414557L;
+	private static final long serialVersionUID = 1778482387716386542L;
 
 	/**
 	 * 报名信息的属性标识，如user_name、mobile、gender、birthdate；其他属性按活动字段清单约定。

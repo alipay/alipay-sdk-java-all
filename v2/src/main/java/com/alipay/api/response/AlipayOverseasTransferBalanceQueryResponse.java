@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOverseasTransferBalanceQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8326478519672672421L;
+	private static final long serialVersionUID = 2745124257672832248L;
 
 	/** 
 	 * 账户余额列表

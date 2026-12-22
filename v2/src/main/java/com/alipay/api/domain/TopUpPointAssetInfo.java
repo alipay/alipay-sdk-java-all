@@ -4,14 +4,14 @@ import com.alipay.api.AlipayObject;
 import com.alipay.api.internal.mapping.ApiField;
 
 /**
- * 充值金抵扣详情
+ * null
  *
  * @author auto create
  * @since 1.0, 2026-11-12 15:02:01
  */
 public class TopUpPointAssetInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6514513692865378276L;
+	private static final long serialVersionUID = 1623434362211675476L;
 
 	/**
 	 * 充值金可抵扣金额，单位是元。

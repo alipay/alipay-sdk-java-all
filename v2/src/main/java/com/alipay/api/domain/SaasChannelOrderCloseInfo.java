@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SaasChannelOrderCloseInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6241698339695283711L;
+	private static final long serialVersionUID = 7274844386571248774L;
 
 	/**
 	 * 渠道订单关闭原因，自由文本，有值时返回。

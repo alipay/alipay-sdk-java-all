@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEbppCommunityDeliveryidentityDetectModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8583965729493123577L;
+	private static final long serialVersionUID = 7686938775949865889L;
 
 	/**
 	 * 城市国标编码

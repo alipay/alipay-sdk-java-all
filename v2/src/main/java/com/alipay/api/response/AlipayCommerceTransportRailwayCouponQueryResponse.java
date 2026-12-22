@@ -11,11 +11,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.transport.railway.coupon.query response.
  * 
  * @author auto create
- * @since 1.0, 2026-08-11 16:47:49
+ * @since 1.0, 2026-12-22 11:31:22
  */
 public class AlipayCommerceTransportRailwayCouponQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6689663121342798672L;
+	private static final long serialVersionUID = 2293613828496484329L;
 
 	/** 
 	 * null

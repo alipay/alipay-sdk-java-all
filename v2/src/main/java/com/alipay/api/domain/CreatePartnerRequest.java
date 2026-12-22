@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class CreatePartnerRequest extends AlipayObject {
 
-	private static final long serialVersionUID = 4789158444478514793L;
+	private static final long serialVersionUID = 4229519752931138365L;
 
 	/**
 	 * bd

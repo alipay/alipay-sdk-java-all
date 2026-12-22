@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SalaryTransferInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 8797449426634279159L;
+	private static final long serialVersionUID = 8411177273816127433L;
 
 	/**
 	 * 转账的业务场景码，有限枚举：

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class HbMeiWeishopInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 3171484389373641118L;
+	private static final long serialVersionUID = 2297998442454493129L;
 
 	/**
 	 * 所在城市code

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ContrastResult extends AlipayObject {
 
-	private static final long serialVersionUID = 3743543456774951425L;
+	private static final long serialVersionUID = 5798861844328561953L;
 
 	/**
 	 * 变化商品数量

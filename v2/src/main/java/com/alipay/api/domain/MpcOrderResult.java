@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class MpcOrderResult extends AlipayObject {
 
-	private static final long serialVersionUID = 4467315446995252416L;
+	private static final long serialVersionUID = 5849485539475275714L;
 
 	/**
 	 * 创建时间

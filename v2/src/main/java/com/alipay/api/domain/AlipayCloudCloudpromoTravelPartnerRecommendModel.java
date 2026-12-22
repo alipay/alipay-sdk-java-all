@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCloudCloudpromoTravelPartnerRecommendModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8175423815319235258L;
+	private static final long serialVersionUID = 4247175691924447626L;
 
 	/**
 	 * 当前坐标经纬度，逗号分隔

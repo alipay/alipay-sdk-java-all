@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AccessSkuAttrValueDto extends AlipayObject {
 
-	private static final long serialVersionUID = 5444983585234489862L;
+	private static final long serialVersionUID = 2197997756749536952L;
 
 	/**
 	 * attr_name，用于商品同步，由调用方传入

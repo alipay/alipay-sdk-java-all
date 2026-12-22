@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayDataIotdataImageaestheticBaiQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2568395798713438887L;
+	private static final long serialVersionUID = 4151841277426878461L;
 
 	/** 
 	 * 返回图片URL、打分结果和错误信息

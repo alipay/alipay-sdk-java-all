@@ -15,11 +15,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.career.jobinterview.query response.
  * 
  * @author auto create
- * @since 1.0, 2026-11-16 13:58:01
+ * @since 1.0, 2026-12-22 15:08:04
  */
 public class AlipayCommerceCareerJobinterviewQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3483414733846164421L;
+	private static final long serialVersionUID = 6852143715589281712L;
 
 	/** 
 	 * 候选人基本信息

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class KbOrderActivityModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6168295351977826898L;
+	private static final long serialVersionUID = 1545234917498167547L;
 
 	/**
 	 * 活动ID

@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AntfortuneStockPortfolioDeleteModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2529521153842486887L;
+	private static final long serialVersionUID = 6462782581817484713L;
 
 	/**
 	 * 用于标记支付宝用户在应用下的唯一标识

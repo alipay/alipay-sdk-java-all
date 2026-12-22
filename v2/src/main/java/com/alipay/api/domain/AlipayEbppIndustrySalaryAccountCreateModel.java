@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEbppIndustrySalaryAccountCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2439526545873615472L;
+	private static final long serialVersionUID = 8752664916798918857L;
 
 	/**
 	 * 场景码

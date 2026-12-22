@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayBossProdElecsealOrderApplyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2631239989412286126L;
+	private static final long serialVersionUID = 3287582514759242531L;
 
 	/**
 	 * 接入法务中台电子应用服务的主体，一般为app名称

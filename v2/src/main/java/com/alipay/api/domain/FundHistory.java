@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class FundHistory extends AlipayObject {
 
-	private static final long serialVersionUID = 3778424147967249688L;
+	private static final long serialVersionUID = 8653629863918271324L;
 
 	/**
 	 * 充值金额(分)

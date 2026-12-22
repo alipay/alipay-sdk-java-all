@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DtdeployShift extends AlipayObject {
 
-	private static final long serialVersionUID = 4622232449844379429L;
+	private static final long serialVersionUID = 5155572876168144231L;
 
 	/**
 	 * 客服小二1088 ID 不是账户的uid

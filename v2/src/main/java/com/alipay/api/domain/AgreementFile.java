@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AgreementFile extends AlipayObject {
 
-	private static final long serialVersionUID = 8628634499449759329L;
+	private static final long serialVersionUID = 3359725749869437558L;
 
 	/**
 	 * 星河协议编号（唯一）

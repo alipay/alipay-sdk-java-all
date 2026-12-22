@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceAcommunicationCreditphoneRefundResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4582228834976147711L;
+	private static final long serialVersionUID = 8726839242558974433L;
 
 	/** 
 	 * 当期支付宝订单号

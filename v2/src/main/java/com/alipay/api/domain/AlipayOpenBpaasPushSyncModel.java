@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayOpenBpaasPushSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6518291211265932921L;
+	private static final long serialVersionUID = 7192152453252259746L;
 
 	/**
 	 * bpaas应用ID

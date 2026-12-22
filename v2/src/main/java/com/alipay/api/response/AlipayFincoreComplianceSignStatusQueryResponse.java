@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayFincoreComplianceSignStatusQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8396822642695745225L;
+	private static final long serialVersionUID = 4213336824731859928L;
 
 	/** 
 	 * 用印归档文件下载地址，有效期12小时

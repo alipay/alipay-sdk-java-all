@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class IndustryRefundChargeInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4177591589637435825L;
+	private static final long serialVersionUID = 8579948167691547799L;
 
 	/**
 	 * 收单手续费trade，花呗分期手续hbf...

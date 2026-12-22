@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceEducateOneidQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7454189493537547298L;
+	private static final long serialVersionUID = 5292345867779828591L;
 
 	/**
 	 * 用户查询oneid的requestid

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayMerchantQipanCrowdBatchqueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1667663365953272938L;
+	private static final long serialVersionUID = 8291192419985435161L;
 
 	/**
 	 * 人群名称

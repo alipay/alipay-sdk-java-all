@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayFundBailAgreementUpgradeResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7264975941359253798L;
+	private static final long serialVersionUID = 5533269844157882369L;
 
 	/** 
 	 * 错误码

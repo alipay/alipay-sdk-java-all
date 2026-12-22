@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AliyunBSN extends AlipayObject {
 
-	private static final long serialVersionUID = 6319566713474128839L;
+	private static final long serialVersionUID = 4388682933169431497L;
 
 	/**
 	 * 备案服务码分配时间

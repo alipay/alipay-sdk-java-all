@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayInsSceneHealthDrugcatalogueBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8757785923999662631L;
+	private static final long serialVersionUID = 8431466124179654876L;
 
 	/** 
 	 * 药品列表

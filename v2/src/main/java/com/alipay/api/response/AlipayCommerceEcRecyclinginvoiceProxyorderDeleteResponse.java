@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceEcRecyclinginvoiceProxyorderDeleteResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1421466659163149961L;
+	private static final long serialVersionUID = 5233615429245784185L;
 
 	
 

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayMobileBeaconDeviceDeleteResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2437311338341895634L;
+	private static final long serialVersionUID = 4493433633371369631L;
 
 	/** 
 	 * 操作返回码

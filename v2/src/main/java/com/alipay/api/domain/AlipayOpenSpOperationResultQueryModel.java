@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOpenSpOperationResultQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7243221283946693437L;
+	private static final long serialVersionUID = 5443618992955434993L;
 
 	/**
 	 * 接入的产品编号。未传batch_no时必填，枚举如下：

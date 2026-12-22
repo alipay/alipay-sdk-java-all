@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ConsumerLoanRepayPlanQueryData extends AlipayObject {
 
-	private static final long serialVersionUID = 1722716624823391896L;
+	private static final long serialVersionUID = 4541656473949344786L;
 
 	/**
 	 * 还款计划信息

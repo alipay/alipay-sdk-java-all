@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.open.sp.nordermaterialsapply.materialsrecord.sync response.
  * 
  * @author auto create
- * @since 1.0, 2026-12-15 11:02:09
+ * @since 1.0, 2026-12-21 15:08:00
  */
 public class AlipayOpenSpNordermaterialsapplyMaterialsrecordSyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2231775916241527676L;
+	private static final long serialVersionUID = 7852316396615184795L;
 
 	/** 
 	 * 门店提报失败原因，仅当leads_status为REJECTED或FAILED时返回，其他状态为空

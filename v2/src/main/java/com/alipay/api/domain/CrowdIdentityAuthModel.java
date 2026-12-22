@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CrowdIdentityAuthModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2393936185474116528L;
+	private static final long serialVersionUID = 8825453173446412171L;
 
 	/**
 	 * isv人群认证方描述信息

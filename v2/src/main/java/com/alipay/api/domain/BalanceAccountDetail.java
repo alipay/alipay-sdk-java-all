@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BalanceAccountDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 2229566696629474471L;
+	private static final long serialVersionUID = 5336516182936681274L;
 
 	/**
 	 * acs余额，单位：元

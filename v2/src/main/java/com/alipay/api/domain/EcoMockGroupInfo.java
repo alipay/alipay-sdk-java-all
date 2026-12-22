@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class EcoMockGroupInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4314212572829246975L;
+	private static final long serialVersionUID = 3722779114336439318L;
 
 	/**
 	 * appId

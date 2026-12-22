@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class EcoContractInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7691586219356971648L;
+	private static final long serialVersionUID = 1145991493891438612L;
 
 	/**
 	 * 合约结束时间，时间戳格式，单位为毫秒

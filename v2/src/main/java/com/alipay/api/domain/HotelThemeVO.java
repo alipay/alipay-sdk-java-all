@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class HotelThemeVO extends AlipayObject {
 
-	private static final long serialVersionUID = 5377454662913798792L;
+	private static final long serialVersionUID = 7153139518551619635L;
 
 	/**
 	 * 背景颜色

@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 汇款信息查询
  *
  * @author auto create
- * @since 1.0, 2025-12-30 14:40:49
+ * @since 1.0, 2026-12-21 14:46:25
  */
 public class AlipayOverseasTransferQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1151589197289272525L;
+	private static final long serialVersionUID = 2126832863943247334L;
 
 	/**
 	 * 透传信息

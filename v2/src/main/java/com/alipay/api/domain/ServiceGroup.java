@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class ServiceGroup extends AlipayObject {
 
-	private static final long serialVersionUID = 4726392723352943226L;
+	private static final long serialVersionUID = 1876567438776315536L;
 
 	/**
 	 * 服务分组的id.目前只有首页底部服务

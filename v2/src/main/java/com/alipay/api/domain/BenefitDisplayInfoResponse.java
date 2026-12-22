@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BenefitDisplayInfoResponse extends AlipayObject {
 
-	private static final long serialVersionUID = 7666393593323255796L;
+	private static final long serialVersionUID = 2145513933138214223L;
 
 	/**
 	 * 虚拟奖品副标题

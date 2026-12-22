@@ -7,11 +7,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.open.mini.qrcode.unbind response.
  * 
  * @author auto create
- * @since 1.0, 2025-08-18 17:42:34
+ * @since 1.0, 2026-12-22 16:44:19
  */
 public class AlipayOpenMiniQrcodeUnbindResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4764519533231635937L;
+	private static final long serialVersionUID = 6866531795154461263L;
 
 	
 

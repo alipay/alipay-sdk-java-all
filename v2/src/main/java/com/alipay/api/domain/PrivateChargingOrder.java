@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PrivateChargingOrder extends AlipayObject {
 
-	private static final long serialVersionUID = 4787199169893878791L;
+	private static final long serialVersionUID = 8339856171927596454L;
 
 	/**
 	 * A相电流，单位A。含直流（输出）。

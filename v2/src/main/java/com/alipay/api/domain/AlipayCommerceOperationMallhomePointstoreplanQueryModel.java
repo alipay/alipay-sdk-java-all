@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayCommerceOperationMallhomePointstoreplanQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4854415597662752486L;
+	private static final long serialVersionUID = 3854943135692868211L;
 
 	/**
 	 * 可选，筛选授权商场交集内有待确认、已确认或已驳回状态的计划。

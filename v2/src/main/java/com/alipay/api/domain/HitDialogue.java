@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class HitDialogue extends AlipayObject {
 
-	private static final long serialVersionUID = 4247467618727328716L;
+	private static final long serialVersionUID = 5829398246587287199L;
 
 	/**
 	 * 命中结果高亮

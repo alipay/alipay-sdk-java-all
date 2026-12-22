@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class TransferCarData extends AlipayObject {
 
-	private static final long serialVersionUID = 8657582557768828267L;
+	private static final long serialVersionUID = 8666337875885643982L;
 
 	/**
 	 * acid值，车生活的 acid 值，需要传递车生活 acid

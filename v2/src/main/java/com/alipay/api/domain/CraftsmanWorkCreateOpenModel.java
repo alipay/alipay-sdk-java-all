@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CraftsmanWorkCreateOpenModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3413168896165993977L;
+	private static final long serialVersionUID = 7614772987926769514L;
 
 	/**
 	 * 视频资源必传，视频时长，单位(秒)

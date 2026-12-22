@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 社会风险明细
  *
  * @author auto create
- * @since 1.0, 2026-11-16 13:58:01
+ * @since 1.0, 2026-12-22 15:08:04
  */
 public class SocialRiskInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7817574831221215743L;
+	private static final long serialVersionUID = 8384879593249338746L;
 
 	/**
 	 * 是否涉案

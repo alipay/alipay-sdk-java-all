@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 铁路优惠活动实时标签介入
  *
  * @author auto create
- * @since 1.0, 2026-07-14 11:02:55
+ * @since 1.0, 2026-12-22 11:31:03
  */
 public class AlipayCommerceTransportRailwayMarketuvSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7696655655491483145L;
+	private static final long serialVersionUID = 5899798214588385489L;
 
 	/**
 	 * 支付宝活动 ID

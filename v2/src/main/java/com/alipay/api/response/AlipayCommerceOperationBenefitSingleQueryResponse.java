@@ -14,7 +14,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceOperationBenefitSingleQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8826365999188521425L;
+	private static final long serialVersionUID = 7871788352395365331L;
 
 	/** 
 	 * 支付宝内券活动对象

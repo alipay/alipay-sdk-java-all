@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayEbppInvoiceTitleBatchqueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7198474794666116467L;
+	private static final long serialVersionUID = 6675697296856231599L;
 
 	/**
 	 * 查询起始时间，精确到天（按开票日期查询）

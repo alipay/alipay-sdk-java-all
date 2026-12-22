@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RentInfoDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 8878199864266392811L;
+	private static final long serialVersionUID = 5843682844111382374L;
 
 	/**
 	 * 续租总期数，1-12的整数，包含边界值。度量单位：期

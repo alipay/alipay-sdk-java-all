@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * AI面试-查询面试状态与结果
  *
  * @author auto create
- * @since 1.0, 2026-11-16 13:58:01
+ * @since 1.0, 2026-12-22 15:08:04
  */
 public class AlipayCommerceCareerJobinterviewQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2382729875279178622L;
+	private static final long serialVersionUID = 3861784569266511763L;
 
 	/**
 	 * 身份证ID。

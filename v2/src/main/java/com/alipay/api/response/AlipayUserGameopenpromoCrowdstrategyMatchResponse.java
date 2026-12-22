@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayUserGameopenpromoCrowdstrategyMatchResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3728143588692881237L;
+	private static final long serialVersionUID = 2252377378977148316L;
 
 	/** 
 	 * true 表示命中了策略；false 表示没有命中策略

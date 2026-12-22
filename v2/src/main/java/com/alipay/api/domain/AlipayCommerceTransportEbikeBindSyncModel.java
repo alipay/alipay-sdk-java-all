@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayCommerceTransportEbikeBindSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1388429976973845671L;
+	private static final long serialVersionUID = 2323982443326657267L;
 
 	/**
 	 * 电动车品牌绑定状态列表

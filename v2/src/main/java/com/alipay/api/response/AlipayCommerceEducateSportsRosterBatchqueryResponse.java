@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceEducateSportsRosterBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1534454548417163177L;
+	private static final long serialVersionUID = 5623561159153678518L;
 
 	/** 
 	 * 花名册列表

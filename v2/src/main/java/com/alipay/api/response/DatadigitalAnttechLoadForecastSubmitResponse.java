@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class DatadigitalAnttechLoadForecastSubmitResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7335498142241912829L;
+	private static final long serialVersionUID = 3545745329569823923L;
 
 	
 

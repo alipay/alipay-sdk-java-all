@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayTradeSaasFundConfirmModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8267586911741124195L;
+	private static final long serialVersionUID = 1231665866584597486L;
 
 	/**
 	 * 资金确认动作。CONFIRM表示认款，REJECT表示拒绝待认款资金并全额退款；不传默认CONFIRM。REJECT仅需传fund_no，不应传order_no、trade_no或claim_amount。

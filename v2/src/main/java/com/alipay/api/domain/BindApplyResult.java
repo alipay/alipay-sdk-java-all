@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BindApplyResult extends AlipayObject {
 
-	private static final long serialVersionUID = 5398361423261266735L;
+	private static final long serialVersionUID = 7652148631199126459L;
 
 	/**
 	 * 设备申请绑定的当前状态（白名单不带卖进方案）

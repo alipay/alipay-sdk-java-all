@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceLogisticsZftTradeQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6215718699872884534L;
+	private static final long serialVersionUID = 1437625723812613453L;
 
 	/** 
 	 * 在未生成真实交易时，不返回，需要商户多次调用该接口或支付通知，获取最终的用户信息

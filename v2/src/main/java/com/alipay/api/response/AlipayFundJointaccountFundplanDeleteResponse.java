@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayFundJointaccountFundplanDeleteResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3169571971412842316L;
+	private static final long serialVersionUID = 2759683616934432955L;
 
 	
 

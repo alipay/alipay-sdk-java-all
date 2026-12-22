@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AgentChatInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1426397382947762442L;
+	private static final long serialVersionUID = 4178839162844945282L;
 
 	/**
 	 * 数据权限id(租户实例id)

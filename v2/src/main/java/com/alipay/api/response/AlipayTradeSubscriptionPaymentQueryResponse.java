@@ -16,7 +16,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayTradeSubscriptionPaymentQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3782773587429861672L;
+	private static final long serialVersionUID = 5762298263121212912L;
 
 	/** 
 	 * 筛选支付流水的截止时间

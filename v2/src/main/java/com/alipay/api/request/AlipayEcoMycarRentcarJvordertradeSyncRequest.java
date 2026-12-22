@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.eco.mycar.rentcar.jvordertrade.sync request
  * 
  * @author auto create
- * @since 1.0, 2026-12-10 15:15:03
+ * @since 1.0, 2026-12-21 16:33:03
  */
 public class AlipayEcoMycarRentcarJvordertradeSyncRequest implements AlipayRequest<AlipayEcoMycarRentcarJvordertradeSyncResponse> {
 

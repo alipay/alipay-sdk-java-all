@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AllocSignBizParam extends AlipayObject {
 
-	private static final long serialVersionUID = 2834849146635566274L;
+	private static final long serialVersionUID = 5236875123131499385L;
 
 	/**
 	 * 是否屏蔽签约页抽佣比例设置

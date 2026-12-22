@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.transport.taxi.tripinvoice.apply response.
  * 
  * @author auto create
- * @since 1.0, 2026-10-26 14:22:59
+ * @since 1.0, 2026-12-22 17:13:03
  */
 public class AlipayCommerceTransportTaxiTripinvoiceApplyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5415661482865753728L;
+	private static final long serialVersionUID = 5466968664539628243L;
 
 	/** 
 	 * 开票成功后回查开票申请返回的发票图片下载地址(展示用,不保证永久有效;回查未生成或失败时为空)

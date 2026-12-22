@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceTransportCarbonjusticeLowcarbonbehaviorQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7561451868811287327L;
+	private static final long serialVersionUID = 4627134292377269138L;
 
 	/** 
 	 * 碳权益查询结果列表

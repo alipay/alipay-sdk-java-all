@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenSpNordertagPositionBindResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6285586612166354939L;
+	private static final long serialVersionUID = 2659441227633938277L;
 
 	/** 
 	 * 绑定操作结果

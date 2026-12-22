@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AoiInfoDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 5184234226246556969L;
+	private static final long serialVersionUID = 6539397953233896222L;
 
 	/**
 	 * 生活圈名称

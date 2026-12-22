@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.commerce.medical.institution.export.query request
  * 
  * @author auto create
- * @since 1.0, 2025-05-13 20:02:26
+ * @since 1.0, 2026-12-21 11:18:30
  */
 public class AlipayCommerceMedicalInstitutionExportQueryRequest implements AlipayRequest<AlipayCommerceMedicalInstitutionExportQueryResponse> {
 

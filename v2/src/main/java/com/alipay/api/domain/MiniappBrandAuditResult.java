@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MiniappBrandAuditResult extends AlipayObject {
 
-	private static final long serialVersionUID = 5449487937487539149L;
+	private static final long serialVersionUID = 1314486454313725173L;
 
 	/**
 	 * 小程序提交品牌认证时的品牌id

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayInsSceneFlowcardRechargeNotifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4634978959178665394L;
+	private static final long serialVersionUID = 5446494634796921231L;
 
 	/**
 	 * 充值业务单号

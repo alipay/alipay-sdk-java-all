@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RentReletInfoDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 5819947973769583595L;
+	private static final long serialVersionUID = 2281388992715425872L;
 
 	/**
 	 * 原租赁交易组件订单号

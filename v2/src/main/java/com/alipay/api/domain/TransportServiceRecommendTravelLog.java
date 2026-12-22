@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class TransportServiceRecommendTravelLog extends AlipayObject {
 
-	private static final long serialVersionUID = 3364417943835423296L;
+	private static final long serialVersionUID = 1522818522716689258L;
 
 	/**
 	 * 乘车金额，单位元

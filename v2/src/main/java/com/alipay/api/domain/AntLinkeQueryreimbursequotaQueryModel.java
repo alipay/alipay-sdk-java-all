@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AntLinkeQueryreimbursequotaQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3395351789149973478L;
+	private static final long serialVersionUID = 8582546163347468776L;
 
 	/**
 	 * null

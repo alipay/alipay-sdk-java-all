@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOpenMiniCloudAossuggestQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3177679737341314221L;
+	private static final long serialVersionUID = 2359595763942461461L;
 
 	/**
 	 * 用户当前城市编码

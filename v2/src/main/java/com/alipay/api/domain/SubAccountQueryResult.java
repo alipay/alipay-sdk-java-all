@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SubAccountQueryResult extends AlipayObject {
 
-	private static final long serialVersionUID = 8647585911311636212L;
+	private static final long serialVersionUID = 6198229895828944747L;
 
 	/**
 	 * 我方银行财资主户

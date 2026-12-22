@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class MpcLogisticsOrderResult extends AlipayObject {
 
-	private static final long serialVersionUID = 7652377379496578127L;
+	private static final long serialVersionUID = 6234145849216523235L;
 
 	/**
 	 * 物流公司代码

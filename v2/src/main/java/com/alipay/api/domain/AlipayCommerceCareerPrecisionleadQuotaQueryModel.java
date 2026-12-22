@@ -10,7 +10,7 @@ import com.alipay.api.AlipayObject;
  */
 public class AlipayCommerceCareerPrecisionleadQuotaQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2895461224736879319L;
+	private static final long serialVersionUID = 8592566951722912286L;
 
 	
 

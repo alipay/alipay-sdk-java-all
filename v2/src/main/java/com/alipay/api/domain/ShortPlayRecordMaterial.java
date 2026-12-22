@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class ShortPlayRecordMaterial extends AlipayObject {
 
-	private static final long serialVersionUID = 1654725927628754435L;
+	private static final long serialVersionUID = 7256683898473163251L;
 
 	/**
 	 * 演员列表。

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class HKStockConnSymbolDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 8819936532584878343L;
+	private static final long serialVersionUID = 2354471627564499123L;
 
 	/**
 	 * 股票代码

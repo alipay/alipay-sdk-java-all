@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayDigitalmgmtDcmealMightydishcategoryInfoSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3433314777224798219L;
+	private static final long serialVersionUID = 3687411241527578781L;
 
 	/**
 	 * 菜品分类数组

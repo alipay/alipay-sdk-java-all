@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceEcRecyclinginvoiceCompanyclerkBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2583869853478223432L;
+	private static final long serialVersionUID = 6145588619265191598L;
 
 	/** 
 	 * 当前页实际数据条数

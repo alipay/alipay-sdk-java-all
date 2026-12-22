@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceMedicalQrcodeGetResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7628869283687818933L;
+	private static final long serialVersionUID = 4477367878293774156L;
 
 	/** 
 	 * 就诊人默认参保地映射后的地市编码

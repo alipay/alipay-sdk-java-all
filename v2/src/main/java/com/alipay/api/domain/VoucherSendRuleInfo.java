@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class VoucherSendRuleInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1544963292555518953L;
+	private static final long serialVersionUID = 3744592982665644729L;
 
 	/**
 	 * 棋盘人群编码，只有选定的人群可以发放该券

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayEbppIndustrySupervisionPayQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2725286479756826979L;
+	private static final long serialVersionUID = 2854625862627578982L;
 
 	/** 
 	 * 支付单金额，单位:分  示例: 100元则传入 "10000"

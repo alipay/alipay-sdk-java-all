@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayMerchantPayforprivilegePromotionplanQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6699559931253537834L;
+	private static final long serialVersionUID = 7153945425171488484L;
 
 	/**
 	 * 充值方案ID

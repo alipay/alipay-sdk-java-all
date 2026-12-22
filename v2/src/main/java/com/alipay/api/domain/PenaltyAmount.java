@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PenaltyAmount extends AlipayObject {
 
-	private static final long serialVersionUID = 7829167511935424892L;
+	private static final long serialVersionUID = 4285282699998479254L;
 
 	/**
 	 * 当前币种下的罚金金额

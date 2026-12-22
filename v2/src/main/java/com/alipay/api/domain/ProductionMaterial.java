@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 下单物料的生产资料信息
  *
  * @author auto create
- * @since 1.0, 2026-12-18 17:28:10
+ * @since 1.0, 2026-12-21 10:43:05
  */
 public class ProductionMaterial extends AlipayObject {
 
-	private static final long serialVersionUID = 1146968694197477832L;
+	private static final long serialVersionUID = 2162648116248793587L;
 
 	/**
 	 * 碰一下跳转页面链接

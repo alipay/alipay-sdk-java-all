@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceLifeserviceBankaccountApplyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4282245322757492323L;
+	private static final long serialVersionUID = 6688192794259765217L;
 
 	/** 
 	 * 商户展示二维码目标跳转的完整 URL

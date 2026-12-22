@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCloudCloudpromoAssistantPresetquestionConsultModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3479156718575248576L;
+	private static final long serialVersionUID = 2152562195317811617L;
 
 	/**
 	 * 询问时间

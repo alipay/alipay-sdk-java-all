@@ -16,7 +16,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenAppServicePromotemplateQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8639411318968146659L;
+	private static final long serialVersionUID = 5621213448368342437L;
 
 	/** 
 	 * 展台准入类目列表

@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayMerchantNetworkNodeCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6124476834555627827L;
+	private static final long serialVersionUID = 5286668655419156442L;
 
 	
 

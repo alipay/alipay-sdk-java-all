@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class UnfreezeExtendParams extends AlipayObject {
 
-	private static final long serialVersionUID = 1333423377811643992L;
+	private static final long serialVersionUID = 3745451136993945199L;
 
 	/**
 	 * 退出类型

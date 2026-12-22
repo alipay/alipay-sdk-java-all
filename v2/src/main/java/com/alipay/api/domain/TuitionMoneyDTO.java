@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class TuitionMoneyDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 8456564286788912998L;
+	private static final long serialVersionUID = 2744121598776774177L;
 
 	/**
 	 * 币种

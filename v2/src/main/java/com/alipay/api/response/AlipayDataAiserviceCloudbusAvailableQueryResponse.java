@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayDataAiserviceCloudbusAvailableQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2744663621322368359L;
+	private static final long serialVersionUID = 8845847721443542828L;
 
 	/** 
 	 * 城市可用时间和用户geohash可用额度

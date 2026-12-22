@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class NcoilopenAddressInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1525749738531321393L;
+	private static final long serialVersionUID = 5483989716223758428L;
 
 	/**
 	 * 城市编码，通用2025款行政区划编码，依据GB/T 2260标准

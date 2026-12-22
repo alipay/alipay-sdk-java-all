@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RateInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 2455569314371143276L;
+	private static final long serialVersionUID = 7558722635629114354L;
 
 	/**
 	 * 税率描述

@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * null
  *
  * @author auto create
- * @since 1.0, 2026-12-21 09:52:53
+ * @since 1.0, 2026-12-21 12:48:06
  */
 public class RedpacketGroupItem extends AlipayObject {
 
-	private static final long serialVersionUID = 1282187376951447456L;
+	private static final long serialVersionUID = 7273172438163128739L;
 
 	/**
 	 * 本规格申请的包数，取正整数。同一码组内，各规格的『每包张数 × 申请包数』之和不得超过 100000 张。码组只有一套规格且每包 100 张时，最多可申请 1000 包

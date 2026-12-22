@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayFundCouponWufuCostassetsQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1433924437545116155L;
+	private static final long serialVersionUID = 4693324279567496852L;
 
 	/** 
 	 * 当前是否可消耗福卡

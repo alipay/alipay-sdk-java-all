@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceRecycleAuthConfirmModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5739477112155145943L;
+	private static final long serialVersionUID = 2886727378572391774L;
 
 	/**
 	 * 用户的支付宝登陆号，可以是手机或邮箱

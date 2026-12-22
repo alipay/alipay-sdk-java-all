@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class EpInvestDataInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 3196228675316155548L;
+	private static final long serialVersionUID = 3588998282769546147L;
 
 	/**
 	 * 企业对外投资明细列表

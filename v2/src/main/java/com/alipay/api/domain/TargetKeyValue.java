@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class TargetKeyValue extends AlipayObject {
 
-	private static final long serialVersionUID = 3168218918719765953L;
+	private static final long serialVersionUID = 5461928674657751322L;
 
 	/**
 	 * 目标点属性key，如图层类型编号属性key

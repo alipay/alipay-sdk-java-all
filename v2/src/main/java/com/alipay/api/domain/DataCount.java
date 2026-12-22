@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DataCount extends AlipayObject {
 
-	private static final long serialVersionUID = 6425345676315914946L;
+	private static final long serialVersionUID = 5579879193662536447L;
 
 	/**
 	 * 高亮文本

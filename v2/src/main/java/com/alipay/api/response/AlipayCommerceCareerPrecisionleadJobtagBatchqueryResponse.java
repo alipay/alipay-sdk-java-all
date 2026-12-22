@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceCareerPrecisionleadJobtagBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3835494284788894533L;
+	private static final long serialVersionUID = 1473211576173637462L;
 
 	/** 
 	 * 按批次号查询时返回批次操作类型。TAG 表示打标，UNTAG 表示去标。

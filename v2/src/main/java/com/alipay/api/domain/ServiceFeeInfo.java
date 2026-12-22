@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ServiceFeeInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 8618157296346532512L;
+	private static final long serialVersionUID = 4691244889139438366L;
 
 	/**
 	 * 服务费金额

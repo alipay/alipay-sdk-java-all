@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class FdsPayFundItemDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 1227863977374527288L;
+	private static final long serialVersionUID = 4547944886173276747L;
 
 	/**
 	 * 金额

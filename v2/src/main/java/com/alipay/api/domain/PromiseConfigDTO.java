@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PromiseConfigDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 8527513989688329549L;
+	private static final long serialVersionUID = 4322674973752198954L;
 
 	/**
 	 * 商户客服电话，为必填字段，需为合法电话号码。

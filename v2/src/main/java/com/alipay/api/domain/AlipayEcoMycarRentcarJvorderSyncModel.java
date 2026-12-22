@@ -9,17 +9,23 @@ import com.alipay.api.internal.mapping.ApiField;
  * 支付宝租车JV租车订单同步
  *
  * @author auto create
- * @since 1.0, 2026-08-14 14:42:58
+ * @since 1.0, 2026-12-21 16:31:32
  */
 public class AlipayEcoMycarRentcarJvorderSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7174833462253371357L;
+	private static final long serialVersionUID = 6526287635757463471L;
 
 	/**
 	 * 实际取车时间，即为完单时间
 	 */
 	@ApiField("actual_pick_up_time")
 	private Date actualPickUpTime;
+
+	/**
+	 * 订单归属应用ID
+	 */
+	@ApiField("belong_app_id")
+	private String belongAppId;
 
 	/**
 	 * 订单优惠总金额，单位分。
@@ -171,6 +177,13 @@ CREATED—>WAIT_ISV_SUBMIT—>CONFIRMING—>WAIT_PICK_UP—>PICKED_UP—>COMPLET
 	}
 	public void setActualPickUpTime(Date actualPickUpTime) {
 		this.actualPickUpTime = actualPickUpTime;
+	}
+
+	public String getBelongAppId() {
+		return this.belongAppId;
+	}
+	public void setBelongAppId(String belongAppId) {
+		this.belongAppId = belongAppId;
 	}
 
 	public Long getDiscountAmount() {

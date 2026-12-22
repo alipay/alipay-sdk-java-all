@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class WorldTicketType extends AlipayObject {
 
-	private static final long serialVersionUID = 2176571433842432612L;
+	private static final long serialVersionUID = 8418442628296263912L;
 
 	/**
 	 * 票种代码

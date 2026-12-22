@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class IdeployForecastData extends AlipayObject {
 
-	private static final long serialVersionUID = 2772714831213426965L;
+	private static final long serialVersionUID = 5691841767516619285L;
 
 	/**
 	 * 业务线类型

@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayFinanceQuotationProtocolAuthorizeUnsubscribeModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6235361926571949685L;
+	private static final long serialVersionUID = 8526764271936654696L;
 
 	/**
 	 * 蚂蚁统一会员ID

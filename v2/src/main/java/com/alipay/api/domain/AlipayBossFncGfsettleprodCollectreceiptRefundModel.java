@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayBossFncGfsettleprodCollectreceiptRefundModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4631163518398372978L;
+	private static final long serialVersionUID = 1623238595681722171L;
 
 	/**
 	 * 收款单退款申请请求

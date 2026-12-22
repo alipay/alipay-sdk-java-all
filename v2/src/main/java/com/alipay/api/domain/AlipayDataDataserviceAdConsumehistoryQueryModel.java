@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayDataDataserviceAdConsumehistoryQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4453112825158275722L;
+	private static final long serialVersionUID = 2618958797255125312L;
 
 	/**
 	 * 登录用户支付宝统一ID,2088开头字符串。登录校验和可反查出user_id。

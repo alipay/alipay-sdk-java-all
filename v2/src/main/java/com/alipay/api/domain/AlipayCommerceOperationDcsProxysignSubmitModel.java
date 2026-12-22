@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceOperationDcsProxysignSubmitModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7593737424377989593L;
+	private static final long serialVersionUID = 3879449571626634568L;
 
 	/**
 	 * 门店所在位置纬度，小数点后最多保留6位

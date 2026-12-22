@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class NCardAdvertiseTask extends AlipayObject {
 
-	private static final long serialVersionUID = 5239429313843777527L;
+	private static final long serialVersionUID = 1558837889915874556L;
 
 	/**
 	 * 广告媒体类型

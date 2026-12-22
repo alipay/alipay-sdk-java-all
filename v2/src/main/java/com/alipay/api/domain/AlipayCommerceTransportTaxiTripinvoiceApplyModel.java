@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 出租车对外开票申请
  *
  * @author auto create
- * @since 1.0, 2026-10-26 14:22:59
+ * @since 1.0, 2026-12-22 17:13:03
  */
 public class AlipayCommerceTransportTaxiTripinvoiceApplyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4689425354182166859L;
+	private static final long serialVersionUID = 5666458185586915229L;
 
 	/**
 	 * 购买方地址

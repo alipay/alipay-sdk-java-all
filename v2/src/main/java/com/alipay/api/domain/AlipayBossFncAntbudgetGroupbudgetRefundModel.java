@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayBossFncAntbudgetGroupbudgetRefundModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8578855982818819479L;
+	private static final long serialVersionUID = 8439748246482653364L;
 
 	/**
 	 * 批次id，作为幂等id

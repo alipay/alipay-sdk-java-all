@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MarketTargetConfigurationActionProperty extends AlipayObject {
 
-	private static final long serialVersionUID = 2232831672542812167L;
+	private static final long serialVersionUID = 5441358356544542428L;
 
 	/**
 	 * 营销目标配置类别

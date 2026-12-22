@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ReduceToAmtDstCampPrizeModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2592924562497595985L;
+	private static final long serialVersionUID = 5421954592684148317L;
 
 	/**
 	 * 优惠后价格

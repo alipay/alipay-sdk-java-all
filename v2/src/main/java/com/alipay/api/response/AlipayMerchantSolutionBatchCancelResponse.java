@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayMerchantSolutionBatchCancelResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3733327913517869414L;
+	private static final long serialVersionUID = 4358423788151464241L;
 
 	/** 
 	 * 退出成功后，在支付宝侧生成的批次号

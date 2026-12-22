@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class EndowmentOrder extends AlipayObject {
 
-	private static final long serialVersionUID = 8151943432447814611L;
+	private static final long serialVersionUID = 3685496474219469813L;
 
 	/**
 	 * apply_amount：申购金额，以分为单位

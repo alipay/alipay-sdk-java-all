@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceLogisticsFreightflowSubaccountDeleteModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4114679363434328997L;
+	private static final long serialVersionUID = 3247942412546761433L;
 
 	/**
 	 * 物流公司编码

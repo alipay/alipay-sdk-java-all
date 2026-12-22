@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SelfItemOrderBillDetailResponse extends AlipayObject {
 
-	private static final long serialVersionUID = 8127783878193971573L;
+	private static final long serialVersionUID = 8185541155966487936L;
 
 	/**
 	 * 订单凭证号

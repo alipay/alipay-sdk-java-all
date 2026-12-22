@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class KoubeiCateringOrderPayCancelModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7648895111737858678L;
+	private static final long serialVersionUID = 6596943977688379777L;
 
 	/**
 	 * 外部支付订单号,唯一标识本次支付的requestID

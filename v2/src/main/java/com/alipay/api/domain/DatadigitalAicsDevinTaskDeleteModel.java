@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DatadigitalAicsDevinTaskDeleteModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2587336131943926675L;
+	private static final long serialVersionUID = 7878689642993813766L;
 
 	/**
 	 * 任务code

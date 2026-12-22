@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class HelloBikeVoucherInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7433374613875843195L;
+	private static final long serialVersionUID = 3857834735886752424L;
 
 	/**
 	 * 奖品id

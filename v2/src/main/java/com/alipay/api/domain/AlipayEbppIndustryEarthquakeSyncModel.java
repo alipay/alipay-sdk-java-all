@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayEbppIndustryEarthquakeSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7624215261384266885L;
+	private static final long serialVersionUID = 6738473192857937792L;
 
 	/**
 	 * 六位adcode

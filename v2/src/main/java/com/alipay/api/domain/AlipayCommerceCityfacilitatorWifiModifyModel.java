@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayCommerceCityfacilitatorWifiModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4541332694182882715L;
+	private static final long serialVersionUID = 8816632532241132398L;
 
 	/**
 	 * null

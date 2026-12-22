@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class Compliance extends AlipayObject {
 
-	private static final long serialVersionUID = 4383441915837821355L;
+	private static final long serialVersionUID = 7243978239927562684L;
 
 	/**
 	 * 检查结果，枚举参考 com.alipay.igtransferprod.common.service.facade.enums.ComplianceCheckStatus

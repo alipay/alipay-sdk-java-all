@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RentMobileLeads extends AlipayObject {
 
-	private static final long serialVersionUID = 8797696385352223269L;
+	private static final long serialVersionUID = 8445786748223428347L;
 
 	/**
 	 * 通话的时间长度

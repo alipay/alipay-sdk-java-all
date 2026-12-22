@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOpenOauthTokenRevokeModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4742251743518525221L;
+	private static final long serialVersionUID = 2569513321954359225L;
 
 	/**
 	 * 访问令牌。通过该访问令牌调用支付宝开放平台

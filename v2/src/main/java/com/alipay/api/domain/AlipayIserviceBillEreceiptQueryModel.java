@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayIserviceBillEreceiptQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8533794646647839531L;
+	private static final long serialVersionUID = 1323421235946831375L;
 
 	/**
 	 * 回单文件ID。由申请电子章回单接口返回。

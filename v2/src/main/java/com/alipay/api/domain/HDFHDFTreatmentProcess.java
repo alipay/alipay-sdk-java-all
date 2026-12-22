@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class HDFHDFTreatmentProcess extends AlipayObject {
 
-	private static final long serialVersionUID = 5389661482214759132L;
+	private static final long serialVersionUID = 5764194215145829933L;
 
 	/**
 	 * 诊疗经过

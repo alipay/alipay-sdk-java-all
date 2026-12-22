@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class ZmepBiddingDataInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 3167271821223628728L;
+	private static final long serialVersionUID = 5852227858937979424L;
 
 	/**
 	 * 企业工商招投标信息列表

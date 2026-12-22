@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCloudCloudrunStaticsiteErrorpageModifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4842151226544321971L;
+	private static final long serialVersionUID = 1887597236656394773L;
 
 	/** 
 	 * 需要修改错误页面的域名列表

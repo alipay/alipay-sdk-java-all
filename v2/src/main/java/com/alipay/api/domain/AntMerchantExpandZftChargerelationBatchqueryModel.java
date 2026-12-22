@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AntMerchantExpandZftChargerelationBatchqueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5836141973721996437L;
+	private static final long serialVersionUID = 1547631984587646865L;
 
 	/**
 	 * 查询维度，默认dimension=PRIMARY;

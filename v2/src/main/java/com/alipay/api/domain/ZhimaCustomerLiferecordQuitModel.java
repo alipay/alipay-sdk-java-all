@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class ZhimaCustomerLiferecordQuitModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2456958846748763621L;
+	private static final long serialVersionUID = 1846248945943191221L;
 
 	/**
 	 * 操作枚举

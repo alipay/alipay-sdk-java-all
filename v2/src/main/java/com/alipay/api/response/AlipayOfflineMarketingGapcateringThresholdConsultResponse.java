@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOfflineMarketingGapcateringThresholdConsultResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4619771693687337262L;
+	private static final long serialVersionUID = 8344435387528949957L;
 
 	/** 
 	 * 券金额，单位：元

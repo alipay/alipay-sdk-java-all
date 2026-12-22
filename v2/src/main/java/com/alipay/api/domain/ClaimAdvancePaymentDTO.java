@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ClaimAdvancePaymentDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 4426711354214693658L;
+	private static final long serialVersionUID = 6582246542773777266L;
 
 	/**
 	 * 赔案号

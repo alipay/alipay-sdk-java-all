@@ -11,7 +11,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.user.agreement.modify request
  * 
  * @author auto create
- * @since 1.0, 2026-12-11 16:53:03
+ * @since 1.0, 2026-12-22 11:43:05
  */
 public class AlipayUserAgreementModifyRequest implements AlipayRequest<AlipayUserAgreementModifyResponse> {
 

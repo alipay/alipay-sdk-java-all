@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayDigitalmgmtTreasuryPaymentCancelResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7885672597937911239L;
+	private static final long serialVersionUID = 3721992413376864787L;
 
 	/** 
 	 * 付款撤销是否成功 true=成功 false=失败

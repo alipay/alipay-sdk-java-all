@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class RentPromoInfoVO extends AlipayObject {
 
-	private static final long serialVersionUID = 5372496275439486919L;
+	private static final long serialVersionUID = 5848184159341491999L;
 
 	/**
 	 * 商家优惠详情

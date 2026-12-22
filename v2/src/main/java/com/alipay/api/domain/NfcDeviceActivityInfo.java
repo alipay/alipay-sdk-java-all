@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class NfcDeviceActivityInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 5861278574518279437L;
+	private static final long serialVersionUID = 8589128726295559173L;
 
 	/**
 	 * 设备ID

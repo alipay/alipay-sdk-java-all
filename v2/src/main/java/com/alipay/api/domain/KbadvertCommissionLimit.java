@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class KbadvertCommissionLimit extends AlipayObject {
 
-	private static final long serialVersionUID = 5466655653717998728L;
+	private static final long serialVersionUID = 5554248648594224171L;
 
 	/**
 	 * 推广者类型

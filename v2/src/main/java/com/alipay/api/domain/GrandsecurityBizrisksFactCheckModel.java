@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class GrandsecurityBizrisksFactCheckModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7285594911446595211L;
+	private static final long serialVersionUID = 1521513954446747632L;
 
 	/**
 	 * 用户输入的谣言/疑问文本，必填，最大 5000 字符

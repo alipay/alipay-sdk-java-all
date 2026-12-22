@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ContractOrderSendLogDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 5351748222766911817L;
+	private static final long serialVersionUID = 1589754793742582417L;
 
 	/**
 	 * 附件，逗号分隔的ResourceId

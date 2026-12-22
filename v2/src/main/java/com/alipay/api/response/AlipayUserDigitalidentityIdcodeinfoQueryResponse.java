@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayUserDigitalidentityIdcodeinfoQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5322341868295643848L;
+	private static final long serialVersionUID = 2271596788354654181L;
 
 	/** 
 	 * 用数据提供机构RSA加密后的AES秘钥，加密后进行了Base64编码。机构的公钥请接入时商户与机构线下对接，加解密签名验签工具请接入时与支付宝端本开放能力技术负责人对接获取。当user_data不为空时必填

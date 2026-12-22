@@ -9,11 +9,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 退款单对象
  *
  * @author auto create
- * @since 1.0, 2026-09-22 16:09:05
+ * @since 1.0, 2026-12-22 14:50:45
  */
 public class EbppRefundInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 5869344463835463743L;
+	private static final long serialVersionUID = 6646727215346456127L;
 
 	/**
 	 * 描述业务的归属类

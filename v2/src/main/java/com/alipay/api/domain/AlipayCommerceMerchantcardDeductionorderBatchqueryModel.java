@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceMerchantcardDeductionorderBatchqueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8643384985468851584L;
+	private static final long serialVersionUID = 6313679716841496395L;
 
 	/**
 	 * 售卖订单id

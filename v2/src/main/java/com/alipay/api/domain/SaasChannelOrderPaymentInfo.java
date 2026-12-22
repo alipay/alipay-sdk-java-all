@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SaasChannelOrderPaymentInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 3897891895313588382L;
+	private static final long serialVersionUID = 4366721471576244749L;
 
 	/**
 	 * 买家实际支付金额，人民币元字符串，最多两位小数。本期必须等于原订单总金额。

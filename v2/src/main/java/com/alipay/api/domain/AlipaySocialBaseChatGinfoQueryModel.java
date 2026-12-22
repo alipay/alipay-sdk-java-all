@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipaySocialBaseChatGinfoQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3413897821632322254L;
+	private static final long serialVersionUID = 4351561789165926938L;
 
 	/**
 	 * 群id

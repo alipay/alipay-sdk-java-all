@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CarbonTranDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 8366987219957666943L;
+	private static final long serialVersionUID = 5312313821475467695L;
 
 	/**
 	 * 绿色场景类型

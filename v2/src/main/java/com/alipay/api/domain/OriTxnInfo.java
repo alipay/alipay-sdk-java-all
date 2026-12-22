@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class OriTxnInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4687335324688193366L;
+	private static final long serialVersionUID = 3429255332637793333L;
 
 	/**
 	 * 原始交易描述分类。

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ZhimaCreditEpCreditloanOverdueresultNotifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2894521589231559673L;
+	private static final long serialVersionUID = 3423271436618942293L;
 
 	/**
 	 * 金融产品code码，接口提供方分配

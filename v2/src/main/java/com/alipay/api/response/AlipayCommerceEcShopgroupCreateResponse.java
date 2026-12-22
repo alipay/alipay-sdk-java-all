@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceEcShopgroupCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7327446661394175949L;
+	private static final long serialVersionUID = 7559131687625264572L;
 
 	/** 
 	 * 门店组包含的门店数量

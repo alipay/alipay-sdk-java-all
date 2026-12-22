@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PortraitValue extends AlipayObject {
 
-	private static final long serialVersionUID = 8356868243936833371L;
+	private static final long serialVersionUID = 4158686727593766628L;
 
 	/**
 	 * 棋盘人群画像值对应的数量

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MongoTaskHistory extends AlipayObject {
 
-	private static final long serialVersionUID = 4471758543961499324L;
+	private static final long serialVersionUID = 5642259684526642152L;
 
 	/**
 	 * 任务执行进度

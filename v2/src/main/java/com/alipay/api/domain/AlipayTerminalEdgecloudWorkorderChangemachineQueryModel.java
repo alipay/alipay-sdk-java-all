@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayTerminalEdgecloudWorkorderChangemachineQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5376552266652468922L;
+	private static final long serialVersionUID = 6896823179729823316L;
 
 	/**
 	 * 设备系列列表，用于查询指定的设备系列

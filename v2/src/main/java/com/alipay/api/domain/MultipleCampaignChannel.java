@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MultipleCampaignChannel extends AlipayObject {
 
-	private static final long serialVersionUID = 4315688875255283285L;
+	private static final long serialVersionUID = 7724143135299357528L;
 
 	/**
 	 * 优惠渠道描述优惠来源信息

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayInsAutoAutoinsprodPolicyApplyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7562979438775734344L;
+	private static final long serialVersionUID = 6618322498549458147L;
 
 	/**
 	 * 出单的坐席的工号，新电焊模式必填

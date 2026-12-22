@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class EsStoreAuditOpenResult extends AlipayObject {
 
-	private static final long serialVersionUID = 2417383852422823566L;
+	private static final long serialVersionUID = 3811271354466528919L;
 
 	/**
 	 * 直付通申请单ID(标准进件返回)

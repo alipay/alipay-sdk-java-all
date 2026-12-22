@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class RechargeOrderTuitionDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 2222731125165367432L;
+	private static final long serialVersionUID = 3882579277232489721L;
 
 	/**
 	 * 订单创建时间

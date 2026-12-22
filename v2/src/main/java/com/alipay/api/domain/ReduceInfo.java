@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ReduceInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 2592846174442516259L;
+	private static final long serialVersionUID = 8669732111629796359L;
 
 	/**
 	 * 门店品牌名称

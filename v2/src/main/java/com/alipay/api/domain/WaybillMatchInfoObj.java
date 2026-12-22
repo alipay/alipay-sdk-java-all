@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class WaybillMatchInfoObj extends AlipayObject {
 
-	private static final long serialVersionUID = 3677422397648821335L;
+	private static final long serialVersionUID = 8433423227451672837L;
 
 	/**
 	 * 物流公司编码

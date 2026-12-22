@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PointCard extends AlipayObject {
 
-	private static final long serialVersionUID = 4183385184349746998L;
+	private static final long serialVersionUID = 3266279489811379817L;
 
 	/**
 	 * 工具的描述

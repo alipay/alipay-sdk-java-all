@@ -12,7 +12,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class TradePrecreateConfirmTradeMerchantInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4358265169426278366L;
+	private static final long serialVersionUID = 4516376275549595115L;
 
 	/**
 	 * 商户所在的城市编码

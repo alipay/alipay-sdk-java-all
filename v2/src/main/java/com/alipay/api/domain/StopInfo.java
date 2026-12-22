@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class StopInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6274385839288691144L;
+	private static final long serialVersionUID = 8181761389896235788L;
 
 	/**
 	 * 经停机场三字码

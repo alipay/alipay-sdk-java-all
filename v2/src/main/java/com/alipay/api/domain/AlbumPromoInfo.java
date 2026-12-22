@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlbumPromoInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1496543759287169172L;
+	private static final long serialVersionUID = 4166493826195894823L;
 
 	/**
 	 * 营销活动折扣价（即到手价），单位元

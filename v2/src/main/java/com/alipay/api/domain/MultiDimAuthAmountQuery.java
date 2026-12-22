@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class MultiDimAuthAmountQuery extends AlipayObject {
 
-	private static final long serialVersionUID = 8187542872325349179L;
+	private static final long serialVersionUID = 7519755652943991478L;
 
 	/**
 	 * 具体的查询的场景信息，如特付查询场景

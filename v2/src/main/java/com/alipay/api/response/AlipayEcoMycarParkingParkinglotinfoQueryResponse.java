@@ -17,7 +17,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayEcoMycarParkingParkinglotinfoQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5492325867623281613L;
+	private static final long serialVersionUID = 1226864982886516564L;
 
 	/** 
 	 * 地区编码

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenMiniMorphoTokenCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5244842639497421852L;
+	private static final long serialVersionUID = 1318598471937627894L;
 
 	/** 
 	 * 闪蝶 SDK Token

@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BrandTrademarkInfoOpenApi extends AlipayObject {
 
-	private static final long serialVersionUID = 2263651288436357952L;
+	private static final long serialVersionUID = 3537859649994179966L;
 
 	/**
 	 * 商标注册地址

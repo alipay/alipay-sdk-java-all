@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayDigitalopUcdpApeprojectCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5298445828489211887L;
+	private static final long serialVersionUID = 3714898754793685162L;
 
 	/** 
 	 * 新创建的projectID

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MybankEcnyWalletBindroleModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4492128324225875532L;
+	private static final long serialVersionUID = 7768965112565812466L;
 
 	/**
 	 * 绑定场景

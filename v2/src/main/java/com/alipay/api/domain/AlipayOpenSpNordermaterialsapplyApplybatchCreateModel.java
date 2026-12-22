@@ -10,7 +10,7 @@ import com.alipay.api.AlipayObject;
  */
 public class AlipayOpenSpNordermaterialsapplyApplybatchCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2348413325756155459L;
+	private static final long serialVersionUID = 3234836651292988818L;
 
 	
 

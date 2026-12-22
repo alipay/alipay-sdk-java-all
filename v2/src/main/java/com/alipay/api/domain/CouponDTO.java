@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CouponDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 7578858514851872397L;
+	private static final long serialVersionUID = 8836656399347377682L;
 
 	/**
 	 * 优惠券ID

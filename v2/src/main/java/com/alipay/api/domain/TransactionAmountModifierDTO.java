@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class TransactionAmountModifierDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 1643145811997613233L;
+	private static final long serialVersionUID = 8678287512925674399L;
 
 	/**
 	 * 金额

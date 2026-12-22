@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ChargeRateDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 5266242991389495984L;
+	private static final long serialVersionUID = 3651182656585583772L;
 
 	/**
 	 * 业务类型

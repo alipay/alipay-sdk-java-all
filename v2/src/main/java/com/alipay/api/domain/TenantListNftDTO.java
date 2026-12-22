@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class TenantListNftDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 4513127695677769141L;
+	private static final long serialVersionUID = 3174984476249736297L;
 
 	/**
 	 * 藏品上架金额(单位：分)

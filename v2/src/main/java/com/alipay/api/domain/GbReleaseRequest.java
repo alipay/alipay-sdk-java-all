@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class GbReleaseRequest extends AlipayObject {
 
-	private static final long serialVersionUID = 2186343284884524296L;
+	private static final long serialVersionUID = 8131914633441571451L;
 
 	/**
 	 * 释放金额

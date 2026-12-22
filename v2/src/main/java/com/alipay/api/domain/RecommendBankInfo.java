@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RecommendBankInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1789893648998422878L;
+	private static final long serialVersionUID = 6528533429518429159L;
 
 	/**
 	 * 银行跳转的安卓的包名

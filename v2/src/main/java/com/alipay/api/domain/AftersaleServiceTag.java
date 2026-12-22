@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AftersaleServiceTag extends AlipayObject {
 
-	private static final long serialVersionUID = 7653642359715864733L;
+	private static final long serialVersionUID = 5712912128553964694L;
 
 	/**
 	 * 服务标签的编码

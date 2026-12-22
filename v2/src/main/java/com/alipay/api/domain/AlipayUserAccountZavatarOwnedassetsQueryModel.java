@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayUserAccountZavatarOwnedassetsQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6234575262417363584L;
+	private static final long serialVersionUID = 3643235282778512489L;
 
 	/**
 	 * 场景信息

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class MybankCreditSupplychainPrepaymentCancelResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1751597531926633736L;
+	private static final long serialVersionUID = 7234239885468535291L;
 
 	/** 
 	 * 受理事件单编号

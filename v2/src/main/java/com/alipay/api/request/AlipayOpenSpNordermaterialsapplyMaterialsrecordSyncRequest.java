@@ -11,7 +11,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.open.sp.nordermaterialsapply.materialsrecord.sync request
  * 
  * @author auto create
- * @since 1.0, 2026-12-15 11:02:09
+ * @since 1.0, 2026-12-21 15:08:00
  */
 public class AlipayOpenSpNordermaterialsapplyMaterialsrecordSyncRequest implements AlipayRequest<AlipayOpenSpNordermaterialsapplyMaterialsrecordSyncResponse> {
 

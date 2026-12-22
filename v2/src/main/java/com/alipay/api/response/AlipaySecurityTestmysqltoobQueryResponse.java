@@ -14,7 +14,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipaySecurityTestmysqltoobQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6592774553416873191L;
+	private static final long serialVersionUID = 5843565857671553774L;
 
 	/** 
 	 * 11

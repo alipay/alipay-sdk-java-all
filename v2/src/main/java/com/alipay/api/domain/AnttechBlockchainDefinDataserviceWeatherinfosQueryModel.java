@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AnttechBlockchainDefinDataserviceWeatherinfosQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8793296396292356326L;
+	private static final long serialVersionUID = 3764982648693111389L;
 
 	/**
 	 * 纬度

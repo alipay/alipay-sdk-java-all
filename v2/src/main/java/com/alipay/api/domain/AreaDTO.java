@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AreaDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 7262538231251159412L;
+	private static final long serialVersionUID = 5723988655315459415L;
 
 	/**
 	 * 区域code

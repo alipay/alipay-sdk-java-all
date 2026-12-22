@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class CustomerGuideModify extends AlipayObject {
 
-	private static final long serialVersionUID = 2623173718287249473L;
+	private static final long serialVersionUID = 4144795877922988535L;
 
 	/**
 	 * 券可用的小程序 appId，卡包详情页可跳转到该 appId。

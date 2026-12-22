@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ZhimaCustomerPointRefundModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8187253254612495885L;
+	private static final long serialVersionUID = 3486342718955263973L;
 
 	/**
 	 * 业务类型，由芝麻方面分配

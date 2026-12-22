@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 删除已联普遍二维码
  *
  * @author auto create
- * @since 1.0, 2025-08-18 17:27:08
+ * @since 1.0, 2026-12-22 16:44:19
  */
 public class AlipayOpenMiniQrcodeUnbindModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8422269282539434766L;
+	private static final long serialVersionUID = 6326833739914687471L;
 
 	/**
 	 * 路由规则组，用于唯一标记一条路由规则。调用 <a href="https://opendocs.alipay.com/apis/00rkye" target="_blank">关联普通二维码</a> 接口关联普通二维码后的返回值。

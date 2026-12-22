@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOpenMiniAutocheckTaskTriggerModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7185367134564871757L;
+	private static final long serialVersionUID = 7848873182914746189L;
 
 	/**
 	 * 用例ID

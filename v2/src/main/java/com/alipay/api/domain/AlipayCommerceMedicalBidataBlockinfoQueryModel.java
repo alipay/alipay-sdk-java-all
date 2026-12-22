@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceMedicalBidataBlockinfoQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8644218571879536955L;
+	private static final long serialVersionUID = 6641524548929399963L;
 
 	/**
 	 * 驾驶舱上不同区域的类型:可选类型如下：

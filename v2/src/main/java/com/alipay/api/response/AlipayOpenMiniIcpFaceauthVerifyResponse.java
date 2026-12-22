@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenMiniIcpFaceauthVerifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2558173213775562565L;
+	private static final long serialVersionUID = 3655714816144352321L;
 
 	/** 
 	 * 人脸核验的凭证

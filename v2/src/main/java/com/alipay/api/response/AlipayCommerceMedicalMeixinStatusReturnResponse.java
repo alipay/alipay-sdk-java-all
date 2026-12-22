@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceMedicalMeixinStatusReturnResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6559539223994494824L;
+	private static final long serialVersionUID = 8441739187558376738L;
 
 	
 

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEbppEbppTransferShakecodeCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7283681652318941471L;
+	private static final long serialVersionUID = 6461239683137487712L;
 
 	/**
 	 * 绑定值

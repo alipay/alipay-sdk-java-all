@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ValuationInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6761144163452946315L;
+	private static final long serialVersionUID = 1567224365452945991L;
 
 	/**
 	 * 车辆估值金额，单位元

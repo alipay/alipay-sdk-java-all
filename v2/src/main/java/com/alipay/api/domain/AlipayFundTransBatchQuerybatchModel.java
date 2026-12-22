@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayFundTransBatchQuerybatchModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3297687521828947482L;
+	private static final long serialVersionUID = 5256754316796768894L;
 
 	/**
 	 * 批次编号，创建批次时返回的批次编号

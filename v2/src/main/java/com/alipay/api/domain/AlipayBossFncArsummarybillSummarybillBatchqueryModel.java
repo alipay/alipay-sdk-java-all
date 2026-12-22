@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayBossFncArsummarybillSummarybillBatchqueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3765469741946188561L;
+	private static final long serialVersionUID = 6524846392773914176L;
 
 	/**
 	 * 账单查询请求

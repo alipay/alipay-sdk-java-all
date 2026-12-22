@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipaySecurityProdAfsrcWhitehatinfoQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4696333968485533868L;
+	private static final long serialVersionUID = 7519346983413463178L;
 
 	/**
 	 * HavanaId(淘宝uid)

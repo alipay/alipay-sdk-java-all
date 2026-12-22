@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOfflineProviderIndflowSupplyConsultResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6843537919163314752L;
+	private static final long serialVersionUID = 3679513564276136595L;
 
 	/** 
 	 * 展位ID

@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AnttechOceanbaseObglobalIntertradepayresultQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8722935773759632278L;
+	private static final long serialVersionUID = 5861361742691811696L;
 
 	/** 
 	 * 查询成功时返回的一条已结清原明细快照，包含明细金额、币种及关联发票。

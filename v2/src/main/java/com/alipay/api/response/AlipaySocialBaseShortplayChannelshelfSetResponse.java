@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipaySocialBaseShortplayChannelshelfSetResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1723576691932689197L;
+	private static final long serialVersionUID = 6118856694226678553L;
 
 	/** 
 	 * 短剧唯一标识（剧库ID，即 LCC ID）

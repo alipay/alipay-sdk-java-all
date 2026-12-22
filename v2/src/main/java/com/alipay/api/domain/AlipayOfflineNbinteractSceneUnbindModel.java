@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOfflineNbinteractSceneUnbindModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3271371487764191399L;
+	private static final long serialVersionUID = 8846826416684716637L;
 
 	/**
 	 * 碰一下互动跳转链接所属类型,从枚举中选择

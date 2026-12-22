@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ZXBBotChatResult extends AlipayObject {
 
-	private static final long serialVersionUID = 8153839156667828497L;
+	private static final long serialVersionUID = 7234432912119714514L;
 
 	/**
 	 * 支小宝回复模板列表

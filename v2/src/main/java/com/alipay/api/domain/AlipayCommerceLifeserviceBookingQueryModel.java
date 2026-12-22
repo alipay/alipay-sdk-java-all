@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayCommerceLifeserviceBookingQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5155183919749658743L;
+	private static final long serialVersionUID = 1583684456535264285L;
 
 	/**
 	 * 查询预约结束日期

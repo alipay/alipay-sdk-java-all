@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ManjiangTestLevelTwoData extends AlipayObject {
 
-	private static final long serialVersionUID = 2525952832413718617L;
+	private static final long serialVersionUID = 8898996228212661139L;
 
 	/**
 	 * 1

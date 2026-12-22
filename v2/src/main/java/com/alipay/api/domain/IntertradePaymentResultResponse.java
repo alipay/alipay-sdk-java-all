@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class IntertradePaymentResultResponse extends AlipayObject {
 
-	private static final long serialVersionUID = 2115886525725338196L;
+	private static final long serialVersionUID = 5718637879267643911L;
 
 	/**
 	 * 该条原单明细全额结清的金额，单位为原币最小单位。

@@ -10,11 +10,17 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 签约进度节点（action=SIGN_PROGRESS 时必传）
  *
  * @author auto create
- * @since 1.0, 2026-12-17 12:45:11
+ * @since 1.0, 2026-12-21 19:18:06
  */
 public class HomedoctorSignProgressInfoDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 1258237989268631834L;
+	private static final long serialVersionUID = 6628544336376249411L;
+
+	/**
+	 * 医生证件号
+	 */
+	@ApiField("doctor_cert_no")
+	private String doctorCertNo;
 
 	/**
 	 * 分配医生ID
@@ -27,6 +33,12 @@ public class HomedoctorSignProgressInfoDTO extends AlipayObject {
 	 */
 	@ApiField("doctor_name")
 	private String doctorName;
+
+	/**
+	 * 医生联系电话
+	 */
+	@ApiField("doctor_phone_number")
+	private String doctorPhoneNumber;
 
 	/**
 	 * 服务包费用（单位分） 当前字段已废弃(服务包可签约多个，请传入service_plan_list字段)
@@ -64,6 +76,12 @@ public class HomedoctorSignProgressInfoDTO extends AlipayObject {
 	 */
 	@ApiField("org_name")
 	private String orgName;
+
+	/**
+	 * 机构联系电话
+	 */
+	@ApiField("org_phone_number")
+	private String orgPhoneNumber;
 
 	/**
 	 * 支付金额（预留，单位分）
@@ -135,6 +153,19 @@ public class HomedoctorSignProgressInfoDTO extends AlipayObject {
 	@ApiField("team_name")
 	private String teamName;
 
+	/**
+	 * 团队联系电话
+	 */
+	@ApiField("team_phone_number")
+	private String teamPhoneNumber;
+
+	public String getDoctorCertNo() {
+		return this.doctorCertNo;
+	}
+	public void setDoctorCertNo(String doctorCertNo) {
+		this.doctorCertNo = doctorCertNo;
+	}
+
 	public String getDoctorId() {
 		return this.doctorId;
 	}
@@ -147,6 +178,13 @@ public class HomedoctorSignProgressInfoDTO extends AlipayObject {
 	}
 	public void setDoctorName(String doctorName) {
 		this.doctorName = doctorName;
+	}
+
+	public String getDoctorPhoneNumber() {
+		return this.doctorPhoneNumber;
+	}
+	public void setDoctorPhoneNumber(String doctorPhoneNumber) {
+		this.doctorPhoneNumber = doctorPhoneNumber;
 	}
 
 	public String getFee() {
@@ -189,6 +227,13 @@ public class HomedoctorSignProgressInfoDTO extends AlipayObject {
 	}
 	public void setOrgName(String orgName) {
 		this.orgName = orgName;
+	}
+
+	public String getOrgPhoneNumber() {
+		return this.orgPhoneNumber;
+	}
+	public void setOrgPhoneNumber(String orgPhoneNumber) {
+		this.orgPhoneNumber = orgPhoneNumber;
 	}
 
 	public String getPayAmount() {
@@ -266,6 +311,13 @@ public class HomedoctorSignProgressInfoDTO extends AlipayObject {
 	}
 	public void setTeamName(String teamName) {
 		this.teamName = teamName;
+	}
+
+	public String getTeamPhoneNumber() {
+		return this.teamPhoneNumber;
+	}
+	public void setTeamPhoneNumber(String teamPhoneNumber) {
+		this.teamPhoneNumber = teamPhoneNumber;
 	}
 
 }

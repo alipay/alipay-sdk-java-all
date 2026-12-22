@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class NotifyChargingOption extends AlipayObject {
 
-	private static final long serialVersionUID = 1363521925717517198L;
+	private static final long serialVersionUID = 8249633196654875344L;
 
 	/**
 	 * 档位计费模式

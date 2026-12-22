@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class FindTextRequest extends AlipayObject {
 
-	private static final long serialVersionUID = 4876778786984278389L;
+	private static final long serialVersionUID = 8893416398145812786L;
 
 	/**
 	 * null

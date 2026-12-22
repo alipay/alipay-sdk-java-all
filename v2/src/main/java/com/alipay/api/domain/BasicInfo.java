@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 候选人基本信息
  *
  * @author auto create
- * @since 1.0, 2026-11-16 13:58:01
+ * @since 1.0, 2026-12-22 15:08:04
  */
 public class BasicInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4743636441884989695L;
+	private static final long serialVersionUID = 6125859271244935621L;
 
 	/**
 	 * 年龄

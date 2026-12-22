@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayUserGamecenterSwitchapptaskCompleteModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8148818183223743872L;
+	private static final long serialVersionUID = 7674617193241985344L;
 
 	/**
 	 * 支付宝通过跳转链接传递的活动标识，用于定位用户参与的换端活动。合作方原样回传，无默认值。

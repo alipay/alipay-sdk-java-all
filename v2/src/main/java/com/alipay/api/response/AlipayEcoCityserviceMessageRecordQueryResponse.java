@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayEcoCityserviceMessageRecordQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4146974421639993772L;
+	private static final long serialVersionUID = 6177222679426418249L;
 
 	/** 
 	 * null

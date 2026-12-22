@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceMedicalAuthcodeGenerateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6343127759335146937L;
+	private static final long serialVersionUID = 3742613526781329666L;
 
 	/** 
 	 * 支付宝返回给商户的授权认证码，用于后续换取token

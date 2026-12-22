@@ -17,7 +17,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipaySecurityRiskGravityConsultResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4685899577171326326L;
+	private static final long serialVersionUID = 3475788649751655738L;
 
 	/** 
 	 * 多方安全风控服务错误码

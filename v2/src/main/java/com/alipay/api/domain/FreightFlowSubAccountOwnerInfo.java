@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class FreightFlowSubAccountOwnerInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6891153544565862484L;
+	private static final long serialVersionUID = 5317664133496477148L;
 
 	/**
 	 * 证件号码

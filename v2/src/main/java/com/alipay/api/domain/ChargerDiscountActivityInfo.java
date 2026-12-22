@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ChargerDiscountActivityInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 3481463275673182264L;
+	private static final long serialVersionUID = 2322759936844586961L;
 
 	/**
 	 * 满减金额，单位：元

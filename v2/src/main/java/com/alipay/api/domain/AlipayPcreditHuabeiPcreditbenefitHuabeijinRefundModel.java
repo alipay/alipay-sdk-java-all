@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayPcreditHuabeiPcreditbenefitHuabeijinRefundModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8789358114167594791L;
+	private static final long serialVersionUID = 4528329555699674216L;
 
 	/**
 	 * 花呗商户活动

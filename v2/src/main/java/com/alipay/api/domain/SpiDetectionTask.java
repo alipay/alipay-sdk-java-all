@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SpiDetectionTask extends AlipayObject {
 
-	private static final long serialVersionUID = 3241435353684714553L;
+	private static final long serialVersionUID = 7864212731113574535L;
 
 	/**
 	 * 待检测文本内容

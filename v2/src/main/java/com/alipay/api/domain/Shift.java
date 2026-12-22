@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class Shift extends AlipayObject {
 
-	private static final long serialVersionUID = 3429811855595633719L;
+	private static final long serialVersionUID = 7158986346263966353L;
 
 	/**
 	 * 选班时段结束时间

@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class OpenBudget extends AlipayObject {
 
-	private static final long serialVersionUID = 5694637689597373131L;
+	private static final long serialVersionUID = 3599379254151238683L;
 
 	/**
 	 * 警告接收人

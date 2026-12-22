@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class InfraTemplateEnumRuleResp extends AlipayObject {
 
-	private static final long serialVersionUID = 2628242894429347161L;
+	private static final long serialVersionUID = 2637391522711651983L;
 
 	/**
 	 * 元素可选值对象集合

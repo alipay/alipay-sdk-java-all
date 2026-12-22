@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayUserGamecenterCoinQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8232248384823686249L;
+	private static final long serialVersionUID = 3632562988656143558L;
 
 	/** 
 	 * 用户游戏币余额，单位个，整数

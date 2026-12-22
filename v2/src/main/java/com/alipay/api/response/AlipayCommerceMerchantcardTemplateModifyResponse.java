@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceMerchantcardTemplateModifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5147179334731312341L;
+	private static final long serialVersionUID = 8663423657178148175L;
 
 	/** 
 	 * 卡ID

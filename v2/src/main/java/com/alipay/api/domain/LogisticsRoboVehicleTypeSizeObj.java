@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class LogisticsRoboVehicleTypeSizeObj extends AlipayObject {
 
-	private static final long serialVersionUID = 8456589932691849727L;
+	private static final long serialVersionUID = 8599563911767914526L;
 
 	/**
 	 * 车高 单位:mm

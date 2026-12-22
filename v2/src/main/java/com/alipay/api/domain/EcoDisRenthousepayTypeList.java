@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class EcoDisRenthousepayTypeList extends AlipayObject {
 
-	private static final long serialVersionUID = 3846324169663991548L;
+	private static final long serialVersionUID = 1277152322138729746L;
 
 	/**
 	 * 押金

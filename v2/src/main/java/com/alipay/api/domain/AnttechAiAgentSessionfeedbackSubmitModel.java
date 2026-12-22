@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AnttechAiAgentSessionfeedbackSubmitModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3773458891149811724L;
+	private static final long serialVersionUID = 1434925431126811988L;
 
 	/**
 	 * 反馈评价参数

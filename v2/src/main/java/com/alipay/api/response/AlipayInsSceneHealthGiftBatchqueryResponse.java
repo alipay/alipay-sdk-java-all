@@ -20,7 +20,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayInsSceneHealthGiftBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2652469261249561845L;
+	private static final long serialVersionUID = 3787875884643436349L;
 
 	/** 
 	 * 用户从某个source领取成功的保额

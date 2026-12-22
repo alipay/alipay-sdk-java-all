@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOverseasTravelFliggyShopTransferModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8372949426918995394L;
+	private static final long serialVersionUID = 5494847968118821351L;
 
 	/**
 	 * 同步数据类型与实际数据

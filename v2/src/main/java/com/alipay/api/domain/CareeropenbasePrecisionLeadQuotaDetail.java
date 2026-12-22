@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CareeropenbasePrecisionLeadQuotaDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 6234843156745391685L;
+	private static final long serialVersionUID = 6192748587393812773L;
 
 	/**
 	 * 当前配额仍可用于打标的岗位数量，等于岗位总数减去已占用额度，单位为个。

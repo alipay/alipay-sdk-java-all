@@ -16,7 +16,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class MybankEcnyFundBatchtransferQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4459276231686272543L;
+	private static final long serialVersionUID = 7896667388742133846L;
 
 	/** 
 	 * 订单受理失败时，失败原因必填。

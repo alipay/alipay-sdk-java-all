@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayEngineeringInfrastructureStockKlineQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7449261912613981462L;
+	private static final long serialVersionUID = 8434867594618312124L;
 
 	/** 
 	 * 业务数据，类型为ObjKLineDTOWrapper

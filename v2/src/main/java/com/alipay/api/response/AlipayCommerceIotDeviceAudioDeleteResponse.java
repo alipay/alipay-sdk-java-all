@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceIotDeviceAudioDeleteResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3384737881613559286L;
+	private static final long serialVersionUID = 8161861628166597968L;
 
 	
 

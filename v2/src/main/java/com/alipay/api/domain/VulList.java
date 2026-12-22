@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class VulList extends AlipayObject {
 
-	private static final long serialVersionUID = 4464166862927965399L;
+	private static final long serialVersionUID = 5719935994831771646L;
 
 	/**
 	 * 漏洞奖励

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class LogisticInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 3328399956878626711L;
+	private static final long serialVersionUID = 5175797472772869499L;
 
 	/**
 	 * 物流公司名称

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AnttechNftSkuBenefitNotifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4338516743835924947L;
+	private static final long serialVersionUID = 5232579193233361517L;
 
 	/**
 	 * NFT_ID / QR_STRING（为空时默认NFT_ID）

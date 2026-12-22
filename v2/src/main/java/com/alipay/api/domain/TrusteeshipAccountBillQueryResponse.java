@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class TrusteeshipAccountBillQueryResponse extends AlipayObject {
 
-	private static final long serialVersionUID = 2561619335374156713L;
+	private static final long serialVersionUID = 4315129791357728793L;
 
 	/**
 	 * 账单日

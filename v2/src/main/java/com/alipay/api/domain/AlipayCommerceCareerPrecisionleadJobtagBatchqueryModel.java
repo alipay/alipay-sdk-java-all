@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceCareerPrecisionleadJobtagBatchqueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5579455233718539571L;
+	private static final long serialVersionUID = 7896361217677726775L;
 
 	/**
 	 * 平台生成的批次号，用于查询批次处理结果。与 out_batch_no 二选一。

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceEcTransAccountWithdrawResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8873648288114397443L;
+	private static final long serialVersionUID = 1816734131554648821L;
 
 	/** 
 	 * 该笔提现在支付宝系统内部的单据ID

@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayBossFncGffundStandardvoucherBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7618931938757977637L;
+	private static final long serialVersionUID = 2522158544752392776L;
 
 	/** 
 	 * 当前页码

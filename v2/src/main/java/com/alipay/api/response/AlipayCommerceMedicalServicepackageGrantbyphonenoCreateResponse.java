@@ -11,11 +11,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.medical.servicepackage.grantbyphoneno.create response.
  * 
  * @author auto create
- * @since 1.0, 2026-12-15 11:33:03
+ * @since 1.0, 2026-12-22 14:18:05
  */
 public class AlipayCommerceMedicalServicepackageGrantbyphonenoCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3661934594175347665L;
+	private static final long serialVersionUID = 3679874565929239356L;
 
 	/** 
 	 * 支付宝用户的唯一ID

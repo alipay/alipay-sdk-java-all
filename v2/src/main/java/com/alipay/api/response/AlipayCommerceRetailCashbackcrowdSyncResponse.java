@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceRetailCashbackcrowdSyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5695137942525321661L;
+	private static final long serialVersionUID = 6253828564355699878L;
 
 	/** 
 	 * 已接受

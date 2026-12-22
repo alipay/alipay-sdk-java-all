@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayInsPetSpeciesIdentifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1584589742243928777L;
+	private static final long serialVersionUID = 2341646715696147349L;
 
 	/**
 	 * 用户id

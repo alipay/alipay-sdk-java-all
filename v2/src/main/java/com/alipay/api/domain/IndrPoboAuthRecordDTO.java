@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class IndrPoboAuthRecordDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 6317295497899452785L;
+	private static final long serialVersionUID = 8861962116985366135L;
 
 	/**
 	 * 刷卡 auth 金额

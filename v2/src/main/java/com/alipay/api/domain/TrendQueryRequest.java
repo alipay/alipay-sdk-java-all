@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class TrendQueryRequest extends AlipayObject {
 
-	private static final long serialVersionUID = 4364372658616583374L;
+	private static final long serialVersionUID = 7784755133462343293L;
 
 	/**
 	 * 时间维度的聚合会对用户去重。

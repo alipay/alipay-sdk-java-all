@@ -14,7 +14,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class SsdataDataserviceRiskAudioSetResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4775351764375796385L;
+	private static final long serialVersionUID = 4687571864912891256L;
 
 	/** 
 	 * 查询出的关键词数量

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCloudCloudpromoQueuePushSyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2377648655321431649L;
+	private static final long serialVersionUID = 8858631191452356582L;
 
 	/** 
 	 * 同步订单

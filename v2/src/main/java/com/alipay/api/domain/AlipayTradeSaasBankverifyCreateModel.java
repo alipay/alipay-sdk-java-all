@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayTradeSaasBankverifyCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6452195474615791626L;
+	private static final long serialVersionUID = 6586452869697551613L;
 
 	/**
 	 * 客户侧请求幂等号，同一商户应用内保持唯一

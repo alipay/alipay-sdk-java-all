@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayDigitalmgmtEmbenefitCoursetreeQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7688693647179848359L;
+	private static final long serialVersionUID = 2333834612666568945L;
 
 	/**
 	 * 课程 id（精确匹配，二选一，优先）通过线下数据提供给用户

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayPcreditHuabeiPcreditbenefitFuncardflagQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3245531952725838798L;
+	private static final long serialVersionUID = 6835759792292566471L;
 
 	/** 
 	 * 当前是否有饿了么额度券

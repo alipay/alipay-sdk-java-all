@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class OpenCertifyMerchantConfig extends AlipayObject {
 
-	private static final long serialVersionUID = 1375631846511239575L;
+	private static final long serialVersionUID = 1877663486495878613L;
 
 	/**
 	 * 用于开放认证授权

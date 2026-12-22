@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class FxiaokeTenderEvent extends AlipayObject {
 
-	private static final long serialVersionUID = 3639556457621278286L;
+	private static final long serialVersionUID = 4414983234798517232L;
 
 	/**
 	 * null

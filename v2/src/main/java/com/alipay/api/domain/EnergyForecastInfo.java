@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class EnergyForecastInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1436418651939848294L;
+	private static final long serialVersionUID = 6193641662434151618L;
 
 	/**
 	 * 预测服务对应的预测值

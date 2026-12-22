@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayOverseasOpenIndraccountApplyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3424716184962682612L;
+	private static final long serialVersionUID = 8631627967562892866L;
 
 	/**
 	 * 账户名简称

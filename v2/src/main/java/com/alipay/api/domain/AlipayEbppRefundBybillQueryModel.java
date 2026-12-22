@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 查询退款单
  *
  * @author auto create
- * @since 1.0, 2026-09-22 16:09:05
+ * @since 1.0, 2026-12-22 14:50:45
  */
 public class AlipayEbppRefundBybillQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5182432881384737467L;
+	private static final long serialVersionUID = 6584856535276155552L;
 
 	/**
 	 * 业务受理平台业务28位订单号

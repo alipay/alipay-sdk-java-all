@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayCloudCloudpromoImageOptimizeApplyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7492536672452994276L;
+	private static final long serialVersionUID = 3788197928222178561L;
 
 	/**
 	 * 背景图片地址

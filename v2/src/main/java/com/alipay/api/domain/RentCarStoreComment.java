@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RentCarStoreComment extends AlipayObject {
 
-	private static final long serialVersionUID = 2351651579487662424L;
+	private static final long serialVersionUID = 3519577722499913981L;
 
 	/**
 	 * 评价内容，100字以内

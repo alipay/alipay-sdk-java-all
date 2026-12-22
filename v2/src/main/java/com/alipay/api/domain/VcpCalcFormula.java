@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class VcpCalcFormula extends AlipayObject {
 
-	private static final long serialVersionUID = 7598232225753351427L;
+	private static final long serialVersionUID = 1176452471161144429L;
 
 	/**
 	 * 优惠基础个数

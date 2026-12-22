@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayTradeOrderOnsettleQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1732439293273721839L;
+	private static final long serialVersionUID = 4591655452657863255L;
 
 	/**
 	 * unsettled表示从待结算资金分账；不传表示从售后分账

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayIserviceCognitiveOcrDriverlicenseQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7131322264396384753L;
+	private static final long serialVersionUID = 7315771625413947562L;
 
 	/** 
 	 * 地址

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class FollowupCreateContext extends AlipayObject {
 
-	private static final long serialVersionUID = 5654343875413179665L;
+	private static final long serialVersionUID = 1255862996255784239L;
 
 	/**
 	 * 候选人姓名 当前字段已废弃(废弃历史字段,内部字段由三方自定义)

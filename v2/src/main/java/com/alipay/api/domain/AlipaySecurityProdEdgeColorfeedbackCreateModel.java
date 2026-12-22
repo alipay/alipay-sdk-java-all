@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipaySecurityProdEdgeColorfeedbackCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6674886779483427977L;
+	private static final long serialVersionUID = 7347422217551416315L;
 
 	/**
 	 * 该参数为业务反馈的自定义参数

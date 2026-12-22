@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOpenMiniAmpeDevicetypeBatchqueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5739413555957219533L;
+	private static final long serialVersionUID = 1526446538176259776L;
 
 	/**
 	 * 场景码，申请后平台分配，必填

@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayCommerceMedicalAgreementsignCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1418649781713632872L;
+	private static final long serialVersionUID = 8589781855986836279L;
 
 	/**
 	 * 签约时间

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayFundAccountbookCloseModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3791317178855479411L;
+	private static final long serialVersionUID = 1267435575674931716L;
 
 	/**
 	 * 资金记账本ID，指定需要注销的资金记账本

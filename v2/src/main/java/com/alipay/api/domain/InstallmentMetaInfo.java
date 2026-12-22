@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class InstallmentMetaInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1896845968896891311L;
+	private static final long serialVersionUID = 1273292872872994798L;
 
 	/**
 	 * 结束期数，包含此值

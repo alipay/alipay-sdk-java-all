@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class ScopeInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1398915937762735412L;
+	private static final long serialVersionUID = 1445925588824439353L;
 
 	/**
 	 * 圆形范围半径（单位公里），type为CIRCULAR时必填

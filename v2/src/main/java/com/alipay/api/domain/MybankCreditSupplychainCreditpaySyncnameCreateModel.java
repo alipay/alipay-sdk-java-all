@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MybankCreditSupplychainCreditpaySyncnameCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5883789494599834742L;
+	private static final long serialVersionUID = 4178557317252521338L;
 
 	/**
 	 * 报名时间/取消时间

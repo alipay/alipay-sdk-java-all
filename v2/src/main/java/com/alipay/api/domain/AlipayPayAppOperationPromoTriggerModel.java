@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayPayAppOperationPromoTriggerModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7477772988437144428L;
+	private static final long serialVersionUID = 6416732439726373623L;
 
 	/**
 	 * 手机号MD5加密结果

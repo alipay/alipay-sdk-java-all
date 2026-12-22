@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class TemplateKeyword extends AlipayObject {
 
-	private static final long serialVersionUID = 8674441546725499393L;
+	private static final long serialVersionUID = 3579338361215539838L;
 
 	/**
 	 * 模板中占位符的颜色

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceMedicalReportSmsSendModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7718522793377646277L;
+	private static final long serialVersionUID = 8657713697618379572L;
 
 	/**
 	 * 机构智能体名称

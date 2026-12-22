@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEbppEbppTransferSecondentryCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8344596394821598266L;
+	private static final long serialVersionUID = 7699759819124172329L;
 
 	/**
 	 * 收单产品编码。进件按产品维度逐个进行：同一商户多个产品须分别调用本接口，每次记录一个产品的进件流水。由邦道侧按实际进件产品选择。

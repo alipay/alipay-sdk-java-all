@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayCommerceRentAgentChatModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4225876359178451384L;
+	private static final long serialVersionUID = 5358139917133246521L;
 
 	/**
 	 * null

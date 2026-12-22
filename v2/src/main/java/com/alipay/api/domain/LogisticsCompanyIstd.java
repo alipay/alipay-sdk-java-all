@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class LogisticsCompanyIstd extends AlipayObject {
 
-	private static final long serialVersionUID = 6152527745842795835L;
+	private static final long serialVersionUID = 2294728997934994994L;
 
 	/**
 	 * 即时配送公司编码，由支付宝分配

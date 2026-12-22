@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOfflineMarketingGapcateringThresholdConsultModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3266815416894616162L;
+	private static final long serialVersionUID = 5434729892473769247L;
 
 	/**
 	 * 用于标记支付宝用户在应用下的唯一标识。user_id 与 open_id 必须且只能传一个。

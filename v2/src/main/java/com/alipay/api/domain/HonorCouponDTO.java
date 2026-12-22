@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class HonorCouponDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 6123283825962838636L;
+	private static final long serialVersionUID = 5738352367529758772L;
 
 	/**
 	 * 优惠券名称

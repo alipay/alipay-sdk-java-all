@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceOperationMallhomePointexchangeQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1548781264492417346L;
+	private static final long serialVersionUID = 7696171454815776511L;
 
 	/**
 	 * 兑换单号，格式为2位数字加30位小写十六进制；与out_biz_no至少填写一项，同时传入必须匹配同一原单。

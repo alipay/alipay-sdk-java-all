@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayMarketingToolFengdieTemplateBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7769397974833372229L;
+	private static final long serialVersionUID = 5688145777784845577L;
 
 	/** 
 	 * 模板详情列表

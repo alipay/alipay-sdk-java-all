@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceMerchantcardBookingshopQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7191437152662321826L;
+	private static final long serialVersionUID = 6287181458997261758L;
 
 	/** 
 	 * 预约时间间隔【stockFetchType=sync时必填】

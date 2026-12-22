@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceEducateFacepayCloseModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4428149494927789149L;
+	private static final long serialVersionUID = 5585652959494494244L;
 
 	/**
 	 * 刷脸用户openId

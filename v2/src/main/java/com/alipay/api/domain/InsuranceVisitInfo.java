@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class InsuranceVisitInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4148676691816345989L;
+	private static final long serialVersionUID = 3249397378152774182L;
 
 	/**
 	 * 医院名

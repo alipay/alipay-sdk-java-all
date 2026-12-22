@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class RobbyOpenObjectInfoBatchqueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2294648611928937614L;
+	private static final long serialVersionUID = 2481493558358983696L;
 
 	/**
 	 * 业务编号，如订单号

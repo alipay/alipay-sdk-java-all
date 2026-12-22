@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * null
  *
  * @author auto create
- * @since 1.0, 2026-08-11 16:47:49
+ * @since 1.0, 2026-12-22 11:31:22
  */
 public class RailwayCouponActivityInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4431945545773845918L;
+	private static final long serialVersionUID = 6641843878665667432L;
 
 	/**
 	 * 营销文案

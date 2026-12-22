@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayAipaySubscribeTimesSaveModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1754315966942979174L;
+	private static final long serialVersionUID = 2871387341498637379L;
 
 	/**
 	 * 计次时的渠道

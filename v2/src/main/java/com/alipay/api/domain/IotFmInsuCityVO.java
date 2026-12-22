@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class IotFmInsuCityVO extends AlipayObject {
 
-	private static final long serialVersionUID = 4295936321316749634L;
+	private static final long serialVersionUID = 2849624439228517858L;
 
 	/**
 	 * 参保城市编码国标

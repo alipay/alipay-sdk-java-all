@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class IcommunityContentMediaInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 5487694396148265174L;
+	private static final long serialVersionUID = 1588484243895192144L;
 
 	/**
 	 * 视频资源的封面图片的资源id

@@ -14,7 +14,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class KoubeiSalesKbassetStuffCancelstockinorderQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8346452782511625638L;
+	private static final long serialVersionUID = 1117349343419951227L;
 
 	/** 
 	 * 待取消的入库单号

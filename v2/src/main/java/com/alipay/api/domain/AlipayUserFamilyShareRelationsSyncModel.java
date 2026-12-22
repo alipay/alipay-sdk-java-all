@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayUserFamilyShareRelationsSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2519285278111695849L;
+	private static final long serialVersionUID = 2415154768282787335L;
 
 	/**
 	 * 共享关系过期时间

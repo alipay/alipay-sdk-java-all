@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BizVoucherConsultInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4529214771534863112L;
+	private static final long serialVersionUID = 4299832936813773295L;
 
 	/**
 	 * 券生效时间

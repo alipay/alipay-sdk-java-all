@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenPublicLifeMsgSendResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6547198526479452166L;
+	private static final long serialVersionUID = 2897728339296776132L;
 
 	/** 
 	 * 生活号消息唯一标识

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AISaasReportEventPayload extends AlipayObject {
 
-	private static final long serialVersionUID = 7711732693449728171L;
+	private static final long serialVersionUID = 5471125485665138867L;
 
 	/**
 	 * 独立签约场景调用alipay.user.agreement.page.sign时传入的external_agreement_no

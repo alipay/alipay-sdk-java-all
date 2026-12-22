@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceIotPointDeleteResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2117892976631417875L;
+	private static final long serialVersionUID = 7835424342976669856L;
 
 	/** 
 	 * 点位ID

@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class CreditPerformancePlanInfoOpen extends AlipayObject {
 
-	private static final long serialVersionUID = 5843994326372455384L;
+	private static final long serialVersionUID = 8234746462678418775L;
 
 	/**
 	 * 计划详情列表

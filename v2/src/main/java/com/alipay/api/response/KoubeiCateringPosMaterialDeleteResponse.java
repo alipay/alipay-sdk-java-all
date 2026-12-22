@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class KoubeiCateringPosMaterialDeleteResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1346693877158684258L;
+	private static final long serialVersionUID = 8671878715562458271L;
 
 	/** 
 	 * 配料id

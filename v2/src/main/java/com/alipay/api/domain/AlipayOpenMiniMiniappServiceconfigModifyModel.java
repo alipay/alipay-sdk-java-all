@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOpenMiniMiniappServiceconfigModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5798896876586539348L;
+	private static final long serialVersionUID = 5585237167975372596L;
 
 	/**
 	 * 云客服是否在小程序首页透出，true-开启，false-不开启

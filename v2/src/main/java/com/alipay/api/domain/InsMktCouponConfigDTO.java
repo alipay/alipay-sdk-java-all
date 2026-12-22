@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class InsMktCouponConfigDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 7831617488219258889L;
+	private static final long serialVersionUID = 3734377313614569782L;
 
 	/**
 	 * 权益配置Id

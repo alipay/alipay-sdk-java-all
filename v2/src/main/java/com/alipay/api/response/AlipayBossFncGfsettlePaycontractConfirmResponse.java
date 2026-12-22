@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayBossFncGfsettlePaycontractConfirmResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8449861781553591336L;
+	private static final long serialVersionUID = 3241214986695115457L;
 
 	
 

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ApplySubAccountAndBindOrder extends AlipayObject {
 
-	private static final long serialVersionUID = 6779899585815144419L;
+	private static final long serialVersionUID = 4151369394291346384L;
 
 	/**
 	 * 机构ID，如ZL6、ZL7

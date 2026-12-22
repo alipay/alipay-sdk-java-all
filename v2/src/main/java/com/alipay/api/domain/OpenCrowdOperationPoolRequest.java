@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class OpenCrowdOperationPoolRequest extends AlipayObject {
 
-	private static final long serialVersionUID = 3448693838478716264L;
+	private static final long serialVersionUID = 7518747697376766587L;
 
 	/**
 	 * 组合内节点类型必须一致，都是标签，或者都是人群

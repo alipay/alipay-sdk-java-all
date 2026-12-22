@@ -11,11 +11,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.ebpp.refund.bybill.query response.
  * 
  * @author auto create
- * @since 1.0, 2026-09-22 16:12:55
+ * @since 1.0, 2026-12-22 14:53:04
  */
 public class AlipayEbppRefundBybillQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2846578665617664425L;
+	private static final long serialVersionUID = 7163847521499229834L;
 
 	/** 
 	 * 业务受理平台业务28位订单号

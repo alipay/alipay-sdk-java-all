@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceMedicalHdfrtcReconnectioninfoQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5371346139764875757L;
+	private static final long serialVersionUID = 1366141293679311576L;
 
 	/**
 	 * 角色类型 Space:医生 Patient:患者

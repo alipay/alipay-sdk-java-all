@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AntfortuneYebInfoAdvertisingQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6398716511392281785L;
+	private static final long serialVersionUID = 3623732737637939498L;
 
 	/** 
 	 * advertising_type：广告投放类型。

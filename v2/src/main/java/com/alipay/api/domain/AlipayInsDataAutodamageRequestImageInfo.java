@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayInsDataAutodamageRequestImageInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7644777117243927299L;
+	private static final long serialVersionUID = 6469735926779114834L;
 
 	/**
 	 * 图像文件名称

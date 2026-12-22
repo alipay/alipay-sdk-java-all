@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayDataDataserviceHolographicFactorQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3813828219634442118L;
+	private static final long serialVersionUID = 4372849318134691737L;
 
 	/**
 	 * 参数中文名称:业务id

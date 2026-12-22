@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class CourseQueryVO extends AlipayObject {
 
-	private static final long serialVersionUID = 3834243282527711272L;
+	private static final long serialVersionUID = 8152973677757353472L;
 
 	/**
 	 * 测评服务-名称

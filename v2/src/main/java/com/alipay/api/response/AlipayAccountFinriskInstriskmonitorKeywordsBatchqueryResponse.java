@@ -14,7 +14,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayAccountFinriskInstriskmonitorKeywordsBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3169562599322662871L;
+	private static final long serialVersionUID = 1239746199921637248L;
 
 	/** 
 	 * 返回机构关键词相关信息

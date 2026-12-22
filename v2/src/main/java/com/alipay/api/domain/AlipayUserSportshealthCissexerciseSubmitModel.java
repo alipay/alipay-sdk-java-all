@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayUserSportshealthCissexerciseSubmitModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1728194283671872714L;
+	private static final long serialVersionUID = 4316426552745411192L;
 
 	/**
 	 * 进行自测时填写的年龄

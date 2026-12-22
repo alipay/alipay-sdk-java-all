@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AnttechBlockchainTwcCertifyQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2521633614666441152L;
+	private static final long serialVersionUID = 8681219671725918964L;
 
 	/** 
 	 * T:验证通过；F:验证不通过

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class EcoApplySchedule extends AlipayObject {
 
-	private static final long serialVersionUID = 8828412261749245299L;
+	private static final long serialVersionUID = 2477536717794751981L;
 
 	/**
 	 * 批语

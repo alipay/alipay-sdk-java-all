@@ -14,7 +14,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceEcEnterpriseAddressDeleteResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3729786939246691529L;
+	private static final long serialVersionUID = 1573317442992559819L;
 
 	/** 
 	 * null

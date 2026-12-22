@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipaySecurityProdEdgeColorfeedbackCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5397177439356468539L;
+	private static final long serialVersionUID = 2244833389931654123L;
 
 	/** 
 	 * 反馈生成的跟踪字符串，用于后续业务问题排查

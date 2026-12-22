@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayMerchantPayforprivilegeCardbinactivityCreateormodifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3696162566628922177L;
+	private static final long serialVersionUID = 3561364747171262594L;
 
 	/**
 	 * 银行的标准缩写，大写。例如工行为ICBC、农行为ABC

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class OnlineRideSuperWalletData extends AlipayObject {
 
-	private static final long serialVersionUID = 8513476511328191481L;
+	private static final long serialVersionUID = 7415733412998485414L;
 
 	/**
 	 * 超级打车卡余额是否>0

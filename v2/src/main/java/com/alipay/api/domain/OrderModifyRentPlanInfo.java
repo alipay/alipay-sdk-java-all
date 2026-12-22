@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class OrderModifyRentPlanInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1768948975491517398L;
+	private static final long serialVersionUID = 1314281753694253134L;
 
 	/**
 	 * 租金分期计划

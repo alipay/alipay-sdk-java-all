@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AntfarmUserDonationRecord extends AlipayObject {
 
-	private static final long serialVersionUID = 7715551855777651627L;
+	private static final long serialVersionUID = 3256156528323694368L;
 
 	/**
 	 * 单次捐爱心时间

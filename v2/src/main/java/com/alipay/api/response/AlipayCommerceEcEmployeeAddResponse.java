@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.ec.employee.add response.
  * 
  * @author auto create
- * @since 1.0, 2026-10-09 09:47:50
+ * @since 1.0, 2026-12-21 15:18:05
  */
 public class AlipayCommerceEcEmployeeAddResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8897278543531371611L;
+	private static final long serialVersionUID = 3888269826886361396L;
 
 	/** 
 	 * 企业码生成的员工ID

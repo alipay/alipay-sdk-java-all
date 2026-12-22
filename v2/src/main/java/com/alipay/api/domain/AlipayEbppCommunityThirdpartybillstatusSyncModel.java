@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEbppCommunityThirdpartybillstatusSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4369449712946373312L;
+	private static final long serialVersionUID = 3748643114198477848L;
 
 	/**
 	 * 待缴账单通知用户 Uid 

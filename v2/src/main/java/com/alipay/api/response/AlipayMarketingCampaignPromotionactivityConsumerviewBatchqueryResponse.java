@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayMarketingCampaignPromotionactivityConsumerviewBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1617374456392194619L;
+	private static final long serialVersionUID = 6852865817887688543L;
 
 	/** 
 	 * 可领券的活动列表

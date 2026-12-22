@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class MybankCreditLoanapplyLocallifeBlacklistQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2561444783444235456L;
+	private static final long serialVersionUID = 5642364779428939893L;
 
 	/** 
 	 * 是否是黑名单

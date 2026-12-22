@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayEcoRenthouseLeaseOrderSyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4441731226585933598L;
+	private static final long serialVersionUID = 8453376493438185384L;
 
 	
 

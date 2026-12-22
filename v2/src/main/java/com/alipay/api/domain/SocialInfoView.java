@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SocialInfoView extends AlipayObject {
 
-	private static final long serialVersionUID = 7386388124599111688L;
+	private static final long serialVersionUID = 3294112644898868523L;
 
 	/**
 	 * 用户头像链接，如果用户没有设置头像，则返回空

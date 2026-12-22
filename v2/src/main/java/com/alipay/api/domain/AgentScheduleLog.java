@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AgentScheduleLog extends AlipayObject {
 
-	private static final long serialVersionUID = 5189333934127328667L;
+	private static final long serialVersionUID = 1371349321899893981L;
 
 	/**
 	 * 客服id

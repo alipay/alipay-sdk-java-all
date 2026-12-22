@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PrizeCustomMenu extends AlipayObject {
 
-	private static final long serialVersionUID = 6646657612856839578L;
+	private static final long serialVersionUID = 4325347873654952268L;
 
 	/**
 	 * 菜单详情

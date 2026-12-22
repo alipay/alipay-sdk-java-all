@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class ContentErrorInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1841919267597419934L;
+	private static final long serialVersionUID = 6433756799363691181L;
 
 	/**
 	 * 内容品检错误的数量

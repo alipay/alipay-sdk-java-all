@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RpaCrawlerQueryCriteriaVO extends AlipayObject {
 
-	private static final long serialVersionUID = 3334478314646796668L;
+	private static final long serialVersionUID = 2379851381267227696L;
 
 	/**
 	 * 比较符

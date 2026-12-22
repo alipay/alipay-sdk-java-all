@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ShipAssessmentRes extends AlipayObject {
 
-	private static final long serialVersionUID = 2637254728271269941L;
+	private static final long serialVersionUID = 3844485962458874528L;
 
 	/**
 	 * 商户自定义的因子，创建定制发货评估方案时选择的商户自有因子

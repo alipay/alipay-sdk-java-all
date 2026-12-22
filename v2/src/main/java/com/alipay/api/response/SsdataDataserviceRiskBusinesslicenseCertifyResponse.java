@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class SsdataDataserviceRiskBusinesslicenseCertifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2394456315524861219L;
+	private static final long serialVersionUID = 4636776861958931881L;
 
 	/** 
 	 * 营业执照的公司地址

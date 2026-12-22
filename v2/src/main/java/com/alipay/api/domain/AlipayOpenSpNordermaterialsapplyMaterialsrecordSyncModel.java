@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 碰点餐物料铺设回传送审
  *
  * @author auto create
- * @since 1.0, 2026-12-15 11:02:09
+ * @since 1.0, 2026-12-21 15:08:00
  */
 public class AlipayOpenSpNordermaterialsapplyMaterialsrecordSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4383813223775963521L;
+	private static final long serialVersionUID = 5432922695934768961L;
 
 	/**
 	 * 门店提报/一次性场景必填
@@ -107,6 +107,12 @@ public class AlipayOpenSpNordermaterialsapplyMaterialsrecordSyncModel extends Al
 	 */
 	@ApiField("shop_order_no")
 	private String shopOrderNo;
+
+	/**
+	 * 回传阶段，默认基于历史逻辑推导，建议显示提供
+	 */
+	@ApiField("stage")
+	private String stage;
 
 	public String getApplyId() {
 		return this.applyId;
@@ -211,6 +217,13 @@ public class AlipayOpenSpNordermaterialsapplyMaterialsrecordSyncModel extends Al
 	}
 	public void setShopOrderNo(String shopOrderNo) {
 		this.shopOrderNo = shopOrderNo;
+	}
+
+	public String getStage() {
+		return this.stage;
+	}
+	public void setStage(String stage) {
+		this.stage = stage;
 	}
 
 }

@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class ReceiptEnergyInfoDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 3445358187717489514L;
+	private static final long serialVersionUID = 6725151469928253796L;
 
 	/**
 	 * 失败错误码

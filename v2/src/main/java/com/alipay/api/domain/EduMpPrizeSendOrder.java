@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class EduMpPrizeSendOrder extends AlipayObject {
 
-	private static final long serialVersionUID = 8193244465583719814L;
+	private static final long serialVersionUID = 6854754462381887583L;
 
 	/**
 	 * 活动id

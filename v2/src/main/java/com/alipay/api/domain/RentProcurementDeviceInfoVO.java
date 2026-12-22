@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RentProcurementDeviceInfoVO extends AlipayObject {
 
-	private static final long serialVersionUID = 5257279157421611857L;
+	private static final long serialVersionUID = 7136656861847552367L;
 
 	/**
 	 * 设备号

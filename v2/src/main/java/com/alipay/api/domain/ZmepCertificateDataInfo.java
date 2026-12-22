@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class ZmepCertificateDataInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6368483224693834339L;
+	private static final long serialVersionUID = 2831214518855398479L;
 
 	/**
 	 * 命中数据结果

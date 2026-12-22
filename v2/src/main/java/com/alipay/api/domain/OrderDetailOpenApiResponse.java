@@ -11,11 +11,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * null
  *
  * @author auto create
- * @since 1.0, 2026-12-18 16:09:49
+ * @since 1.0, 2026-12-21 10:43:05
  */
 public class OrderDetailOpenApiResponse extends AlipayObject {
 
-	private static final long serialVersionUID = 3868762716155961945L;
+	private static final long serialVersionUID = 7586382374341678633L;
 
 	/**
 	 * null
@@ -77,6 +77,12 @@ public class OrderDetailOpenApiResponse extends AlipayObject {
 	 */
 	@ApiField("quantity")
 	private Long quantity;
+
+	/**
+	 * 碰红包下单时，传入的码组编号
+	 */
+	@ApiField("red_packet_group_id")
+	private String redPacketGroupId;
 
 	/**
 	 * 对客订单状态，枚举值：AUDITING（审核中）、AUDIT_REJECT（审核拒绝）、TO_BE_SHIPPED（待发货）、SHIPPING（运输中）、RECEIVED（已签收）、NOT_RECEIVED（未签收）
@@ -158,6 +164,13 @@ public class OrderDetailOpenApiResponse extends AlipayObject {
 	}
 	public void setQuantity(Long quantity) {
 		this.quantity = quantity;
+	}
+
+	public String getRedPacketGroupId() {
+		return this.redPacketGroupId;
+	}
+	public void setRedPacketGroupId(String redPacketGroupId) {
+		this.redPacketGroupId = redPacketGroupId;
 	}
 
 	public String getStatus() {

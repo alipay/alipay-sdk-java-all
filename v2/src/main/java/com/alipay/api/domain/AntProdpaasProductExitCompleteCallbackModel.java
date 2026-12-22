@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AntProdpaasProductExitCompleteCallbackModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6331651815638337129L;
+	private static final long serialVersionUID = 5792291224912469553L;
 
 	/**
 	 * 实发商品数量

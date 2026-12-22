@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CouponSendResult extends AlipayObject {
 
-	private static final long serialVersionUID = 8173918511514562441L;
+	private static final long serialVersionUID = 8267334647185663818L;
 
 	/**
 	 * 发放奖品的id，发放成功时必填

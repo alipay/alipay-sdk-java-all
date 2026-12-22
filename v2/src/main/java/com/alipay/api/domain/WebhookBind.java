@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class WebhookBind extends AlipayObject {
 
-	private static final long serialVersionUID = 5535712133592382311L;
+	private static final long serialVersionUID = 6254182824661134662L;
 
 	/**
 	 * 绑定ID

@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class KdsOrderInfoDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 4747165658832494711L;
+	private static final long serialVersionUID = 7771667355544351326L;
 
 	/**
 	 * 订单业务产品类型.  "KB_ORDER_DISHES": 口碑c端点餐; "KB_RESERVATION": 口碑预约点餐; "KB_POS_ORDER_DISHES": 口碑B端盒子订单

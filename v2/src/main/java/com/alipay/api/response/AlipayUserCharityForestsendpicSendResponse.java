@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayUserCharityForestsendpicSendResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4719816276463143141L;
+	private static final long serialVersionUID = 7747744693894919221L;
 
 	/** 
 	 * 结果代码

@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class MallCardBo extends AlipayObject {
 
-	private static final long serialVersionUID = 3447357659712557842L;
+	private static final long serialVersionUID = 5397794246287915939L;
 
 	/**
 	 * 商圈会员卡权益描述

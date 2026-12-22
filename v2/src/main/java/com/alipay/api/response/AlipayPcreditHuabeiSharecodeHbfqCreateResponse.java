@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayPcreditHuabeiSharecodeHbfqCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3186298676823427772L;
+	private static final long serialVersionUID = 8898884539331618874L;
 
 	/** 
 	 * 吱口令失效时间，若为空则表示永久有效

@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayAssetCardReturnRefundResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5386251253268793859L;
+	private static final long serialVersionUID = 5458188158478748858L;
 
 	/** 
 	 * 账务操作时间

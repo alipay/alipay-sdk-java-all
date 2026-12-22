@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class SpecialtyDiseasePackage extends AlipayObject {
 
-	private static final long serialVersionUID = 4487986689148195788L;
+	private static final long serialVersionUID = 3871246411814683849L;
 
 	/**
 	 * 交付方式

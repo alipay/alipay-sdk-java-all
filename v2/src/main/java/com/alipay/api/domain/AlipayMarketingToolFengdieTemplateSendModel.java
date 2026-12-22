@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayMarketingToolFengdieTemplateSendModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8891627539165195978L;
+	private static final long serialVersionUID = 6277288343292828411L;
 
 	/**
 	 * 企业 VIP 用户的ID（以 2088 开头的ID）

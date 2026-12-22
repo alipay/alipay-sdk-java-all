@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PrepayPeriodAmount extends AlipayObject {
 
-	private static final long serialVersionUID = 4816393267244379494L;
+	private static final long serialVersionUID = 5524942839115216634L;
 
 	/**
 	 * 该周期金额（分、整数；贵方算好返回，含优惠策略等）

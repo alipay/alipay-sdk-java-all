@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayPayPosterBatchCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5764315173815797588L;
+	private static final long serialVersionUID = 1111454852463853445L;
 
 	/** 
 	 * 生成的主键

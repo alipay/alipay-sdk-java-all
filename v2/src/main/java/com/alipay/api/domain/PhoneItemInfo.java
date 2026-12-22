@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PhoneItemInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1397923691463281524L;
+	private static final long serialVersionUID = 3899975386784121167L;
 
 	/**
 	 * 话费面额，这里单位是元。

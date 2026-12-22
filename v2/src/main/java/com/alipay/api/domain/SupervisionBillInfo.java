@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SupervisionBillInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 3521687924428388337L;
+	private static final long serialVersionUID = 4254118189144659411L;
 
 	/**
 	 * 资金划拨金额。单位: 分

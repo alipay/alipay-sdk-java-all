@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayAccountExrateAllclientrateQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1583946977781752674L;
+	private static final long serialVersionUID = 5887951759821138466L;
 
 	/** 
 	 * 汇率信息列表

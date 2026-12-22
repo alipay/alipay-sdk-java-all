@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class NorderTagPositionExtInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6327427937696521326L;
+	private static final long serialVersionUID = 7234597876871646926L;
 
 	/**
 	 * 厂商的品牌信息

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ScheduleWorkItem extends AlipayObject {
 
-	private static final long serialVersionUID = 1897474948689438614L;
+	private static final long serialVersionUID = 1561722188351444464L;
 
 	/**
 	 * 该班次总里程

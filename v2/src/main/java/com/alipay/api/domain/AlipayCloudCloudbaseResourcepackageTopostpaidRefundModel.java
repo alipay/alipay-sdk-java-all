@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCloudCloudbaseResourcepackageTopostpaidRefundModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1741463378921899575L;
+	private static final long serialVersionUID = 3217448627862753248L;
 
 	/**
 	 * 小程序云应用APPID

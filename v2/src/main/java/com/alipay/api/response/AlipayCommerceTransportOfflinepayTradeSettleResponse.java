@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceTransportOfflinepayTradeSettleResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4441595161423557537L;
+	private static final long serialVersionUID = 3525281518241737432L;
 
 	/** 
 	 * 支付宝脱机交易处理结果列表

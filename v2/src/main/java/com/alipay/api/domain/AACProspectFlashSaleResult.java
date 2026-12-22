@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AACProspectFlashSaleResult extends AlipayObject {
 
-	private static final long serialVersionUID = 3747984418971515958L;
+	private static final long serialVersionUID = 8539114348675881163L;
 
 	/**
 	 * 发奖金额，单位：分

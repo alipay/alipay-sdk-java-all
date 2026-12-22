@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RecurringConfig extends AlipayObject {
 
-	private static final long serialVersionUID = 1562953749793874645L;
+	private static final long serialVersionUID = 5499832931286957638L;
 
 	/**
 	 * 计价周期单位，和interval_count组合使用

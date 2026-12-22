@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class LegacyPreFilterValueDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 6325166135733582249L;
+	private static final long serialVersionUID = 7657663516849888875L;
 
 	/**
 	 * 距离（仅地理坐标字段生效）

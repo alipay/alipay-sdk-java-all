@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayVoyagerUserInfoQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7654535679388117221L;
+	private static final long serialVersionUID = 2132426299328219239L;
 
 	/** 
 	 * Voyager基础用户信息

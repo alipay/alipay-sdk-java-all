@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayDataAiserviceSchemacreattestRainystestQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4265428345496577222L;
+	private static final long serialVersionUID = 5236992635332288454L;
 
 	/**
 	 * 测试数据

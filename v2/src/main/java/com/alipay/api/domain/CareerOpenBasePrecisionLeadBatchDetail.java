@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CareerOpenBasePrecisionLeadBatchDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 6818171612471543523L;
+	private static final long serialVersionUID = 8681791457366576597L;
 
 	/**
 	 * 平台岗位 ID，用于定位本次打标或去标的岗位。

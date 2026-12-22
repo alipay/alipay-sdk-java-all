@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class ZhimaCreditEpSceneFulfillmentlistSyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5794874727482543381L;
+	private static final long serialVersionUID = 5111726495818263348L;
 
 	/** 
 	 * 履约同步结果列表

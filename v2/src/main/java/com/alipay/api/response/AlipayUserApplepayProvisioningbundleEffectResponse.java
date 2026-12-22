@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayUserApplepayProvisioningbundleEffectResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6638417229488394186L;
+	private static final long serialVersionUID = 6837376415568255837L;
 
 	/** 
 	 * ApplePay公用响应头

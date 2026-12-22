@@ -14,7 +14,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class ZhimaCreditPeVisaReportQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8172746834261382751L;
+	private static final long serialVersionUID = 5537577567278344573L;
 
 	/** 
 	 * 签证报告生效时间

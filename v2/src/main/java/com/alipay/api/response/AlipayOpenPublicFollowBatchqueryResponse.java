@@ -14,7 +14,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenPublicFollowBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7564769436493378324L;
+	private static final long serialVersionUID = 5227791491399538369L;
 
 	/** 
 	 * 本次调用获取的userId个数，最大值为10000

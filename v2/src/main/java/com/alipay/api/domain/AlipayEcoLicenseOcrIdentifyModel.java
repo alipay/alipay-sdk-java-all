@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEcoLicenseOcrIdentifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7893618867156976273L;
+	private static final long serialVersionUID = 7541944625632275764L;
 
 	/**
 	 * 图片字节byte[]经过base64处理的字符串

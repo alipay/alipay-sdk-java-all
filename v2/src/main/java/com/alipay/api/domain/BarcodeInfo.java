@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BarcodeInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 8652717759691529464L;
+	private static final long serialVersionUID = 1668839697484748615L;
 
 	/**
 	 * 条形码数字字符串

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class EmployeeCardInfoResDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 7738811645849424572L;
+	private static final long serialVersionUID = 8132263834287847558L;
 
 	/**
 	 * 零工卡号

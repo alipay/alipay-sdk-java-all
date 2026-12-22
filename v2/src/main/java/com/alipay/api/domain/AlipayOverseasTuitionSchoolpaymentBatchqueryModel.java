@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayOverseasTuitionSchoolpaymentBatchqueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4649233456652565883L;
+	private static final long serialVersionUID = 6817635747734791142L;
 
 	/**
 	 * ISV入驻签约PID

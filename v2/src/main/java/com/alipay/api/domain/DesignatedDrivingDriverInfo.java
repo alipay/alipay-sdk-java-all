@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DesignatedDrivingDriverInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 8653684365461814528L;
+	private static final long serialVersionUID = 3662358385159149666L;
 
 	/**
 	 * 司机联系方式，可能是渠道处理后的电话

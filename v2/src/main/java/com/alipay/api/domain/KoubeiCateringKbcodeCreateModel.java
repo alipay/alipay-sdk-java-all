@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class KoubeiCateringKbcodeCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8295525834542699213L;
+	private static final long serialVersionUID = 3327838628656672623L;
 
 	/**
 	 * 口碑码绑定的门店或者桌号信息列表

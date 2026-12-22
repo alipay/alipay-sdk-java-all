@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class OpenApiOperationalAnalysisTrafficResult extends AlipayObject {
 
-	private static final long serialVersionUID = 3558281745925213215L;
+	private static final long serialVersionUID = 5141197989113219693L;
 
 	/**
 	 * 流量总览趋势数据

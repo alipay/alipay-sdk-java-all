@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class HighEndMedicalFulfillmentDetailData extends AlipayObject {
 
-	private static final long serialVersionUID = 2243121646336325844L;
+	private static final long serialVersionUID = 4222918616166923472L;
 
 	/**
 	 * 预约备选时间

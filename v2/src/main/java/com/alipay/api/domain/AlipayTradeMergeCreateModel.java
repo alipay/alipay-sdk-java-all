@@ -11,11 +11,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 统一收单合并支付下单
  *
  * @author auto create
- * @since 1.0, 2025-12-16 16:56:24
+ * @since 1.0, 2026-12-21 10:55:08
  */
 public class AlipayTradeMergeCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2763927228561663581L;
+	private static final long serialVersionUID = 2132877381519823922L;
 
 	/**
 	 * 2088102146225135	买家支付宝用户ID。 2088开头的16位纯数字，小程序场景下获取用户ID请参考：<a href="https://opendocs.alipay.com/mini/introduce/authcode" target="_blank">用户授权</a>。注：交易的买家与卖家不能相同。

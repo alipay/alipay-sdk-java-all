@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayEbppConfigProductSearchResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3148159798754721659L;
+	private static final long serialVersionUID = 7657633575196592125L;
 
 	/** 
 	 * 出账机构简称例如杭州电力的简称为HZELECTRIC

@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class HuanxuTradeOrderRefundResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1722367462272771415L;
+	private static final long serialVersionUID = 5366245865686633816L;
 
 	/** 
 	 * 聚合支付的支付渠道，焕旭分配。

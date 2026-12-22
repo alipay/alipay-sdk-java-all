@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceEcAuthorizationTokenCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1346937487287658368L;
+	private static final long serialVersionUID = 6347717415372639738L;
 
 	/**
 	 * 授权码，和刷新令牌参数二选一

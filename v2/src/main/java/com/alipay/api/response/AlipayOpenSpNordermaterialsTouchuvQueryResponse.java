@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenSpNordermaterialsTouchuvQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7264465272415536858L;
+	private static final long serialVersionUID = 4562746182633136138L;
 
 	/** 
 	 * null

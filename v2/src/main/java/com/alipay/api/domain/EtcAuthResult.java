@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class EtcAuthResult extends AlipayObject {
 
-	private static final long serialVersionUID = 4215445741734724448L;
+	private static final long serialVersionUID = 6825815388846841445L;
 
 	/**
 	 * 支付宝授权协议号

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class OpenPromoPrizeRelativeTime extends AlipayObject {
 
-	private static final long serialVersionUID = 8451956344566318226L;
+	private static final long serialVersionUID = 7699479973191931857L;
 
 	/**
 	 * 时间维度,

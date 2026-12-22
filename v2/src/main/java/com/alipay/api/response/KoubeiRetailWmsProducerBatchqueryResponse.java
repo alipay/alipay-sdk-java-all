@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class KoubeiRetailWmsProducerBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5796423116295635333L;
+	private static final long serialVersionUID = 1537831967329196552L;
 
 	/** 
 	 * 生产厂商信息

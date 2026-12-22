@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceMedicalInsuranceFilesteamUploadResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4245826992848734376L;
+	private static final long serialVersionUID = 8261395323417299381L;
 
 	/** 
 	 * 文件url

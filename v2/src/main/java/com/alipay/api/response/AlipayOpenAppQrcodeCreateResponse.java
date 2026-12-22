@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.open.app.qrcode.create response.
  * 
  * @author auto create
- * @since 1.0, 2025-05-23 16:37:26
+ * @since 1.0, 2026-12-22 16:49:32
  */
 public class AlipayOpenAppQrcodeCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1832959495546126362L;
+	private static final long serialVersionUID = 4811774437916856234L;
 
 	/** 
 	 * 方形二维码图片链接地址

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CarfinExpressInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1477555756321745686L;
+	private static final long serialVersionUID = 4686941563361471328L;
 
 	/**
 	 * 预约上门时间 yyyy-MM-dd hh:mm:ss

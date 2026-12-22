@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class HouseAveragePrice extends AlipayObject {
 
-	private static final long serialVersionUID = 4129474343637455546L;
+	private static final long serialVersionUID = 7419875216619312749L;
 
 	/**
 	 * 房屋环比增长.2位小数、负增长-前缀

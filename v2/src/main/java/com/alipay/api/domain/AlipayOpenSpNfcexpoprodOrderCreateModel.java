@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 线圈订单创建接口
  *
  * @author auto create
- * @since 1.0, 2026-12-18 17:28:10
+ * @since 1.0, 2026-12-21 10:43:05
  */
 public class AlipayOpenSpNfcexpoprodOrderCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3795343796922736391L;
+	private static final long serialVersionUID = 4462873966615344527L;
 
 	/**
 	 * 订单的描述文案，长度不要超过256个字符
@@ -36,6 +36,12 @@ public class AlipayOpenSpNfcexpoprodOrderCreateModel extends AlipayObject {
 	 */
 	@ApiField("quantity")
 	private Long quantity;
+
+	/**
+	 * 碰红包子方案创单时必填,一码组一单
+	 */
+	@ApiField("red_packet_group_id")
+	private String redPacketGroupId;
 
 	/**
 	 * 用户收货地址
@@ -88,6 +94,13 @@ public class AlipayOpenSpNfcexpoprodOrderCreateModel extends AlipayObject {
 	}
 	public void setQuantity(Long quantity) {
 		this.quantity = quantity;
+	}
+
+	public String getRedPacketGroupId() {
+		return this.redPacketGroupId;
+	}
+	public void setRedPacketGroupId(String redPacketGroupId) {
+		this.redPacketGroupId = redPacketGroupId;
 	}
 
 	public NcoilopenAddressInfo getShippingAddress() {

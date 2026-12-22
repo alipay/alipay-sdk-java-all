@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MerchantPromoDetailInfoVO extends AlipayObject {
 
-	private static final long serialVersionUID = 2525346269272252924L;
+	private static final long serialVersionUID = 4282971656216228379L;
 
 	/**
 	 * 芝麻差异化定价优惠金额

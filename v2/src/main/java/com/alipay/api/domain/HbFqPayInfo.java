@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class HbFqPayInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6254345177419996857L;
+	private static final long serialVersionUID = 8311357231745163293L;
 
 	/**
 	 * 用户使用花呗分期支付的金额数

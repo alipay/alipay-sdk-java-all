@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class TimesTypeSyncData extends AlipayObject {
 
-	private static final long serialVersionUID = 6422297764981698925L;
+	private static final long serialVersionUID = 2471418182364714512L;
 
 	/**
 	 * 商户回传的优惠金额，如用户享受的红包金额，单位元

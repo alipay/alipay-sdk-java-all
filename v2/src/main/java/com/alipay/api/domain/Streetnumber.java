@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class Streetnumber extends AlipayObject {
 
-	private static final long serialVersionUID = 4696232391754169238L;
+	private static final long serialVersionUID = 4197579119464514166L;
 
 	/**
 	 * 街道方向

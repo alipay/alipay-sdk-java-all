@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayMarketingVoucherDelayResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2454252618893729743L;
+	private static final long serialVersionUID = 4591748729453232161L;
 
 	/** 
 	 * 被延期的券

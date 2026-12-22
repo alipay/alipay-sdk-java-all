@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayDataDataserviceYuebaolqdDetailQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6682385777743746624L;
+	private static final long serialVersionUID = 4869728461943739531L;
 
 	/** 
 	 * 余额宝清算日预测申赎数据

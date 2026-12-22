@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEcoMedicalcareHosRegnotifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1424525217832734461L;
+	private static final long serialVersionUID = 3268649579846237717L;
 
 	/**
 	 * 业务类型:

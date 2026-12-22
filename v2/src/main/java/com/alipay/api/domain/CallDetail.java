@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CallDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 1325633967842529335L;
+	private static final long serialVersionUID = 8754916696637199781L;
 
 	/**
 	 * 附加中间号码，双呼场景下可能用到

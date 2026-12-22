@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class ObcInvoiceIssuerRequest extends AlipayObject {
 
-	private static final long serialVersionUID = 7365117959551742773L;
+	private static final long serialVersionUID = 7128427414164896645L;
 
 	/**
 	 * 购方银行账户

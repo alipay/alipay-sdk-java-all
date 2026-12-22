@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayMerchantQipanCrowduserDeleteResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3839593226228628867L;
+	private static final long serialVersionUID = 1854127367968439134L;
 
 	
 

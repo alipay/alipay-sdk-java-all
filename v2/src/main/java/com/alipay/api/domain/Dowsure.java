@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class Dowsure extends AlipayObject {
 
-	private static final long serialVersionUID = 4192581223777617854L;
+	private static final long serialVersionUID = 4556874371762673621L;
 
 	/**
 	 * 豆沙包卖家申请单编号

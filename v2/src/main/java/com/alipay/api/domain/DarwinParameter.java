@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DarwinParameter extends AlipayObject {
 
-	private static final long serialVersionUID = 6554232179239183265L;
+	private static final long serialVersionUID = 4664279368114117683L;
 
 	/**
 	 * 达尔文实验参数

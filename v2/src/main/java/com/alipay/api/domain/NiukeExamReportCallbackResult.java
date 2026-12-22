@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class NiukeExamReportCallbackResult extends AlipayObject {
 
-	private static final long serialVersionUID = 8249161265777849453L;
+	private static final long serialVersionUID = 1889228712916575397L;
 
 	/**
 	 * 调用结果

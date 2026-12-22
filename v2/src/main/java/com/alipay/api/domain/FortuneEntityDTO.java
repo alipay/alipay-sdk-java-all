@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class FortuneEntityDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 5455178291617158176L;
+	private static final long serialVersionUID = 2419964447954133645L;
 
 	/**
 	 * 详细信息内容

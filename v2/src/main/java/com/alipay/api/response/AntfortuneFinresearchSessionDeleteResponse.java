@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AntfortuneFinresearchSessionDeleteResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4886188129441729585L;
+	private static final long serialVersionUID = 7751114157516341579L;
 
 	/** 
 	 * 是否删除成功

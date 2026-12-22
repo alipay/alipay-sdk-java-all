@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenSpSkillPreviewGenerateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5727823879355567114L;
+	private static final long serialVersionUID = 4365692412327674477L;
 
 	/** 
 	 * SKILL能力编码

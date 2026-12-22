@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayEcoCityserviceAppinfoQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8257424157515914727L;
+	private static final long serialVersionUID = 1569666818893386387L;
 
 	/** 
 	 * 业务类型

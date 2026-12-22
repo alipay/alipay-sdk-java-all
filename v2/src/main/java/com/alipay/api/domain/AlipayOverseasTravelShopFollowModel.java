@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOverseasTravelShopFollowModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8786939524528757269L;
+	private static final long serialVersionUID = 4828543115484484748L;
 
 	/**
 	 * 取值说明：CONFIRM确认收藏/CANCEL取消收藏

@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class KoubeiMerchantDepartmentLabelQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1225877535198174627L;
+	private static final long serialVersionUID = 3788371198121687896L;
 
 	/** 
 	 * 人员组织可用的部门标签列表

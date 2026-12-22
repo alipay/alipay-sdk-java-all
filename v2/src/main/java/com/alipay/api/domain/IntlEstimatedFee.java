@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class IntlEstimatedFee extends AlipayObject {
 
-	private static final long serialVersionUID = 6735911177136758126L;
+	private static final long serialVersionUID = 4394561768378913188L;
 
 	/**
 	 * 运费(含报关费)，单位分。支付方：寄件人

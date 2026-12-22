@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class IndrISVChargeDetailDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 5622265764488888763L;
+	private static final long serialVersionUID = 4818532193846116954L;
 
 	/**
 	 * 费用金额

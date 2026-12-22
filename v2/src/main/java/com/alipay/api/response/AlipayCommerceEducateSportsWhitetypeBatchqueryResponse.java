@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceEducateSportsWhitetypeBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4673593228294438843L;
+	private static final long serialVersionUID = 7816439799971633435L;
 
 	/** 
 	 * null

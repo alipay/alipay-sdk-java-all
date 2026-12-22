@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenOperationBizfeeAftechRefundResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7228213512784923397L;
+	private static final long serialVersionUID = 6461663685867646648L;
 
 	/** 
 	 * 结果码

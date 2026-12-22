@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceSportsFacepayskinBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8857137717323652558L;
+	private static final long serialVersionUID = 5285112415697598898L;
 
 	/** 
 	 * 用户付款码皮肤信息列表

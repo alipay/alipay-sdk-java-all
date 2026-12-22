@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceHdfQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3795628148285858268L;
+	private static final long serialVersionUID = 3668754215952833393L;
 
 	/** 
 	 * 好大夫的用户id

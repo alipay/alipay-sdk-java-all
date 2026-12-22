@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayDataDataserviceAdReportmetricQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3134721148641194145L;
+	private static final long serialVersionUID = 7429649126987229636L;
 
 	/** 
 	 * 查询指标接口时，返回的指标详情列表

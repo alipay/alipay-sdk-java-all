@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class RcsmartSceneContentData extends AlipayObject {
 
-	private static final long serialVersionUID = 8411663922157998876L;
+	private static final long serialVersionUID = 4863113454312513318L;
 
 	/**
 	 * 审核素材列表

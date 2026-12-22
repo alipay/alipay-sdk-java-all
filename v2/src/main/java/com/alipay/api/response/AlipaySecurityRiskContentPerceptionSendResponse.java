@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipaySecurityRiskContentPerceptionSendResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5339695331531111171L;
+	private static final long serialVersionUID = 8639232634242724759L;
 
 	
 

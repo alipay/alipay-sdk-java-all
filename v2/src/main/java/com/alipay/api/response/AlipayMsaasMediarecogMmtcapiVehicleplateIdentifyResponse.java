@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayMsaasMediarecogMmtcapiVehicleplateIdentifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4187293519719971216L;
+	private static final long serialVersionUID = 7443496716144617827L;
 
 	/** 
 	 * 识别结果

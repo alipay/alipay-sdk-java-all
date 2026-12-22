@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayCloudCloudpromoCustomrouteCreateormodifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5581512442528238281L;
+	private static final long serialVersionUID = 7524662134555468862L;
 
 	/**
 	 * 当前坐标经纬度，逗号分隔

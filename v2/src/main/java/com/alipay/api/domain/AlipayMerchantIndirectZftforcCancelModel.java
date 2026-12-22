@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayMerchantIndirectZftforcCancelModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1256735552489516691L;
+	private static final long serialVersionUID = 3337218576939292311L;
 
 	/**
 	 * 直付通c2c申请单

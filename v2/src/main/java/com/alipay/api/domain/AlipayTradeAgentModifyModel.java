@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayTradeAgentModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1265354364595399346L;
+	private static final long serialVersionUID = 3455922753595661151L;
 
 	/**
 	 * 需要修改的支付宝侧智能体唯一ID。

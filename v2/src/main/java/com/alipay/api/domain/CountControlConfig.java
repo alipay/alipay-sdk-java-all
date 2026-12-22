@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CountControlConfig extends AlipayObject {
 
-	private static final long serialVersionUID = 8457972993252634263L;
+	private static final long serialVersionUID = 8635149997347667911L;
 
 	/**
 	 * 每天次数

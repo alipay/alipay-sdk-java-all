@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceTransportVehicleownerBizruleMatchModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8622292619423788947L;
+	private static final long serialVersionUID = 4448332771988697912L;
 
 	/**
 	 * 请求规则匹配的业务实体

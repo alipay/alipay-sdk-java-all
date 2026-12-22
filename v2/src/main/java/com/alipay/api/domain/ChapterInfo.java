@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ChapterInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4257343553736279133L;
+	private static final long serialVersionUID = 3573434986825917956L;
 
 	/**
 	 * 书籍（电子书）名称

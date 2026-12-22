@@ -11,11 +11,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.open.mini.qrcode.query response.
  * 
  * @author auto create
- * @since 1.0, 2024-06-25 19:52:04
+ * @since 1.0, 2026-12-22 16:49:58
  */
 public class AlipayOpenMiniQrcodeQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7252752275746929383L;
+	private static final long serialVersionUID = 3263811641963457177L;
 
 	/** 
 	 * 规则路由数据列表

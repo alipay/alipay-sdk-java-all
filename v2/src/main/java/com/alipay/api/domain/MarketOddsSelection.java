@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MarketOddsSelection extends AlipayObject {
 
-	private static final long serialVersionUID = 8762266168869583914L;
+	private static final long serialVersionUID = 5796619624869343752L;
 
 	/**
 	 * 不同玩法含义不一样

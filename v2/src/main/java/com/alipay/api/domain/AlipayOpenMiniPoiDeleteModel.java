@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOpenMiniPoiDeleteModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3823816114343113727L;
+	private static final long serialVersionUID = 2766771564923284178L;
 
 	/**
 	 * poi id，地理位置标记信息

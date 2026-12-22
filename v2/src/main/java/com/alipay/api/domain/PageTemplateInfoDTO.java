@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class PageTemplateInfoDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 1349541421478235122L;
+	private static final long serialVersionUID = 8224129795812967268L;
 
 	/**
 	 * 模版code

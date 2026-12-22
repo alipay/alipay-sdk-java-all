@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayMerchantGroupGroupmsgQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6259289416254746554L;
+	private static final long serialVersionUID = 7386288328843883589L;
 
 	/** 
 	 * 群消息发送详情

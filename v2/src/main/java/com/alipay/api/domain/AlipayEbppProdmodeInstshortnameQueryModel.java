@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEbppProdmodeInstshortnameQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1886521417656367195L;
+	private static final long serialVersionUID = 6492173988644759158L;
 
 	/**
 	 * 出账机构中文名称

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEcoMapGeocodingReverseModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2834648484745684685L;
+	private static final long serialVersionUID = 2594681679154131594L;
 
 	/**
 	 * 渠道 0-高德地图 1-百度地图

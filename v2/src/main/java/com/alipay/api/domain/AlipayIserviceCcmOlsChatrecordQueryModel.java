@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayIserviceCcmOlsChatrecordQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2119847142919411975L;
+	private static final long serialVersionUID = 7656125123951475821L;
 
 	/**
 	 * 租户实例id（数据权限id），不填，则使用默认的租户实例id

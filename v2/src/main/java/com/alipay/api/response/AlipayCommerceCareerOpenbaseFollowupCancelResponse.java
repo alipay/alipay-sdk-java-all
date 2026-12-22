@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceCareerOpenbaseFollowupCancelResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4138622564677181381L;
+	private static final long serialVersionUID = 7328649786194519186L;
 
 	/** 
 	 * 平台任务号（18 位纯数字，按字符串处理，勿解析内部结构）；用于回告与计费对账。查询、取消以 outBizNo 定位。

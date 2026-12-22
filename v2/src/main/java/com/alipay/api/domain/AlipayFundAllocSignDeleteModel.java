@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayFundAllocSignDeleteModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3549811815997227866L;
+	private static final long serialVersionUID = 7627642491588473737L;
 
 	/**
 	 * 授权协议号

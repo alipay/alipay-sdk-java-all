@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SiteChargerOrderDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 4653966924535885413L;
+	private static final long serialVersionUID = 5497621811764894563L;
 
 	/**
 	 * 互联互通充电枪（设备）编号

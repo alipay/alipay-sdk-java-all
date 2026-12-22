@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceMedicalRegisterInitconfigQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7372394967147671765L;
+	private static final long serialVersionUID = 7182566885615718959L;
 
 	/** 
 	 * 按服务商和医院维度返回的就诊卡、费别及监护人配置。

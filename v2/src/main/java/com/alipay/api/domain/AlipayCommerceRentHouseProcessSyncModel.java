@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceRentHouseProcessSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5288689927662112636L;
+	private static final long serialVersionUID = 5239856614938564923L;
 
 	/**
 	 * 用户id

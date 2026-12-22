@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceLogisticsWalletAutodepositstatusGetResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1226848613575568785L;
+	private static final long serialVersionUID = 8683637348842816639L;
 
 	/** 
 	 * 钱包自动充值开通状态	

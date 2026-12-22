@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AssetEcoOrderIsvBackDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 4692143484662435916L;
+	private static final long serialVersionUID = 2172167486346484151L;
 
 	/**
 	 * 生态供应商编号

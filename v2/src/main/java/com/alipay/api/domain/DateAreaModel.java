@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DateAreaModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3838182178725196974L;
+	private static final long serialVersionUID = 2252939763666459638L;
 
 	/**
 	 * 开始时间

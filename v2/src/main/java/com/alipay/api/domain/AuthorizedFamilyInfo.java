@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AuthorizedFamilyInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4656322112386817548L;
+	private static final long serialVersionUID = 5834753484846157335L;
 
 	/**
 	 * 已授权家人证件号

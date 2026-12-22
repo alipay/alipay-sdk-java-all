@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayFundAccountbookNotifyUnsubscribeResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2172921593729795314L;
+	private static final long serialVersionUID = 3484658243843713315L;
 
 	/** 
 	 * 记账本ID

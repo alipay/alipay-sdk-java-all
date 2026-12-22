@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class CycleAvgDiscountAmountConfig extends AlipayObject {
 
-	private static final long serialVersionUID = 7416433276881333858L;
+	private static final long serialVersionUID = 8291677225444263181L;
 
 	/**
 	 * 当前周期均价，单位：分

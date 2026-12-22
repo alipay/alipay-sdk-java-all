@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class DatadigitalAicsDevinVoiceTokenQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5554472119193994858L;
+	private static final long serialVersionUID = 6379118851715699469L;
 
 	/** 
 	 * webrtc token过期时间

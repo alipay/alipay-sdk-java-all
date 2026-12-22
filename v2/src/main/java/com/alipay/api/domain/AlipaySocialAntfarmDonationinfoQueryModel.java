@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipaySocialAntfarmDonationinfoQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8397327522995373874L;
+	private static final long serialVersionUID = 7648752622387199629L;
 
 	/**
 	 * 蚂蚁统一会员ID

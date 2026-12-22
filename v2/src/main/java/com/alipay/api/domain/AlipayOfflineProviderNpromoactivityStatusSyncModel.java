@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOfflineProviderNpromoactivityStatusSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5279471223296691755L;
+	private static final long serialVersionUID = 2573415828993891745L;
 
 	/**
 	 * 子活动推进业务时间

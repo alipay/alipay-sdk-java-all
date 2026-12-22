@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class KoubeiCateringDishEstimateQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7736653145722652538L;
+	private static final long serialVersionUID = 5442215882452712635L;
 
 	/** 
 	 * 菜品估清信息

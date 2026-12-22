@@ -7,11 +7,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.user.gamecenter.incrementgameaction.submit response.
  * 
  * @author auto create
- * @since 1.0, 2026-07-27 10:32:52
+ * @since 1.0, 2026-12-22 14:33:04
  */
 public class AlipayUserGamecenterIncrementgameactionSubmitResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3451174265386268328L;
+	private static final long serialVersionUID = 1356997129711971283L;
 
 	
 

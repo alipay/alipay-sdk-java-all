@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCloudCloudbaseHttpscerthostingHistoryQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2539471273985822956L;
+	private static final long serialVersionUID = 8772181194781688844L;
 
 	/** 
 	 * Https证书历史列表

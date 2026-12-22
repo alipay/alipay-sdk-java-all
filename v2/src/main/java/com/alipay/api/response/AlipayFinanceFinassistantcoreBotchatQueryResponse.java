@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayFinanceFinassistantcoreBotchatQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5636777343651195657L;
+	private static final long serialVersionUID = 2281224341995227818L;
 
 	/** 
 	 * 支小宝的回复内容

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MybankCreditSupplychainCreditpayTradeQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8829922284661597498L;
+	private static final long serialVersionUID = 2717565625355343146L;
 
 	/**
 	 * 买方信息

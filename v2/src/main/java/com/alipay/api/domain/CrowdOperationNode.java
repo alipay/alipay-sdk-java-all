@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CrowdOperationNode extends AlipayObject {
 
-	private static final long serialVersionUID = 8578655277535439842L;
+	private static final long serialVersionUID = 4818886563317322993L;
 
 	/**
 	 * 节点id

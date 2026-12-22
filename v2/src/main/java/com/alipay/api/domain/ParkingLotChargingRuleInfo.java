@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ParkingLotChargingRuleInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6531419393753234774L;
+	private static final long serialVersionUID = 4312949429248659975L;
 
 	/**
 	 * 停车收费时间段，输入24小时制的小时时间段格式: 

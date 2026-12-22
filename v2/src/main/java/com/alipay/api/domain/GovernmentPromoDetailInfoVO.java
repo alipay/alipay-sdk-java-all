@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class GovernmentPromoDetailInfoVO extends AlipayObject {
 
-	private static final long serialVersionUID = 2846867481347393639L;
+	private static final long serialVersionUID = 1629827868144235632L;
 
 	/**
 	 * 政府满减优惠金额

@@ -11,7 +11,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.commerce.transport.taxi.tripinvoice.apply request
  * 
  * @author auto create
- * @since 1.0, 2026-10-26 14:22:59
+ * @since 1.0, 2026-12-22 17:13:03
  */
 public class AlipayCommerceTransportTaxiTripinvoiceApplyRequest implements AlipayRequest<AlipayCommerceTransportTaxiTripinvoiceApplyResponse> {
 

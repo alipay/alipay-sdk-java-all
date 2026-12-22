@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayUserFamilyShareZmgoQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3579195517585241837L;
+	private static final long serialVersionUID = 2756754768157321514L;
 
 	/** 
 	 * 协议名称

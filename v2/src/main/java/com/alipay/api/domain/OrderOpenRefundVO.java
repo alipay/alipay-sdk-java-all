@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class OrderOpenRefundVO extends AlipayObject {
 
-	private static final long serialVersionUID = 4515875274474571293L;
+	private static final long serialVersionUID = 7516477633661541188L;
 
 	/**
 	 * 退款发起时间，格式：yyyy-MM-dd HH:mm:ss

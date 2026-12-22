@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CodeNOList extends AlipayObject {
 
-	private static final long serialVersionUID = 4279622635642427244L;
+	private static final long serialVersionUID = 5526377247897297174L;
 
 	/**
 	 * 金额

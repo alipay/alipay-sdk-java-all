@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOverseasTaxAdvancedRefundModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4371348194746273499L;
+	private static final long serialVersionUID = 3526872197757218135L;
 
 	/**
 	 * 支付宝退税资金订单号

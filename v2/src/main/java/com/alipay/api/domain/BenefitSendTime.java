@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class BenefitSendTime extends AlipayObject {
 
-	private static final long serialVersionUID = 2197816265154169433L;
+	private static final long serialVersionUID = 2471791389792566566L;
 
 	/**
 	 * 代表限定周期时间类型

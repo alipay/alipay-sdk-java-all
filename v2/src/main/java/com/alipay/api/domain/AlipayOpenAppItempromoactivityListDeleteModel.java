@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayOpenAppItempromoactivityListDeleteModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2767193156585883966L;
+	private static final long serialVersionUID = 4526463136517164277L;
 
 	/**
 	 * 商品及其属性列表

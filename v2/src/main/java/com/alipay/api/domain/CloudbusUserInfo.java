@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CloudbusUserInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6784782842879686264L;
+	private static final long serialVersionUID = 7671394348638498923L;
 
 	/**
 	 * 小孩

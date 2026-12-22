@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCloudCloudpromoTravelRecordQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8472342343193371318L;
+	private static final long serialVersionUID = 3152112415519585171L;
 
 	/** 
 	 * 沪小游

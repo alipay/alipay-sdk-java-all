@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AdPlan extends AlipayObject {
 
-	private static final long serialVersionUID = 6511848921578838159L;
+	private static final long serialVersionUID = 3863877391173833776L;
 
 	/**
 	 * 注册用户返回的用户ID

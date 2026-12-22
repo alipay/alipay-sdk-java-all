@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceTransportEtcEcodataSyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1425144371213812587L;
+	private static final long serialVersionUID = 5699845547335913515L;
 
 	/** 
 	 * 域内业务号，对应用户该笔ETC申请单号

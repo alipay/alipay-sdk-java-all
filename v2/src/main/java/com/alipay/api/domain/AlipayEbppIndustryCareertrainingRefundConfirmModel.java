@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEbppIndustryCareertrainingRefundConfirmModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2498525192358943333L;
+	private static final long serialVersionUID = 3594636664235582834L;
 
 	/**
 	 * 操作动作

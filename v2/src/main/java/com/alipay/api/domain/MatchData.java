@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MatchData extends AlipayObject {
 
-	private static final long serialVersionUID = 8623635478725534169L;
+	private static final long serialVersionUID = 3758422561289149521L;
 
 	/**
 	 * 内部数据ID

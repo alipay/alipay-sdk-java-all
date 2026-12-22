@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayMobilePublicFollowListResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1747362911986317272L;
+	private static final long serialVersionUID = 3861723439736764854L;
 
 	/** 
 	 * 返回结果码，如200，标识成功

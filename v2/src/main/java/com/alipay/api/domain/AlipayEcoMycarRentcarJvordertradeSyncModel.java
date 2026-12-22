@@ -9,11 +9,41 @@ import com.alipay.api.internal.mapping.ApiField;
  * 支付宝租车JV租车交易同步
  *
  * @author auto create
- * @since 1.0, 2026-08-14 14:43:09
+ * @since 1.0, 2026-12-21 16:31:06
  */
 public class AlipayEcoMycarRentcarJvordertradeSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8574745921988497819L;
+	private static final long serialVersionUID = 2184444872336815935L;
+
+	/**
+	 * 券_JV金额，单位分
+	 */
+	@ApiField("coupon_jv_amount")
+	private Long couponJvAmount;
+
+	/**
+	 * 券_商家金额，单位分
+	 */
+	@ApiField("coupon_merchant_amount")
+	private Long couponMerchantAmount;
+
+	/**
+	 * 立减（JV）金额，单位分。
+	 */
+	@ApiField("instant_discount_jv_amount")
+	private Long instantDiscountJvAmount;
+
+	/**
+	 * JV优惠出资总金额，单位分
+	 */
+	@ApiField("jv_discount_amount")
+	private Long jvDiscountAmount;
+
+	/**
+	 * 商家活动(非JV出资)优惠金额，单位分
+	 */
+	@ApiField("merchant_activity_amount")
+	private Long merchantActivityAmount;
 
 	/**
 	 * 用于标记支付宝用户在应用下的唯一标识
@@ -22,10 +52,22 @@ public class AlipayEcoMycarRentcarJvordertradeSyncModel extends AlipayObject {
 	private String openId;
 
 	/**
+	 * 订单渠道
+	 */
+	@ApiField("order_channel")
+	private String orderChannel;
+
+	/**
 	 * JV租车交易所属的订单类型
 	 */
 	@ApiField("order_type")
 	private String orderType;
+
+	/**
+	 * 非JV优惠出资总金额，单位分
+	 */
+	@ApiField("other_discount_amount")
+	private Long otherDiscountAmount;
 
 	/**
 	 * 交易关联的JV租车主订单号
@@ -58,10 +100,22 @@ public class AlipayEcoMycarRentcarJvordertradeSyncModel extends AlipayObject {
 	private String refundStatus;
 
 	/**
-	 * 交易金额，单位分
+	 * 交易金额(实付/实退)，单位分
 	 */
 	@ApiField("total_amount")
 	private Long totalAmount;
+
+	/**
+	 * 总优惠金额，单位分
+	 */
+	@ApiField("total_discount_amount")
+	private Long totalDiscountAmount;
+
+	/**
+	 * 原交易单总金额，单位分
+	 */
+	@ApiField("trade_amount")
+	private Long tradeAmount;
 
 	/**
 	 * 发生交易的小程序appId
@@ -105,6 +159,41 @@ public class AlipayEcoMycarRentcarJvordertradeSyncModel extends AlipayObject {
 	@ApiField("user_id")
 	private String userId;
 
+	public Long getCouponJvAmount() {
+		return this.couponJvAmount;
+	}
+	public void setCouponJvAmount(Long couponJvAmount) {
+		this.couponJvAmount = couponJvAmount;
+	}
+
+	public Long getCouponMerchantAmount() {
+		return this.couponMerchantAmount;
+	}
+	public void setCouponMerchantAmount(Long couponMerchantAmount) {
+		this.couponMerchantAmount = couponMerchantAmount;
+	}
+
+	public Long getInstantDiscountJvAmount() {
+		return this.instantDiscountJvAmount;
+	}
+	public void setInstantDiscountJvAmount(Long instantDiscountJvAmount) {
+		this.instantDiscountJvAmount = instantDiscountJvAmount;
+	}
+
+	public Long getJvDiscountAmount() {
+		return this.jvDiscountAmount;
+	}
+	public void setJvDiscountAmount(Long jvDiscountAmount) {
+		this.jvDiscountAmount = jvDiscountAmount;
+	}
+
+	public Long getMerchantActivityAmount() {
+		return this.merchantActivityAmount;
+	}
+	public void setMerchantActivityAmount(Long merchantActivityAmount) {
+		this.merchantActivityAmount = merchantActivityAmount;
+	}
+
 	public String getOpenId() {
 		return this.openId;
 	}
@@ -112,11 +201,25 @@ public class AlipayEcoMycarRentcarJvordertradeSyncModel extends AlipayObject {
 		this.openId = openId;
 	}
 
+	public String getOrderChannel() {
+		return this.orderChannel;
+	}
+	public void setOrderChannel(String orderChannel) {
+		this.orderChannel = orderChannel;
+	}
+
 	public String getOrderType() {
 		return this.orderType;
 	}
 	public void setOrderType(String orderType) {
 		this.orderType = orderType;
+	}
+
+	public Long getOtherDiscountAmount() {
+		return this.otherDiscountAmount;
+	}
+	public void setOtherDiscountAmount(Long otherDiscountAmount) {
+		this.otherDiscountAmount = otherDiscountAmount;
 	}
 
 	public String getOutOrderNo() {
@@ -159,6 +262,20 @@ public class AlipayEcoMycarRentcarJvordertradeSyncModel extends AlipayObject {
 	}
 	public void setTotalAmount(Long totalAmount) {
 		this.totalAmount = totalAmount;
+	}
+
+	public Long getTotalDiscountAmount() {
+		return this.totalDiscountAmount;
+	}
+	public void setTotalDiscountAmount(Long totalDiscountAmount) {
+		this.totalDiscountAmount = totalDiscountAmount;
+	}
+
+	public Long getTradeAmount() {
+		return this.tradeAmount;
+	}
+	public void setTradeAmount(Long tradeAmount) {
+		this.tradeAmount = tradeAmount;
 	}
 
 	public String getTradeAppId() {

@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEbppIndustryJobPayslipSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4583355821356429318L;
+	private static final long serialVersionUID = 7741744126727884351L;
 
 	/**
 	 * 付款金额，单位：元

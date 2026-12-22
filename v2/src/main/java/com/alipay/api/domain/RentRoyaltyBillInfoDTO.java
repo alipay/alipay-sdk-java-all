@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class RentRoyaltyBillInfoDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 2478625726223474189L;
+	private static final long serialVersionUID = 6558379353547182175L;
 
 	/**
 	 * 平台订单号

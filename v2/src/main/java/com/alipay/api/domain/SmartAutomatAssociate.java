@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SmartAutomatAssociate extends AlipayObject {
 
-	private static final long serialVersionUID = 7157111861564163641L;
+	private static final long serialVersionUID = 1694135959863844924L;
 
 	/**
 	 * 合作伙伴类型

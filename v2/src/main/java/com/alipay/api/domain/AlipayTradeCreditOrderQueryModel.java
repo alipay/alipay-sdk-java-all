@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayTradeCreditOrderQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5285881549274616471L;
+	private static final long serialVersionUID = 5866724636276798229L;
 
 	/**
 	 * 信用服务订单号

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MedicareVO extends AlipayObject {
 
-	private static final long serialVersionUID = 6429546962341385832L;
+	private static final long serialVersionUID = 3138642298687415545L;
 
 	/**
 	 * 医保个账退款金额

@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayUserApplepayMerchantauthtokenGetResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8314798863663942423L;
+	private static final long serialVersionUID = 3212585286123699817L;
 
 	/** 
 	 * 商户授权token

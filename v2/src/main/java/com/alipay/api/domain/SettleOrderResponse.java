@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class SettleOrderResponse extends AlipayObject {
 
-	private static final long serialVersionUID = 6574976145546376594L;
+	private static final long serialVersionUID = 1247611123241556194L;
 
 	/**
 	 * 扣款单ID

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MemberCardSetModifyRequest extends AlipayObject {
 
-	private static final long serialVersionUID = 6557633642867178681L;
+	private static final long serialVersionUID = 4422551919949349234L;
 
 	/**
 	 * 期望修改成的卡面信息

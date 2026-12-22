@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class KbCodeBindInfoVO extends AlipayObject {
 
-	private static final long serialVersionUID = 8291738449694717195L;
+	private static final long serialVersionUID = 6759799442243986348L;
 
 	/**
 	 * 商家餐桌摆放的区域名称（预留字段，暂不使用）

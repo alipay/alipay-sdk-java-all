@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class EtcVehicleOwnerInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1549948629931285948L;
+	private static final long serialVersionUID = 1899877429296219844L;
 
 	/**
 	 * 车主地址信息包含省市区(身份证地址)

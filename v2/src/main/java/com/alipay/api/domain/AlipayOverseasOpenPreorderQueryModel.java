@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOverseasOpenPreorderQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5838397867615427355L;
+	private static final long serialVersionUID = 2821258738898825273L;
 
 	/**
 	 * 预缴费单号

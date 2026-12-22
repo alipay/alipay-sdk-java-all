@@ -16,7 +16,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayEbppIndustryJobResumeauthlogininfoGetResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3228331341132732618L;
+	private static final long serialVersionUID = 6545571467335243816L;
 
 	/** 
 	 * 城市编码

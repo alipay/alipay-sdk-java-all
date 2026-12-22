@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class XingheLendassistCarfinOrgexpressCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7472488752597298398L;
+	private static final long serialVersionUID = 3366448163227525481L;
 
 	/** 
 	 * 星河侧快递单号

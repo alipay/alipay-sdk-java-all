@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class DistRentPlanInfoDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 2525764844916417577L;
+	private static final long serialVersionUID = 4398724829881768565L;
 
 	/**
 	 * null

@@ -16,7 +16,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceMedicalRegisterSelectablescheduleQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3196451499155376712L;
+	private static final long serialVersionUID = 1143349629453599784L;
 
 	/** 
 	 * 是否命中已下载阿福人群包

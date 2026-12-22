@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceMedicalFmBindlistQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3483271452717212226L;
+	private static final long serialVersionUID = 2518285252995468963L;
 
 	/** 
 	 * 主账户绑定的亲情账户列表

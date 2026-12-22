@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayUserAccountNegativecardSendModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6886764774251569154L;
+	private static final long serialVersionUID = 7828871682188935135L;
 
 	/**
 	 * 模板参数,键值对，以竖线分割

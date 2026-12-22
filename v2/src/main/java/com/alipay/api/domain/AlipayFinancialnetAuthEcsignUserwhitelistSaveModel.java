@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayFinancialnetAuthEcsignUserwhitelistSaveModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5817581247342787561L;
+	private static final long serialVersionUID = 2172469745912238937L;
 
 	/**
 	 * 回跳页面类型

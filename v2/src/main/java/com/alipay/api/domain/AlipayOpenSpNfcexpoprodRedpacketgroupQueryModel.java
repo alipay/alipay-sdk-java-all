@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOpenSpNfcexpoprodRedpacketgroupQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4244977142995788227L;
+	private static final long serialVersionUID = 2548421676224151391L;
 
 	/**
 	 * 需要查询的红包码组编号

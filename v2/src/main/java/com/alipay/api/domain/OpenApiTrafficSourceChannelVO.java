@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class OpenApiTrafficSourceChannelVO extends AlipayObject {
 
-	private static final long serialVersionUID = 1844537526243956399L;
+	private static final long serialVersionUID = 2396355923462394655L;
 
 	/**
 	 * 一级来源渠道

@@ -7,11 +7,17 @@ import com.alipay.api.internal.mapping.ApiField;
  * null
  *
  * @author auto create
- * @since 1.0, 2026-12-15 11:33:03
+ * @since 1.0, 2026-12-22 14:18:05
  */
 public class BeneficiaryUserInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 5852222777945928419L;
+	private static final long serialVersionUID = 5229925518451625321L;
+
+	/**
+	 * 是否设为权益使用人
+	 */
+	@ApiField("benefit_user")
+	private Boolean benefitUser;
 
 	/**
 	 * 出生日期：yyyy-MM-dd
@@ -42,6 +48,13 @@ public class BeneficiaryUserInfo extends AlipayObject {
 	 */
 	@ApiField("user_sex")
 	private Long userSex;
+
+	public Boolean getBenefitUser() {
+		return this.benefitUser;
+	}
+	public void setBenefitUser(Boolean benefitUser) {
+		this.benefitUser = benefitUser;
+	}
 
 	public String getUserBirthday() {
 		return this.userBirthday;

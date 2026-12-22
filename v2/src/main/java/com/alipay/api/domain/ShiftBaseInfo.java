@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class ShiftBaseInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7577698547976642797L;
+	private static final long serialVersionUID = 4655487964274414995L;
 
 	/**
 	 * 班次唯一编号

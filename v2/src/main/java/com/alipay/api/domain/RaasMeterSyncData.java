@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RaasMeterSyncData extends AlipayObject {
 
-	private static final long serialVersionUID = 2426863784223527123L;
+	private static final long serialVersionUID = 6536562282631414996L;
 
 	/**
 	 * 聚合的项

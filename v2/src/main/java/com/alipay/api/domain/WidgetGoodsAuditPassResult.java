@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class WidgetGoodsAuditPassResult extends AlipayObject {
 
-	private static final long serialVersionUID = 4325727447155664725L;
+	private static final long serialVersionUID = 8155419964118936743L;
 
 	/**
 	 * 支付宝商品内部唯一标识

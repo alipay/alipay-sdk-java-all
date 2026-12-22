@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class SubscriptionPaymentDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 5442132729269466531L;
+	private static final long serialVersionUID = 6553365819498994191L;
 
 	/**
 	 * 预计资金可用时间

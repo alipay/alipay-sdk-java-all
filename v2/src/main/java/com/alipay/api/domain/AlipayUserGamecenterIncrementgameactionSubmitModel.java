@@ -9,11 +9,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 玩一玩游戏中心平台实时数据同步接口
  *
  * @author auto create
- * @since 1.0, 2025-12-08 11:30:38
+ * @since 1.0, 2026-12-22 14:14:36
  */
 public class AlipayUserGamecenterIncrementgameactionSubmitModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1586698279684524518L;
+	private static final long serialVersionUID = 3499443457767587972L;
 
 	/**
 	 * 在第三方游戏中，用户在游戏中的行动编码。

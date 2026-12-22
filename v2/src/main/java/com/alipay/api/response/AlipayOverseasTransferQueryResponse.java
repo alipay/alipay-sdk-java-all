@@ -9,11 +9,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.overseas.transfer.query response.
  * 
  * @author auto create
- * @since 1.0, 2026-12-16 10:23:12
+ * @since 1.0, 2026-12-21 14:48:03
  */
 public class AlipayOverseasTransferQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7178629679198298121L;
+	private static final long serialVersionUID = 5611366873858879997L;
 
 	/** 
 	 * 收款人附属信息
@@ -44,6 +44,12 @@ public class AlipayOverseasTransferQueryResponse extends AlipayResponse {
 	 */
 	@ApiField("payer_agent_id")
 	private String payerAgentId;
+
+	/** 
+	 * 收款渠道 code（ALIPAY / MYBK / ALIPAY_TOUR / ALIPAY_SAFE），与星河的 receiptChannelCode 一一对应
+	 */
+	@ApiField("receipt_channel_code")
+	private String receiptChannelCode;
 
 	/** 
 	 * 转账人付款总量 json对象
@@ -126,6 +132,13 @@ public class AlipayOverseasTransferQueryResponse extends AlipayResponse {
 	}
 	public String getPayerAgentId( ) {
 		return this.payerAgentId;
+	}
+
+	public void setReceiptChannelCode(String receiptChannelCode) {
+		this.receiptChannelCode = receiptChannelCode;
+	}
+	public String getReceiptChannelCode( ) {
+		return this.receiptChannelCode;
 	}
 
 	public void setTransferFromAmount(String transferFromAmount) {

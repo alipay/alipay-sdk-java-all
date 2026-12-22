@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DoctorRecordDisease extends AlipayObject {
 
-	private static final long serialVersionUID = 3387993414898818987L;
+	private static final long serialVersionUID = 3832362545687245144L;
 
 	/**
 	 * 疾病治疗数量

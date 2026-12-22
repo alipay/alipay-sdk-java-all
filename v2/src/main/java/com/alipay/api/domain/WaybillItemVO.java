@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class WaybillItemVO extends AlipayObject {
 
-	private static final long serialVersionUID = 3622751291938264536L;
+	private static final long serialVersionUID = 3686761377282386291L;
 
 	/**
 	 * APP方商品编码，对应商品接口的sku_code｜商品编码

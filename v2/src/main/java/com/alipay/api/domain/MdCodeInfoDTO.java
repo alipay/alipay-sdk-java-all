@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MdCodeInfoDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 5738536925864996796L;
+	private static final long serialVersionUID = 3755719478687743676L;
 
 	/**
 	 * 本次回传动态码的状态：

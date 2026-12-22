@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class DirectionVO extends AlipayObject {
 
-	private static final long serialVersionUID = 7322735324422261211L;
+	private static final long serialVersionUID = 4149656744589953325L;
 
 	/**
 	 * 运行方向。枚举：UP=上行，DOWN=下行。

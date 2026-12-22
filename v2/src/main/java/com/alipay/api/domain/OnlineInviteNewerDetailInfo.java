@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class OnlineInviteNewerDetailInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6256523268993284532L;
+	private static final long serialVersionUID = 5788651957937982591L;
 
 	/**
 	 * 用户首登/回流时间

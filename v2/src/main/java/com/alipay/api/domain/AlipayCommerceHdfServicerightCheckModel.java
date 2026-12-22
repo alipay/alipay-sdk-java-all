@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceHdfServicerightCheckModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1791154364992478187L;
+	private static final long serialVersionUID = 3421346469424931136L;
 
 	/**
 	 * 业务身份

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class NOrderTagQueryByCoilNoResp extends AlipayObject {
 
-	private static final long serialVersionUID = 6618458469511557713L;
+	private static final long serialVersionUID = 6788665636829733315L;
 
 	/**
 	 * 线圈绑定状态

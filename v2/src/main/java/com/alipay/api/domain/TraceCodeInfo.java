@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class TraceCodeInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4619474187581411363L;
+	private static final long serialVersionUID = 2618342285554494915L;
 
 	/**
 	 * APP方商品编码，对应商品接口的sku_code｜商品编码

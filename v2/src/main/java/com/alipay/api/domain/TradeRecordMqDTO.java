@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class TradeRecordMqDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 7176582617435128421L;
+	private static final long serialVersionUID = 3761581322666558432L;
 
 	/**
 	 * 付款账号，非uid

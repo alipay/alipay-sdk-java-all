@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 安诊儿驾驶舱每日明细导出
  *
  * @author auto create
- * @since 1.0, 2025-05-13 19:58:41
+ * @since 1.0, 2026-12-21 11:18:30
  */
 public class AlipayCommerceMedicalInstitutionExportQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2843997443657583475L;
+	private static final long serialVersionUID = 1795811147966178555L;
 
 	/**
 	 * 默认传 1d

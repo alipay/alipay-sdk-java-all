@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AddPlanGroupResult extends AlipayObject {
 
-	private static final long serialVersionUID = 5413183669515654693L;
+	private static final long serialVersionUID = 4482844197821378415L;
 
 	/**
 	 * 新增计划下单元后，返回的单元ID列表

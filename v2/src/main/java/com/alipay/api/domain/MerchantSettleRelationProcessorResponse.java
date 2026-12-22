@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MerchantSettleRelationProcessorResponse extends AlipayObject {
 
-	private static final long serialVersionUID = 4578258453562529532L;
+	private static final long serialVersionUID = 1119537519743368361L;
 
 	/**
 	 * 分账比例

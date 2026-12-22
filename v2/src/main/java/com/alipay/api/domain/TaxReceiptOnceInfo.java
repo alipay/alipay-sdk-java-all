@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class TaxReceiptOnceInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1142376752723787752L;
+	private static final long serialVersionUID = 3865993624848426787L;
 
 	/**
 	 * 已认证的法人手机号

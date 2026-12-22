@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOfflineProviderExpoCoilSetModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5589417132699681141L;
+	private static final long serialVersionUID = 8395547767727964313L;
 
 	/**
 	 * 线圈类型

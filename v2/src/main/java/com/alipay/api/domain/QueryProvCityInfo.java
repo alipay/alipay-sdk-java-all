@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class QueryProvCityInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4588555535638168699L;
+	private static final long serialVersionUID = 4632593783916433391L;
 
 	/**
 	 * 省市编号

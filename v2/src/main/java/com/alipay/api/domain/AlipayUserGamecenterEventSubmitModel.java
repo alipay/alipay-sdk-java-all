@@ -11,11 +11,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 小游戏用户事件上报
  *
  * @author auto create
- * @since 1.0, 2025-08-25 11:26:27
+ * @since 1.0, 2026-12-22 14:14:37
  */
 public class AlipayUserGamecenterEventSubmitModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4557872664394645964L;
+	private static final long serialVersionUID = 3166355488574445177L;
 
 	/**
 	 * 支付宝用户ID

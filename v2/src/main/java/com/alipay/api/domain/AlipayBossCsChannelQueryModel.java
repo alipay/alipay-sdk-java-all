@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayBossCsChannelQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3569736481419587286L;
+	private static final long serialVersionUID = 5659473871736774933L;
 
 	/**
 	 * 平均通话时长的qualifier

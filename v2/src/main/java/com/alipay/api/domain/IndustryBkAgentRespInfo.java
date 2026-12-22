@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class IndustryBkAgentRespInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 2113222943627756369L;
+	private static final long serialVersionUID = 2146455434287929954L;
 
 	/**
 	 * 枚举值，01 银联；02 网联；03 连通等

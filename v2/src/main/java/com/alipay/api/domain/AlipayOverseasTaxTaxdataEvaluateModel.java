@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOverseasTaxTaxdataEvaluateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8567255517789573324L;
+	private static final long serialVersionUID = 3824921625485459333L;
 
 	/**
 	 * 评估类型，可选值：

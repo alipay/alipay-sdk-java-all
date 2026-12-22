@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BenefitDateInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6772336778171864785L;
+	private static final long serialVersionUID = 1124517641868686745L;
 
 	/**
 	 * 激活时间

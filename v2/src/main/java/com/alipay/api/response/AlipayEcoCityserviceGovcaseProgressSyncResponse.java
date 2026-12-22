@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayEcoCityserviceGovcaseProgressSyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8378924849765959528L;
+	private static final long serialVersionUID = 4163788129698893296L;
 
 	
 

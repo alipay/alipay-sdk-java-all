@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class NPromoSubActivity extends AlipayObject {
 
-	private static final long serialVersionUID = 7643962354182872735L;
+	private static final long serialVersionUID = 6296371756131525999L;
 
 	/**
 	 * 当期任务正常可推进时间，具体到小时。

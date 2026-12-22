@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ZmWatchListExtendInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 5538161623834567453L;
+	private static final long serialVersionUID = 4866976192558249655L;
 
 	/**
 	 * 对于这个key的描述

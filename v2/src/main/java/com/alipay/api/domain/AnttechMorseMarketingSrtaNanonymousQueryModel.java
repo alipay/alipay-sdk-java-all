@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AnttechMorseMarketingSrtaNanonymousQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6573283494579984367L;
+	private static final long serialVersionUID = 2614598466225266581L;
 
 	/**
 	 * 多个手机号hash后的值，以为逗号分隔

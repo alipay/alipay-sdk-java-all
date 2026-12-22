@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ScenicInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6787216636513735149L;
+	private static final long serialVersionUID = 7419492267165979813L;
 
 	/**
 	 * 支付宝景区详细地址

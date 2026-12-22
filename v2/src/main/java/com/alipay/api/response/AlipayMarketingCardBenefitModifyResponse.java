@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayMarketingCardBenefitModifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4298224297595867524L;
+	private static final long serialVersionUID = 6375172229829822766L;
 
 	/** 
 	 * 权益修改结果；true成功：false失败

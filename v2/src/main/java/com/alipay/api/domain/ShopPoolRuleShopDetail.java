@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class ShopPoolRuleShopDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 6554584518254432797L;
+	private static final long serialVersionUID = 1448195392221742548L;
 
 	/**
 	 * 门店位置准确度。HIGH 为高，MIDDLE 为中，LOW 为低。

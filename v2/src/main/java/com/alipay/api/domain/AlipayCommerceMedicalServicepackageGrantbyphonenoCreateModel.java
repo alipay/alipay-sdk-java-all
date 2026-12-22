@@ -11,11 +11,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 根据手机号发放服务包
  *
  * @author auto create
- * @since 1.0, 2026-12-15 11:33:03
+ * @since 1.0, 2026-12-22 14:18:05
  */
 public class AlipayCommerceMedicalServicepackageGrantbyphonenoCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7323898156283857891L;
+	private static final long serialVersionUID = 3552762147496844967L;
 
 	/**
 	 * null

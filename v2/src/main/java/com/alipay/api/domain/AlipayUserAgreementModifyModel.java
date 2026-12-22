@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 支付宝代扣协议扩展信息修改接口
  *
  * @author auto create
- * @since 1.0, 2026-12-11 16:53:03
+ * @since 1.0, 2026-12-22 11:43:05
  */
 public class AlipayUserAgreementModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2534959517374466279L;
+	private static final long serialVersionUID = 3112593466618573514L;
 
 	/**
 	 * 待订正的支付宝代扣协议号，可从签约成功返回结果或 alipay.user.agreement.query 的 agreement_no 获取。

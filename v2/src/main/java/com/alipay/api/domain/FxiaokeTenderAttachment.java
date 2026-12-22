@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class FxiaokeTenderAttachment extends AlipayObject {
 
-	private static final long serialVersionUID = 6346739111449268757L;
+	private static final long serialVersionUID = 6276896996966197832L;
 
 	/**
 	 * 文件字节数

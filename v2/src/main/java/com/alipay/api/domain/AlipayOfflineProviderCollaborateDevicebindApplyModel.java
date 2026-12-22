@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayOfflineProviderCollaborateDevicebindApplyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1126317632732398398L;
+	private static final long serialVersionUID = 1734186322236496662L;
 
 	/**
 	 * 1. 直连绑定必传：

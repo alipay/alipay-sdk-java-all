@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayFinancialnetAuthEcsignSealAuthModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8389573937563864555L;
+	private static final long serialVersionUID = 5695142742692593244L;
 
 	/**
 	 * 经过认证的支付宝账号

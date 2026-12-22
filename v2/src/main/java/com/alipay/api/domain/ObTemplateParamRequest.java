@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ObTemplateParamRequest extends AlipayObject {
 
-	private static final long serialVersionUID = 2651595952295923128L;
+	private static final long serialVersionUID = 4255699487641979595L;
 
 	/**
 	 * 描述字段类型的关键字

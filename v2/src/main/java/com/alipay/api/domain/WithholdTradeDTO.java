@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class WithholdTradeDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 1254935324853156612L;
+	private static final long serialVersionUID = 3637171748343673158L;
 
 	/**
 	 * 业务受理平台业务28位订单号

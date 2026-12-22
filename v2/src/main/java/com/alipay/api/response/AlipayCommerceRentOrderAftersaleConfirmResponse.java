@@ -16,7 +16,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceRentOrderAftersaleConfirmResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7319244532658163664L;
+	private static final long serialVersionUID = 1128412448679615134L;
 
 	/** 
 	 * 费用项明细列表

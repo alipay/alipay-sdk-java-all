@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayDigitalmgmtDcguardCardofuserinfoQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5246971778527122357L;
+	private static final long serialVersionUID = 5336241235147383925L;
 
 	/** 
 	 * 工卡查询人员结果

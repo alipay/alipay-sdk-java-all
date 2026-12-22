@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceEcRecyclinginvoiceFarmerModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6623866739913781783L;
+	private static final long serialVersionUID = 7273864749531743137L;
 
 	/**
 	 * 支付宝账号

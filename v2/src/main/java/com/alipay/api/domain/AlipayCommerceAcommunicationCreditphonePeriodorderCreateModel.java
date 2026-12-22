@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceAcommunicationCreditphonePeriodorderCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5367731218596525555L;
+	private static final long serialVersionUID = 1525341827262486112L;
 
 	/**
 	 * 支付宝openid

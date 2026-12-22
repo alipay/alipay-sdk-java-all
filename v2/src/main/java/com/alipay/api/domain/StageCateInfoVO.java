@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class StageCateInfoVO extends AlipayObject {
 
-	private static final long serialVersionUID = 4255567265485287229L;
+	private static final long serialVersionUID = 4477573252529626717L;
 
 	/**
 	 * 类目信息列表

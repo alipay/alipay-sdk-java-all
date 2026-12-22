@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 查询普通二维码
  *
  * @author auto create
- * @since 1.0, 2024-06-25 19:50:15
+ * @since 1.0, 2026-12-22 16:49:58
  */
 public class AlipayOpenMiniQrcodeQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7587291566918484741L;
+	private static final long serialVersionUID = 6585137782135333789L;
 
 	/**
 	 * 页码

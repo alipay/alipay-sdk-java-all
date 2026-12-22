@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DtAudioInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1222163431593684235L;
+	private static final long serialVersionUID = 4546335289615687274L;
 
 	/**
 	 * 录音结束时间

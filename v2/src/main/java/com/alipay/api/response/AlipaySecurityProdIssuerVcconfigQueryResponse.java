@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipaySecurityProdIssuerVcconfigQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4822749795315762223L;
+	private static final long serialVersionUID = 3811128679159686533L;
 
 	/** 
 	 * 凭证中所要包含字段的schema

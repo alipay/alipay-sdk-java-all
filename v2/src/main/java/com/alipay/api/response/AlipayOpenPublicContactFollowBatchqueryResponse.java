@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenPublicContactFollowBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5728833749954577934L;
+	private static final long serialVersionUID = 5893317744626548827L;
 
 	/** 
 	 * 联系人关注者列表

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayWidgetCardTplItemSimplifyInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4613197518648949828L;
+	private static final long serialVersionUID = 2789711536324637713L;
 
 	/**
 	 * 补全的内容

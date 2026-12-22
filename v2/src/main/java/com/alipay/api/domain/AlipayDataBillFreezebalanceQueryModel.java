@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayDataBillFreezebalanceQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7485245263711572325L;
+	private static final long serialVersionUID = 2876487737233119226L;
 
 	/**
 	 * 目标查询用户uid

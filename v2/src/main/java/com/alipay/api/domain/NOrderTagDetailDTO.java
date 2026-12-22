@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class NOrderTagDetailDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 1526793883684644243L;
+	private static final long serialVersionUID = 4728964284611215264L;
 
 	/**
 	 * 线圈编号，线圈的唯一外标

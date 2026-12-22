@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class FailExternalSync extends AlipayObject {
 
-	private static final long serialVersionUID = 6657262183491183811L;
+	private static final long serialVersionUID = 4281627487486786556L;
 
 	/**
 	 * 支付宝账单ID

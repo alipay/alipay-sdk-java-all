@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceHotelEmployeeLoginCertifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2245689836892785428L;
+	private static final long serialVersionUID = 6413578146424597433L;
 
 	/**
 	 * 设备唯一id

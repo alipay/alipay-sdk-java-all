@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipaySocialAntforestWelfareforestBatchqueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8743636298367988949L;
+	private static final long serialVersionUID = 4694995386941544799L;
 
 	/**
 	 * 传入公益林业务项目的编码

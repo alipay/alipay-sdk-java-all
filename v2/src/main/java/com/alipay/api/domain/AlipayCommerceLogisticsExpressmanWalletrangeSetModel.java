@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceLogisticsExpressmanWalletrangeSetModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1782925543333512595L;
+	private static final long serialVersionUID = 1197962574361238868L;
 
 	/**
 	 * 钱包域合作商户编码，须与调用方商户主体一致

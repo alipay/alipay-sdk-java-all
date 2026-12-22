@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayMsaasMediarecogMmtcaftscvTemplateVerifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6141628727865161959L;
+	private static final long serialVersionUID = 1468242939621324964L;
 
 	/**
 	 * 商品Id列表

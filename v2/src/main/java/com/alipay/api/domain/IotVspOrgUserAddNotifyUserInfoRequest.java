@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class IotVspOrgUserAddNotifyUserInfoRequest extends AlipayObject {
 
-	private static final long serialVersionUID = 1381998766136178457L;
+	private static final long serialVersionUID = 8582261896421839432L;
 
 	/**
 	 * 授权码

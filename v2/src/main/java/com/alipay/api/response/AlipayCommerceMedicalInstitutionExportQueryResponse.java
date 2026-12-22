@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.medical.institution.export.query response.
  * 
  * @author auto create
- * @since 1.0, 2025-05-13 20:02:26
+ * @since 1.0, 2026-12-21 11:18:30
  */
 public class AlipayCommerceMedicalInstitutionExportQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3146224479984832226L;
+	private static final long serialVersionUID = 8692336962828365135L;
 
 	/** 
 	 * 安诊儿驾驶舱每日明细导出数据字段对应的中文

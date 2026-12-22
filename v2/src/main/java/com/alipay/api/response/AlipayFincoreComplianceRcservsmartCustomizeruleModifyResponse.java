@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayFincoreComplianceRcservsmartCustomizeruleModifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6123554417258862236L;
+	private static final long serialVersionUID = 3257935532913993819L;
 
 	/** 
 	 * 自定义规则返回体

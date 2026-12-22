@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.open.mini.qrcode.bind response.
  * 
  * @author auto create
- * @since 1.0, 2025-08-13 14:27:43
+ * @since 1.0, 2026-12-22 16:46:19
  */
 public class AlipayOpenMiniQrcodeBindResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5663516795725712826L;
+	private static final long serialVersionUID = 1645613798654333962L;
 
 	/** 
 	 * 路由规则组，用于唯一标记一条路由规则

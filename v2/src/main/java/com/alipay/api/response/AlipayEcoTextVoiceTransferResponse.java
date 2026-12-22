@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayEcoTextVoiceTransferResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3172198872574429252L;
+	private static final long serialVersionUID = 6848638899337151976L;
 
 	/** 
 	 * 阿里云语音编号

@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class ZhimaCreditEpAeprepayAcoountSettleModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1161779489978494415L;
+	private static final long serialVersionUID = 2123393928283192163L;
 
 	/**
 	 * 实际平账金额。单位：元

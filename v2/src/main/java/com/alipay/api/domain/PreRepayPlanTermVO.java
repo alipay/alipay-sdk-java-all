@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PreRepayPlanTermVO extends AlipayObject {
 
-	private static final long serialVersionUID = 1495383477448378464L;
+	private static final long serialVersionUID = 2642173652212776985L;
 
 	/**
 	 * 当期利息

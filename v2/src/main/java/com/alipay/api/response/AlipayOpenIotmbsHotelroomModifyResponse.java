@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenIotmbsHotelroomModifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3534324265853218495L;
+	private static final long serialVersionUID = 4315896586938275148L;
 
 	
 

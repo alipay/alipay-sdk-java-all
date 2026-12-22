@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlarmRule extends AlipayObject {
 
-	private static final long serialVersionUID = 2515224128954395171L;
+	private static final long serialVersionUID = 3394254173566945725L;
 
 	/**
 	 * 报警级别

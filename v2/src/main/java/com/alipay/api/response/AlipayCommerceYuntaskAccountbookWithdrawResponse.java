@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceYuntaskAccountbookWithdrawResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5283264458142466949L;
+	private static final long serialVersionUID = 8264386187289432372L;
 
 	/** 
 	 * 处理成功金额

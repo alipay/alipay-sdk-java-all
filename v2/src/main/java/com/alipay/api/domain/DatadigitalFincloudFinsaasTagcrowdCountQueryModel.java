@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class DatadigitalFincloudFinsaasTagcrowdCountQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4379946318425886515L;
+	private static final long serialVersionUID = 7245673339689876349L;
 
 	/**
 	 * 标签组规则列表+不唯一

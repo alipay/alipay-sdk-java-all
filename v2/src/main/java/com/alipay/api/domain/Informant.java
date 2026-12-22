@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class Informant extends AlipayObject {
 
-	private static final long serialVersionUID = 3283784137469262645L;
+	private static final long serialVersionUID = 6813822535781664731L;
 
 	/**
 	 * 姓名，须与证件上名称一致

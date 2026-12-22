@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.ebpp.refund.bybill.query request
  * 
  * @author auto create
- * @since 1.0, 2026-09-22 16:12:55
+ * @since 1.0, 2026-12-22 14:53:04
  */
 public class AlipayEbppRefundBybillQueryRequest implements AlipayRequest<AlipayEbppRefundBybillQueryResponse> {
 

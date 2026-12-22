@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 统一收单合并支付预创建接口
  *
  * @author auto create
- * @since 1.0, 2026-09-21 15:38:41
+ * @since 1.0, 2026-12-21 10:55:36
  */
 public class AlipayTradeMergePrecreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2586194222417548556L;
+	private static final long serialVersionUID = 7242549529799843749L;
 
 	/**
 	 * 外部指定买家

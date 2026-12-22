@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class UnAvailableTimeInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6712732552495647734L;
+	private static final long serialVersionUID = 8228814567291153982L;
 
 	/**
 	 * 起始时间

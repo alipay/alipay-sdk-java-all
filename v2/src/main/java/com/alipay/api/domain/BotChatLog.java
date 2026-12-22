@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BotChatLog extends AlipayObject {
 
-	private static final long serialVersionUID = 8824257789916177871L;
+	private static final long serialVersionUID = 4293618775134451397L;
 
 	/**
 	 * 机器人回答

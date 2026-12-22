@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class WhiteListFailDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 3891591517635313432L;
+	private static final long serialVersionUID = 4196448952981648367L;
 
 	/**
 	 * 设备SN

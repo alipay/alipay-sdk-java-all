@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenMiniOrderAnxinitemdeliverBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1563331799994668338L;
+	private static final long serialVersionUID = 2846284183499564787L;
 
 	/** 
 	 * 安心卡使用明细列表
