@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceIotProfileSnBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7275943366678953671L;
+	private static final long serialVersionUID = 7668744572591816766L;
 
 	/** 
 	 * sn列表

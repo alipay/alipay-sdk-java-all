@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEcoMycarRentcarSpuexpoQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1779257119414618552L;
+	private static final long serialVersionUID = 5684776431689735894L;
 
 	/**
 	 * 查询某日的曝光数据，最多支持近七天

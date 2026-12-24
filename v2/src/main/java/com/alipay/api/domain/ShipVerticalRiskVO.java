@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ShipVerticalRiskVO extends AlipayObject {
 
-	private static final long serialVersionUID = 8382424839223292337L;
+	private static final long serialVersionUID = 6126555467823533251L;
 
 	/**
 	 * 履约能力等级

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayUserGroupbuyingSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2771722548745856741L;
+	private static final long serialVersionUID = 8661559724957862247L;
 
 	/**
 	 * 拼团结束时间的timestamp

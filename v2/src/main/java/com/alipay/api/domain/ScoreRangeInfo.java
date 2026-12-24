@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ScoreRangeInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4847394819938747179L;
+	private static final long serialVersionUID = 4289667272262359592L;
 
 	/**
 	 * 最大品类卖力值范围区间，对应0-100分

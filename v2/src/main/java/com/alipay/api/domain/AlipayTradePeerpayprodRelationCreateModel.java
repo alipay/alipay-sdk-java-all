@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayTradePeerpayprodRelationCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3597465175185274499L;
+	private static final long serialVersionUID = 1792989856449519289L;
 
 	/**
 	 * 支付宝userId，可以为空，用于传递被开通人

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ExtendParams extends AlipayObject {
 
-	private static final long serialVersionUID = 6137628481128654398L;
+	private static final long serialVersionUID = 8359253525564422647L;
 
 	/**
 	 * 周期交易签约并支付，在仅支付的时候，使用备用订单标题和金额

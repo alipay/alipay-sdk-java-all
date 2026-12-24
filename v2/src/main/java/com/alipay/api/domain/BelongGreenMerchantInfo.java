@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BelongGreenMerchantInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 5527577124824174394L;
+	private static final long serialVersionUID = 8867781893399355556L;
 
 	/**
 	 * 合作业务类型. 枚举值如下： 

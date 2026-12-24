@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceTransportEtcBlacklistQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1713474345722646178L;
+	private static final long serialVersionUID = 3153795285279472548L;
 
 	/** 
 	 * ETC_ADVANCE_OVERTIME

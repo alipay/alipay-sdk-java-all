@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class IotIdentityFaceOutEventApiResponse extends AlipayObject {
 
-	private static final long serialVersionUID = 2586592737121697263L;
+	private static final long serialVersionUID = 2554358871979384735L;
 
 	/**
 	 * 错误的原因

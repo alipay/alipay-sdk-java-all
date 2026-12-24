@@ -9,11 +9,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.transport.ebike.chargestationdetail.query response.
  * 
  * @author auto create
- * @since 1.0, 2026-05-29 11:47:49
+ * @since 1.0, 2026-12-24 15:32:32
  */
 public class AlipayCommerceTransportEbikeChargestationdetailQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2744551611279723986L;
+	private static final long serialVersionUID = 5181633424483544115L;
 
 	/** 
 	 * 两轮充电桩详情

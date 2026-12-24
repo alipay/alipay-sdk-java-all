@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class KbdishPropertyValueInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 2557196994385545632L;
+	private static final long serialVersionUID = 6633584529816729598L;
 
 	/**
 	 * 属性值排序字段，从1一直递增到5

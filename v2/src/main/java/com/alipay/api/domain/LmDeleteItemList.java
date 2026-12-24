@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class LmDeleteItemList extends AlipayObject {
 
-	private static final long serialVersionUID = 5753416633726812755L;
+	private static final long serialVersionUID = 4673637247413443671L;
 
 	/**
 	 * 修改时间

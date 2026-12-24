@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class EntrustAgreement extends AlipayObject {
 
-	private static final long serialVersionUID = 2244594488133851619L;
+	private static final long serialVersionUID = 5854891691583114286L;
 
 	/**
 	 * 用户授权页面展示的协议名称

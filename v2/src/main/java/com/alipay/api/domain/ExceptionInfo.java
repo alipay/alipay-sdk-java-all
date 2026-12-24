@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ExceptionInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 2326356821496915821L;
+	private static final long serialVersionUID = 5446449891979179627L;
 
 	/**
 	 * 任务执行过程中设备出现的异常

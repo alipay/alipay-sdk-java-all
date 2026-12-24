@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class TrafficRule extends AlipayObject {
 
-	private static final long serialVersionUID = 2256519853644242631L;
+	private static final long serialVersionUID = 6381136272534662569L;
 
 	/**
 	 * 流量占比

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class OperatorQuery extends AlipayObject {
 
-	private static final long serialVersionUID = 1399981312322978181L;
+	private static final long serialVersionUID = 3741243178993996634L;
 
 	/**
 	 * 查询操作员的唯一ID。类型由id_type决定

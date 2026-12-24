@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class LitePredictGoodsResult extends AlipayObject {
 
-	private static final long serialVersionUID = 1811429542738468271L;
+	private static final long serialVersionUID = 2767787261413168665L;
 
 	/**
 	 * 可信度

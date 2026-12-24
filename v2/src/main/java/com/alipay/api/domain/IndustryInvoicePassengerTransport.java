@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class IndustryInvoicePassengerTransport extends AlipayObject {
 
-	private static final long serialVersionUID = 8548769867769714913L;
+	private static final long serialVersionUID = 7361961628228381449L;
 
 	/**
 	 * 旅客出发地

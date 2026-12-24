@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class LivePlayRightDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 3838799936129785411L;
+	private static final long serialVersionUID = 5451424431552271519L;
 
 	/**
 	 * 券可以领取的过期时间

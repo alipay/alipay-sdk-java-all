@@ -16,7 +16,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class MybankCreditSupplychainTradePrerepayplanQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1654491726359911677L;
+	private static final long serialVersionUID = 2621253748255723815L;
 
 	/** 
 	 * 账单分期列表

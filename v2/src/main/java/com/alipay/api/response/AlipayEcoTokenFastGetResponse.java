@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayEcoTokenFastGetResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6833847994573297888L;
+	private static final long serialVersionUID = 1281159439862269414L;
 
 	/** 
 	 * 访问易联云凭证

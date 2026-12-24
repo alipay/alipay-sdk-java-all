@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayCommerceMedicalMeduserCrowdMatchModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5387513384514381235L;
+	private static final long serialVersionUID = 4835451876313225946L;
 
 	/**
 	 * 好大夫查询黑名单用户账号

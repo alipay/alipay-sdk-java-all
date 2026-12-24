@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BianQueUserAuthDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 8369962722819454683L;
+	private static final long serialVersionUID = 2876454242683389828L;
 
 	/**
 	 * 用户证件号码

@@ -14,7 +14,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayDigitalmgmtPunchoutProductSyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7159789127335252954L;
+	private static final long serialVersionUID = 8684989512373688615L;
 
 	/** 
 	 * 返回值信息

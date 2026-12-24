@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class PresetPayToolInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 2897692591272881423L;
+	private static final long serialVersionUID = 5478997928819829663L;
 
 	/**
 	 * 前置资产金额

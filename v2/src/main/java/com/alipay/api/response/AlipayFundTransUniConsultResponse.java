@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayFundTransUniConsultResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2479268925487118516L;
+	private static final long serialVersionUID = 2746279663772593376L;
 
 	/** 
 	 * 咨询时间，格式为yyyy-MM-dd HH:mm:ss

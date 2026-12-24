@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class ApproveNodePageGroupDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 1319875614883689427L;
+	private static final long serialVersionUID = 6784415159793774791L;
 
 	/**
 	 * 审批流操作groupId

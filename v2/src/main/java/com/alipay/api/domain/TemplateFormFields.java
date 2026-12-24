@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class TemplateFormFields extends AlipayObject {
 
-	private static final long serialVersionUID = 7499358859962434936L;
+	private static final long serialVersionUID = 8198352325595666233L;
 
 	/**
 	 * 开卡表单可填字段，可选字段选项不能与必填字段required重复

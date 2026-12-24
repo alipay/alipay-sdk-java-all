@@ -14,7 +14,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class MybankCreditSupplychainFactoringSelleradmitQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3322619842158938876L;
+	private static final long serialVersionUID = 4374673898638463217L;
 
 	/** 
 	 * 是否已提交加白申请

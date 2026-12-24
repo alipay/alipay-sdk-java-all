@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DelOauthDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 1715339487474168721L;
+	private static final long serialVersionUID = 3571335442519487656L;
 
 	/**
 	 * 数据入库的时间

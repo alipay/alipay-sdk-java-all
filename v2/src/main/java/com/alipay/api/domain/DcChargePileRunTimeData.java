@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DcChargePileRunTimeData extends AlipayObject {
 
-	private static final long serialVersionUID = 1374717728469123755L;
+	private static final long serialVersionUID = 6657977533986645793L;
 
 	/**
 	 * 可下调容量，单位KW

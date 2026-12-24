@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AnttechNftPoapDistributeSubmitResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7683796172125654882L;
+	private static final long serialVersionUID = 1484249438356991335L;
 
 	/** 
 	 * 勋章ID

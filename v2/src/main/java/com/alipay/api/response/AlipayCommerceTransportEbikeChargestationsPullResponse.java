@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceTransportEbikeChargestationsPullResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1396227349921139879L;
+	private static final long serialVersionUID = 4277835429293251521L;
 
 	/** 
 	 * null

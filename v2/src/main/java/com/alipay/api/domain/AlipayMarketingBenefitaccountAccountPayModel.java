@@ -9,11 +9,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 权益账户充值
  *
  * @author auto create
- * @since 1.0, 2026-09-07 15:23:40
+ * @since 1.0, 2026-12-24 16:37:53
  */
 public class AlipayMarketingBenefitaccountAccountPayModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2744779274768573772L;
+	private static final long serialVersionUID = 1562153616446599387L;
 
 	/**
 	 * 充值金额，单位元

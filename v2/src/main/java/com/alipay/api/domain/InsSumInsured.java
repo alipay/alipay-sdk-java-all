@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class InsSumInsured extends AlipayObject {
 
-	private static final long serialVersionUID = 1143798543259152966L;
+	private static final long serialVersionUID = 3214218792452538884L;
 
 	/**
 	 * 保额默认值;单位分

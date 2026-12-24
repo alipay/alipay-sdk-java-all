@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class PayContractDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 2284844463223597957L;
+	private static final long serialVersionUID = 3664352675223264342L;
 
 	/**
 	 * 账号扩展属性，主要是国际付款涉及到的swfitcode信息

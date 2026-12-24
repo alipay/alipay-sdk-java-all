@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceMerchantcardShopstockSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6434426853168255891L;
+	private static final long serialVersionUID = 7246319421664229773L;
 
 	/**
 	 * 门店id【必填】

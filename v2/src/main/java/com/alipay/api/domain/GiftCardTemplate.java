@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class GiftCardTemplate extends AlipayObject {
 
-	private static final long serialVersionUID = 3298173241416946822L;
+	private static final long serialVersionUID = 5142834812349786775L;
 
 	/**
 	 * 开卡模版扩展参数

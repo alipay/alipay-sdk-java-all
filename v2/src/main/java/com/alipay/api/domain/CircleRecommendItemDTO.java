@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CircleRecommendItemDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 3751942899577428539L;
+	private static final long serialVersionUID = 7359295736253939691L;
 
 	/**
 	 * 生活圈aoi信息

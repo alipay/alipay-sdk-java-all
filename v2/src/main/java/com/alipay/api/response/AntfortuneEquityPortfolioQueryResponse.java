@@ -16,7 +16,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AntfortuneEquityPortfolioQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7632433967524937391L;
+	private static final long serialVersionUID = 1286181221389445858L;
 
 	/** 
 	 * 是否可买入

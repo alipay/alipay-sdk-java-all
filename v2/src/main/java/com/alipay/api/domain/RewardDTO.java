@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RewardDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 1772883749691168655L;
+	private static final long serialVersionUID = 1497382484993198868L;
 
 	/**
 	 * 奖励详情展示信息

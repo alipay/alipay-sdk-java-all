@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayFundStudentloanRepayQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5196772941659538173L;
+	private static final long serialVersionUID = 8128285948987886834L;
 
 	/** 
 	 * 业务类型 A生源地 B高校

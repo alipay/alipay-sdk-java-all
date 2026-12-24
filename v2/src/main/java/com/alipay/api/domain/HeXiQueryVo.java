@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class HeXiQueryVo extends AlipayObject {
 
-	private static final long serialVersionUID = 6287683221854286628L;
+	private static final long serialVersionUID = 2472269899121861176L;
 
 	/**
 	 * db模式

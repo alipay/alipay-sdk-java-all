@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 商家碰数据日维度查询
  *
  * @author auto create
- * @since 1.0, 2025-12-04 15:04:20
+ * @since 1.0, 2026-12-24 14:59:20
  */
 public class AlipayMerchantNtooldataDayQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6611195387947744255L;
+	private static final long serialVersionUID = 1476258332397127574L;
 
 	/**
 	 * 设备id，N7传sn，小蓝环和音箱传tagid

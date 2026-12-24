@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ChceckReport extends AlipayObject {
 
-	private static final long serialVersionUID = 4689231211363925371L;
+	private static final long serialVersionUID = 4752618459642267675L;
 
 	/**
 	 * 出报告的时间

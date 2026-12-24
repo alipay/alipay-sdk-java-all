@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class RefererSetting extends AlipayObject {
 
-	private static final long serialVersionUID = 5218492648426554321L;
+	private static final long serialVersionUID = 8417349636722523745L;
 
 	/**
 	 * 是否开启配置

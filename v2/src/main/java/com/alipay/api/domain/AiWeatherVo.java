@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AiWeatherVo extends AlipayObject {
 
-	private static final long serialVersionUID = 2496866857344856775L;
+	private static final long serialVersionUID = 5346772323231846981L;
 
 	/**
 	 * 空气质量情况

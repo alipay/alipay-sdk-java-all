@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class DeliveryCityCodeRule extends AlipayObject {
 
-	private static final long serialVersionUID = 6559994845617581373L;
+	private static final long serialVersionUID = 5728382774844267812L;
 
 	/**
 	 * 是否全国。只允许填true，否则不填。

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class IsvRole extends AlipayObject {
 
-	private static final long serialVersionUID = 3649143649242174947L;
+	private static final long serialVersionUID = 8468119933877414731L;
 
 	/**
 	 * isv定义的角色的唯一标识

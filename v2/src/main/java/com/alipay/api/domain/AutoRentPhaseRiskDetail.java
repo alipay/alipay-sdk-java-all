@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AutoRentPhaseRiskDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 5286521436978232471L;
+	private static final long serialVersionUID = 8684559782531651719L;
 
 	/**
 	 * 多个风控厂商的风控结果详情

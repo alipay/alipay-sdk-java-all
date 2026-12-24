@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayPcreditUserProfileSendResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2588888632944386834L;
+	private static final long serialVersionUID = 7494172729115939896L;
 
 	
 

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class YpzDoctorAgentCardOne extends AlipayObject {
 
-	private static final long serialVersionUID = 1179166345954177244L;
+	private static final long serialVersionUID = 1252416329419132355L;
 
 	/**
 	 * 智能助手功能描述

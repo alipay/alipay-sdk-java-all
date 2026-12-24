@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceAcommunicationPhoneOrderPayModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1676421692473917194L;
+	private static final long serialVersionUID = 4712628979288413457L;
 
 	/**
 	 * 话费面额

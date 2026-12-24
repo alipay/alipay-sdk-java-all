@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayFinancialnetAuthFinancialinsthitQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7514834954599979213L;
+	private static final long serialVersionUID = 1415255766428254189L;
 
 	/**
 	 * 根据该传入的机构全称，查询是否是命中了7+4类泛金融机构名单

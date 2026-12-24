@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class OtherSettleAccountDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 4263145413782732932L;
+	private static final long serialVersionUID = 4527197514662155249L;
 
 	/**
 	 * 真实姓名

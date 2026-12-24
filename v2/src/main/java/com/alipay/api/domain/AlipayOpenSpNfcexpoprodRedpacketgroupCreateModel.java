@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayOpenSpNfcexpoprodRedpacketgroupCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4637751385973876585L;
+	private static final long serialVersionUID = 8423686479655139289L;
 
 	/**
 	 * 送审时由平台生成，创建码组时查询审核结果

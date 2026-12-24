@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceEcRecyclinginvoiceProxyorderCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1269177487499429414L;
+	private static final long serialVersionUID = 3499925171864852735L;
 
 	/**
 	 * 农户支付宝账号，用于查询实名账户信息。

@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class InqueryDoctorData extends AlipayObject {
 
-	private static final long serialVersionUID = 3557113529181164758L;
+	private static final long serialVersionUID = 5618842656879793985L;
 
 	/**
 	 * 医生是否认证 1 已认证 0 未认证

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MiniAppCustomGrayGroupDto extends AlipayObject {
 
-	private static final long serialVersionUID = 8273689636899477246L;
+	private static final long serialVersionUID = 4748478245886616327L;
 
 	/**
 	 * 灰度分组id

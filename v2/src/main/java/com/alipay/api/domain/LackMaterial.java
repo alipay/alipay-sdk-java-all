@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class LackMaterial extends AlipayObject {
 
-	private static final long serialVersionUID = 1221446573149766257L;
+	private static final long serialVersionUID = 7813675785266263586L;
 
 	/**
 	 * 补充材料话术

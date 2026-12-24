@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.eco.mycar.leads.data.create response.
  * 
  * @author auto create
- * @since 1.0, 2026-07-24 17:02:52
+ * @since 1.0, 2026-12-23 21:42:57
  */
 public class AlipayEcoMycarLeadsDataCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6617494386732863476L;
+	private static final long serialVersionUID = 3696816949962232143L;
 
 	/** 
 	 * 支付宝线索id

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class IncomeDistributionOrderTransInDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 8831777435628565986L;
+	private static final long serialVersionUID = 6629376842534341656L;
 
 	/**
 	 * 收款金额,单元元

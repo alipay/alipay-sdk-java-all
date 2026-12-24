@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayUserGamematerialDataSyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5572374231953152915L;
+	private static final long serialVersionUID = 1315947462986737828L;
 
 	
 

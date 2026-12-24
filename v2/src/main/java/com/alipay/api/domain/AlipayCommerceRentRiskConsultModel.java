@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayCommerceRentRiskConsultModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2153578732998863182L;
+	private static final long serialVersionUID = 1887583161435412642L;
 
 	/**
 	 * 支付宝openid

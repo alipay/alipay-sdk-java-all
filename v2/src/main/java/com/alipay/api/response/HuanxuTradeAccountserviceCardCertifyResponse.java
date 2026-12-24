@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class HuanxuTradeAccountserviceCardCertifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6675667143859436737L;
+	private static final long serialVersionUID = 5224941854968737539L;
 
 	
 

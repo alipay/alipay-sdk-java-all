@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayAccountFinriskMarkriskDatafactorQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6835851888623681819L;
+	private static final long serialVersionUID = 7354866914753916428L;
 
 	/**
 	 * Json格式表示市场风险损益计算入参

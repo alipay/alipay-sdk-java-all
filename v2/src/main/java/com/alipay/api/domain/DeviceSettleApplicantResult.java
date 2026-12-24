@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DeviceSettleApplicantResult extends AlipayObject {
 
-	private static final long serialVersionUID = 6497463646379952939L;
+	private static final long serialVersionUID = 1114798613218742172L;
 
 	/**
 	 * 是需要设备厂商录入的sn号

@@ -14,7 +14,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipaySocialForestCertificateQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7287613684229586249L;
+	private static final long serialVersionUID = 4298467858843377266L;
 
 	/** 
 	 * 对应树种的证书数量，JSON

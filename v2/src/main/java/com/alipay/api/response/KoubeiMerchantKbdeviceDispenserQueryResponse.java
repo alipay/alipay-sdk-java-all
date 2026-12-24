@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class KoubeiMerchantKbdeviceDispenserQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7829417648496285529L;
+	private static final long serialVersionUID = 1666737276478645578L;
 
 	/** 
 	 * 取餐柜设备是否可用

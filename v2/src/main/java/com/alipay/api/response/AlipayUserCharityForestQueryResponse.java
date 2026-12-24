@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayUserCharityForestQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8196393749863546422L;
+	private static final long serialVersionUID = 7612823638916917972L;
 
 	/** 
 	 * 是否开通了蚂蚁森林

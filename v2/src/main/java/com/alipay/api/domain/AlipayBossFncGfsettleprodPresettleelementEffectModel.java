@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayBossFncGfsettleprodPresettleelementEffectModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1789943955378587258L;
+	private static final long serialVersionUID = 5664757652783178832L;
 
 	/**
 	 * 生效时间

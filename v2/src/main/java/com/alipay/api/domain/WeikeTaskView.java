@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class WeikeTaskView extends AlipayObject {
 
-	private static final long serialVersionUID = 5144344277634763597L;
+	private static final long serialVersionUID = 3534935524259247391L;
 
 	/**
 	 * 任务视图描述

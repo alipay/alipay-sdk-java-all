@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MrchCrmMemberCardBenefit extends AlipayObject {
 
-	private static final long serialVersionUID = 6533229786368132298L;
+	private static final long serialVersionUID = 5599117167173143123L;
 
 	/**
 	 * 商家会员权益描述

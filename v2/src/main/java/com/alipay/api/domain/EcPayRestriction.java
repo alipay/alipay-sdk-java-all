@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class EcPayRestriction extends AlipayObject {
 
-	private static final long serialVersionUID = 2411596456977449672L;
+	private static final long serialVersionUID = 5627651418182536915L;
 
 	/**
 	 * 账户使用条件类型

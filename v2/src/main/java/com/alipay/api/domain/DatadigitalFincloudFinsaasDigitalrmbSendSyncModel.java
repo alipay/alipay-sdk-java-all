@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DatadigitalFincloudFinsaasDigitalrmbSendSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4115662764761188335L;
+	private static final long serialVersionUID = 1348183714897219442L;
 
 	/**
 	 * cred_id+用户凭证ID+唯一

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ActivityExchangeVoucher extends AlipayObject {
 
-	private static final long serialVersionUID = 3277963315468267825L;
+	private static final long serialVersionUID = 3322424899419312168L;
 
 	/**
 	 * 券的价值。

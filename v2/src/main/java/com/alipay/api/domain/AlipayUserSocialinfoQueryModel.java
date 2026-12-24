@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayUserSocialinfoQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5483257452749469955L;
+	private static final long serialVersionUID = 4234116966882537292L;
 
 	/**
 	 * 蚂蚁统一会员ID，不可为空，最大一次传递10个

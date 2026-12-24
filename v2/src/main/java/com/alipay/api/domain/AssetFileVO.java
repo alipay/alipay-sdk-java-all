@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AssetFileVO extends AlipayObject {
 
-	private static final long serialVersionUID = 4862869977349989754L;
+	private static final long serialVersionUID = 6561316555317597428L;
 
 	/**
 	 * OSS桶名称

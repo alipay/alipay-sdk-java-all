@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceCityfacilitatorIotbspFwjnfcSyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3769973721837421989L;
+	private static final long serialVersionUID = 7155912993277414316L;
 
 	/** 
 	 * NFC烧录url

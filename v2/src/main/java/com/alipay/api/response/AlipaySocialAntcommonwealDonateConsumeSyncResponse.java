@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipaySocialAntcommonwealDonateConsumeSyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1424387598586586367L;
+	private static final long serialVersionUID = 3817177667973676472L;
 
 	/** 
 	 * 错误码

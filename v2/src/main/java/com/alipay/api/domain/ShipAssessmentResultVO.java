@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ShipAssessmentResultVO extends AlipayObject {
 
-	private static final long serialVersionUID = 1521899653341361536L;
+	private static final long serialVersionUID = 4182759496929756737L;
 
 	/**
 	 * 是否为定制版优质订单 true-优质订单 false-非优质订单

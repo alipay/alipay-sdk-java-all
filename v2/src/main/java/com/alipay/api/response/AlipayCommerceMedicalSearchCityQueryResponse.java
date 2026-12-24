@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceMedicalSearchCityQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2822126677732127283L;
+	private static final long serialVersionUID = 1188784815575556419L;
 
 	/** 
 	 * 省份数据列表

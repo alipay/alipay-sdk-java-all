@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PeriodPayBillingRuleDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 5523628287625166721L;
+	private static final long serialVersionUID = 4577253754544953396L;
 
 	/**
 	 * 每期动态类型必填

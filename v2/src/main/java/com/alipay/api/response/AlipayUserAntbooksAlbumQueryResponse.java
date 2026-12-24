@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayUserAntbooksAlbumQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6253961469346115296L;
+	private static final long serialVersionUID = 1695317787899976998L;
 
 	/** 
 	 * 专辑信息列表

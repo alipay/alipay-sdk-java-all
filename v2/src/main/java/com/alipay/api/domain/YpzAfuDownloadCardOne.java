@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class YpzAfuDownloadCardOne extends AlipayObject {
 
-	private static final long serialVersionUID = 3495388777467589769L;
+	private static final long serialVersionUID = 5268366117932839434L;
 
 	/**
 	 * 图片URL

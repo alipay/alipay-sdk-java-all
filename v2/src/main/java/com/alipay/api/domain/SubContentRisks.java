@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class SubContentRisks extends AlipayObject {
 
-	private static final long serialVersionUID = 2642147535951321421L;
+	private static final long serialVersionUID = 4426626966451446975L;
 
 	/**
 	 * 能否打标true/false

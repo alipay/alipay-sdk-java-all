@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayCommerceLogisticsCheckPostpolicyQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7816171229978476641L;
+	private static final long serialVersionUID = 7751171688475433455L;
 
 	/**
 	 * app_id_list是名下需要验收的小程序id列表，可从O站获取

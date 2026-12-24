@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MerchantIndirectCollectionListDataTradeSummary extends AlipayObject {
 
-	private static final long serialVersionUID = 5377729197887332975L;
+	private static final long serialVersionUID = 3733914567275556111L;
 
 	/**
 	 * 当日日期

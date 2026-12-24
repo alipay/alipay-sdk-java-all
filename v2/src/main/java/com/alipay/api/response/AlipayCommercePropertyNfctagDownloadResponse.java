@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommercePropertyNfctagDownloadResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4872427528697413993L;
+	private static final long serialVersionUID = 4584732969269372692L;
 
 	/** 
 	 * 下载地址

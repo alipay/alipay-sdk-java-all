@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayEcoRenthouseRenterZhimaQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2894724451755723331L;
+	private static final long serialVersionUID = 7351293592693623748L;
 
 	/** 
 	 * 状态值（等级值、未授权、未知）

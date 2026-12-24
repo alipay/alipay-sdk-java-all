@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class NoticeTemplateArgs extends AlipayObject {
 
-	private static final long serialVersionUID = 6719124541952545756L;
+	private static final long serialVersionUID = 4291435429513688744L;
 
 	/**
 	 * 课程开始时间

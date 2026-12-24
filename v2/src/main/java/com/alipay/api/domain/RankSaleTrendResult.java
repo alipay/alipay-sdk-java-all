@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RankSaleTrendResult extends AlipayObject {
 
-	private static final long serialVersionUID = 8111159912355764143L;
+	private static final long serialVersionUID = 5169399235784451853L;
 
 	/**
 	 * 城市名称

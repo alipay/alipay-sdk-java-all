@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PointStorePointValidity extends AlipayObject {
 
-	private static final long serialVersionUID = 6714849132688251454L;
+	private static final long serialVersionUID = 2277161471136953759L;
 
 	/**
 	 * FIXED_DATE时返回，格式yyyy-MM-dd。

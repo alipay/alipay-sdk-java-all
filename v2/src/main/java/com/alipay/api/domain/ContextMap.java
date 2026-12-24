@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ContextMap extends AlipayObject {
 
-	private static final long serialVersionUID = 7775235279549799976L;
+	private static final long serialVersionUID = 1683341888237268948L;
 
 	/**
 	 * key

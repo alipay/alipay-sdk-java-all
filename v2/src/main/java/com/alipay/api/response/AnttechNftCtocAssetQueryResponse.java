@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AnttechNftCtocAssetQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1894762142842868747L;
+	private static final long serialVersionUID = 6533336684866826815L;
 
 	/** 
 	 * 资产列表

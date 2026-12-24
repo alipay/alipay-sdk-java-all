@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RecyclingScrappedTaxCalcItem extends AlipayObject {
 
-	private static final long serialVersionUID = 3825771472377385412L;
+	private static final long serialVersionUID = 6527898296973823388L;
 
 	/**
 	 * 减征比例（个税无，增值税无）

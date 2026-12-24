@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCloudCloudpromoBoardingpointInfoSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2863784348698394321L;
+	private static final long serialVersionUID = 2671378728583917252L;
 
 	/**
 	 * 1号上车点

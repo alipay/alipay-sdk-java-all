@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class RegisterNumberCountDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 7198194772943247787L;
+	private static final long serialVersionUID = 1737566522537676223L;
 
 	/**
 	 * 加班号文案描述

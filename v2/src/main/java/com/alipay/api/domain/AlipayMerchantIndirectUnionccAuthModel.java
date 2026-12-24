@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayMerchantIndirectUnionccAuthModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3817955641331367796L;
+	private static final long serialVersionUID = 3612768433836984117L;
 
 	/**
 	 * 收单机构在支付宝签约的商户名称，和PID对应。

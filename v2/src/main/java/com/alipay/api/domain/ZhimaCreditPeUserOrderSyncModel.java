@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 信用受理订单信息同步
  *
  * @author auto create
- * @since 1.0, 2026-08-27 19:14:27
+ * @since 1.0, 2026-12-23 14:36:58
  */
 public class ZhimaCreditPeUserOrderSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8365489974313324386L;
+	private static final long serialVersionUID = 1651844524824152732L;
 
 	/**
 	 * 买家的支付宝用户id

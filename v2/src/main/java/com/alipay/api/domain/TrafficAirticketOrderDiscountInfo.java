@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class TrafficAirticketOrderDiscountInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7513188567343711536L;
+	private static final long serialVersionUID = 4483367265573676352L;
 
 	/**
 	 * 优惠项目价格，币种：人民币，单位：元

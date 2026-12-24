@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PhoneCardNumberModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5884471675938659411L;
+	private static final long serialVersionUID = 2263143285263726315L;
 
 	/**
 	 * 手机号校验码

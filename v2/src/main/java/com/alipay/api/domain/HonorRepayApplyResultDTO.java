@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class HonorRepayApplyResultDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 4768136552848214996L;
+	private static final long serialVersionUID = 4733192615898186513L;
 
 	/**
 	 * 荣耀用户ID

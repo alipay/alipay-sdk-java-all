@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class KbGoodsInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 8191414293777258865L;
+	private static final long serialVersionUID = 3543679855627834184L;
 
 	/**
 	 * 商品类目

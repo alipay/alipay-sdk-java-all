@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class GroupTicketSKU extends AlipayObject {
 
-	private static final long serialVersionUID = 7464671161539323313L;
+	private static final long serialVersionUID = 5576397394418929163L;
 
 	/**
 	 * 分类的名称

@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCloudCloudpromoMessageTemplateBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3421286957559413539L;
+	private static final long serialVersionUID = 2736568287153683868L;
 
 	/** 
 	 * 页码。默认取值为1。

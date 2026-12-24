@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ActualVisitInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4567472143778729625L;
+	private static final long serialVersionUID = 1728648416785116585L;
 
 	/**
 	 * 就医信息-就诊城市

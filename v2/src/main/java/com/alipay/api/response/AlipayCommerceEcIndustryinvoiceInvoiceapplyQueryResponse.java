@@ -16,11 +16,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.ec.industryinvoice.invoiceapply.query response.
  * 
  * @author auto create
- * @since 1.0, 2026-12-14 14:13:06
+ * @since 1.0, 2026-12-24 16:18:02
  */
 public class AlipayCommerceEcIndustryinvoiceInvoiceapplyQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4855467225899782568L;
+	private static final long serialVersionUID = 2887823876983781455L;
 
 	/** 
 	 * 附加要素列表
@@ -198,6 +198,12 @@ public class AlipayCommerceEcIndustryinvoiceInvoiceapplyQueryResponse extends Al
 	 */
 	@ApiField("red_confirmation_no")
 	private String redConfirmationNo;
+
+	/** 
+	 * 红字确认单状态
+	 */
+	@ApiField("red_confirmation_status")
+	private String redConfirmationStatus;
 
 	/** 
 	 * 红字确认单UUID
@@ -467,6 +473,13 @@ public class AlipayCommerceEcIndustryinvoiceInvoiceapplyQueryResponse extends Al
 	}
 	public String getRedConfirmationNo( ) {
 		return this.redConfirmationNo;
+	}
+
+	public void setRedConfirmationStatus(String redConfirmationStatus) {
+		this.redConfirmationStatus = redConfirmationStatus;
+	}
+	public String getRedConfirmationStatus( ) {
+		return this.redConfirmationStatus;
 	}
 
 	public void setRedConfirmationUuid(String redConfirmationUuid) {

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class EpUboInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 8879492891835433632L;
+	private static final long serialVersionUID = 4292524791844996185L;
 
 	/**
 	 * 受益比例

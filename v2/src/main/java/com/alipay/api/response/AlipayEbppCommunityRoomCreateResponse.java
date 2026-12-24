@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayEbppCommunityRoomCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5782377343351331772L;
+	private static final long serialVersionUID = 2489481736944273563L;
 
 	/** 
 	 * 在支付宝app中，该房间的跳转地址

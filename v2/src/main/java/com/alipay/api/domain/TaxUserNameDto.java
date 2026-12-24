@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class TaxUserNameDto extends AlipayObject {
 
-	private static final long serialVersionUID = 5326886162638162799L;
+	private static final long serialVersionUID = 4691292776438884918L;
 
 	/**
 	 * first_name

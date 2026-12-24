@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BelongMerchantInfoDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 3859314734263745216L;
+	private static final long serialVersionUID = 4845286914865758513L;
 
 	/**
 	 * 合作业务类型,默认为ISV_FOR_MERCHANT

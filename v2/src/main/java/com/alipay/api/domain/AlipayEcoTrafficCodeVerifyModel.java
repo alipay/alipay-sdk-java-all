@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEcoTrafficCodeVerifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4661186538519169223L;
+	private static final long serialVersionUID = 8175585268663685522L;
 
 	/**
 	 * 凭证服务类型

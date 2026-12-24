@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DeviceSyncPayload extends AlipayObject {
 
-	private static final long serialVersionUID = 5581445231463424581L;
+	private static final long serialVersionUID = 6824996151127281947L;
 
 	/**
 	 * 触发行为:绑定、解绑、变更等

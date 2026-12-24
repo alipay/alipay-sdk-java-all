@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DamagesInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4616167253991476136L;
+	private static final long serialVersionUID = 5542366915945859236L;
 
 	/**
 	 * 创建时间

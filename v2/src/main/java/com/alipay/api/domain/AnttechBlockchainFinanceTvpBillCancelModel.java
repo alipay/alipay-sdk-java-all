@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AnttechBlockchainFinanceTvpBillCancelModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8332645116294185368L;
+	private static final long serialVersionUID = 6169927128232181573L;
 
 	/**
 	 * 可信账单ID

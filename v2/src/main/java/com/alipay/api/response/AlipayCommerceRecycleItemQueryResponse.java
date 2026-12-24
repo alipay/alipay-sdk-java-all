@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceRecycleItemQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8114438436669953183L;
+	private static final long serialVersionUID = 4159155545789435844L;
 
 	/** 
 	 * 回收商品，包含回收商品的款式、价格、状态等信息

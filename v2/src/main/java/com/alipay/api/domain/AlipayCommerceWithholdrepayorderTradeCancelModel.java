@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceWithholdrepayorderTradeCancelModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3678537131366267354L;
+	private static final long serialVersionUID = 3448546382723692158L;
 
 	/**
 	 * 原支付请求的商户订单号,和支付宝交易号不能同时为空

@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class MybankCreditSupplychainWfThirdpartylogisticsSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4797566761471992818L;
+	private static final long serialVersionUID = 2278291711723188286L;
 
 	/**
 	 * WF站点的ipay user id，我们用做siteUserId

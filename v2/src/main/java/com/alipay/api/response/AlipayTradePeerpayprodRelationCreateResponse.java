@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayTradePeerpayprodRelationCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1498715884364679484L;
+	private static final long serialVersionUID = 1469268726197611618L;
 
 	/** 
 	 * 亲情号关系是否添加成功

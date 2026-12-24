@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class OpenApiDailyScheduleVO extends AlipayObject {
 
-	private static final long serialVersionUID = 7854341912892879664L;
+	private static final long serialVersionUID = 3473323583244813211L;
 
 	/**
 	 * 单天行程ID

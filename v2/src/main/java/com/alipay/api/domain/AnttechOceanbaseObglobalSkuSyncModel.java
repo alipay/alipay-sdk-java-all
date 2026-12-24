@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AnttechOceanbaseObglobalSkuSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5168512534515777185L;
+	private static final long serialVersionUID = 6381974734353683596L;
 
 	/**
 	 * 商品sku信息

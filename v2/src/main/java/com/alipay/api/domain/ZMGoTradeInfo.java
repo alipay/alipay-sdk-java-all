@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ZMGoTradeInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 3627977273283779867L;
+	private static final long serialVersionUID = 5241843456818111285L;
 
 	/**
 	 * 用户和商户发生交易的交易单金额，单位元

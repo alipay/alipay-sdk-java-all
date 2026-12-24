@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BookPopularityInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6116123413451393882L;
+	private static final long serialVersionUID = 5184461589925449164L;
 
 	/**
 	 * 书籍购买量

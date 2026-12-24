@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PersonInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 8821795531147731915L;
+	private static final long serialVersionUID = 4748544934874188632L;
 
 	/**
 	 * 身份证有效期开始日,格式（yyyy-MM-dd）

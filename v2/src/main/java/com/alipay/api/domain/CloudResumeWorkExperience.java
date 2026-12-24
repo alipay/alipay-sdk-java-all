@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CloudResumeWorkExperience extends AlipayObject {
 
-	private static final long serialVersionUID = 4542739729313834326L;
+	private static final long serialVersionUID = 6766568796969595815L;
 
 	/**
 	 * 公司名称

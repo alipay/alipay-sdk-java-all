@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class RentRiskInfoVO extends AlipayObject {
 
-	private static final long serialVersionUID = 7273472797746944789L;
+	private static final long serialVersionUID = 2232537248567736596L;
 
 	/**
 	 * null

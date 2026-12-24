@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceTransportOnlinerideOrderFreezeModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7774128979615156873L;
+	private static final long serialVersionUID = 1195465778451798981L;
 
 	/**
 	 * 0:代表不绕圈 1:代表绕圈

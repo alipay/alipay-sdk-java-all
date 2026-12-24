@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class NRiskOrderRecord extends AlipayObject {
 
-	private static final long serialVersionUID = 8435866944191521522L;
+	private static final long serialVersionUID = 5642886638113369371L;
 
 	/**
 	 * 描叙事件的唯一编号

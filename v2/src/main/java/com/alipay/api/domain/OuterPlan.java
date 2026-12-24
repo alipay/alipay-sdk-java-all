@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class OuterPlan extends AlipayObject {
 
-	private static final long serialVersionUID = 4624295461794581655L;
+	private static final long serialVersionUID = 5159417417739765981L;
 
 	/**
 	 * 日预算，单位：分

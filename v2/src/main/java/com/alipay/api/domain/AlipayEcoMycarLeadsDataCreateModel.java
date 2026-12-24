@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 线索数据同步
  *
  * @author auto create
- * @since 1.0, 2026-07-24 16:59:33
+ * @since 1.0, 2026-12-23 21:38:47
  */
 public class AlipayEcoMycarLeadsDataCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3739966337137595751L;
+	private static final long serialVersionUID = 6455662887345332987L;
 
 	/**
 	 * 支付宝帐户

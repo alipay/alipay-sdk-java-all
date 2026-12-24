@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class VoyagerOrderInfoDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 4237294165774759639L;
+	private static final long serialVersionUID = 5574615145718197152L;
 
 	/**
 	 * null

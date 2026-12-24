@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PharmacistVO extends AlipayObject {
 
-	private static final long serialVersionUID = 1328349534134829896L;
+	private static final long serialVersionUID = 5167362741656457879L;
 
 	/**
 	 * 合作方外部门店编码

@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class ReceiptBizData extends AlipayObject {
 
-	private static final long serialVersionUID = 3446199613646746968L;
+	private static final long serialVersionUID = 5169517294493829767L;
 
 	/**
 	 * 交易实付金额，单位分

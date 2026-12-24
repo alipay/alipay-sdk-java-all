@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceTransportMapstudioOverlapratioQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2165657558877216829L;
+	private static final long serialVersionUID = 1663165889343218379L;
 
 	/** 
 	 * 线路重复度返回值

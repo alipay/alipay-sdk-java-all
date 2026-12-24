@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayUserAgreementModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3112593466618573514L;
+	private static final long serialVersionUID = 5434977816978198173L;
 
 	/**
 	 * 待订正的支付宝代扣协议号，可从签约成功返回结果或 alipay.user.agreement.query 的 agreement_no 获取。

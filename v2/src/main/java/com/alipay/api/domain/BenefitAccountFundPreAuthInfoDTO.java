@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BenefitAccountFundPreAuthInfoDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 5837353547832838141L;
+	private static final long serialVersionUID = 4634125855235912638L;
 
 	/**
 	 * 权益账户可采买金额，单位：元

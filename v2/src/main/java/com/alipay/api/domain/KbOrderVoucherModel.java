@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class KbOrderVoucherModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7851384676684437723L;
+	private static final long serialVersionUID = 3255952677936718543L;
 
 	/**
 	 * 商品凭证过期时间

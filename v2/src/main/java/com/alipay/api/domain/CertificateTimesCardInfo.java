@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class CertificateTimesCardInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6155844774115527633L;
+	private static final long serialVersionUID = 4543517894421335775L;
 
 	/**
 	 * 次卡次序号信息

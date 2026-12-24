@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MorphoAppItem extends AlipayObject {
 
-	private static final long serialVersionUID = 7841511144218294965L;
+	private static final long serialVersionUID = 4424889743514929119L;
 
 	/**
 	 * 应用更新时间

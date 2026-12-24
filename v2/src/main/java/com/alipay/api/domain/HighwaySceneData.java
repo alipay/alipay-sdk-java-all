@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class HighwaySceneData extends AlipayObject {
 
-	private static final long serialVersionUID = 7529981811124787874L;
+	private static final long serialVersionUID = 7632676592578772313L;
 
 	/**
 	 * 车辆类：

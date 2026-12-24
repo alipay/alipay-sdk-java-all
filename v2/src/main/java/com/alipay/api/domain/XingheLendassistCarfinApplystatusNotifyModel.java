@@ -11,11 +11,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 车金融订单状态通知接口
  *
  * @author auto create
- * @since 1.0, 2026-12-08 10:12:06
+ * @since 1.0, 2026-12-24 14:15:29
  */
 public class XingheLendassistCarfinApplystatusNotifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7373447468693794212L;
+	private static final long serialVersionUID = 3661368472539341517L;
 
 	/**
 	 * 星河侧唯一业务编号

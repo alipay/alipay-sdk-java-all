@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ZhimaOpenAppModelpredictQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5145615221239565221L;
+	private static final long serialVersionUID = 8282112677581212636L;
 
 	/**
 	 * 模型标识，具体走哪个预测平台及模型

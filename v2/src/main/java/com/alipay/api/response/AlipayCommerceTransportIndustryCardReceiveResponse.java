@@ -13,11 +13,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.transport.industry.card.receive response.
  * 
  * @author auto create
- * @since 1.0, 2026-08-19 15:02:52
+ * @since 1.0, 2026-12-24 15:33:27
  */
 public class AlipayCommerceTransportIndustryCardReceiveResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8627475219374422511L;
+	private static final long serialVersionUID = 4362643676128552564L;
 
 	/** 
 	 * 卡详情

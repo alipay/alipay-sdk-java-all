@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MemberCardPrepaidPromotionPlanInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6491341824446649746L;
+	private static final long serialVersionUID = 1588315379798559236L;
 
 	/**
 	 * 储值方案权益金部分

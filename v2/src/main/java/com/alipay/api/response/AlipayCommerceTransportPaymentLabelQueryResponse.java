@@ -11,11 +11,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.transport.payment.label.query response.
  * 
  * @author auto create
- * @since 1.0, 2026-12-22 16:23:06
+ * @since 1.0, 2026-12-24 15:33:54
  */
 public class AlipayCommerceTransportPaymentLabelQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3599945866962978118L;
+	private static final long serialVersionUID = 3436263521885735161L;
 
 	/** 
 	 * 是否命中该标签。true=命中;对 LOW_PAYMENT 即为低支付力人群;false=未命中(含查无标签/空 value/fail-safe 异常兜底)

@@ -9,11 +9,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * null
  *
  * @author auto create
- * @since 1.0, 2026-08-19 15:02:52
+ * @since 1.0, 2026-12-24 15:33:27
  */
 public class BizGrantPlan extends AlipayObject {
 
-	private static final long serialVersionUID = 2749179294328564518L;
+	private static final long serialVersionUID = 2357639934671229552L;
 
 	/**
 	 * 商户品牌链接

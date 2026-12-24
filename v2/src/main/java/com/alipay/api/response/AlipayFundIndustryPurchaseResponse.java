@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayFundIndustryPurchaseResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3818575373234775697L;
+	private static final long serialVersionUID = 7691938928626944485L;
 
 	/** 
 	 * 实际基金申购的金额（单位元），与入参一致

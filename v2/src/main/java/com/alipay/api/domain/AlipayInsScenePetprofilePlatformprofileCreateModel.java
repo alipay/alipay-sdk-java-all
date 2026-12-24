@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayInsScenePetprofilePlatformprofileCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2883336354132132447L;
+	private static final long serialVersionUID = 7515875945882415441L;
 
 	/**
 	 * 生日 档案生日不能早于2000年，且不能晚于当天

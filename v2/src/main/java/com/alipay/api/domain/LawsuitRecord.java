@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class LawsuitRecord extends AlipayObject {
 
-	private static final long serialVersionUID = 5213975667877629186L;
+	private static final long serialVersionUID = 5344793852537387178L;
 
 	/**
 	 * 案件流程列表

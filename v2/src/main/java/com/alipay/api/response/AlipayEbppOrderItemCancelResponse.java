@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayEbppOrderItemCancelResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4643754442475565759L;
+	private static final long serialVersionUID = 4259584978825933917L;
 
 	
 

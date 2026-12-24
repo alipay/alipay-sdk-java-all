@@ -11,11 +11,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.merchant.ntooldata.day.query response.
  * 
  * @author auto create
- * @since 1.0, 2025-12-04 15:07:42
+ * @since 1.0, 2026-12-24 15:03:04
  */
 public class AlipayMerchantNtooldataDayQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6564242983218668833L;
+	private static final long serialVersionUID = 4172883851277966561L;
 
 	/** 
 	 * 设备相关数据列表

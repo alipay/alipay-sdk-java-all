@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AnttechBlockchainDefinDataserviceWeatherQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3447682152922343736L;
+	private static final long serialVersionUID = 5416583997751179284L;
 
 	/** 
 	 * 数据预报时间

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class InternetbarDeviceActivityData extends AlipayObject {
 
-	private static final long serialVersionUID = 6534454534829923327L;
+	private static final long serialVersionUID = 2729657835722138585L;
 
 	/**
 	 * 该线圈历史上是否曾唤起过支付宝端

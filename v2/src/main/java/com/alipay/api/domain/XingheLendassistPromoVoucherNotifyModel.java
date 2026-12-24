@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class XingheLendassistPromoVoucherNotifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1569614529653233342L;
+	private static final long serialVersionUID = 8149371282983572396L;
 
 	/**
 	 * 星河侧唯一申请单号

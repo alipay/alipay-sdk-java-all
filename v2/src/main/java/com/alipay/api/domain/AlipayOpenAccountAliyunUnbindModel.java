@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOpenAccountAliyunUnbindModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8768611362238674162L;
+	private static final long serialVersionUID = 3677376448349689972L;
 
 	/**
 	 * 与阿里云账号绑定的第三方平台的账号ID

@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BizFlowInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 3596396972173981141L;
+	private static final long serialVersionUID = 1338697448158582271L;
 
 	/**
 	 * 业务发生额，币种为人民币(元)

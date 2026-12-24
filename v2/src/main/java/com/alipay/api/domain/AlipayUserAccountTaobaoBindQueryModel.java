@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayUserAccountTaobaoBindQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5652117776323352486L;
+	private static final long serialVersionUID = 7593939287747347841L;
 
 	/**
 	 * 淘宝havanaId

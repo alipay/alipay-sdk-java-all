@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceTransportEtcSettlementReverseModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6691348352672955534L;
+	private static final long serialVersionUID = 5448784174753226344L;
 
 	/**
 	 * ETC平台协议号

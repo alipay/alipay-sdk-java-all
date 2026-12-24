@@ -10,7 +10,7 @@ import com.alipay.api.AlipayObject;
  */
 public class AlipayOpenWanxintesttttQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7478358623261157433L;
+	private static final long serialVersionUID = 8623395422665816237L;
 
 	
 

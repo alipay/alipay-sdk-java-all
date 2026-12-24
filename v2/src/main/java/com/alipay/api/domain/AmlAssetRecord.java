@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AmlAssetRecord extends AlipayObject {
 
-	private static final long serialVersionUID = 7349349288838455671L;
+	private static final long serialVersionUID = 3682455451361159594L;
 
 	/**
 	 * 数据生效时间

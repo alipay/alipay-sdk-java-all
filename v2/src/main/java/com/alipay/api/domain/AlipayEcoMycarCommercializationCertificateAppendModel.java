@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEcoMycarCommercializationCertificateAppendModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3274323143227388195L;
+	private static final long serialVersionUID = 5512258675525435252L;
 
 	/**
 	 * 补增凭证详情

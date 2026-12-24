@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayAssetPointAccountlogQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6839477927558256358L;
+	private static final long serialVersionUID = 8746428611765525582L;
 
 	/**
 	 * 用户流水查询起始时间

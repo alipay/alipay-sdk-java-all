@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayUserRoleNoteSendcallbackModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5248367729138731628L;
+	private static final long serialVersionUID = 7446836344175729443L;
 
 	/**
 	 * 笔记类型

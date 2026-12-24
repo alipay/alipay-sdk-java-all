@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class FenceInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1625596648127843956L;
+	private static final long serialVersionUID = 6216679632158594163L;
 
 	/**
 	 * 电子围栏中心点纬度

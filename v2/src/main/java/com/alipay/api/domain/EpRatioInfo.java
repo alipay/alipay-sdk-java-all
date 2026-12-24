@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class EpRatioInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 5866388324268124279L;
+	private static final long serialVersionUID = 3524798329218441985L;
 
 	/**
 	 * 统一社会信用代码

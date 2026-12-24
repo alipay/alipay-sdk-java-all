@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class RegisterSymptomTreeVOSecond extends AlipayObject {
 
-	private static final long serialVersionUID = 4695224923687141552L;
+	private static final long serialVersionUID = 3157523386973838497L;
 
 	/**
 	 * 子节点

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayMerchantMrchsurplmitemCannotsellSyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6711151186243994264L;
+	private static final long serialVersionUID = 3471298365385541612L;
 
 	/** 
 	 * 将请求中的ID直接返回

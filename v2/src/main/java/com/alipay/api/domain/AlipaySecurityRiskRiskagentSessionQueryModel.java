@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipaySecurityRiskRiskagentSessionQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3463682585741465341L;
+	private static final long serialVersionUID = 8682533165192771955L;
 
 	/**
 	 * createSession 返回的 session_id(灵矍 store.id)

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceMerchantcardRedeemRefundModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3228467319233378335L;
+	private static final long serialVersionUID = 8576212732541521462L;
 
 	/**
 	 * 售卖订单id

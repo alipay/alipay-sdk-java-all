@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class LendingRecords extends AlipayObject {
 
-	private static final long serialVersionUID = 2633892288532721926L;
+	private static final long serialVersionUID = 7735739952121221131L;
 
 	/**
 	 * 放款时间，精确到天

@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCloudCloudpromoAichatSyncmsgCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3326555588871846352L;
+	private static final long serialVersionUID = 3598655136431738775L;
 
 	/** 
 	 * 答案

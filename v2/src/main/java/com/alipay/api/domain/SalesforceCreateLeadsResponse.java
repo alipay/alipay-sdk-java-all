@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SalesforceCreateLeadsResponse extends AlipayObject {
 
-	private static final long serialVersionUID = 3766342787217367132L;
+	private static final long serialVersionUID = 2161338179286422343L;
 
 	/**
 	 * 商机id

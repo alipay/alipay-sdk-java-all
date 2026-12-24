@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayMsaasMediarecogAivisionstoredShopUpgradeModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5183725321977899552L;
+	private static final long serialVersionUID = 2755345481378969276L;
 
 	/**
 	 * 2088开头的账号id

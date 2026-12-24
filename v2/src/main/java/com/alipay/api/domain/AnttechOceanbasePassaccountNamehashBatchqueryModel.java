@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AnttechOceanbasePassaccountNamehashBatchqueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4865262992695116384L;
+	private static final long serialVersionUID = 2338136643125286478L;
 
 	/**
 	 * 账号名称

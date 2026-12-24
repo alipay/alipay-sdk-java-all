@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipaySocialBaseBcgroupJoinedConsultResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5189231711927732633L;
+	private static final long serialVersionUID = 6324179327458359939L;
 
 	/** 
 	 * 入群状态。true为已经入群，false为未入群。

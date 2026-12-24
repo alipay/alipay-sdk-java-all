@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AntfortuneStockDarwinQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2638573284858787677L;
+	private static final long serialVersionUID = 7596161796786583262L;
 
 	/** 
 	 * 达尔文参数

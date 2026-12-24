@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class EpCoOverviewInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 3637688761136169331L;
+	private static final long serialVersionUID = 2321256319461887821L;
 
 	/**
 	 * 集团实际控制方统一社会信用代码

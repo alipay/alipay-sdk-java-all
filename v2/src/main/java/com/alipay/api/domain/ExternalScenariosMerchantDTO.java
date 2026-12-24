@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ExternalScenariosMerchantDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 8294829723614153694L;
+	private static final long serialVersionUID = 3216182227729323228L;
 
 	/**
 	 * 商户的支付宝登录号

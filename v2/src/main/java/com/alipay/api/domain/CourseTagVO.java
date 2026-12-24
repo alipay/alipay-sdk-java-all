@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CourseTagVO extends AlipayObject {
 
-	private static final long serialVersionUID = 1147484812292855988L;
+	private static final long serialVersionUID = 3374167633429478195L;
 
 	/**
 	 * 描述

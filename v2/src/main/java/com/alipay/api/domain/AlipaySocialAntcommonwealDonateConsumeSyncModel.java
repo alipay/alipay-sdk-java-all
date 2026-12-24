@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipaySocialAntcommonwealDonateConsumeSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5831779163491969452L;
+	private static final long serialVersionUID = 7631843393667924636L;
 
 	/**
 	 * 支付宝交易号

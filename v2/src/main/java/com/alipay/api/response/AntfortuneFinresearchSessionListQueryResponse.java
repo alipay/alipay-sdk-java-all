@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AntfortuneFinresearchSessionListQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2799845985285497233L;
+	private static final long serialVersionUID = 1664548856271491671L;
 
 	/** 
 	 * 会话列表

@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayOpenMiniOrderlistQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6753988266274618334L;
+	private static final long serialVersionUID = 7621615413145725828L;
 
 	/**
 	 * 格式为yyyy-MM-dd HH:mm:ss

@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class ArrangementNoQuerier extends AlipayObject {
 
-	private static final long serialVersionUID = 2696952782797653811L;
+	private static final long serialVersionUID = 4294366467914311293L;
 
 	/**
 	 * 合约编号列表

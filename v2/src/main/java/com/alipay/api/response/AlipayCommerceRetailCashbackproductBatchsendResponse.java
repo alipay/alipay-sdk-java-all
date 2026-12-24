@@ -14,7 +14,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceRetailCashbackproductBatchsendResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4259535653641261382L;
+	private static final long serialVersionUID = 1693963743543884432L;
 
 	/** 
 	 * null

@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayEbppCommunityBillsNotifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7357681743487635639L;
+	private static final long serialVersionUID = 1893665311466314844L;
 
 	/**
 	 * 待缴费金额，正数 单位:分 如欠费 200.20 元，则传入 20020

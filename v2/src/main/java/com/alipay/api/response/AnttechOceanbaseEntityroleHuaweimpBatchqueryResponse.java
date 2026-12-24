@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AnttechOceanbaseEntityroleHuaweimpBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6362985438575646444L;
+	private static final long serialVersionUID = 2571729363343487967L;
 
 	/** 
 	 * [{"passportId":"test1","customerId":"test1","customerName":"test"}]

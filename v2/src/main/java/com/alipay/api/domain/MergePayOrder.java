@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MergePayOrder extends AlipayObject {
 
-	private static final long serialVersionUID = 2486526979739255721L;
+	private static final long serialVersionUID = 4156647731983276183L;
 
 	/**
 	 * 订单金额

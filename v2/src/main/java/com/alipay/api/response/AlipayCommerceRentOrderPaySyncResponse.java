@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceRentOrderPaySyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3886122784859559432L;
+	private static final long serialVersionUID = 7153998911875148388L;
 
 	/** 
 	 * 交易组件订单号

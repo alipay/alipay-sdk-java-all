@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceLogisticsInvoiceIstdwaybillCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5216831453372641378L;
+	private static final long serialVersionUID = 8556891542971783572L;
 
 	/** 
 	 * 开票金额

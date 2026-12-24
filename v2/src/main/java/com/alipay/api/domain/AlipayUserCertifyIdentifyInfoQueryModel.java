@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayUserCertifyIdentifyInfoQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6418244945972469394L;
+	private static final long serialVersionUID = 1573242182194615129L;
 
 	/**
 	 * havana_id

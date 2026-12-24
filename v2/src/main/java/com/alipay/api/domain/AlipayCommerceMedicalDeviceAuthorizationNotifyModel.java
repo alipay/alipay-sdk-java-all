@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceMedicalDeviceAuthorizationNotifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7131534377673286783L;
+	private static final long serialVersionUID = 4689328276365717412L;
 
 	/**
 	 * 阿福 OAuth 授权换码获取的用户标识，用于识别设备所属用户。

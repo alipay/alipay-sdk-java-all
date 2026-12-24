@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceTransportQrpassVerifyQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6811266337697443779L;
+	private static final long serialVersionUID = 3535339489512418955L;
 
 	/**
 	 * 用户卡号

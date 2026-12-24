@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceRentOrderServiceticketConfirmModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7753595882213722134L;
+	private static final long serialVersionUID = 1153724244869571474L;
 
 	/**
 	 * 补充描述

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCloudCloudbaseAntifloodSwitchGetModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5778151114354415221L;
+	private static final long serialVersionUID = 2587147165551922537L;
 
 	/**
 	 * 小程序id

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class KbadvertChannelTypeResponse extends AlipayObject {
 
-	private static final long serialVersionUID = 6118475857287591914L;
+	private static final long serialVersionUID = 7528518598116566997L;
 
 	/**
 	 * 渠道描述

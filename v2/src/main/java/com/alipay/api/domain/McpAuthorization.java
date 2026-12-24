@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class McpAuthorization extends AlipayObject {
 
-	private static final long serialVersionUID = 8228682918836141119L;
+	private static final long serialVersionUID = 2343791112427989911L;
 
 	/**
 	 * apiKey 授权

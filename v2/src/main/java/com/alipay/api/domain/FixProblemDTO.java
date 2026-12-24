@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class FixProblemDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 2337814571741173894L;
+	private static final long serialVersionUID = 4638637532946152486L;
 
 	/**
 	 * 问题的唯一id

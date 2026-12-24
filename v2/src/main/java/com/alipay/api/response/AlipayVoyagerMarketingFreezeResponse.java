@@ -16,7 +16,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayVoyagerMarketingFreezeResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3468967193284729887L;
+	private static final long serialVersionUID = 2578235626564882929L;
 
 	/** 
 	 * null

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MerchantEffectQueryResult extends AlipayObject {
 
-	private static final long serialVersionUID = 3334877655495245252L;
+	private static final long serialVersionUID = 7337325347698886676L;
 
 	/**
 	 * 累计充值笔数

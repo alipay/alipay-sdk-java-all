@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayUserAntbookcontentBookSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8416324426625299638L;
+	private static final long serialVersionUID = 4589582663981778551L;
 
 	/**
 	 * 作者

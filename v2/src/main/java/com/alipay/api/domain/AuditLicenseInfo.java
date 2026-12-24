@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AuditLicenseInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1455568712227677778L;
+	private static final long serialVersionUID = 8255837352633335897L;
 
 	/**
 	 * 营业执照名称，需要与营业执照保持一致

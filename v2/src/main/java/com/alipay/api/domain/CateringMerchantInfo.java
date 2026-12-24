@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CateringMerchantInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7483413639929696486L;
+	private static final long serialVersionUID = 6889453811242232475L;
 
 	/**
 	 * 品牌名称

@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class KbdishCommGroupInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1135794787731743683L;
+	private static final long serialVersionUID = 2116174684428283177L;
 
 	/**
 	 * 通用组id 口碑生成；新增时非必填

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SearchWord extends AlipayObject {
 
-	private static final long serialVersionUID = 6327477313275499913L;
+	private static final long serialVersionUID = 2759727441981794248L;
 
 	/**
 	 * 词文本

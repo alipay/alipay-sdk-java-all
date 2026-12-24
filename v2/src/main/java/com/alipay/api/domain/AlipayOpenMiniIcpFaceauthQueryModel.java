@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOpenMiniIcpFaceauthQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7551944964815878361L;
+	private static final long serialVersionUID = 6457596416935572694L;
 
 	/**
 	 * 人脸核验凭证certify_id

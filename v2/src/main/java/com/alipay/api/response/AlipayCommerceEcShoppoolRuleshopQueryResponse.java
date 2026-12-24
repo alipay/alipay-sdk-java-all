@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceEcShoppoolRuleshopQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7884224761864427897L;
+	private static final long serialVersionUID = 4799342559362683664L;
 
 	/** 
 	 * 返回符合费控使用规则及查询条件的门店列表。默认最多 200 条。无匹配门店时返回空数组。

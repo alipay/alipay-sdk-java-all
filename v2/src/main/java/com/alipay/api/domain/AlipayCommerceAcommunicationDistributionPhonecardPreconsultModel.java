@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceAcommunicationDistributionPhonecardPreconsultModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2689744928344969596L;
+	private static final long serialVersionUID = 6489868976236337313L;
 
 	/**
 	 * 号卡办理人姓名

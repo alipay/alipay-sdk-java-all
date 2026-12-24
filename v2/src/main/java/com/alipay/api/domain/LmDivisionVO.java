@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class LmDivisionVO extends AlipayObject {
 
-	private static final long serialVersionUID = 8427494214972483422L;
+	private static final long serialVersionUID = 6486759555315958383L;
 
 	/**
 	 * 地区码

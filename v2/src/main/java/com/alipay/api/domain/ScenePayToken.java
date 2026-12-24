@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ScenePayToken extends AlipayObject {
 
-	private static final long serialVersionUID = 6796786726926792455L;
+	private static final long serialVersionUID = 2282544263166963975L;
 
 	/**
 	 * 场景支付凭证

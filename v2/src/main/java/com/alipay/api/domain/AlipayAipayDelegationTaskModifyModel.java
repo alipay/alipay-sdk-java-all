@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 委托任务修改
  *
  * @author auto create
- * @since 1.0, 2026-12-10 11:42:14
+ * @since 1.0, 2026-12-23 14:23:03
  */
 public class AlipayAipayDelegationTaskModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1111541143344791844L;
+	private static final long serialVersionUID = 6629336748693882515L;
 
 	/**
 	 * 智能体id
@@ -36,6 +36,12 @@ public class AlipayAipayDelegationTaskModifyModel extends AlipayObject {
 	 */
 	@ApiField("pre_max_total_amount")
 	private String preMaxTotalAmount;
+
+	/**
+	 * 单次扣款限制的最大金额，单位元
+	 */
+	@ApiField("single_max_amount")
+	private String singleMaxAmount;
 
 	/**
 	 * 预期最大授权金额，单位元
@@ -87,6 +93,13 @@ public class AlipayAipayDelegationTaskModifyModel extends AlipayObject {
 	}
 	public void setPreMaxTotalAmount(String preMaxTotalAmount) {
 		this.preMaxTotalAmount = preMaxTotalAmount;
+	}
+
+	public String getSingleMaxAmount() {
+		return this.singleMaxAmount;
+	}
+	public void setSingleMaxAmount(String singleMaxAmount) {
+		this.singleMaxAmount = singleMaxAmount;
 	}
 
 	public String getTargetMaxTotalAmount() {

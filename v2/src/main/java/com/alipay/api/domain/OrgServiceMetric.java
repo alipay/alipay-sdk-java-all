@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class OrgServiceMetric extends AlipayObject {
 
-	private static final long serialVersionUID = 4282875441483389882L;
+	private static final long serialVersionUID = 8471896453175263377L;
 
 	/**
 	 * 医疗机构ID

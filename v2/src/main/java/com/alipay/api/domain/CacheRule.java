@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CacheRule extends AlipayObject {
 
-	private static final long serialVersionUID = 4241213698533849362L;
+	private static final long serialVersionUID = 6323395713456812236L;
 
 	/**
 	 * 缓存键

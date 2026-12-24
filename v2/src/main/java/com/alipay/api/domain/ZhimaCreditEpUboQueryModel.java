@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ZhimaCreditEpUboQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6135658917247741946L;
+	private static final long serialVersionUID = 6257912589139856266L;
 
 	/**
 	 * 只支持传统一社会信用代码

@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayInsSceneHealthSymptomQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5483633373272311848L;
+	private static final long serialVersionUID = 5851243795625149786L;
 
 	/** 
 	 * 症状列表

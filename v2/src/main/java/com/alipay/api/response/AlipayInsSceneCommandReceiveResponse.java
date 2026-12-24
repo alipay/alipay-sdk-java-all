@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayInsSceneCommandReceiveResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1621149994619863172L;
+	private static final long serialVersionUID = 8724173621538255619L;
 
 	/** 
 	 * 执行结果JSON字符串

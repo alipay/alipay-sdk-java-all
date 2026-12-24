@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOpenAppOpenidApplyorderCheckavailableModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5414826864489943265L;
+	private static final long serialVersionUID = 8716431671531745277L;
 
 	/**
 	 * 指定查询的工单，不填则查询最近的10条工单

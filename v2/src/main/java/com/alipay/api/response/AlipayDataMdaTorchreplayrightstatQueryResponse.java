@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayDataMdaTorchreplayrightstatQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1799618841315539678L;
+	private static final long serialVersionUID = 1722669378676955592L;
 
 	/** 
 	 * 今日线下火炬传递城市数

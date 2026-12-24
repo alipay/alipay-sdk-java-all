@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RentSignInfoVO extends AlipayObject {
 
-	private static final long serialVersionUID = 7714879959178946379L;
+	private static final long serialVersionUID = 4636347446155187257L;
 
 	/**
 	 * 信用产品信息

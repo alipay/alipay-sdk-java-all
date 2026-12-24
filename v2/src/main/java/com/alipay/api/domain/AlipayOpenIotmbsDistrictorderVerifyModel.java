@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOpenIotmbsDistrictorderVerifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4384739929685893331L;
+	private static final long serialVersionUID = 2113378491553667148L;
 
 	/**
 	 * order_id：待核销的订单id

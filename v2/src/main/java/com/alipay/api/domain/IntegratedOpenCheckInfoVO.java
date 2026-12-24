@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class IntegratedOpenCheckInfoVO extends AlipayObject {
 
-	private static final long serialVersionUID = 3246718971158216552L;
+	private static final long serialVersionUID = 2392578139311299714L;
 
 	/**
 	 * 作业预校验备注信息

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ExtContext extends AlipayObject {
 
-	private static final long serialVersionUID = 3787474437519145772L;
+	private static final long serialVersionUID = 7268937872943462997L;
 
 	/**
 	 * ebank_form，银行返回格式类型

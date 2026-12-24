@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEcoLogisticsExpressPriceQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5866713456697377685L;
+	private static final long serialVersionUID = 4826499794691285883L;
 
 	/**
 	 * 查询区域类型

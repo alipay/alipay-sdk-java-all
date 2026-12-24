@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class GameChallengePrizeVO extends AlipayObject {
 
-	private static final long serialVersionUID = 1637646421471825267L;
+	private static final long serialVersionUID = 8235241576136367312L;
 
 	/**
 	 * 副本活动对应的奖励数量

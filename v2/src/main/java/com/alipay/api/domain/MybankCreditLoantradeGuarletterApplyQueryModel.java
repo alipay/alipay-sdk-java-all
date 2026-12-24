@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MybankCreditLoantradeGuarletterApplyQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2791384662258843613L;
+	private static final long serialVersionUID = 6284578222488181515L;
 
 	/**
 	 * 申请单号

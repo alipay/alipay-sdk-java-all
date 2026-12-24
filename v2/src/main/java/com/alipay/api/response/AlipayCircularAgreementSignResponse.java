@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCircularAgreementSignResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1185178671221187586L;
+	private static final long serialVersionUID = 1431488771886554182L;
 
 	/** 
 	 * 绑定的收款钱包信息Id

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BaseCrossborderMerchantInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 2344226173794565718L;
+	private static final long serialVersionUID = 8422566155143236865L;
 
 	/**
 	 * 扩展信息

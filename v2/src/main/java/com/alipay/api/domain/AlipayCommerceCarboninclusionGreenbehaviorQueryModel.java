@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceCarboninclusionGreenbehaviorQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8631321455737258832L;
+	private static final long serialVersionUID = 3263512711956119527L;
 
 	/**
 	 * 查询时间终点(包含); 需要传yyyy-MM-dd HH:mm:ss格式时间

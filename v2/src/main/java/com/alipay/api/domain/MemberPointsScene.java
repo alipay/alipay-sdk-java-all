@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MemberPointsScene extends AlipayObject {
 
-	private static final long serialVersionUID = 4188959273813941877L;
+	private static final long serialVersionUID = 7142678272789585512L;
 
 	/**
 	 * 用户兑换的内容。

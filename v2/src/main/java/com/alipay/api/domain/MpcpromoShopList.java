@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class MpcpromoShopList extends AlipayObject {
 
-	private static final long serialVersionUID = 3832696466947512217L;
+	private static final long serialVersionUID = 3133567495945347547L;
 
 	/**
 	 * 详细地址

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceMerchantcardTemplatepriceBatchqueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4412693557891987214L;
+	private static final long serialVersionUID = 1841312624631251695L;
 
 	/**
 	 * 需要查询动态价格的商品模板ID。

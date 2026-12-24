@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceMerchantcardTailpaymentCancelModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5332736789974751157L;
+	private static final long serialVersionUID = 1323649149628643448L;
 
 	/**
 	 * 取消原因

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RecommendationRegion extends AlipayObject {
 
-	private static final long serialVersionUID = 1827893271257643889L;
+	private static final long serialVersionUID = 2274359765836633694L;
 
 	/**
 	 * 经营地城市名称，最多64个Unicode码点，缺失时为null。 无值时字段可省略或返回null；调用方统一按未知处理，不补0或空字符串。

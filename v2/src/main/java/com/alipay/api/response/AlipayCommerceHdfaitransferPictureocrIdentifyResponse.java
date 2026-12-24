@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceHdfaitransferPictureocrIdentifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5329769411346179377L;
+	private static final long serialVersionUID = 1319926277614821988L;
 
 	/** 
 	 * ocr识别结果，结果中包含制表符\t和换行符\n

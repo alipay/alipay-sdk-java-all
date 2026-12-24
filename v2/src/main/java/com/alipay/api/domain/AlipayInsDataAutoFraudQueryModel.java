@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayInsDataAutoFraudQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2472569587365926239L;
+	private static final long serialVersionUID = 4864263585853641978L;
 
 	/**
 	 * 出险城市，六位国标码

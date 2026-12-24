@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayIserviceIssalaryPayQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2768547548598988536L;
+	private static final long serialVersionUID = 2866516662944981984L;
 
 	/**
 	 * 小二薪酬编号列表, user_bill_no的列表

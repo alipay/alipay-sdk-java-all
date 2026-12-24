@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayBossFncSettleCaptureCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8325224272525387772L;
+	private static final long serialVersionUID = 3531625766911197296L;
 
 	/** 
 	 * 请款创建数据对象

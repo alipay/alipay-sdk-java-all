@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceAntestMockgrouplistQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7392472534579796746L;
+	private static final long serialVersionUID = 6881493652483166754L;
 
 	/**
 	 * appId

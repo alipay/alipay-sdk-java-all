@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class InviteMemberBusinessParamsDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 1784468599322317987L;
+	private static final long serialVersionUID = 5257539381319276623L;
 
 	/**
 	 * 企业员工工卡

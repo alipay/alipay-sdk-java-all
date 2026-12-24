@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class EquipmentAuthRemoveQueryBypageDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 8511859969297587648L;
+	private static final long serialVersionUID = 3275721586713752885L;
 
 	/**
 	 * 机具编号

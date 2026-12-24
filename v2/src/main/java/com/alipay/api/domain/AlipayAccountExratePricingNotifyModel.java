@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayAccountExratePricingNotifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1855228382234813679L;
+	private static final long serialVersionUID = 2876484393518931324L;
 
 	/**
 	 * 标识该汇率提供给哪个客户使用

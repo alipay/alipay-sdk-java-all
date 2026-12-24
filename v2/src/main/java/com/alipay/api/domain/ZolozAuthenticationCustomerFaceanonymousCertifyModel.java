@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ZolozAuthenticationCustomerFaceanonymousCertifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7165323338346155745L;
+	private static final long serialVersionUID = 7821778796499678681L;
 
 	/**
 	 * 活体照片的二进制内容，然后做base64编码

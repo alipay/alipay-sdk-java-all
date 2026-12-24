@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SpeechRecordReportFailDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 2591256383319182382L;
+	private static final long serialVersionUID = 2299126256683816392L;
 
 	/**
 	 * 校验错误编码

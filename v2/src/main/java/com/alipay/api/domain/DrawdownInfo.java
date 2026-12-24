@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DrawdownInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1217814315514656174L;
+	private static final long serialVersionUID = 8842325741868222374L;
 
 	/**
 	 * 实际还款日期

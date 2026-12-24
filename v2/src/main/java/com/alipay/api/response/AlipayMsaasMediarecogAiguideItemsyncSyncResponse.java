@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayMsaasMediarecogAiguideItemsyncSyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5461969477248648168L;
+	private static final long serialVersionUID = 6163374629219393281L;
 
 	/** 
 	 * Maya算法生成的AFTS推荐结果文件下载URL，由客户自行下载并解析

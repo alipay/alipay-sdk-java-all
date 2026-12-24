@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayIserviceCognitiveImageRouteQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5777151976555299324L;
+	private static final long serialVersionUID = 3118724842124627641L;
 
 	/** 
 	 * 错误码

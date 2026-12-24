@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ActivityStat extends AlipayObject {
 
-	private static final long serialVersionUID = 4622455963964386614L;
+	private static final long serialVersionUID = 6868361186882758638L;
 
 	/**
 	 * 活动总参与人次, 即活动总共签署合约数

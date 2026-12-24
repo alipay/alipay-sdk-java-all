@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RailwayCouponActivityInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6641843878665667432L;
+	private static final long serialVersionUID = 5257234262127375479L;
 
 	/**
 	 * 营销文案

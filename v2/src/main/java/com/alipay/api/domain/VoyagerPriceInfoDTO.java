@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class VoyagerPriceInfoDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 7194378725485782953L;
+	private static final long serialVersionUID = 1234392113462167631L;
 
 	/**
 	 * 折扣百分比

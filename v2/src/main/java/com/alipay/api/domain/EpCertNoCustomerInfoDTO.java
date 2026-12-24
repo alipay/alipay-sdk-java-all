@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class EpCertNoCustomerInfoDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 4237468941853952564L;
+	private static final long serialVersionUID = 1542731294784163726L;
 
 	/**
 	 * 客户编码

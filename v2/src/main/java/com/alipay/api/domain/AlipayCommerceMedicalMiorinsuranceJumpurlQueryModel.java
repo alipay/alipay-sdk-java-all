@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceMedicalMiorinsuranceJumpurlQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3478468161422742479L;
+	private static final long serialVersionUID = 2688583112468741342L;
 
 	/**
 	 * 商品的医保编码

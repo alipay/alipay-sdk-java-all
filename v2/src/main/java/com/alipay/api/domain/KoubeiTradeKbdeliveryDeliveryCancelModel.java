@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class KoubeiTradeKbdeliveryDeliveryCancelModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8425116971396828447L;
+	private static final long serialVersionUID = 4556631758678552978L;
 
 	/**
 	 * 口碑物流单，单号；

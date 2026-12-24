@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RcSmartFundDataSyncResponse extends AlipayObject {
 
-	private static final long serialVersionUID = 8212717533446571925L;
+	private static final long serialVersionUID = 8664714325623833779L;
 
 	/**
 	 * 创建返回结果

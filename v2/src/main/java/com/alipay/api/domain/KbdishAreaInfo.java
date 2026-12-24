@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class KbdishAreaInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1823136654863618858L;
+	private static final long serialVersionUID = 4729225198931449888L;
 
 	/**
 	 * 餐区开台菜列表

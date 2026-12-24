@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class HdfHospital extends AlipayObject {
 
-	private static final long serialVersionUID = 7439162321928412814L;
+	private static final long serialVersionUID = 3124472859155382821L;
 
 	/**
 	 * 例：医保卡、身份证 

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCloudCloudpromoQueuePushSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3827515591465891868L;
+	private static final long serialVersionUID = 2671269269972996137L;
 
 	/**
 	 * 该字段为客户spi要求，传入内容为加密后的文本。

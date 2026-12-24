@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class NatrualPersonInvoiceAmountMonthly extends AlipayObject {
 
-	private static final long serialVersionUID = 6844766686681174563L;
+	private static final long serialVersionUID = 2149346692781129449L;
 
 	/**
 	 * 月累计开票总金额，单位：元

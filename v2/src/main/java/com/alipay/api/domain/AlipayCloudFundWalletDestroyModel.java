@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCloudFundWalletDestroyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5186829989816781937L;
+	private static final long serialVersionUID = 2227298846224693127L;
 
 	/**
 	 * 单位元，退款金额

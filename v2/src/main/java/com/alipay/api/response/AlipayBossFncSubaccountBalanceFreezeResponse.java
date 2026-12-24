@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayBossFncSubaccountBalanceFreezeResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4462481342451784294L;
+	private static final long serialVersionUID = 7583398396157715777L;
 
 	/** 
 	 * 子户余额冻结结果open api数据传输对象

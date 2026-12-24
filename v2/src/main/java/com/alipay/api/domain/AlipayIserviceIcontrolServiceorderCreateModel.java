@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayIserviceIcontrolServiceorderCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3561487184145274697L;
+	private static final long serialVersionUID = 6615454449198336583L;
 
 	/**
 	 * 阿里云呼入任务创建模型

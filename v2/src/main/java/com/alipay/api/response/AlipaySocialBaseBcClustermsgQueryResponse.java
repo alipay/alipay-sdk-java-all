@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipaySocialBaseBcClustermsgQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4496828475465348283L;
+	private static final long serialVersionUID = 1629474813445714828L;
 
 	/** 
 	 * 消息记录

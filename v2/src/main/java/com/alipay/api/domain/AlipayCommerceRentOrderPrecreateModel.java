@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 租赁订单预创建
  *
  * @author auto create
- * @since 1.0, 2026-10-26 16:37:58
+ * @since 1.0, 2026-12-24 14:08:01
  */
 public class AlipayCommerceRentOrderPrecreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2214112565147236583L;
+	private static final long serialVersionUID = 5747971499528127785L;
 
 	/**
 	 * 优惠前置咨询组件返回的优惠活动咨询ID

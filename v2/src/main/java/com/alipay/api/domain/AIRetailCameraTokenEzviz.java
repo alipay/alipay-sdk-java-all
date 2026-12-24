@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AIRetailCameraTokenEzviz extends AlipayObject {
 
-	private static final long serialVersionUID = 2681322656635145669L;
+	private static final long serialVersionUID = 3358734656394386647L;
 
 	/**
 	 * 萤石摄像头token信息

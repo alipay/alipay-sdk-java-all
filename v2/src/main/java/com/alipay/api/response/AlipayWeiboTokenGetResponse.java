@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayWeiboTokenGetResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3862744377936162925L;
+	private static final long serialVersionUID = 1158381312835955642L;
 
 	/** 
 	 * 访问账单查询的临时令牌

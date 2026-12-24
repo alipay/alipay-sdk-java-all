@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class MultiStagePayInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 3647338855679414738L;
+	private static final long serialVersionUID = 5623596441964973117L;
 
 	/**
 	 * 按月均匀支付:PAY_MONTHLY

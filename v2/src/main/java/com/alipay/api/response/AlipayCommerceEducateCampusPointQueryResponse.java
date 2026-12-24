@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceEducateCampusPointQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1483552784138724239L;
+	private static final long serialVersionUID = 4364338762924616317L;
 
 	/** 
 	 * 校区点位信息

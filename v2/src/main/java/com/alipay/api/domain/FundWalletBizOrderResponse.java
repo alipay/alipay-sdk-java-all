@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class FundWalletBizOrderResponse extends AlipayObject {
 
-	private static final long serialVersionUID = 1712741563938699345L;
+	private static final long serialVersionUID = 8714528729978546878L;
 
 	/**
 	 * 账单号

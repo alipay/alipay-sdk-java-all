@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ApprovalCityDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 1228854882721555312L;
+	private static final long serialVersionUID = 8666926428614238959L;
 
 	/**
 	 * 城市行政编码

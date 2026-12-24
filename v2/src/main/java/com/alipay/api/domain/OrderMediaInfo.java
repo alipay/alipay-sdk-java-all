@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class OrderMediaInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 5656773928278144697L;
+	private static final long serialVersionUID = 3169992271358161398L;
 
 	/**
 	 * 资源封面地址

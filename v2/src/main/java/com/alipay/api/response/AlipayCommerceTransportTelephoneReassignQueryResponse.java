@@ -11,11 +11,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.transport.telephone.reassign.query response.
  * 
  * @author auto create
- * @since 1.0, 2026-08-26 11:02:51
+ * @since 1.0, 2026-12-24 15:21:08
  */
 public class AlipayCommerceTransportTelephoneReassignQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4352432618856727232L;
+	private static final long serialVersionUID = 5873281247449918873L;
 
 	/** 
 	 * null

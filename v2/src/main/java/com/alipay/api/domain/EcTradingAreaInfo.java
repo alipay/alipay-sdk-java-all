@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class EcTradingAreaInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 8655161362182966557L;
+	private static final long serialVersionUID = 4727317351482488329L;
 
 	/**
 	 * 商圈的地理位置信息

@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOfflineProviderDeviceTradeQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4459912786248362759L;
+	private static final long serialVersionUID = 5399228141916245972L;
 
 	/**
 	 * 设备sn，传多个sn时用逗号进行分隔

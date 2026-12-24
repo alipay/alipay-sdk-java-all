@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class TourVoucherInfoQueryopenapiResult extends AlipayObject {
 
-	private static final long serialVersionUID = 8663635946588875736L;
+	private static final long serialVersionUID = 2493349832383261876L;
 
 	/**
 	 * 有效期结束时间

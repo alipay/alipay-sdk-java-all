@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenSpNordertagQrcodeurlQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7142396472122133126L;
+	private static final long serialVersionUID = 2475216917437152661L;
 
 	/** 
 	 * 物料信息返回值

@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayBossFncWallstreetRcvbankaccountinfoQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4356152384237289642L;
+	private static final long serialVersionUID = 5878155979322214432L;
 
 	/** 
 	 * 账户信息列表

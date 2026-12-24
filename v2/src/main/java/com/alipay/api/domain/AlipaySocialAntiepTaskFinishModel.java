@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipaySocialAntiepTaskFinishModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5784688164159979862L;
+	private static final long serialVersionUID = 8269214642583869439L;
 
 	/**
 	 * 发放可变奖励的条件

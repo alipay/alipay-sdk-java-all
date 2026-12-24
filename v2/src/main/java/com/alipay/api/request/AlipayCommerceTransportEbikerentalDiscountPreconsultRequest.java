@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.commerce.transport.ebikerental.discount.preconsult request
  * 
  * @author auto create
- * @since 1.0, 2024-12-16 09:57:23
+ * @since 1.0, 2026-12-23 14:44:20
  */
 public class AlipayCommerceTransportEbikerentalDiscountPreconsultRequest implements AlipayRequest<AlipayCommerceTransportEbikerentalDiscountPreconsultResponse> {
 

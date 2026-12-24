@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEbppIndustryReferralApplySendModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4691127374636761518L;
+	private static final long serialVersionUID = 1885829512467554189L;
 
 	/**
 	 * 候选人姓名

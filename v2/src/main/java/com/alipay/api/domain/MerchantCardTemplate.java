@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class MerchantCardTemplate extends AlipayObject {
 
-	private static final long serialVersionUID = 8839472312788871435L;
+	private static final long serialVersionUID = 2684754339785565325L;
 
 	/**
 	 * 续充后是否自动延长有效期

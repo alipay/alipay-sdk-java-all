@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenAppIdtypetestallOpenidbizmockQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6665578825618258616L;
+	private static final long serialVersionUID = 2243245874651316976L;
 
 	/** 
 	 * idType

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayMarketingIotMerchantplanCancelModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2697499926972783293L;
+	private static final long serialVersionUID = 4244182766832525497L;
 
 	/**
 	 * 商家活动ID

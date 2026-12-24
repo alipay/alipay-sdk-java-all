@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEbppIndustryNucleicacidCodeVerifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2753767668544865114L;
+	private static final long serialVersionUID = 4819113733336983248L;
 
 	/**
 	 * 核酸码值。对该码值进行核验，得知该码值的有效性

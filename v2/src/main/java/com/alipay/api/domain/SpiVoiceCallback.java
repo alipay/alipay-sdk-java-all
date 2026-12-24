@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SpiVoiceCallback extends AlipayObject {
 
-	private static final long serialVersionUID = 8527254135215394643L;
+	private static final long serialVersionUID = 5444842741146686746L;
 
 	/**
 	 * 阿里云语音编号

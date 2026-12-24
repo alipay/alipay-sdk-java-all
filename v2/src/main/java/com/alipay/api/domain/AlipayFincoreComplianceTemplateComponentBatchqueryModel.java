@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayFincoreComplianceTemplateComponentBatchqueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8734643342894589419L;
+	private static final long serialVersionUID = 6633659133143586547L;
 
 	/**
 	 * 模版编码列表

@@ -17,7 +17,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class ZhimaCustomerZmcardCarownerQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6441982363935395815L;
+	private static final long serialVersionUID = 4272972356711467347L;
 
 	/** 
 	 * 车主名片驾驶证信息

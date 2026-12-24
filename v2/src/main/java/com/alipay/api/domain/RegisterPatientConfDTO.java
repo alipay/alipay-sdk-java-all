@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RegisterPatientConfDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 5672484586581982732L;
+	private static final long serialVersionUID = 3815396524176694732L;
 
 	/**
 	 * 新增就诊人页面链接，由服务商挂号配置返回。

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceHdfQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7387981169634238838L;
+	private static final long serialVersionUID = 7585856248128324349L;
 
 	/**
 	 * 好大夫的authCode

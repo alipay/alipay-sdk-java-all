@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceMedicalBqLoginCertifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4744884491391783884L;
+	private static final long serialVersionUID = 2766313849444382564L;
 
 	/**
 	 * 原始authCode使用Base64编码后的结果

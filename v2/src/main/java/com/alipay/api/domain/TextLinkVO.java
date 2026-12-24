@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class TextLinkVO extends AlipayObject {
 
-	private static final long serialVersionUID = 3365188119447146325L;
+	private static final long serialVersionUID = 8488659333863211214L;
 
 	/**
 	 * 请输入http、https或alipays开头的链接

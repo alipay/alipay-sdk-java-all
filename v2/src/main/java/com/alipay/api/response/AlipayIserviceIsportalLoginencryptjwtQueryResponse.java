@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayIserviceIsportalLoginencryptjwtQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1783217568592612149L;
+	private static final long serialVersionUID = 6493956864599764213L;
 
 	/** 
 	 * 加密的登录态jwt信息

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CissSportsGuidance extends AlipayObject {
 
-	private static final long serialVersionUID = 2729863548866353289L;
+	private static final long serialVersionUID = 3299555233125856832L;
 
 	/**
 	 * 注意事项

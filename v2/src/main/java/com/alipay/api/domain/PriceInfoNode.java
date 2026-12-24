@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PriceInfoNode extends AlipayObject {
 
-	private static final long serialVersionUID = 1761499518722961883L;
+	private static final long serialVersionUID = 4745368999435853464L;
 
 	/**
 	 * 节点结束时间

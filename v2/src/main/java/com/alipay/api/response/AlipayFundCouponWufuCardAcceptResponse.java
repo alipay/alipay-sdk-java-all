@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayFundCouponWufuCardAcceptResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4284141762134496495L;
+	private static final long serialVersionUID = 3892114143829956736L;
 
 	/** 
 	 * 福卡名称

@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayInsDataDiseaseQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2584958158131192468L;
+	private static final long serialVersionUID = 8532236386327645923L;
 
 	/** 
 	 * 匹配的疾病

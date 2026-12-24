@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MerchantJobInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 8159531757828826735L;
+	private static final long serialVersionUID = 8413576952769876885L;
 
 	/**
 	 * 活跃商家标签【是/否】

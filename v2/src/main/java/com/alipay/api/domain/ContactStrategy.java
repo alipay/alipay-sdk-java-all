@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ContactStrategy extends AlipayObject {
 
-	private static final long serialVersionUID = 4581497476844534522L;
+	private static final long serialVersionUID = 8331878562834871299L;
 
 	/**
 	 * 期望拨打时间

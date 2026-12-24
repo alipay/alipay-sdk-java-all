@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class FaceMachineInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6181885933111516231L;
+	private static final long serialVersionUID = 1483757327829643442L;
 
 	/**
 	 * 摄像头驱动版本号

@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class LogicalRuleCrowdDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 7415357944279762986L;
+	private static final long serialVersionUID = 3595512957749241285L;
 
 	/**
 	 * 人群名称+不唯一

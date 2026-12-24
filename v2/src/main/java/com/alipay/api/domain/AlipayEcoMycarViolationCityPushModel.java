@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEcoMycarViolationCityPushModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8873586966729398383L;
+	private static final long serialVersionUID = 8587572235963966975L;
 
 	/**
 	 * 城市编码

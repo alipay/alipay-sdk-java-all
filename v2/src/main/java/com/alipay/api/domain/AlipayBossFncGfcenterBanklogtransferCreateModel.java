@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayBossFncGfcenterBanklogtransferCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3886516188615479868L;
+	private static final long serialVersionUID = 3568654682842899492L;
 
 	/**
 	 * 银行流水转账form

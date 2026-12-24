@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AccessSceneUrl extends AlipayObject {
 
-	private static final long serialVersionUID = 4857653413813766363L;
+	private static final long serialVersionUID = 3434654861796533296L;
 
 	/**
 	 * 跳转url信息

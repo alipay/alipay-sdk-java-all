@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class GroupMsgAutoreplyTriggerRuleVO extends AlipayObject {
 
-	private static final long serialVersionUID = 8221257648531722724L;
+	private static final long serialVersionUID = 6471111672499253497L;
 
 	/**
 	 * 触发规则

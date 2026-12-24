@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AssetQrcodeInfoDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 8267766891252384926L;
+	private static final long serialVersionUID = 1657125618939894142L;
 
 	/**
 	 * 新空码绑码时关联的AO申请单号

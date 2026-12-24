@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEbppJfexportBillCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3811628556366246542L;
+	private static final long serialVersionUID = 2896526916346363711L;
 
 	/**
 	 * 支付金额,单位为：RMB 元。

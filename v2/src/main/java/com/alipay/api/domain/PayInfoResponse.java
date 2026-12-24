@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PayInfoResponse extends AlipayObject {
 
-	private static final long serialVersionUID = 5615117332262589374L;
+	private static final long serialVersionUID = 5638862154124512737L;
 
 	/**
 	 * 收单超时关单时间，单位：s

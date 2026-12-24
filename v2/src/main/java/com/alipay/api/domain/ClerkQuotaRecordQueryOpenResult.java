@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ClerkQuotaRecordQueryOpenResult extends AlipayObject {
 
-	private static final long serialVersionUID = 3799314515679844953L;
+	private static final long serialVersionUID = 7465823553834881765L;
 
 	/**
 	 * 变更金额（元，正数，支持两位小数）

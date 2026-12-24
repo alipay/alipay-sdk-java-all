@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceOperationMallhomePointexchangeQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6745716853233131257L;
+	private static final long serialVersionUID = 2838851714429174785L;
 
 	/** 
 	 * SUCCESS发奖成功；FAILED确定失败；PROCESSING待确认。PROCESSING应继续查询原单，不得换单补发。

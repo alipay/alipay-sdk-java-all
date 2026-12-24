@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceMedicalJumpTabApplyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3187259286547619585L;
+	private static final long serialVersionUID = 3441886852635681926L;
 
 	/** 
 	 * tab4建联的链接

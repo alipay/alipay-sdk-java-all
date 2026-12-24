@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOfflineSmddMerchantJobinfoBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1198711465965781544L;
+	private static final long serialVersionUID = 1563266449522374255L;
 
 	/** 
 	 * null

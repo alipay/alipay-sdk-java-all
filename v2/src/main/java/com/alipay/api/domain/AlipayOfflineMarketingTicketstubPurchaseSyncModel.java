@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOfflineMarketingTicketstubPurchaseSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1541927821525168948L;
+	private static final long serialVersionUID = 3328422726584199357L;
 
 	/**
 	 * 用户购票的操作信息

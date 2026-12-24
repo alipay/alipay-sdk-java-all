@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CreditPhoneRiskInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1269136766822552714L;
+	private static final long serialVersionUID = 2656438939285416235L;
 
 	/**
 	 * 入网时间

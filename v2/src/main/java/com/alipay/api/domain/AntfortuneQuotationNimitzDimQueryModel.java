@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AntfortuneQuotationNimitzDimQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5115834586323741571L;
+	private static final long serialVersionUID = 6126846256921963474L;
 
 	/**
 	 * Nimitz 查询语境

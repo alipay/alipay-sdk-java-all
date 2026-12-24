@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DatadigitalFincloudFinsaasAccountRejectedSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4691293836379385394L;
+	private static final long serialVersionUID = 2187919794743422572L;
 
 	/**
 	 * 标识用户活动数据的唯一id

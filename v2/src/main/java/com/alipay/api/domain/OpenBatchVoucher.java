@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class OpenBatchVoucher extends AlipayObject {
 
-	private static final long serialVersionUID = 8726937442877631155L;
+	private static final long serialVersionUID = 2243962234525746274L;
 
 	/**
 	 * 扩展信息

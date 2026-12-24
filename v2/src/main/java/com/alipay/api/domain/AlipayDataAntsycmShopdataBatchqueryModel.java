@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayDataAntsycmShopdataBatchqueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7636267868764695127L;
+	private static final long serialVersionUID = 6362515287992614722L;
 
 	/**
 	 * 商户授权码

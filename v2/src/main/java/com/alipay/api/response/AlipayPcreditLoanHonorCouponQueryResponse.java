@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayPcreditLoanHonorCouponQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7815944728291877172L;
+	private static final long serialVersionUID = 3263286886994674545L;
 
 	/** 
 	 * 优惠券列表（未使用、已使用、已过期）

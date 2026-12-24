@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceGasOrderDetailQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5888841569235187196L;
+	private static final long serialVersionUID = 1337586438318132762L;
 
 	/**
 	 * 支付宝订单号

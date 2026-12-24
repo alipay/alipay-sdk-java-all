@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class QueueInfoModify extends AlipayObject {
 
-	private static final long serialVersionUID = 7726719365599541942L;
+	private static final long serialVersionUID = 7283663166662791483L;
 
 	/**
 	 * 队列ID

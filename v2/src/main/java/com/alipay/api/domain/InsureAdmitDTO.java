@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class InsureAdmitDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 7275822583367189265L;
+	private static final long serialVersionUID = 1833511854619957385L;
 
 	/**
 	 * 买家

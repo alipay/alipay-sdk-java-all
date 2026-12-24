@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class HbMeiWeiItemSync extends AlipayObject {
 
-	private static final long serialVersionUID = 2813254811799146586L;
+	private static final long serialVersionUID = 7153674145278682273L;
 
 	/**
 	 * 宝贝票面价值,单位为分

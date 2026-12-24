@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DentalInquiryArchivesDiseaseLevelInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 5184522661999848784L;
+	private static final long serialVersionUID = 2247711833165641358L;
 
 	/**
 	 * 描述病症严重程度的数字化表达

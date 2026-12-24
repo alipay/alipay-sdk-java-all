@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class RobbyOpenTaskCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2541415791764758445L;
+	private static final long serialVersionUID = 2421881417442896876L;
 
 	/**
 	 * null

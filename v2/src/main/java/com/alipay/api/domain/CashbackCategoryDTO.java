@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CashbackCategoryDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 7822492412276842657L;
+	private static final long serialVersionUID = 3125484411185944233L;
 
 	/**
 	 * 运营类目编码

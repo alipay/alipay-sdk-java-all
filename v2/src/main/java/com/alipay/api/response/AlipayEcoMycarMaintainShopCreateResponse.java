@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayEcoMycarMaintainShopCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5147979821818628165L;
+	private static final long serialVersionUID = 8816944764515939632L;
 
 	/** 
 	 * 车主平台创建的门店编号

@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayFundJointaccountRelationQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3419789147853464158L;
+	private static final long serialVersionUID = 4268422734669217349L;
 
 	/** 
 	 * 小荷包账户id

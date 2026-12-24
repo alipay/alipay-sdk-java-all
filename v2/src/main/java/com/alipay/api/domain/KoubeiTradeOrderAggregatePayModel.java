@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class KoubeiTradeOrderAggregatePayModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5757119415368159481L;
+	private static final long serialVersionUID = 3143139517573666811L;
 
 	/**
 	 * 微信或支付宝授权码

@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 二次放号疑似账号查询
  *
  * @author auto create
- * @since 1.0, 2026-08-26 11:02:51
+ * @since 1.0, 2026-12-24 15:21:08
  */
 public class AlipayCommerceTransportTelephoneReassignQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7582793922247858792L;
+	private static final long serialVersionUID = 5364793487785627195L;
 
 	/**
 	 * 用户签约协议号，传入时必须与记录 usage_agreementid 完全一致，不一致判不命中

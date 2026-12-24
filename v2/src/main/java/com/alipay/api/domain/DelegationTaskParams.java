@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DelegationTaskParams extends AlipayObject {
 
-	private static final long serialVersionUID = 6359715946391713724L;
+	private static final long serialVersionUID = 6236187218474738973L;
 
 	/**
 	 * 如15天周期内可执行3次，这里是15次，周期单元前的数据

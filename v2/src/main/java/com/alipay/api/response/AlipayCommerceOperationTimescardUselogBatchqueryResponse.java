@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceOperationTimescardUselogBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3485176173396217539L;
+	private static final long serialVersionUID = 1756444587392898981L;
 
 	/** 
 	 * 次卡使用记录

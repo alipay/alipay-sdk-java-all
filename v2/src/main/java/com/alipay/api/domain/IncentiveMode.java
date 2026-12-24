@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class IncentiveMode extends AlipayObject {
 
-	private static final long serialVersionUID = 6465674687883882262L;
+	private static final long serialVersionUID = 4838166177174499393L;
 
 	/**
 	 * 完成次数

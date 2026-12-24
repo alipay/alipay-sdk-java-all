@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CarfinLendApplyStatusNotifyOther extends AlipayObject {
 
-	private static final long serialVersionUID = 7515369751464674476L;
+	private static final long serialVersionUID = 8479216194857329552L;
 
 	/**
 	 * 是否安装GPS

@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class CombinePrizeDiscountInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 3631467896311941237L;
+	private static final long serialVersionUID = 1838528667165473957L;
 
 	/**
 	 * 可拆分

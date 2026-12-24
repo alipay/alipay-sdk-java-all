@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class HonorLoanInfoDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 5433521564593912768L;
+	private static final long serialVersionUID = 1818246494732261141L;
 
 	/**
 	 * 年利率, 0.18 (年化)

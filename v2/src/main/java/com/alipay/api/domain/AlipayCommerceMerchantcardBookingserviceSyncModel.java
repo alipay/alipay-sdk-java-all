@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayCommerceMerchantcardBookingserviceSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8356936669352618864L;
+	private static final long serialVersionUID = 6176423165359168466L;
 
 	/**
 	 * 是否购卡后才能预约【首次同步服务信息时必填】

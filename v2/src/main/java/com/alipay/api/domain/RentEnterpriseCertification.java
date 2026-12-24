@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RentEnterpriseCertification extends AlipayObject {
 
-	private static final long serialVersionUID = 5316338121998887579L;
+	private static final long serialVersionUID = 6562277742927822627L;
 
 	/**
 	 * 代理人手机号

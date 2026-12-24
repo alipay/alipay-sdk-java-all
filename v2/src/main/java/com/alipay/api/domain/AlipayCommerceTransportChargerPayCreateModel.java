@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceTransportChargerPayCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7158236131531667118L;
+	private static final long serialVersionUID = 1574876614887131142L;
 
 	/**
 	 * 商户优惠的订单金额。 单位为元，精确到小数点后两位

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceCityfacilitatorNlinkHgnfcCallbackModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4712749455695535343L;
+	private static final long serialVersionUID = 3622781371959673458L;
 
 	/**
 	 * 业务服务标识对应的参数

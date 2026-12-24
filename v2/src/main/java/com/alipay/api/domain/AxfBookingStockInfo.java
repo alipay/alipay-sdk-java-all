@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AxfBookingStockInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 2844678749693422388L;
+	private static final long serialVersionUID = 5622262971591812196L;
 
 	/**
 	 * 剩余可约数量，active时，这个数量应该大于0

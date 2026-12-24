@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class InvoiceLineInfoOrder extends AlipayObject {
 
-	private static final long serialVersionUID = 5298969158971731585L;
+	private static final long serialVersionUID = 7765764265724595492L;
 
 	/**
 	 * 免税标记 Y:免税 N：不免税 税率为零时必须指定

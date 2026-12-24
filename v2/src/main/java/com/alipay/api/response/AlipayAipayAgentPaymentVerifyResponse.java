@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayAipayAgentPaymentVerifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1516122232321125247L;
+	private static final long serialVersionUID = 5256525777682735111L;
 
 	/** 
 	 * 原 API 场景表示支付凭证是否有效。WEB 订单仅在本次校验并核销成功时返回 true；已核销返回 false。WAF 只有收到 true 才可放行本次访问，调用失败或超时不得放行，无需再调用履约接口。

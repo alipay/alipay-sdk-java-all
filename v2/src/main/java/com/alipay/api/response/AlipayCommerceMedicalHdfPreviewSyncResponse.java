@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceMedicalHdfPreviewSyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2861346889592728488L;
+	private static final long serialVersionUID = 3672724569425861389L;
 
 	/** 
 	 * 日志链路id

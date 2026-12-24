@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AnttechMorseMarketingIdcardRecognizeQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1168923856436949465L;
+	private static final long serialVersionUID = 8441157779932167675L;
 
 	/** 
 	 * true	本次查询业务流水号（成功 / 失败均返回）

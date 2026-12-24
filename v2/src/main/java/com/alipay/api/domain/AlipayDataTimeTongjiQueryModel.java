@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayDataTimeTongjiQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7112886421863847429L;
+	private static final long serialVersionUID = 1361927837573148716L;
 
 	/**
 	 * 姓名

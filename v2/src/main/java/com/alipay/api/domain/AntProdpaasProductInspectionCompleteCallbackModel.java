@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AntProdpaasProductInspectionCompleteCallbackModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5855647183844872625L;
+	private static final long serialVersionUID = 5891493636456261215L;
 
 	/**
 	 * 生产单据编号，于自检指令创建接口获取。

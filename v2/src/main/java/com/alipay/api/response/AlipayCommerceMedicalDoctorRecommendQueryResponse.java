@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceMedicalDoctorRecommendQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4469251461489975883L;
+	private static final long serialVersionUID = 5259413774648976221L;
 
 	/** 
 	 * 搜索推荐医生信息

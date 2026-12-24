@@ -14,7 +14,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenMiniInnerSafedomainQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6374358947952857383L;
+	private static final long serialVersionUID = 4323994279783382937L;
 
 	/** 
 	 * 允许添加的最大域名数量限制

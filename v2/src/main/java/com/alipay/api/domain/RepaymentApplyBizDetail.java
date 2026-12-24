@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RepaymentApplyBizDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 1897528769118529299L;
+	private static final long serialVersionUID = 5552931868922167778L;
 
 	/**
 	 * 当期还款金额，单位：CNY

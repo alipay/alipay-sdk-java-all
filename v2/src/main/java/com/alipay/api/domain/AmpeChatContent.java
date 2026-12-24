@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AmpeChatContent extends AlipayObject {
 
-	private static final long serialVersionUID = 7658164197561736466L;
+	private static final long serialVersionUID = 4398257133653749417L;
 
 	/**
 	 * 返回生成对话

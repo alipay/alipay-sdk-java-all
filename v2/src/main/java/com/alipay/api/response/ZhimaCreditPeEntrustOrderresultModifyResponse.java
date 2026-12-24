@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class ZhimaCreditPeEntrustOrderresultModifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2233231913413425748L;
+	private static final long serialVersionUID = 5736354429127562154L;
 
 	/** 
 	 * 本次受理的 ZMCB 单号。

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SoundInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7147491249796216676L;
+	private static final long serialVersionUID = 8583155968464617182L;
 
 	/**
 	 * 专辑名称

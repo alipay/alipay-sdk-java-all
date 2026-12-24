@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class NotifyRecord extends AlipayObject {
 
-	private static final long serialVersionUID = 6493656785634144858L;
+	private static final long serialVersionUID = 3533713566216472436L;
 
 	/**
 	 * 通话的唯一ID

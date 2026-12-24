@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipaySecurityProdCheckIqQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4225315997275977744L;
+	private static final long serialVersionUID = 7585835888976522532L;
 
 	/**
 	 * 纬度

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenSpNordermaterialsapplyMaterialsrecordSyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7852316396615184795L;
+	private static final long serialVersionUID = 6734443991165187489L;
 
 	/** 
 	 * 门店提报失败原因，仅当leads_status为REJECTED或FAILED时返回，其他状态为空

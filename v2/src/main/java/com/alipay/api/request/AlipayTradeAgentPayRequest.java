@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.trade.agent.pay request
  * 
  * @author auto create
- * @since 1.0, 2026-09-03 15:47:52
+ * @since 1.0, 2026-12-24 17:03:02
  */
 public class AlipayTradeAgentPayRequest implements AlipayRequest<AlipayTradeAgentPayResponse> {
 

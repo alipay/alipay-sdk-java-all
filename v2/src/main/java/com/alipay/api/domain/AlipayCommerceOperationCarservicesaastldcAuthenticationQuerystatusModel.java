@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceOperationCarservicesaastldcAuthenticationQuerystatusModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2258313745144358578L;
+	private static final long serialVersionUID = 8813953236848173522L;
 
 	/**
 	 * query请求返回的身份认证编号

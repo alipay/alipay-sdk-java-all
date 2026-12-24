@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class JointAccountMemberInfoRespDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 1855181312123764271L;
+	private static final long serialVersionUID = 4177598598942632324L;
 
 	/**
 	 * （群成员）支付宝侧用户唯一标识

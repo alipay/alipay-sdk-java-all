@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class LlmAnswerCardDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 7466176469237278593L;
+	private static final long serialVersionUID = 7113331189168594982L;
 
 	/**
 	 * 用于返回卡片的固定回答文本内容

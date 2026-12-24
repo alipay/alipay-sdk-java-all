@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOpenAppTimeoutTestQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3215728217192692189L;
+	private static final long serialVersionUID = 7446274911836443428L;
 
 	/**
 	 * 秒

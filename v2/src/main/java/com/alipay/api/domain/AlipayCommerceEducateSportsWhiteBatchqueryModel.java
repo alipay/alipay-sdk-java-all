@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceEducateSportsWhiteBatchqueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2652128579621399596L;
+	private static final long serialVersionUID = 5193834176862928852L;
 
 	/**
 	 * 部门编码

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEcoCityserviceIndustryEnergySendModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1213112595431122896L;
+	private static final long serialVersionUID = 5733886669326226837L;
 
 	/**
 	 * 扩展信息

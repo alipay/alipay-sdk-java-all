@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class WorkNoOrgRoleQuery extends AlipayObject {
 
-	private static final long serialVersionUID = 7844225543436241644L;
+	private static final long serialVersionUID = 2411598383457816198L;
 
 	/**
 	 * 查询的节点类型

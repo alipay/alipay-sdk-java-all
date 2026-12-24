@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AnttechOceanbaseObglobalSfleadsmemberModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7354454572642218916L;
+	private static final long serialVersionUID = 6856376498873421223L;
 
 	/**
 	 * 提供给SalesForce更新项目组成员入参

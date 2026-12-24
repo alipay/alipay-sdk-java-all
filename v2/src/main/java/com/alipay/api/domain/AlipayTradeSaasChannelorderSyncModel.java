@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayTradeSaasChannelorderSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7134887695573323799L;
+	private static final long serialVersionUID = 8712312621678979437L;
 
 	/**
 	 * 供应方生成的渠道订单号，必须与order_no对应。

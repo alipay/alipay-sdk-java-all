@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AnttechAiCvRsXytileGetModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1822585665239523235L;
+	private static final long serialVersionUID = 6224864221183697773L;
 
 	/**
 	 * 用于描述不同的业务场景

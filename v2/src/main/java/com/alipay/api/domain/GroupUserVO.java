@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class GroupUserVO extends AlipayObject {
 
-	private static final long serialVersionUID = 4837411335374485291L;
+	private static final long serialVersionUID = 3696372687126642822L;
 
 	/**
 	 * 邀请者的user_id，2088开头的16位数字。

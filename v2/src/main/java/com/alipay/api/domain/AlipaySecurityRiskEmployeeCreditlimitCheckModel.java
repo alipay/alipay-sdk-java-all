@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipaySecurityRiskEmployeeCreditlimitCheckModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6195687785982559254L;
+	private static final long serialVersionUID = 4764954284849954115L;
 
 	/**
 	 * 雇员身份证号码

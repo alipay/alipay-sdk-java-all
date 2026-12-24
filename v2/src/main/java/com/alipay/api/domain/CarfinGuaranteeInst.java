@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CarfinGuaranteeInst extends AlipayObject {
 
-	private static final long serialVersionUID = 6797388697126299883L;
+	private static final long serialVersionUID = 7652266548399277222L;
 
 	/**
 	 * 担保机构名称

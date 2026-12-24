@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayMarketingRecruitEnrollCloseResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4465988597947377318L;
+	private static final long serialVersionUID = 3487173366469369653L;
 
 	
 

@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOverseasTravelShopFollowResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7684335466863851292L;
+	private static final long serialVersionUID = 7387667956468423786L;
 
 	
 

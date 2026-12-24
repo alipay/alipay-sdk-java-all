@@ -16,7 +16,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenViolationViolationdetailQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4618135832196259149L;
+	private static final long serialVersionUID = 5441839164794832359L;
 
 	/** 
 	 * 申诉截止日期。

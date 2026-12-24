@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEcoTextVoiceTransferModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3459745723821179161L;
+	private static final long serialVersionUID = 5647395843892897647L;
 
 	/**
 	 * 被叫号码

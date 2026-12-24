@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipaySecurityProdUmidQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8469683846964144738L;
+	private static final long serialVersionUID = 3356767259534635458L;
 
 	/** 
 	 * umid:客户端对应的UMID值，从UMID系统获取。

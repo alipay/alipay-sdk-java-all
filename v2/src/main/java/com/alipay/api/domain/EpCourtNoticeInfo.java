@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class EpCourtNoticeInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4733332757788536648L;
+	private static final long serialVersionUID = 6578259688725854845L;
 
 	/**
 	 * 所属地区

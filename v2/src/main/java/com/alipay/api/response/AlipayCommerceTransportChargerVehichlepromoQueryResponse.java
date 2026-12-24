@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceTransportChargerVehichlepromoQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3431498345212632336L;
+	private static final long serialVersionUID = 7248253147458334182L;
 
 	/** 
 	 * 订单核销车企优惠金额，精度两位小数，单位元

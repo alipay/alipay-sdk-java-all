@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceMedicalNpsStatusQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1464843652796215484L;
+	private static final long serialVersionUID = 5583949418667292978L;
 
 	/** 
 	 * true：需要弹nps卡片

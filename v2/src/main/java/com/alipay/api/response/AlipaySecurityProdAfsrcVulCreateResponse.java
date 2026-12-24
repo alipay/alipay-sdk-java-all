@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipaySecurityProdAfsrcVulCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2199896183144127192L;
+	private static final long serialVersionUID = 4511185783447963726L;
 
 	/** 
 	 * 漏洞创建结果描述

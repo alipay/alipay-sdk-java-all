@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RoboFeeDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 2338136345134475139L;
+	private static final long serialVersionUID = 8162274317419924636L;
 
 	/**
 	 * 费用金额 单位 分

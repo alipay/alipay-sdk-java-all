@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.transport.ebikerental.discount.preconsult response.
  * 
  * @author auto create
- * @since 1.0, 2024-12-16 09:57:23
+ * @since 1.0, 2026-12-23 14:44:20
  */
 public class AlipayCommerceTransportEbikerentalDiscountPreconsultResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3717721639996954199L;
+	private static final long serialVersionUID = 5591555236388986217L;
 
 	/** 
 	 * 订单优惠金额，单位元

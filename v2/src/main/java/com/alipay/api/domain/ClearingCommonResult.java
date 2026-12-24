@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ClearingCommonResult extends AlipayObject {
 
-	private static final long serialVersionUID = 4766439222761842621L;
+	private static final long serialVersionUID = 2565668391216697833L;
 
 	/**
 	 * 返回结果code

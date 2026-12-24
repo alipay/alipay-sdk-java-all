@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class TradingPeriodDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 5191988153311747428L;
+	private static final long serialVersionUID = 2284526468468281437L;
 
 	/**
 	 * 归属日期

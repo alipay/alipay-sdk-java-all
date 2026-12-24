@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ReferenceBankAccount extends AlipayObject {
 
-	private static final long serialVersionUID = 5812272994462371477L;
+	private static final long serialVersionUID = 1439959266146133297L;
 
 	/**
 	 * 开户行

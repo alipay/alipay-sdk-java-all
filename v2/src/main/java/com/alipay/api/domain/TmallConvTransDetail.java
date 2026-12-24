@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class TmallConvTransDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 8394188834397963642L;
+	private static final long serialVersionUID = 6588292757473596411L;
 
 	/**
 	 * 广告点击日期，格式 yyyy-MM-dd

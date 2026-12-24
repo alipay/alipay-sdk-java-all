@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ChildCertInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4213445733533932664L;
+	private static final long serialVersionUID = 5571557554194374967L;
 
 	/**
 	 * 儿童业务id

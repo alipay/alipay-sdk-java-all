@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayAccountCashpoolAllocateruleCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6267161463815729858L;
+	private static final long serialVersionUID = 4885517134492946712L;
 
 	/** 
 	 * 新增规则ID

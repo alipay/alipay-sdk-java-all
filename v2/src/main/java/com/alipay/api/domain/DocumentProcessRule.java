@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DocumentProcessRule extends AlipayObject {
 
-	private static final long serialVersionUID = 8573659836889117651L;
+	private static final long serialVersionUID = 3726149133433675598L;
 
 	/**
 	 * 切分配置

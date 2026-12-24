@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEcoMycarOrderRefundModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6267372143263819627L;
+	private static final long serialVersionUID = 2788912288531758336L;
 
 	/**
 	 * 退款交易编号

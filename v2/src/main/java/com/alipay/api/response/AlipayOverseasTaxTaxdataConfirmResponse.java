@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.overseas.tax.taxdata.confirm response.
  * 
  * @author auto create
- * @since 1.0, 2026-12-22 15:57:04
+ * @since 1.0, 2026-12-23 11:23:04
  */
 public class AlipayOverseasTaxTaxdataConfirmResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6789948633163355967L;
+	private static final long serialVersionUID = 6545673969976824233L;
 
 	/** 
 	 * 退税支付宝流水号

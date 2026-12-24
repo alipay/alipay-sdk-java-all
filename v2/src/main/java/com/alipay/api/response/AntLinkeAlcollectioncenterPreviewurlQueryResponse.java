@@ -14,7 +14,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AntLinkeAlcollectioncenterPreviewurlQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8519249449931428829L;
+	private static final long serialVersionUID = 6242721529456153738L;
 
 	/** 
 	 * 预览链接

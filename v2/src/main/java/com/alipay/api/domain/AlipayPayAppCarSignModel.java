@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayPayAppCarSignModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8134195194792291413L;
+	private static final long serialVersionUID = 2833983768652364971L;
 
 	/**
 	 * 当前登录的用户ID

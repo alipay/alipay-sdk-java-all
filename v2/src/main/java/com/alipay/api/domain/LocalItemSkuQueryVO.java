@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class LocalItemSkuQueryVO extends AlipayObject {
 
-	private static final long serialVersionUID = 7832471486728294153L;
+	private static final long serialVersionUID = 2271529214892359526L;
 
 	/**
 	 * 用于需要透出sku属性的场景。如线路游需要透出sku销售属性

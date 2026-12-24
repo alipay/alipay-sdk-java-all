@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayCommerceMedicalCommercialMemberFreezeModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7863956888188639652L;
+	private static final long serialVersionUID = 4446465373627287411L;
 
 	/**
 	 * 需要操作的权益资产列表

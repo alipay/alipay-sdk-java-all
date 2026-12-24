@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MrchBrandInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4256221789662255354L;
+	private static final long serialVersionUID = 3827651185837351897L;
 
 	/**
 	 * 具体值需由支付宝分配

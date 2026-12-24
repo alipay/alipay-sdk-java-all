@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOfflineMarketingAiplayfieldbusPayorderCheckResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4476464277199875318L;
+	private static final long serialVersionUID = 6884128359631696238L;
 
 	/** 
 	 * 校验结果

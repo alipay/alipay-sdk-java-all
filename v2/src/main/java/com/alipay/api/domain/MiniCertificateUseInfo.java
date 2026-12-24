@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MiniCertificateUseInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4771954361935261642L;
+	private static final long serialVersionUID = 2695193454267498573L;
 
 	/**
 	 * 核销金额（元）

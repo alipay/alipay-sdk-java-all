@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayUserGamepaycoinTradeorderQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3812573985329191291L;
+	private static final long serialVersionUID = 3461817511572394922L;
 
 	/** 
 	 * 交易订单虚拟币数量(个)

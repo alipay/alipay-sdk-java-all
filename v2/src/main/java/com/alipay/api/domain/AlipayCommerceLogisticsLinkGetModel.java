@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceLogisticsLinkGetModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4424677719593979996L;
+	private static final long serialVersionUID = 8117344113767216234L;
 
 	/**
 	 * 小件员和驿站结算的支付宝账号

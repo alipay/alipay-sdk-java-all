@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceTransportChargerPncCertifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4119952543485397555L;
+	private static final long serialVersionUID = 4852588255431413742L;
 
 	/** 
 	 * 用于标记支付宝用户在应用下的唯一标识

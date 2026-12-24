@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class HouseholdRegistrationDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 1877479161925484157L;
+	private static final long serialVersionUID = 3857486563146557388L;
 
 	/**
 	 * 现户籍登记住址

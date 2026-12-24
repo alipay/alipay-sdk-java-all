@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayFundCouponWufuLiveAcceptResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2824688197796419914L;
+	private static final long serialVersionUID = 8497478358156472162L;
 
 	/** 
 	 * 奖品列表信息，prized=true时取第一个

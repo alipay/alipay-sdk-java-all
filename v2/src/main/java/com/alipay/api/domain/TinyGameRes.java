@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class TinyGameRes extends AlipayObject {
 
-	private static final long serialVersionUID = 2369625194483893243L;
+	private static final long serialVersionUID = 3623154433615827439L;
 
 	/**
 	 * 小游戏appId，用于创建计划时使用

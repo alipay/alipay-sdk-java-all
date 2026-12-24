@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ZhimaMerchantContractPageQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5492768684712331399L;
+	private static final long serialVersionUID = 8552959571451544312L;
 
 	/**
 	 * 查询开始时间

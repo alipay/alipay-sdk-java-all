@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ParkingMembershipInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 8734621228265289484L;
+	private static final long serialVersionUID = 1258653569641798717L;
 
 	/**
 	 * 周卡、月卡：剩余天数（包括今天），单位日；

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DataProductCrRankInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7492923692143218466L;
+	private static final long serialVersionUID = 1658886117582513376L;
 
 	/**
 	 * CR等级编号，焕新版取值1-12（1-3=差, 4=较差, 5=中等偏下, 6=中等, 7=较好, 8-12=好）

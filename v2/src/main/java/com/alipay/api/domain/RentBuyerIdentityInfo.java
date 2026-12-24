@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 用户身份信息，用于订单签约时身份校验
  *
  * @author auto create
- * @since 1.0, 2026-10-26 16:37:58
+ * @since 1.0, 2026-12-24 14:08:01
  */
 public class RentBuyerIdentityInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 3894698485249553176L;
+	private static final long serialVersionUID = 3578336839142143749L;
 
 	/**
 	 * 买家姓名信息

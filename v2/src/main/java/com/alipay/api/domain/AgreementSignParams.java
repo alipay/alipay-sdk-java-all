@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AgreementSignParams extends AlipayObject {
 
-	private static final long serialVersionUID = 5672837743663479434L;
+	private static final long serialVersionUID = 5198266255326727383L;
 
 	/**
 	 * 商户在芝麻端申请的appId

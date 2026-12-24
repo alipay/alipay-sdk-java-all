@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlarmTrigger extends AlipayObject {
 
-	private static final long serialVersionUID = 1211452429329439815L;
+	private static final long serialVersionUID = 2832276639391511898L;
 
 	/**
 	 * 数据聚合方式

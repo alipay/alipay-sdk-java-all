@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AnttechAiCvOcrBusinesslicenseIdentifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5882616811957829384L;
+	private static final long serialVersionUID = 3651276645943386883L;
 
 	/**
 	 * 文件二进制内容 + base64

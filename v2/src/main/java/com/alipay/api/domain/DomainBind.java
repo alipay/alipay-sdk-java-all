@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DomainBind extends AlipayObject {
 
-	private static final long serialVersionUID = 5261478746666782417L;
+	private static final long serialVersionUID = 7165215296886577892L;
 
 	/**
 	 * 路由绑定ID

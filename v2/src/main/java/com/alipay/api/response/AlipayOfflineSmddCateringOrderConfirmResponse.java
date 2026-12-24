@@ -16,7 +16,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOfflineSmddCateringOrderConfirmResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4793574228911531142L;
+	private static final long serialVersionUID = 8766441141731864278L;
 
 	/** 
 	 * 活动列表，商品促销活动

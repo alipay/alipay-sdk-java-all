@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class TaxUserDto extends AlipayObject {
 
-	private static final long serialVersionUID = 5752246475631846227L;
+	private static final long serialVersionUID = 3575791268121318465L;
 
 	/**
 	 * After the user associated with this ID enables GlobalPass authorization, it serves as the identifier for user information within the cross-business membership and points system under Ant International's cross-border scenarios.

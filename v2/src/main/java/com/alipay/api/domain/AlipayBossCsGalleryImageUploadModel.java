@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayBossCsGalleryImageUploadModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1783169698927833719L;
+	private static final long serialVersionUID = 8539382734252858672L;
 
 	/**
 	 * 展品别名

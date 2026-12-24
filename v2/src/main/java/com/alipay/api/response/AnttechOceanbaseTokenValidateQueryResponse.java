@@ -14,7 +14,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AnttechOceanbaseTokenValidateQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5629192852467644764L;
+	private static final long serialVersionUID = 2452781942666862723L;
 
 	/** 
 	 * 身份证认证状态

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceTransportEtcApplySyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3756233481215322488L;
+	private static final long serialVersionUID = 7874463718411136277L;
 
 	/**
 	 * 卡片有效期

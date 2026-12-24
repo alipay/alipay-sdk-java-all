@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayAssetCardDepositbackResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8453567888329834949L;
+	private static final long serialVersionUID = 5532795217459853842L;
 
 	/** 
 	 * 退款金额

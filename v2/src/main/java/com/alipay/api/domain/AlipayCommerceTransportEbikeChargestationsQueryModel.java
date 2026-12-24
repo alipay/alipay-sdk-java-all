@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 两轮充电桩列表查询
  *
  * @author auto create
- * @since 1.0, 2026-05-29 14:17:49
+ * @since 1.0, 2026-12-24 15:32:58
  */
 public class AlipayCommerceTransportEbikeChargestationsQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6796414887267498947L;
+	private static final long serialVersionUID = 8531435512714543296L;
 
 	/**
 	 * 城市编码,高德标准

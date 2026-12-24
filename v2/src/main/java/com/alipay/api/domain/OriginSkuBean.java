@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class OriginSkuBean extends AlipayObject {
 
-	private static final long serialVersionUID = 6632421958315714486L;
+	private static final long serialVersionUID = 4529122414439764742L;
 
 	/**
 	 * 库存对象

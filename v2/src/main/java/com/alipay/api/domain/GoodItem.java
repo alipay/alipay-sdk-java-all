@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class GoodItem extends AlipayObject {
 
-	private static final long serialVersionUID = 6387312861532164978L;
+	private static final long serialVersionUID = 2818815166841954181L;
 
 	/**
 	 * 商品可用的城市列表

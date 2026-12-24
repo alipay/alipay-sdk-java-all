@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayContentLiveLiveroomDataQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4265824869287464745L;
+	private static final long serialVersionUID = 1655338524158134667L;
 
 	/** 
 	 * 直播中观看人数Uv

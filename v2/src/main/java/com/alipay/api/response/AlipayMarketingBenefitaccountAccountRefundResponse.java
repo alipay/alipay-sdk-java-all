@@ -9,11 +9,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.marketing.benefitaccount.account.refund response.
  * 
  * @author auto create
- * @since 1.0, 2026-09-07 15:24:34
+ * @since 1.0, 2026-12-24 16:37:24
  */
 public class AlipayMarketingBenefitaccountAccountRefundResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2281162876561642421L;
+	private static final long serialVersionUID = 4282257337968682355L;
 
 	/** 
 	 * 总退款金额，单位：元

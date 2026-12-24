@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class LtBidAskLevelDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 7622838655843553672L;
+	private static final long serialVersionUID = 5645367231881845815L;
 
 	/**
 	 * 大单占比，百分比

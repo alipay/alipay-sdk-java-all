@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RoyaltyInfoRequest extends AlipayObject {
 
-	private static final long serialVersionUID = 4346241535765124987L;
+	private static final long serialVersionUID = 5461242948494313527L;
 
 	/**
 	 * 买断分账金，人民币，单位：元

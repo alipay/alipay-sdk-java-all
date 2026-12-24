@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayEcoEduKtZftschoolModifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4268898461288576165L;
+	private static final long serialVersionUID = 6263356941819453417L;
 
 	/** 
 	 * 进件单号id，查询进件接口输入参数

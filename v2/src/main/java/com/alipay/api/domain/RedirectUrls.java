@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RedirectUrls extends AlipayObject {
 
-	private static final long serialVersionUID = 2732681297327435551L;
+	private static final long serialVersionUID = 4749759568487945154L;
 
 	/**
 	 * 重定向的链接

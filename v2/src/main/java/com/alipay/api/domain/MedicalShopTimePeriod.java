@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MedicalShopTimePeriod extends AlipayObject {
 
-	private static final long serialVersionUID = 3439878696758971337L;
+	private static final long serialVersionUID = 7171183694541222827L;
 
 	/**
 	 * 时间段结束时间。

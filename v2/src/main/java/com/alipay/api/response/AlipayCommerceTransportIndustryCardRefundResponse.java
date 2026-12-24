@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.transport.industry.card.refund response.
  * 
  * @author auto create
- * @since 1.0, 2026-05-27 16:49:28
+ * @since 1.0, 2026-12-24 15:26:53
  */
 public class AlipayCommerceTransportIndustryCardRefundResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3124181671819767748L;
+	private static final long serialVersionUID = 4216333575339822713L;
 
 	/** 
 	 * 退卡状态

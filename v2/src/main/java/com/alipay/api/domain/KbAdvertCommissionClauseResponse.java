@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class KbAdvertCommissionClauseResponse extends AlipayObject {
 
-	private static final long serialVersionUID = 2544624963294591367L;
+	private static final long serialVersionUID = 4174713967851619668L;
 
 	/**
 	 * 比例分佣规则

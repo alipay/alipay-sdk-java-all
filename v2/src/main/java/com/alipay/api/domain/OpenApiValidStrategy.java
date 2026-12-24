@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class OpenApiValidStrategy extends AlipayObject {
 
-	private static final long serialVersionUID = 1812429874936388121L;
+	private static final long serialVersionUID = 2348121319468429477L;
 
 	/**
 	 * 失效时间

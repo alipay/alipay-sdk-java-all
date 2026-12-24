@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AcademicTeachingClassNodeInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 3459175787114993885L;
+	private static final long serialVersionUID = 7418865578995952238L;
 
 	/**
 	 * 与创建教学班node_ids对应的组织节点ID

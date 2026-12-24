@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceIotDeviceGeofenceBindResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1275493168396263118L;
+	private static final long serialVersionUID = 4618555756324637494L;
 
 	
 

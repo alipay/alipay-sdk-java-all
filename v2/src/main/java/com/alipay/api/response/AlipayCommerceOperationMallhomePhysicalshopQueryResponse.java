@@ -11,11 +11,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.operation.mallhome.physicalshop.query response.
  * 
  * @author auto create
- * @since 1.0, 2026-07-27 14:00:37
+ * @since 1.0, 2026-12-24 10:33:49
  */
 public class AlipayCommerceOperationMallhomePhysicalshopQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1365747555589324782L;
+	private static final long serialVersionUID = 7125125999176815614L;
 
 	/** 
 	 * 起始页

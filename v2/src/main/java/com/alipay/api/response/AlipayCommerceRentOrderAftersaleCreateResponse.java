@@ -16,7 +16,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceRentOrderAftersaleCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1653396614932397537L;
+	private static final long serialVersionUID = 7852599424135445394L;
 
 	/** 
 	 * 支付宝售后单ID

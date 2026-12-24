@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class GFAOpenAPIReverseBillAcceptance extends AlipayObject {
 
-	private static final long serialVersionUID = 4784143517192694841L;
+	private static final long serialVersionUID = 6188528959736859546L;
 
 	/**
 	 * 摊销扩展信息

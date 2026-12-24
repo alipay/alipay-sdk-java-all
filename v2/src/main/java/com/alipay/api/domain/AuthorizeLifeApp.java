@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AuthorizeLifeApp extends AlipayObject {
 
-	private static final long serialVersionUID = 6621563839746349716L;
+	private static final long serialVersionUID = 1135551585216777525L;
 
 	/**
 	 * 在支付宝平台注册的生活号应用对应的应用id

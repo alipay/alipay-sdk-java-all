@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PrizeValidPeriod extends AlipayObject {
 
-	private static final long serialVersionUID = 3835187554837718539L;
+	private static final long serialVersionUID = 8146969432464192115L;
 
 	/**
 	 * 使用生效相对分钟数（相对时间）

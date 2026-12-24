@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MiniRefundCertificateDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 6428157422178287736L;
+	private static final long serialVersionUID = 8361189621448826651L;
 
 	/**
 	 * 本地商品对应的凭证id

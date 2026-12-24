@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayEcoMycarCommercializationOrderRefundResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6736446499373786984L;
+	private static final long serialVersionUID = 6781272268269967869L;
 
 	/** 
 	 * 退款单状态

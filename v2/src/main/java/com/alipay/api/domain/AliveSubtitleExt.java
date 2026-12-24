@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AliveSubtitleExt extends AlipayObject {
 
-	private static final long serialVersionUID = 5482837954752967792L;
+	private static final long serialVersionUID = 7467413747885878564L;
 
 	/**
 	 * 字幕命中特殊行为逻辑，例如口播关注

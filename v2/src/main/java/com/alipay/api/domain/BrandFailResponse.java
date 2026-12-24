@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BrandFailResponse extends AlipayObject {
 
-	private static final long serialVersionUID = 6358524898841787996L;
+	private static final long serialVersionUID = 3181284687823437258L;
 
 	/**
 	 * 错误描述

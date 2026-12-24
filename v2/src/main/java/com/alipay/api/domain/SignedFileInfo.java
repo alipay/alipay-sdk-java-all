@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SignedFileInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7175535894294981946L;
+	private static final long serialVersionUID = 3212873185336754961L;
 
 	/**
 	 * 文档过期时间戳

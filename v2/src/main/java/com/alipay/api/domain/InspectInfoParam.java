@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class InspectInfoParam extends AlipayObject {
 
-	private static final long serialVersionUID = 3171146127792847614L;
+	private static final long serialVersionUID = 4546979384593282814L;
 
 	/**
 	 * 耗材费用，单位元。币种 ：人民币。

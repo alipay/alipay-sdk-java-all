@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class KoubeiTradeTicketTicketcodeQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7329774674566735561L;
+	private static final long serialVersionUID = 7859887456433712265L;
 
 	/**
 	 * 口碑门店id

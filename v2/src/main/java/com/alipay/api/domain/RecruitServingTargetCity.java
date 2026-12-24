@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class RecruitServingTargetCity extends AlipayObject {
 
-	private static final long serialVersionUID = 8554478641635993968L;
+	private static final long serialVersionUID = 8574486762925527795L;
 
 	/**
 	 * 是否全国。

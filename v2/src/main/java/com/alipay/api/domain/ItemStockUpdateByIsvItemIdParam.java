@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ItemStockUpdateByIsvItemIdParam extends AlipayObject {
 
-	private static final long serialVersionUID = 1354429479433214411L;
+	private static final long serialVersionUID = 5517963738659175361L;
 
 	/**
 	 * 库存结束时间, 毫秒精度时间戳

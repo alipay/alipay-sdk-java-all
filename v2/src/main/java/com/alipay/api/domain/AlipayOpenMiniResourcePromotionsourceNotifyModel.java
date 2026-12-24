@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOpenMiniResourcePromotionsourceNotifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5446989892439431973L;
+	private static final long serialVersionUID = 6593348261273694337L;
 
 	/**
 	 * 媒体唤起时传入的支付宝id

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenPublicSettingCategoryQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6844797487581282556L;
+	private static final long serialVersionUID = 2836789767692748742L;
 
 	/** 
 	 * 已设置的一级行业分类名称。

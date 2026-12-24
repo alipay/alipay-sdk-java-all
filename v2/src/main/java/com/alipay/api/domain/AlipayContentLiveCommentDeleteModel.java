@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayContentLiveCommentDeleteModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5323633483666283234L;
+	private static final long serialVersionUID = 7122375846246586847L;
 
 	/**
 	 * tab3评论id

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class EscrowBusinessInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 2174398342577472878L;
+	private static final long serialVersionUID = 5582537177912535673L;
 
 	/**
 	 * 网站类型，取值：PC_WEB、MOBILE_WEB

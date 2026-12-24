@@ -4,14 +4,14 @@ import com.alipay.api.AlipayObject;
 import com.alipay.api.internal.mapping.ApiField;
 
 /**
- * 两轮充电桩详情
+ * null
  *
  * @author auto create
- * @since 1.0, 2026-11-26 15:27:59
+ * @since 1.0, 2026-12-24 15:32:58
  */
 public class EbikeChargeStation extends AlipayObject {
 
-	private static final long serialVersionUID = 6298452547791613459L;
+	private static final long serialVersionUID = 8495175284257819726L;
 
 	/**
 	 * 充电桩设备详细地址

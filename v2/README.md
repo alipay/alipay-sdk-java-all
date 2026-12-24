@@ -32,7 +32,7 @@ Alipay SDK for Java让您不用复杂编程即可访支付宝开放平台开放�
 <dependency>
     <groupId>com.alipay.sdk</groupId>
     <artifactId>alipay-sdk-java</artifactId>
-    <version>4.40.1120.ALL</version>
+    <version>4.40.1107.ALL</version>
 </dependency>
 ```
 
@@ -138,7 +138,7 @@ if (!verified) {
 <dependency>
     <groupId>com.alipay.sdk</groupId>
     <artifactId>alipay-sdk-java</artifactId>
-    <version>4.40.1120.ALL</version>
+    <version>4.40.1107.ALL</version>
 </dependency>
 ```
 

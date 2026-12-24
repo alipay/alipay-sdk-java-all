@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayDataDataserviceAdtargetConvertedeventBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1872324236615786515L;
+	private static final long serialVersionUID = 8888676467831288929L;
 
 	/** 
 	 * 可选择的转化事件列表

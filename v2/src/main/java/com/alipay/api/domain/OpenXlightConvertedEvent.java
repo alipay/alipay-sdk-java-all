@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class OpenXlightConvertedEvent extends AlipayObject {
 
-	private static final long serialVersionUID = 2774996389331959215L;
+	private static final long serialVersionUID = 4245768742294214157L;
 
 	/**
 	 * 转化事件英文值

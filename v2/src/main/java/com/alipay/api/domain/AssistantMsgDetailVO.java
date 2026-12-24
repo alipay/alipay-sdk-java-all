@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AssistantMsgDetailVO extends AlipayObject {
 
-	private static final long serialVersionUID = 1543668954481914897L;
+	private static final long serialVersionUID = 7792622912421846476L;
 
 	/**
 	 * 自定义活动内容

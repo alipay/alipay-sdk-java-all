@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayFinanceQuotationQuotetradeTrendBatchqueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5331412514872728348L;
+	private static final long serialVersionUID = 3282997141169919966L;
 
 	/**
 	 * 查询最近{day}天的分时数据

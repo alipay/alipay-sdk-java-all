@@ -14,11 +14,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.marketing.benefitaccount.account.query response.
  * 
  * @author auto create
- * @since 1.0, 2026-09-24 16:47:54
+ * @since 1.0, 2026-12-23 15:29:23
  */
 public class AlipayMarketingBenefitaccountAccountQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2373276165598635799L;
+	private static final long serialVersionUID = 3567626625668615749L;
 
 	/** 
 	 * 权益账户号

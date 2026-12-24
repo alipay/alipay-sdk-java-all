@@ -11,7 +11,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.commerce.transport.industry.carddetail.query request
  * 
  * @author auto create
- * @since 1.0, 2026-05-27 16:49:19
+ * @since 1.0, 2026-12-24 15:26:16
  */
 public class AlipayCommerceTransportIndustryCarddetailQueryRequest implements AlipayRequest<AlipayCommerceTransportIndustryCarddetailQueryResponse> {
 

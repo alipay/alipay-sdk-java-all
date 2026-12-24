@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 退卡受理请求
  *
  * @author auto create
- * @since 1.0, 2026-05-27 16:49:28
+ * @since 1.0, 2026-12-24 15:26:53
  */
 public class AlipayCommerceTransportIndustryCardRefundModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2376625578533692929L;
+	private static final long serialVersionUID = 8581675155969172813L;
 
 	/**
 	 * 卡号

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayInsSceneCommonPayNotifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7849319176458177781L;
+	private static final long serialVersionUID = 8251992339937933514L;
 
 	/**
 	 * 外部订单id

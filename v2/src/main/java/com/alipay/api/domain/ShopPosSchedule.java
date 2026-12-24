@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ShopPosSchedule extends AlipayObject {
 
-	private static final long serialVersionUID = 7731662297863369817L;
+	private static final long serialVersionUID = 5251327768517538368L;
 
 	/**
 	 * 早班结束时间

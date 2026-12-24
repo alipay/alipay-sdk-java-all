@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOverseasTravelFliggyAuthorityQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6346232929118457177L;
+	private static final long serialVersionUID = 4848157835364523573L;
 
 	/** 
 	 * 错误码

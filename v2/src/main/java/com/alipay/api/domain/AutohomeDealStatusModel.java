@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AutohomeDealStatusModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3849181313112793861L;
+	private static final long serialVersionUID = 4482962713816527246L;
 
 	/**
 	 * 留资选择品牌

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PayerDetailVO extends AlipayObject {
 
-	private static final long serialVersionUID = 7356347132881319156L;
+	private static final long serialVersionUID = 5251826911888256234L;
 
 	/**
 	 * 付款账户，pay_mode为OFFLINE时可选

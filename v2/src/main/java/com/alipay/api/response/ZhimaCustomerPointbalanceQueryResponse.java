@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class ZhimaCustomerPointbalanceQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5538335558148816782L;
+	private static final long serialVersionUID = 2111475999399361153L;
 
 	/** 
 	 * 芝麻粒余额

@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class TimePeriodRule extends AlipayObject {
 
-	private static final long serialVersionUID = 6315274845918264691L;
+	private static final long serialVersionUID = 4726856355322213832L;
 
 	/**
 	 * 结束时间， 格式HH:mm:ss

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DvcAttrForLocate extends AlipayObject {
 
-	private static final long serialVersionUID = 3472185711834455512L;
+	private static final long serialVersionUID = 8537648533513545933L;
 
 	/**
 	 * 设备点位蓝牙mac地址

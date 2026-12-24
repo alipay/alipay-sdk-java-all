@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayEcoTextDetectModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3357743179798254721L;
+	private static final long serialVersionUID = 2571317655544531492L;
 
 	/**
 	 * 检测任务列表

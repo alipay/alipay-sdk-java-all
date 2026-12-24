@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayMerchantGroupOnboardingProxyinvokeQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5137623187433387439L;
+	private static final long serialVersionUID = 6528174926825754215L;
 
 	/**
 	 * 由神券分配给服务商的线索 ID

@@ -14,7 +14,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceEducateRosterIdentityQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7347431644597643882L;
+	private static final long serialVersionUID = 7644745225676471824L;
 
 	/** 
 	 * 人员所属的部门、学院或班级名称

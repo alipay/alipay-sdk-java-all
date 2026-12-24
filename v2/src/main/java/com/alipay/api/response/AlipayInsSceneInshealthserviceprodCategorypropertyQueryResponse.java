@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayInsSceneInshealthserviceprodCategorypropertyQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1359942193743955678L;
+	private static final long serialVersionUID = 8621955531846788628L;
 
 	/** 
 	 * 属性列表

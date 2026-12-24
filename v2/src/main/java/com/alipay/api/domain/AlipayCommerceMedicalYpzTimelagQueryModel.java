@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceMedicalYpzTimelagQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1152656176425938959L;
+	private static final long serialVersionUID = 6636171115854259645L;
 
 	/**
 	 * 查询结束时间（事件发生时间）

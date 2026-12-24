@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SignatoryStyle extends AlipayObject {
 
-	private static final long serialVersionUID = 4387792188296731679L;
+	private static final long serialVersionUID = 3788295565124924898L;
 
 	/**
 	 * 字体对应，默认且目前仅支持1（宋体）。

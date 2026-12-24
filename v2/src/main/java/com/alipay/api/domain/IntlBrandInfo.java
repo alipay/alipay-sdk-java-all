@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class IntlBrandInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6364472589118622887L;
+	private static final long serialVersionUID = 4373465725832784131L;
 
 	/**
 	 * 品牌多语言描述信息

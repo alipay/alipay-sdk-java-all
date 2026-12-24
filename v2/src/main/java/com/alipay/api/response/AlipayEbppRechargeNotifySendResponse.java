@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayEbppRechargeNotifySendResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7529764527982984268L;
+	private static final long serialVersionUID = 2215323557337512199L;
 
 	/** 
 	 * 操作状态

@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceLogisticsPkgauthrelationAuthtomeQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6719941859897748534L;
+	private static final long serialVersionUID = 5141311454627796586L;
 
 	/** 
 	 * 授权关系列表

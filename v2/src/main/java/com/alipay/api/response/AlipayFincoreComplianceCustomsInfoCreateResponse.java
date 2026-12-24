@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayFincoreComplianceCustomsInfoCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6642546181815984192L;
+	private static final long serialVersionUID = 4775498142985492887L;
 
 	
 

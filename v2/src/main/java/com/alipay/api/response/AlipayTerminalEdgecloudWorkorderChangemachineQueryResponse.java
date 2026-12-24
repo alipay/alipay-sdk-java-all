@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayTerminalEdgecloudWorkorderChangemachineQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5228416537415118256L;
+	private static final long serialVersionUID = 6874384692449982763L;
 
 	/** 
 	 * 维保换机工单列表，包含维保换机工单信息

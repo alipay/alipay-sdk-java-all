@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class MybankMarketingCampaignBkpromosceneorderPointQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8794689992179173428L;
+	private static final long serialVersionUID = 3875157178294812296L;
 
 	/** 
 	 * 用户当前的可用积分

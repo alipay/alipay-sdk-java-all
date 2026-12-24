@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class MybankCreditSupplychainWfLockaccountsyncQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3678798186447469698L;
+	private static final long serialVersionUID = 4885649575296869327L;
 
 	/**
 	 * 锁户同步

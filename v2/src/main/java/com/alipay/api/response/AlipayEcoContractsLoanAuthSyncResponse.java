@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayEcoContractsLoanAuthSyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5719426667611751859L;
+	private static final long serialVersionUID = 2154234349882546572L;
 
 	/** 
 	 * true代表同步成功，false代表同步失败

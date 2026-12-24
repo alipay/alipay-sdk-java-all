@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.commerce.ec.industryinvoice.invoiceapply.retry request
  * 
  * @author auto create
- * @since 1.0, 2026-11-09 13:58:00
+ * @since 1.0, 2026-12-24 16:18:02
  */
 public class AlipayCommerceEcIndustryinvoiceInvoiceapplyRetryRequest implements AlipayRequest<AlipayCommerceEcIndustryinvoiceInvoiceapplyRetryResponse> {
 

@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceMedicalHdfrtcVideoconferenceCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5294421837663629567L;
+	private static final long serialVersionUID = 4499467899687641658L;
 
 	/**
 	 * 患者ID

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayAipayDelegationPaytokenQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2684169592996115238L;
+	private static final long serialVersionUID = 8511119371464854858L;
 
 	/**
 	 * 智能体唯一标识，须与Token绑定的父委托所属智能体一致。

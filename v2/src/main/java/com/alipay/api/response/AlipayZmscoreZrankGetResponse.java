@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayZmscoreZrankGetResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1148582643196238184L;
+	private static final long serialVersionUID = 6696943494836999587L;
 
 	/** 
 	 * 芝麻分分段

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CPCommunitySet extends AlipayObject {
 
-	private static final long serialVersionUID = 3462158172216129276L;
+	private static final long serialVersionUID = 4155383761474825159L;
 
 	/**
 	 * 支付宝社区小区统一编号。

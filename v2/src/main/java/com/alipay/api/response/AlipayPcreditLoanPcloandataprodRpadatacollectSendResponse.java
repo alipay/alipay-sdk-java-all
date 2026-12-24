@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayPcreditLoanPcloandataprodRpadatacollectSendResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2486951698914314839L;
+	private static final long serialVersionUID = 3813543395134654811L;
 
 	
 

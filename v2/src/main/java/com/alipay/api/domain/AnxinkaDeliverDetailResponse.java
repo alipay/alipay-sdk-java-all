@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AnxinkaDeliverDetailResponse extends AlipayObject {
 
-	private static final long serialVersionUID = 6585674481976227989L;
+	private static final long serialVersionUID = 8675369866389859874L;
 
 	/**
 	 * 代运营服务商佣金，单位：元。精确到小数点后两位

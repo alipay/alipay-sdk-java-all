@@ -10,11 +10,17 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 统一收单交易订单预支付接口
  *
  * @author auto create
- * @since 1.0, 2025-08-19 14:35:28
+ * @since 1.0, 2026-12-24 13:56:32
  */
 public class AlipayTradeOrderPrepayModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3128225283589992965L;
+	private static final long serialVersionUID = 7435595577494738962L;
+
+	/**
+	 * 签约参数。如果希望使用支付并签约，需要在这里传入签约信息。
+	 */
+	@ApiField("agreement_sign_params")
+	private SignParams agreementSignParams;
 
 	/**
 	 * 订单附加信息。 如果请求时传递了该参数，将在异步通知、对账单中原样返回，同时会在商户和用户的pc账单详情中作为交易描述展示
@@ -120,6 +126,13 @@ agent_pay：智能体SDK支付方式；
 	 */
 	@ApiField("total_amount")
 	private String totalAmount;
+
+	public SignParams getAgreementSignParams() {
+		return this.agreementSignParams;
+	}
+	public void setAgreementSignParams(SignParams agreementSignParams) {
+		this.agreementSignParams = agreementSignParams;
+	}
 
 	public String getBody() {
 		return this.body;

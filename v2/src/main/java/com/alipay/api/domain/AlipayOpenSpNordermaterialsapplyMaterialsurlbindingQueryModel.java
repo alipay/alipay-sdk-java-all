@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayOpenSpNordermaterialsapplyMaterialsurlbindingQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1312359128157792747L;
+	private static final long serialVersionUID = 8854749455941478838L;
 
 	/**
 	 * null

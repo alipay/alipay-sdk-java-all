@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SalesForcePartnerQueryResponseDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 3488371628369961571L;
+	private static final long serialVersionUID = 5215754352369925513L;
 
 	/**
 	 * 伙伴bid

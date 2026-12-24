@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RestTime extends AlipayObject {
 
-	private static final long serialVersionUID = 8588911599358237692L;
+	private static final long serialVersionUID = 7476423495193929365L;
 
 	/**
 	 * 扩展参数，json格式，由双方约定取值

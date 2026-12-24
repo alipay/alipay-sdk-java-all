@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceEcIndustryinvoiceOilinventoryQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2451383762443985686L;
+	private static final long serialVersionUID = 8856831962341324472L;
 
 	/** 
 	 * 企业成品油库存列表，无数据时返回空数组

@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class PortraitsDataTgiVO extends AlipayObject {
 
-	private static final long serialVersionUID = 3857149829929276987L;
+	private static final long serialVersionUID = 4474751419348774229L;
 
 	/**
 	 * 画像分析数据

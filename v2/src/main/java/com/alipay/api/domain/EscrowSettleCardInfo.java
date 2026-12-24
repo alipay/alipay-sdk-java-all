@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class EscrowSettleCardInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4684587439514886499L;
+	private static final long serialVersionUID = 6119116723235442848L;
 
 	/**
 	 * 账户名

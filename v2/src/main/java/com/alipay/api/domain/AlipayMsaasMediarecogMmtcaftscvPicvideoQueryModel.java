@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayMsaasMediarecogMmtcaftscvPicvideoQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3666339234748123415L;
+	private static final long serialVersionUID = 7839539969515752248L;
 
 	/**
 	 * 服务商id

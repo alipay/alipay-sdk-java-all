@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class StationLine extends AlipayObject {
 
-	private static final long serialVersionUID = 8284452498344561142L;
+	private static final long serialVersionUID = 3111729193117349388L;
 
 	/**
 	 * 实时公交到站信息

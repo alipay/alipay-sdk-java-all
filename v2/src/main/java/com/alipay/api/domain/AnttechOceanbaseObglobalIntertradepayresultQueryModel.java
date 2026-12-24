@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AnttechOceanbaseObglobalIntertradepayresultQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1476629325827735292L;
+	private static final long serialVersionUID = 4455357494355784887L;
 
 	/**
 	 * 支付成功通知中的明细事件键，64 位小写十六进制字符。同一条通知重试时沿用原值。

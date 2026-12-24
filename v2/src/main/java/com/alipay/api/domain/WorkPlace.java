@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class WorkPlace extends AlipayObject {
 
-	private static final long serialVersionUID = 1697196567949766775L;
+	private static final long serialVersionUID = 5367581311997956411L;
 
 	/**
 	 * 物流行业作业平台线圈作业时的最小铺设单位。

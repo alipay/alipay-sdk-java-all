@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * null
  *
  * @author auto create
- * @since 1.0, 2026-12-22 16:23:06
+ * @since 1.0, 2026-12-24 15:33:54
  */
 public class LabelHitDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 1893491689165433243L;
+	private static final long serialVersionUID = 2228231174498195745L;
 
 	/**
 	 * 是否命中该标签。true=命中;空/查无 fail-safe 一律 false

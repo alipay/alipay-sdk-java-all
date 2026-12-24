@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MedicalOrderPayChannel extends AlipayObject {
 
-	private static final long serialVersionUID = 3665537217413666521L;
+	private static final long serialVersionUID = 1626836728464598297L;
 
 	/**
 	 * 通过该资产支付的金额；币种：人民币；单位：元

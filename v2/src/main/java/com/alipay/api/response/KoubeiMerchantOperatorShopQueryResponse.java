@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class KoubeiMerchantOperatorShopQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1228122752657129459L;
+	private static final long serialVersionUID = 2296773238742634417L;
 
 	/** 
 	 * 操作员关联的门店模型列表

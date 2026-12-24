@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayMerchantIndirectZftforcCancelResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7178557778586723348L;
+	private static final long serialVersionUID = 1464893371525617257L;
 
 	/** 
 	 * 撤销状态

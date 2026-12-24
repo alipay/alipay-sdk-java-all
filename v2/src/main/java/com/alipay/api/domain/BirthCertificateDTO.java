@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BirthCertificateDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 7125972656215941552L;
+	private static final long serialVersionUID = 5741924183155737118L;
 
 	/**
 	 * 出生孕周

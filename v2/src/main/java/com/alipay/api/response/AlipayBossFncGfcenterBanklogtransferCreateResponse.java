@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayBossFncGfcenterBanklogtransferCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5473224956337681441L;
+	private static final long serialVersionUID = 3239192214685123421L;
 
 	/** 
 	 * 银行流水认领返回结果

@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceIotWifiSetResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8767497626998162948L;
+	private static final long serialVersionUID = 8178424577723621993L;
 
 	
 

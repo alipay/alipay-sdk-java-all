@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayEcoLogisticsExpressNonserviceQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6177274484829855227L;
+	private static final long serialVersionUID = 7593768338727393137L;
 
 	/** 
 	 * 非服务区区域代码列表

@@ -16,7 +16,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayInsSceneEcommerceInsureRecommendResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8796942595839321377L;
+	private static final long serialVersionUID = 8424572374327616595L;
 
 	/** 
 	 * 推荐结果

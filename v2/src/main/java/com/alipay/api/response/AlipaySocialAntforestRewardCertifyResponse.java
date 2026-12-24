@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipaySocialAntforestRewardCertifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5111673172854793632L;
+	private static final long serialVersionUID = 2151948781528816821L;
 
 	/** 
 	 * 实体证书上打印的证书编号

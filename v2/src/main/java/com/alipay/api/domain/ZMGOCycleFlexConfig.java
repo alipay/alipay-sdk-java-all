@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ZMGOCycleFlexConfig extends AlipayObject {
 
-	private static final long serialVersionUID = 8639639688126375684L;
+	private static final long serialVersionUID = 3623559558113992946L;
 
 	/**
 	 * 周期灵活扣的费用名称

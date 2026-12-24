@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DtBankBudgetRealTimeInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 8717248182117613393L;
+	private static final long serialVersionUID = 4764129237339464254L;
 
 	/**
 	 * 活动退款金额，单位分

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCircularZftIndirectCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3192218682739432751L;
+	private static final long serialVersionUID = 6151851438252779534L;
 
 	/** 
 	 * 签约状态

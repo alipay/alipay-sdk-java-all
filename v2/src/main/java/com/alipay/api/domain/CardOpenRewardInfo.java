@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class CardOpenRewardInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4574553339514273433L;
+	private static final long serialVersionUID = 6195754615389115369L;
 
 	/**
 	 * LDP编码

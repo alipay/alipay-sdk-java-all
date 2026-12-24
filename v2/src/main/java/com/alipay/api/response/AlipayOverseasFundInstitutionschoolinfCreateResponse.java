@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOverseasFundInstitutionschoolinfCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3157656667548584997L;
+	private static final long serialVersionUID = 1581263268566439413L;
 
 	/** 
 	 * ISV入驻签约PID

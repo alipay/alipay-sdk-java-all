@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class LumContactWayInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 5512879965393396881L;
+	private static final long serialVersionUID = 2714392339872359396L;
 
 	/**
 	 * 联系方式类型

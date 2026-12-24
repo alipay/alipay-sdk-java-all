@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AnttechMorseMarketingDataBillBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3437692545154395822L;
+	private static final long serialVersionUID = 4116269388282265321L;
 
 	/** 
 	 * 查询账单的数据对象列表

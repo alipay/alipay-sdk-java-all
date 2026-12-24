@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ClaimStrategy extends AlipayObject {
 
-	private static final long serialVersionUID = 5325359749313748255L;
+	private static final long serialVersionUID = 8435396757351914529L;
 
 	/**
 	 * 事故类型事故类型:

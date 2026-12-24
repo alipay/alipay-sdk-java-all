@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayCommerceEducateAcademicScheduleCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7891512893434331352L;
+	private static final long serialVersionUID = 7674833534327879796L;
 
 	/**
 	 * 学校内唯一的教学班编号，用于定位排课所属教学班

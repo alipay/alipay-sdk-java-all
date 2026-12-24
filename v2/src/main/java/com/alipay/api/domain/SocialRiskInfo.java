@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SocialRiskInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 8384879593249338746L;
+	private static final long serialVersionUID = 7521463878266748834L;
 
 	/**
 	 * 是否涉案

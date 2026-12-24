@@ -8,11 +8,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.trade.agent.pay response.
  * 
  * @author auto create
- * @since 1.0, 2026-09-03 15:47:52
+ * @since 1.0, 2026-12-24 17:03:02
  */
 public class AlipayTradeAgentPayResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2822917634783784962L;
+	private static final long serialVersionUID = 6594461685697741998L;
 
 	/** 
 	 * 获取签名后的业务数据

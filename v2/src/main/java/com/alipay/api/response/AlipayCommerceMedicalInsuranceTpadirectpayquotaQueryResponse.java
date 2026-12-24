@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceMedicalInsuranceTpadirectpayquotaQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8315517433192141514L;
+	private static final long serialVersionUID = 2469179829774488653L;
 
 	/** 
 	 * 基金额度（单位：元）保留两位小数

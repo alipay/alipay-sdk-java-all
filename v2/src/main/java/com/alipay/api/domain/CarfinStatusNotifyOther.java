@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 订单状态变更通知其他信息
  *
  * @author auto create
- * @since 1.0, 2026-05-15 17:15:30
+ * @since 1.0, 2026-12-24 14:15:29
  */
 public class CarfinStatusNotifyOther extends AlipayObject {
 
-	private static final long serialVersionUID = 8198364374872447449L;
+	private static final long serialVersionUID = 1877556176536768934L;
 
 	/**
 	 * 是否事故车
@@ -33,6 +33,12 @@ public class CarfinStatusNotifyOther extends AlipayObject {
 	 */
 	@ApiField("approve_not_submit_msg")
 	private String approveNotSubmitMsg;
+
+	/**
+	 * 业务模式
+	 */
+	@ApiField("business_mode")
+	private String businessMode;
 
 	/**
 	 * 客户等级
@@ -84,6 +90,13 @@ public class CarfinStatusNotifyOther extends AlipayObject {
 	}
 	public void setApproveNotSubmitMsg(String approveNotSubmitMsg) {
 		this.approveNotSubmitMsg = approveNotSubmitMsg;
+	}
+
+	public String getBusinessMode() {
+		return this.businessMode;
+	}
+	public void setBusinessMode(String businessMode) {
+		this.businessMode = businessMode;
 	}
 
 	public String getCustomerCreditRating() {

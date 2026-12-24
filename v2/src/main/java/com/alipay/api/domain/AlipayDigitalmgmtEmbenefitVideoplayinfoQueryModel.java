@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayDigitalmgmtEmbenefitVideoplayinfoQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5854656785329973758L;
+	private static final long serialVersionUID = 7643194929912556866L;
 
 	/**
 	 * 附件ID

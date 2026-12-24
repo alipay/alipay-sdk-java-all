@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenServicemarketQrcodeOfflineGetResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2457612285843852535L;
+	private static final long serialVersionUID = 6244897421226993957L;
 
 	/** 
 	 * 服务logo，该字段是服务的logo，用于前端展示

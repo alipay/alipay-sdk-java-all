@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RetailKbcodeQueryVo extends AlipayObject {
 
-	private static final long serialVersionUID = 6323284227758614311L;
+	private static final long serialVersionUID = 3456571494579282334L;
 
 	/**
 	 * 创建口碑码的批次号

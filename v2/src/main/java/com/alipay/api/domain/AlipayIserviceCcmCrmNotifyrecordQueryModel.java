@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayIserviceCcmCrmNotifyrecordQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3361434319932626592L;
+	private static final long serialVersionUID = 6834933665582589256L;
 
 	/**
 	 * 允许为空，为空时默认为1

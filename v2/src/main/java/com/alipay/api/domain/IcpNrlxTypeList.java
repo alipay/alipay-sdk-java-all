@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class IcpNrlxTypeList extends AlipayObject {
 
-	private static final long serialVersionUID = 3535394257318557117L;
+	private static final long serialVersionUID = 4682233172459713317L;
 
 	/**
 	 * 前置审批项类型说明

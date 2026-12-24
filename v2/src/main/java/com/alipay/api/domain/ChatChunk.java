@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ChatChunk extends AlipayObject {
 
-	private static final long serialVersionUID = 1362128566252118567L;
+	private static final long serialVersionUID = 6482531159281569247L;
 
 	/**
 	 * 答案文本

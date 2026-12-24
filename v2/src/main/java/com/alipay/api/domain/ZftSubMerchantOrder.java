@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ZftSubMerchantOrder extends AlipayObject {
 
-	private static final long serialVersionUID = 2148121569176237332L;
+	private static final long serialVersionUID = 4153122653456731982L;
 
 	/**
 	 * 是否开通线上预授权

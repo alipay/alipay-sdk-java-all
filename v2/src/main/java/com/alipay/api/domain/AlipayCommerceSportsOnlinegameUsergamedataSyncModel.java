@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceSportsOnlinegameUsergamedataSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5783346167257485149L;
+	private static final long serialVersionUID = 4387364261698799192L;
 
 	/**
 	 * 运动结束时间

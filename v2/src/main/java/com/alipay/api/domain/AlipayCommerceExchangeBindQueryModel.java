@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceExchangeBindQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8468426368262778484L;
+	private static final long serialVersionUID = 5699456415682447486L;
 
 	/**
 	 * 用户完整的 11 位中国大陆手机号，不支持模糊匹配

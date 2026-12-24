@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayEbppProdmodeProvcityQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4451546332355482712L;
+	private static final long serialVersionUID = 2718652666864265975L;
 
 	/** 
 	 * 返回省市下拉列表数据

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayMerchantOrderPointQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6869387475699168663L;
+	private static final long serialVersionUID = 3672792765628519181L;
 
 	/** 
 	 * 所查询积分类型的积分余额

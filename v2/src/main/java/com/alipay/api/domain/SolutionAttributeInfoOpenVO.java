@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SolutionAttributeInfoOpenVO extends AlipayObject {
 
-	private static final long serialVersionUID = 3695356578578184499L;
+	private static final long serialVersionUID = 1362143116634331568L;
 
 	/**
 	 * 至少用户需要选择一个方式进行签约。

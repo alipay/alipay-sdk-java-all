@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayFundExpandindirectOrderCancelModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2835533925816594328L;
+	private static final long serialVersionUID = 3735515326745153731L;
 
 	/**
 	 * 场景码

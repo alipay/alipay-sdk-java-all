@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceTransportTaxiTripinvoiceApplyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5466968664539628243L;
+	private static final long serialVersionUID = 3246932323865398492L;
 
 	/** 
 	 * 开票成功后回查开票申请返回的发票图片下载地址(展示用,不保证永久有效;回查未生成或失败时为空)

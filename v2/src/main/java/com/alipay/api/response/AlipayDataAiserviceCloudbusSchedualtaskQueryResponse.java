@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayDataAiserviceCloudbusSchedualtaskQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6496294931524964556L;
+	private static final long serialVersionUID = 5839183296991244338L;
 
 	/** 
 	 * 结果

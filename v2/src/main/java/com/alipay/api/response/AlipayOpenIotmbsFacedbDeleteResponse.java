@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenIotmbsFacedbDeleteResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4849567149558389494L;
+	private static final long serialVersionUID = 6167379559691834135L;
 
 	/** 
 	 * 成功true失败false

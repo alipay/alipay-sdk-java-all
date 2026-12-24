@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOfflineProviderSmidCoilpaydescriptionQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7443596939562411579L;
+	private static final long serialVersionUID = 5239713813526319658L;
 
 	/**
 	 * 支付宝间连商家smid

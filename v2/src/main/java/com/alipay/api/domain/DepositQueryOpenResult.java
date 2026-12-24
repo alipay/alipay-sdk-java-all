@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DepositQueryOpenResult extends AlipayObject {
 
-	private static final long serialVersionUID = 3322255853584449673L;
+	private static final long serialVersionUID = 5635755585742122926L;
 
 	/**
 	 * 出资账户名称

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCloudCloudpromoTravelWeatherQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3443826861787985219L;
+	private static final long serialVersionUID = 8319185271696568182L;
 
 	/**
 	 * 纬度

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class FundAuthFreezeInfoDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 8393994464923444122L;
+	private static final long serialVersionUID = 5372228979795558591L;
 
 	/**
 	 * 芝麻外部类目

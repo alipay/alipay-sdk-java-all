@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayInsDataDsbEstimateSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5793252493491569817L;
+	private static final long serialVersionUID = 8795824744141924512L;
 
 	/**
 	 * 业务类型：assessment（定损），evaluation（核损）

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class DatadigitalFincloudFinsaasTagcrowdCountQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5671271244817644556L;
+	private static final long serialVersionUID = 5376294876986866751L;
 
 	/** 
 	 * 人群数量+不唯一

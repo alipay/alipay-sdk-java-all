@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayFinancialnetAuthFinancialinsthitQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8192875789726875856L;
+	private static final long serialVersionUID = 8429657571351891758L;
 
 	/** 
 	 * true表示命中了7加4类机构名单，false表示未命中

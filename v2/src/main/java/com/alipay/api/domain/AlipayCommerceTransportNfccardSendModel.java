@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceTransportNfccardSendModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3387339951544777868L;
+	private static final long serialVersionUID = 7421799146635228762L;
 
 	/**
 	 * 发卡方pid

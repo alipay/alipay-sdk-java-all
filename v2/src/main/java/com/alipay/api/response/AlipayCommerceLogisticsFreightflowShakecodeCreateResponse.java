@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceLogisticsFreightflowShakecodeCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8299952372993781967L;
+	private static final long serialVersionUID = 6661471271754964149L;
 
 	/** 
 	 * 生成的吱口令完整文案

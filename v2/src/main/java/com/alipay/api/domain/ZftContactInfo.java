@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ZftContactInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 2576166897234371515L;
+	private static final long serialVersionUID = 2759599237726915985L;
 
 	/**
 	 * 电子邮箱

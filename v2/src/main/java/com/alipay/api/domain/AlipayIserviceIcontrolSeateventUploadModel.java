@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayIserviceIcontrolSeateventUploadModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4568657757592276932L;
+	private static final long serialVersionUID = 2582441817848643979L;
 
 	/**
 	 * 坐席类型，有呼入和呼出

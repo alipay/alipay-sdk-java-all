@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayBossProdCompanyauthQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3532356368419421624L;
+	private static final long serialVersionUID = 8816569159546631244L;
 
 	/**
 	 * 对应云凤蝶表单中填写的appCode

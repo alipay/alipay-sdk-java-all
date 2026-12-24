@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOverseasTuitionSchoolcreditConfirmResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8341343591525717711L;
+	private static final long serialVersionUID = 8271273194843239161L;
 
 	/** 
 	 * 业务透传保留字段，json map格式

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SignCardInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 8214349224172519461L;
+	private static final long serialVersionUID = 7386468775829635696L;
 
 	/**
 	 * 完整卡号的SHA256摘要并对结果进行16进制编码

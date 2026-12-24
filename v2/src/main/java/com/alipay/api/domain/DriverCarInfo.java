@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DriverCarInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7773624499449551397L;
+	private static final long serialVersionUID = 5694485528432138822L;
 
 	/**
 	 * 是否开通高德聚合码

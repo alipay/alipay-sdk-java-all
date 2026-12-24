@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayCloudCloudpromoMallItemstatusQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8147255916445782664L;
+	private static final long serialVersionUID = 2226298661177975941L;
 
 	/**
 	 * 地区码，查询商品在该区域是否可售。

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MongoRollbackTaskDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 3657367997849595674L;
+	private static final long serialVersionUID = 6358111156856258999L;
 
 	/**
 	 * 回档任务明细id

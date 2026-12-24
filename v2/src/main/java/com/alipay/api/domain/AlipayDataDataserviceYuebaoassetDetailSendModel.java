@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayDataDataserviceYuebaoassetDetailSendModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1438891567239838461L;
+	private static final long serialVersionUID = 2251538815711864222L;
 
 	/**
 	 * 资产负债报表数据列表

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.marketing.benefitaccount.account.refund request
  * 
  * @author auto create
- * @since 1.0, 2026-09-07 15:24:34
+ * @since 1.0, 2026-12-24 16:37:24
  */
 public class AlipayMarketingBenefitaccountAccountRefundRequest implements AlipayRequest<AlipayMarketingBenefitaccountAccountRefundResponse> {
 

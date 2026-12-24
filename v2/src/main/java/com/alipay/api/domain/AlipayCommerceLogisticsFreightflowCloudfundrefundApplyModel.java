@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceLogisticsFreightflowCloudfundrefundApplyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3869714827982127488L;
+	private static final long serialVersionUID = 7212613353898511794L;
 
 	/**
 	 * 退款业务流水号(根据业务流水号进行幂等处理)

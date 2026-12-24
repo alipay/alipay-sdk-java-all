@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AntInvoiceResult extends AlipayObject {
 
-	private static final long serialVersionUID = 5256336359531227116L;
+	private static final long serialVersionUID = 1677497277884582695L;
 
 	/**
 	 * 防伪码

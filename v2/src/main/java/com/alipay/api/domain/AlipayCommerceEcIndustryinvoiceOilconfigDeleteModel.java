@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceEcIndustryinvoiceOilconfigDeleteModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3432461157347377274L;
+	private static final long serialVersionUID = 4314446422652128541L;
 
 	/**
 	 * 待删除规则对应的19位完整成品油税收分类编码

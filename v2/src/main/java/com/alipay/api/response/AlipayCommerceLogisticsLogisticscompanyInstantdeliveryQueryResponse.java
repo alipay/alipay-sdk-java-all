@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceLogisticsLogisticscompanyInstantdeliveryQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2337559722522327193L;
+	private static final long serialVersionUID = 3221412147594639623L;
 
 	/** 
 	 * 即时配送公司列表

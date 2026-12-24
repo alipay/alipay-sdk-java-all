@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class ScheduleWeekPlanInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6155637868918136537L;
+	private static final long serialVersionUID = 4885566653793776677L;
 
 	/**
 	 * 午休时间

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class HistoryQueryAndAnswer extends AlipayObject {
 
-	private static final long serialVersionUID = 3743486134377519719L;
+	private static final long serialVersionUID = 8116586192192799497L;
 
 	/**
 	 * 历史回答

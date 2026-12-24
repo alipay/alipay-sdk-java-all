@@ -19,7 +19,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayUserDtbankcustChannelvoucherconfigQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5237342149414692921L;
+	private static final long serialVersionUID = 7683586397524599191L;
 
 	/** 
 	 * 数字分行活动唯一id

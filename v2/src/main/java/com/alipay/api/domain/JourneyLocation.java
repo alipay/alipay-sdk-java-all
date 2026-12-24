@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class JourneyLocation extends AlipayObject {
 
-	private static final long serialVersionUID = 7734673486278287396L;
+	private static final long serialVersionUID = 8663354821115374237L;
 
 	/**
 	 * 支付宝域内aoiId

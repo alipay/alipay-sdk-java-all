@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayTradeCreditFundloanNotifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2446329294738689554L;
+	private static final long serialVersionUID = 4588842474279964193L;
 
 	/**
 	 * ca开通状态

@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayMerchantJujibaovoucherVerifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7118639662219971528L;
+	private static final long serialVersionUID = 4634576825757394152L;
 
 	/** 
 	 * 移动核销结果出参

@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class OfflineTextQc extends AlipayObject {
 
-	private static final long serialVersionUID = 1883931684535324742L;
+	private static final long serialVersionUID = 8473572859526284489L;
 
 	/**
 	 * 热线可以选择传递的号码

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayFundFlexiblestaffingEmployeehomeApplyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3112933352124275385L;
+	private static final long serialVersionUID = 8516945933579664389L;
 
 	/**
 	 * 授权跳转类型

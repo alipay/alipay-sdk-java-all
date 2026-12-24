@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEcoMycarRentcarPreauthUnfreezeModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6163194252331835945L;
+	private static final long serialVersionUID = 6696795349491137456L;
 
 	/**
 	 * 解冻资金类型

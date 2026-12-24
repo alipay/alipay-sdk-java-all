@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class NetValueVO extends AlipayObject {
 
-	private static final long serialVersionUID = 8564826544998784325L;
+	private static final long serialVersionUID = 8697123643495126223L;
 
 	/**
 	 * 基金单位净值，含4位小数

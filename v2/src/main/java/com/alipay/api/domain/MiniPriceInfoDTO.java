@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MiniPriceInfoDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 4538124261265384739L;
+	private static final long serialVersionUID = 6125759484848496843L;
 
 	/**
 	 * 分摊到凭证次序号维度的商家侧优惠，单位：元

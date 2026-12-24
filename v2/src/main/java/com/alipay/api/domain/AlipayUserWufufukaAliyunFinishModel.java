@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayUserWufufukaAliyunFinishModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5293393571419246585L;
+	private static final long serialVersionUID = 2765274441923679944L;
 
 	/**
 	 * 支付宝订单id，url传递获取，支付宝根据该id查询对应订单

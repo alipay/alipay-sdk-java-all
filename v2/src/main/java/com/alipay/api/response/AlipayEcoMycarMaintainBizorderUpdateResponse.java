@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayEcoMycarMaintainBizorderUpdateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3715678271275257599L;
+	private static final long serialVersionUID = 3151132582687623834L;
 
 	
 

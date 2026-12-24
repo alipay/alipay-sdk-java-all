@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayUserPassInstancebatchAddModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8316119716948232327L;
+	private static final long serialVersionUID = 8743978944135347198L;
 
 	/**
 	 * alipass实例操作信息列表。

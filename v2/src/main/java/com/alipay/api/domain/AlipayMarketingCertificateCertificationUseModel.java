@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayMarketingCertificateCertificationUseModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3663685235981889175L;
+	private static final long serialVersionUID = 2776124818286528577L;
 
 	/**
 	 * 核销时间。格式为：yyyy-MM-dd HH:mm:ss

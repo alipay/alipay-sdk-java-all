@@ -13,7 +13,7 @@ tagValue=图片地址
  */
 public class AlipayTagVO extends AlipayObject {
 
-	private static final long serialVersionUID = 2132229337535359275L;
+	private static final long serialVersionUID = 6893193447548149247L;
 
 	/**
 	 * 标签唯一ID

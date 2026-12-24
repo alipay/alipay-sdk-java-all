@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SettleClause extends AlipayObject {
 
-	private static final long serialVersionUID = 2154171918977693879L;
+	private static final long serialVersionUID = 1758263327898293844L;
 
 	/**
 	 * 结算金额，单位为元

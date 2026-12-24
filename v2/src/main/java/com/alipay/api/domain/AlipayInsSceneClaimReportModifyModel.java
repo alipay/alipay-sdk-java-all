@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayInsSceneClaimReportModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3685615227544176843L;
+	private static final long serialVersionUID = 8554861788813261841L;
 
 	/**
 	 * 出险地点

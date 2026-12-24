@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AnttechBlockchainDefinDataserviceRegiongroupMatchModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8216256792221189844L;
+	private static final long serialVersionUID = 1828934621453642897L;
 
 	/**
 	 * 作物编码条件匹配

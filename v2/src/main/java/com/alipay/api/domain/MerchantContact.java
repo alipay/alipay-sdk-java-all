@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MerchantContact extends AlipayObject {
 
-	private static final long serialVersionUID = 5373639836369239617L;
+	private static final long serialVersionUID = 1326298414875986895L;
 
 	/**
 	 * 联系人邮箱

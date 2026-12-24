@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RetailKbcodeCreateVo extends AlipayObject {
 
-	private static final long serialVersionUID = 2792839775926494534L;
+	private static final long serialVersionUID = 1361794715932898687L;
 
 	/**
 	 * 指定码图片上显示的名称，建议使用商户名称

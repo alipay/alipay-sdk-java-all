@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class WorkListVO extends AlipayObject {
 
-	private static final long serialVersionUID = 1788269767334775346L;
+	private static final long serialVersionUID = 5641928147812669792L;
 
 	/**
 	 * 作业完成时间

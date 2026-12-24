@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ShortPlayPublishChannelInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 2198668636992616951L;
+	private static final long serialVersionUID = 2746124942547883835L;
 
 	/**
 	 * CCID，该渠道的短剧标识

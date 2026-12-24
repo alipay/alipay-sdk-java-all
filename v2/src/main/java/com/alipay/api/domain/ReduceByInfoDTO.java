@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ReduceByInfoDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 3894112933729636698L;
+	private static final long serialVersionUID = 4784187929839115938L;
 
 	/**
 	 * 权益的价值

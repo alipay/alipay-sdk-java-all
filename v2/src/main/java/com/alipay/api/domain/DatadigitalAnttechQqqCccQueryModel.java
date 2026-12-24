@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DatadigitalAnttechQqqCccQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2145515464955889151L;
+	private static final long serialVersionUID = 5574746168219814718L;
 
 	/**
 	 * dh

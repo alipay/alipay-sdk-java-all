@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DevicePushPayload extends AlipayObject {
 
-	private static final long serialVersionUID = 4694743125661149369L;
+	private static final long serialVersionUID = 2338542729746687935L;
 
 	/**
 	 * 设备唯一ID

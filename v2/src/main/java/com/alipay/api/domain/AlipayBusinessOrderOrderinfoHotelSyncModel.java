@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayBusinessOrderOrderinfoHotelSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4456859373997841711L;
+	private static final long serialVersionUID = 8344885961538847884L;
 
 	/**
 	 * 订单总金额（不包含任何优惠的金额）

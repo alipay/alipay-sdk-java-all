@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceMedicalAqdualchannelMsgSendModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8282519179365377194L;
+	private static final long serialVersionUID = 4343418888742675895L;
 
 	/**
 	 * 支付宝uid，2088开头的16位纯数字，小程序场景下获取用户ID请参考：用户授权; 其它场景下获取用户ID请参考：网页授权获取用户信息;

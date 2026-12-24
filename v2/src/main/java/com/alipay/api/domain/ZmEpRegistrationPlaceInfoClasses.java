@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ZmEpRegistrationPlaceInfoClasses extends AlipayObject {
 
-	private static final long serialVersionUID = 8181765992421892334L;
+	private static final long serialVersionUID = 1773755346189972443L;
 
 	/**
 	 * 城市

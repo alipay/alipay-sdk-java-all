@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class EduDepartmentNode extends AlipayObject {
 
-	private static final long serialVersionUID = 3731341262817997193L;
+	private static final long serialVersionUID = 6565122472549673273L;
 
 	/**
 	 * 人员所属的部门、学院或班级等组织节点外部唯一标识

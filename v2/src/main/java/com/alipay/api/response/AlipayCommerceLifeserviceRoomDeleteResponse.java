@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceLifeserviceRoomDeleteResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2439588938471943492L;
+	private static final long serialVersionUID = 2727535416739292333L;
 
 	/** 
 	 * 场地id

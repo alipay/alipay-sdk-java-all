@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayIserviceItaskOrderRecordSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4642751657988489352L;
+	private static final long serialVersionUID = 7753265668747125852L;
 
 	/**
 	 * 首页助理openapi请求入参

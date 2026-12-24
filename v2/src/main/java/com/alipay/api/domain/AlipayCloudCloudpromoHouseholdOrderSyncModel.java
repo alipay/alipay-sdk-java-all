@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCloudCloudpromoHouseholdOrderSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3896291886132946449L;
+	private static final long serialVersionUID = 3528675111817934354L;
 
 	/**
 	 * 支付宝生成的订单id，没有则不传

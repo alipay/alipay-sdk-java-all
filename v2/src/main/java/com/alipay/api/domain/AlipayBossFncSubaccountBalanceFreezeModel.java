@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayBossFncSubaccountBalanceFreezeModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5699734397777578337L;
+	private static final long serialVersionUID = 3856695785827214551L;
 
 	/**
 	 * 子户余额冻结请求

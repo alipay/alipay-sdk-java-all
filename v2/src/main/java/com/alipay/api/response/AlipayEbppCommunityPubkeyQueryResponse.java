@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayEbppCommunityPubkeyQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8417831452264851575L;
+	private static final long serialVersionUID = 8354454598659661733L;
 
 	/** 
 	 * 公钥json的md5值，若与上次相同则无需更新到机具

@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class PreInvoiceData extends AlipayObject {
 
-	private static final long serialVersionUID = 4669929545497784921L;
+	private static final long serialVersionUID = 2134314231319352224L;
 
 	/**
 	 * 购买方地址

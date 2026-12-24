@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AgentOrderDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 3155224157118696191L;
+	private static final long serialVersionUID = 8394498168736499384L;
 
 	/**
 	 * 买家实付金额，单位元

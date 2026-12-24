@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class UserTaskCountingDto extends AlipayObject {
 
-	private static final long serialVersionUID = 3721943248984835611L;
+	private static final long serialVersionUID = 2664672753774327499L;
 
 	/**
 	 * 周期之内的最大累计计数

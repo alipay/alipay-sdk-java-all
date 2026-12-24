@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MedicalRegisterButtonInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 5364647655918556883L;
+	private static final long serialVersionUID = 3743194915534789148L;
 
 	/**
 	 * 按钮英文名

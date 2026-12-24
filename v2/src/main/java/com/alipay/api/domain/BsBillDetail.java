@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BsBillDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 6469735376262469417L;
+	private static final long serialVersionUID = 7779673344471989361L;
 
 	/**
 	 * 西溪路569号

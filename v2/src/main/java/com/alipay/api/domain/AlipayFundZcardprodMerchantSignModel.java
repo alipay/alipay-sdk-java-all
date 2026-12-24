@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayFundZcardprodMerchantSignModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4751873174528631568L;
+	private static final long serialVersionUID = 6678389666525415231L;
 
 	/**
 	 * 账户名称

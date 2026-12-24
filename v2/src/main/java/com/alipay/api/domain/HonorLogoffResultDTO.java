@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class HonorLogoffResultDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 1293636418346487728L;
+	private static final long serialVersionUID = 7674427651152779522L;
 
 	/**
 	 * 荣耀侧授信申请流水号

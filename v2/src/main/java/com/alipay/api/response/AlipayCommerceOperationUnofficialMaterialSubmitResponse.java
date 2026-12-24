@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceOperationUnofficialMaterialSubmitResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4841751973159929519L;
+	private static final long serialVersionUID = 7223377427913832619L;
 
 	/** 
 	 * 对应所插入非官方物料数据的唯一凭证

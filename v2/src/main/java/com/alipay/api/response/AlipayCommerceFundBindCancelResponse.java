@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceFundBindCancelResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4792698345381874898L;
+	private static final long serialVersionUID = 5868186766953518953L;
 
 	
 

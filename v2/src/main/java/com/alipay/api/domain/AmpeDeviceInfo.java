@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AmpeDeviceInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6757198546644216292L;
+	private static final long serialVersionUID = 3349665129192667695L;
 
 	/**
 	 * 支付宝卡片的高度，单位：像素

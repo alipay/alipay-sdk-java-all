@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ComplaintTradeInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1535634768344431177L;
+	private static final long serialVersionUID = 6111849611285356591L;
 
 	/**
 	 * 交易单金额（单位：人民币元）

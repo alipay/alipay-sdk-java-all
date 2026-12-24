@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class UsedHouseModelDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 4619254381241557255L;
+	private static final long serialVersionUID = 8645773717262487365L;
 
 	/**
 	 * 卫生间数量，单位：个

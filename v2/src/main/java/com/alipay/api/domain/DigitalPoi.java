@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DigitalPoi extends AlipayObject {
 
-	private static final long serialVersionUID = 1169193448115343541L;
+	private static final long serialVersionUID = 6716475165466925525L;
 
 	/**
 	 * 门店地址

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenSpNfcexpoprodRedpacketgroupCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5739393352946918593L;
+	private static final long serialVersionUID = 8571349578864799966L;
 
 	/** 
 	 * 红包码组编号，由平台生成。查询码组和创建碰红包订单时原样传入同名字段

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class FinanceMemberInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 8695529389366368626L;
+	private static final long serialVersionUID = 8266119636524279529L;
 
 	/**
 	 * 金融资产链的会员地址

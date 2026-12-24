@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceMedicalBookStatusSyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6236184892811411656L;
+	private static final long serialVersionUID = 1724578146866899152L;
 
 	
 

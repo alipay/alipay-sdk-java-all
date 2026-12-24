@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ScalesActivationCodeDeviceInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4151564939885749231L;
+	private static final long serialVersionUID = 5256551437997126543L;
 
 	/**
 	 * 蚂蚁激活码

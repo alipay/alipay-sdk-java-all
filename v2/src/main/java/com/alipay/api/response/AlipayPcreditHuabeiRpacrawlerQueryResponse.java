@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayPcreditHuabeiRpacrawlerQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2683383913973775596L;
+	private static final long serialVersionUID = 3856253526264848295L;
 
 	/** 
 	 * RPA任务

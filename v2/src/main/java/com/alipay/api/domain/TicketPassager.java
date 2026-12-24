@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class TicketPassager extends AlipayObject {
 
-	private static final long serialVersionUID = 1528726952239122567L;
+	private static final long serialVersionUID = 5215847331934126862L;
 
 	/**
 	 * 证件号

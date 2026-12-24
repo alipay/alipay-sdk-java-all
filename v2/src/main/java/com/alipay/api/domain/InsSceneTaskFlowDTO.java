@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class InsSceneTaskFlowDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 4387312155873368848L;
+	private static final long serialVersionUID = 3746172739136492863L;
 
 	/**
 	 * 过期时间

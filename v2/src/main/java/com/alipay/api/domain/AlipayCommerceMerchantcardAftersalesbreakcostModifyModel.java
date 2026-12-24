@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceMerchantcardAftersalesbreakcostModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2634943136573587697L;
+	private static final long serialVersionUID = 4637422383758499492L;
 
 	/**
 	 * 售后单id

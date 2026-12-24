@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CrowdMatchStrategyVO extends AlipayObject {
 
-	private static final long serialVersionUID = 8764516965684431326L;
+	private static final long serialVersionUID = 3671463366441927556L;
 
 	/**
 	 * 二充拉升

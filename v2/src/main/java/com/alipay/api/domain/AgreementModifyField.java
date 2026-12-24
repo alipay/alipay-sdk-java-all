@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AgreementModifyField extends AlipayObject {
 
-	private static final long serialVersionUID = 6763619995651553127L;
+	private static final long serialVersionUID = 8461678722729229111L;
 
 	/**
 	 * 本次要订正的协议扩展字段路径。仅允许提交支付宝按当前商户、授权产品和签约场景开通的具体字段路径。路径以 extinfo. 开头，每一级均按约定的实际字段名填写，区分大小写。

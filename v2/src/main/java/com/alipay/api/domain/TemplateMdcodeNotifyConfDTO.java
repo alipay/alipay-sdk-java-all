@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class TemplateMdcodeNotifyConfDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 3157227145995216288L;
+	private static final long serialVersionUID = 7269358673768215848L;
 
 	/**
 	 * 扩展参数信息；

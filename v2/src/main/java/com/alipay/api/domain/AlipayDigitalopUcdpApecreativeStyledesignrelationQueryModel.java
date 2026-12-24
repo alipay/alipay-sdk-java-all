@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayDigitalopUcdpApecreativeStyledesignrelationQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5745384762557465584L;
+	private static final long serialVersionUID = 8469947612933646193L;
 
 	/**
 	 * designId 唯一用来查询所有的布局风格关以及关联表的信息。

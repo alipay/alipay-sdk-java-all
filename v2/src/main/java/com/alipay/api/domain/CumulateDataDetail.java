@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CumulateDataDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 4638615797951851417L;
+	private static final long serialVersionUID = 2433273434248217222L;
 
 	/**
 	 * 数据回传的动作类型，正向或逆向。

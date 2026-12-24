@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayCommerceMedicalItemBatchDeleteModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6756257799457495319L;
+	private static final long serialVersionUID = 5512134944135174599L;
 
 	/**
 	 * OMS厂商商品编码, 厂商自行维护

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class KbdishPracticeInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4666821516373453227L;
+	private static final long serialVersionUID = 3172418294481265589L;
 
 	/**
 	 * 口碑的菜品id

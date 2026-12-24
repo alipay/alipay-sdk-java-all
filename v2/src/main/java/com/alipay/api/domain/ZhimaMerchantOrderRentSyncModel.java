@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ZhimaMerchantOrderRentSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1653813215748858766L;
+	private static final long serialVersionUID = 7132978158316867616L;
 
 	/**
 	 * 外部订单号, 用于定位需要修改的订单

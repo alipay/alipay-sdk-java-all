@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MakeCallRequest extends AlipayObject {
 
-	private static final long serialVersionUID = 8562344183814871336L;
+	private static final long serialVersionUID = 5145927998681791568L;
 
 	/**
 	 * 被叫电话号码

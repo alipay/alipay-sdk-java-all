@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class MybankCreditCreditriskDsddAdmitConsultResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6828719766463293453L;
+	private static final long serialVersionUID = 7713165572635736915L;
 
 	/** 
 	 * 在status为ADMIT时，此字段必填。

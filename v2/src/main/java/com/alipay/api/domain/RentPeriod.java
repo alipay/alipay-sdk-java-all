@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RentPeriod extends AlipayObject {
 
-	private static final long serialVersionUID = 6261626325831899318L;
+	private static final long serialVersionUID = 6526992277958957797L;
 
 	/**
 	 * 期数的步长，单位：天/月/年

@@ -11,11 +11,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: alipay.commerce.transport.industry.cardlist.query response.
  * 
  * @author auto create
- * @since 1.0, 2026-05-27 16:42:58
+ * @since 1.0, 2026-12-24 15:25:56
  */
 public class AlipayCommerceTransportIndustryCardlistQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1521282992771713136L;
+	private static final long serialVersionUID = 5417363421743971336L;
 
 	/** 
 	 * null

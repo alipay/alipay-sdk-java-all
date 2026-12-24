@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class InsDataAutodamageEstimateResultDetailModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2882919541337183273L;
+	private static final long serialVersionUID = 7174554551632757331L;
 
 	/**
 	 * 受损程度

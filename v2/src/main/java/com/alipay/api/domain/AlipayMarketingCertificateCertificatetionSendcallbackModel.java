@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayMarketingCertificateCertificatetionSendcallbackModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5242985318763664846L;
+	private static final long serialVersionUID = 7641668348797989284L;
 
 	/**
 	 * 用户OpenID

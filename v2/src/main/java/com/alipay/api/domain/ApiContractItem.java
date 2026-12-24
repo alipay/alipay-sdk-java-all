@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class ApiContractItem extends AlipayObject {
 
-	private static final long serialVersionUID = 5756996651921666575L;
+	private static final long serialVersionUID = 8398762584735896836L;
 
 	/**
 	 * 实际逾期时间

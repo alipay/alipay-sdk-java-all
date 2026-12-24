@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayEcoCityserviceOpeneventAppdataBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4872282141971495398L;
+	private static final long serialVersionUID = 8635424755573864828L;
 
 	/** 
 	 * 符合查询条件的数据的总条数

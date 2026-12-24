@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayPayAppPocketmoneyAuthQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3628887851811375481L;
+	private static final long serialVersionUID = 1722618943521912282L;
 
 	/**
 	 * 设备ID

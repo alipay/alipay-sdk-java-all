@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CloudbusRouteRItem extends AlipayObject {
 
-	private static final long serialVersionUID = 4853978353285151274L;
+	private static final long serialVersionUID = 1233884468837447674L;
 
 	/**
 	 * 线路变更后结果

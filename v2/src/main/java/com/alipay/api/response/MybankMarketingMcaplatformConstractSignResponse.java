@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class MybankMarketingMcaplatformConstractSignResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4279593636685327512L;
+	private static final long serialVersionUID = 5526618846914615545L;
 
 	/** 
 	 * 签约返回结果，绿色经营签约场景

@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BkdfmacPurchaseApplyInfoDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 5411634112733411777L;
+	private static final long serialVersionUID = 5834292625786511291L;
 
 	/**
 	 * 开始周期

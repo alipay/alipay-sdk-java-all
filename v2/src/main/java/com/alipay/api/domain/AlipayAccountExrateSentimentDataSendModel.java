@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayAccountExrateSentimentDataSendModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7336518473839422497L;
+	private static final long serialVersionUID = 5411681483446888325L;
 
 	/**
 	 * 国家制裁提交数据内容

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class InteligentPromoTool extends AlipayObject {
 
-	private static final long serialVersionUID = 1885229778499238228L;
+	private static final long serialVersionUID = 4411786691516356931L;
 
 	/**
 	 * 奖品发放的规则

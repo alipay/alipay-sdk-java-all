@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayMarketingCardDeleteModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2199888839747882593L;
+	private static final long serialVersionUID = 3781189631842344316L;
 
 	/**
 	 * 删卡扩展参数，json格式。

@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayCommerceMedicalHdfMsgSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3372212676837835296L;
+	private static final long serialVersionUID = 8884618196993225786L;
 
 	/**
 	 * 平台的appid

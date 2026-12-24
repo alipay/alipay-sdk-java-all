@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class LivestreamOrder extends AlipayObject {
 
-	private static final long serialVersionUID = 5361657682848789392L;
+	private static final long serialVersionUID = 3218715457844462125L;
 
 	/**
 	 * 订单实付额

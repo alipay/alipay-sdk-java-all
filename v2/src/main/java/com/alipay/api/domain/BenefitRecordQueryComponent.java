@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BenefitRecordQueryComponent extends AlipayObject {
 
-	private static final long serialVersionUID = 5645879639236693468L;
+	private static final long serialVersionUID = 8246185311543428951L;
 
 	/**
 	 * 查询结束时间

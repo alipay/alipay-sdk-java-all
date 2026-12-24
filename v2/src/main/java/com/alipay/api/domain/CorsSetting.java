@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class CorsSetting extends AlipayObject {
 
-	private static final long serialVersionUID = 5469193487398575842L;
+	private static final long serialVersionUID = 8462831542241887941L;
 
 	/**
 	 * 允许跨域域名列表

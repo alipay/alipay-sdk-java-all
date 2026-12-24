@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class InteOpSubOrderInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1233368739478326514L;
+	private static final long serialVersionUID = 6655562377469163634L;
 
 	/**
 	 * 备注

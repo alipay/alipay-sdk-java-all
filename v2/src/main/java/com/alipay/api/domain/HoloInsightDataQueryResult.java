@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class HoloInsightDataQueryResult extends AlipayObject {
 
-	private static final long serialVersionUID = 7562642969991965859L;
+	private static final long serialVersionUID = 6285665368959574399L;
 
 	/**
 	 * tagkey列表

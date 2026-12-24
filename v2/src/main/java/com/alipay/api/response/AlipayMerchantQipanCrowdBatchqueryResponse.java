@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayMerchantQipanCrowdBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1327581816765145383L;
+	private static final long serialVersionUID = 4589825179922754581L;
 
 	/** 
 	 * 商家自定义人群列表

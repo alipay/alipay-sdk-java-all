@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayEbppIndustryRecruitJobSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7771318246755213643L;
+	private static final long serialVersionUID = 6335543687141964189L;
 
 	/**
 	 * 学历要求

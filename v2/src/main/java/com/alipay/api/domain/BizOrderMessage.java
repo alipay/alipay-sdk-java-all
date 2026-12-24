@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BizOrderMessage extends AlipayObject {
 
-	private static final long serialVersionUID = 3316511275567452161L;
+	private static final long serialVersionUID = 4273339149992267191L;
 
 	/**
 	 * message_type = PHONECARD_SHIPMENT 时为物流单号；

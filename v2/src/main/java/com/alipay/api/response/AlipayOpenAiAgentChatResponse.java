@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenAiAgentChatResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1686585342993516272L;
+	private static final long serialVersionUID = 4199777656213741383L;
 
 	/** 
 	 * 对话返回事件类型

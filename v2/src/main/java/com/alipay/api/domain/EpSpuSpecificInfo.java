@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class EpSpuSpecificInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 5245298559723729542L;
+	private static final long serialVersionUID = 5726517391773689541L;
 
 	/**
 	 * 1688一级类目代码

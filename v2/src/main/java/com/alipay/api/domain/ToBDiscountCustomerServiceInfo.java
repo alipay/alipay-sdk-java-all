@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ToBDiscountCustomerServiceInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7364812246588623986L;
+	private static final long serialVersionUID = 3817588491449163555L;
 
 	/**
 	 * 当前订单对应的客服链接

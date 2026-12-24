@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class KoubeiCateringPosPrintQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2797139259277696988L;
+	private static final long serialVersionUID = 3416979593671366324L;
 
 	/** 
 	 * 打印机Model对象集合

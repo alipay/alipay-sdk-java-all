@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayDataDataserviceAdPrincipalCheckavailableResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7265754611941149122L;
+	private static final long serialVersionUID = 3198236624943682352L;
 
 	/** 
 	 * 返回灯火商家的ID

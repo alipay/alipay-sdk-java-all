@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayDataKbmallKbmallQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6641687421611768335L;
+	private static final long serialVersionUID = 7636881584771286397L;
 
 	
 

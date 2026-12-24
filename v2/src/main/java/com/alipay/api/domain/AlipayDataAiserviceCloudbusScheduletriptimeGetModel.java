@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayDataAiserviceCloudbusScheduletriptimeGetModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1659164386819397867L;
+	private static final long serialVersionUID = 3197914948654695859L;
 
 	/**
 	 * mean/max/pert_95

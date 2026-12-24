@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MinRate extends AlipayObject {
 
-	private static final long serialVersionUID = 2593297889179448782L;
+	private static final long serialVersionUID = 8615669984787692539L;
 
 	/**
 	 * 支付宝酒店原始价，有效正数，单位为元，默认为人名币

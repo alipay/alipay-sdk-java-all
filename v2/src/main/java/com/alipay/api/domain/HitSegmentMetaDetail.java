@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class HitSegmentMetaDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 4764146245561753998L;
+	private static final long serialVersionUID = 5432149279269287459L;
 
 	/**
 	 * 应用数据ID

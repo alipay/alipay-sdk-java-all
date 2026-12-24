@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class WalkPathMetaDataResult extends AlipayObject {
 
-	private static final long serialVersionUID = 5875679233993578743L;
+	private static final long serialVersionUID = 7395295624372278529L;
 
 	/**
 	 * 路线元数据列表

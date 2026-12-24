@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class EvaluateResult extends AlipayObject {
 
-	private static final long serialVersionUID = 6399814548946388871L;
+	private static final long serialVersionUID = 4412619674236426837L;
 
 	/**
 	 * 有效调节电量，单位：kWh

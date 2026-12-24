@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class WriteOffProcessResponseOpenApiDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 8727371628677758897L;
+	private static final long serialVersionUID = 5576365418861211669L;
 
 	/**
 	 * 核销明细结果返回DTO

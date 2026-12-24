@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CorpusPublishTaskQueryParam extends AlipayObject {
 
-	private static final long serialVersionUID = 5625897659151275328L;
+	private static final long serialVersionUID = 7814581797766124624L;
 
 	/**
 	 * 知识语料类型

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class StdPublicBindAccount extends AlipayObject {
 
-	private static final long serialVersionUID = 4419937747333326156L;
+	private static final long serialVersionUID = 1456961564441712939L;
 
 	/**
 	 * 协议号是商户会员在支付宝公众账号中的唯一标识。

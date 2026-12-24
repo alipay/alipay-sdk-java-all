@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayDigitalmgmtPunchoutBasketCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1652998248989563572L;
+	private static final long serialVersionUID = 5565423682417145632L;
 
 	/**
 	 * 用于合并购物车

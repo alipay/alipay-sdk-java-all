@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class TrustDeviceInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 5691552785818583414L;
+	private static final long serialVersionUID = 2423773711239828284L;
 
 	/**
 	 * 是否可调节

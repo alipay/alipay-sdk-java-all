@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayTradeUnifiedsettleSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1128311836575665272L;
+	private static final long serialVersionUID = 5138711625599135444L;
 
 	/**
 	 * 收单模式，譬如 PLATFORM_BUSINESS/DANBAO

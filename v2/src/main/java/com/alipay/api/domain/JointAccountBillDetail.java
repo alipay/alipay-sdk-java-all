@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class JointAccountBillDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 7673815364195631953L;
+	private static final long serialVersionUID = 8198626926981852196L;
 
 	/**
 	 * 消费金额，单位：元

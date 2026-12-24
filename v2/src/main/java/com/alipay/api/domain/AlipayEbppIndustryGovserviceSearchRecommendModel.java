@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEbppIndustryGovserviceSearchRecommendModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3299511868893373543L;
+	private static final long serialVersionUID = 6773563341659114472L;
 
 	/**
 	 * 服务展示渠道

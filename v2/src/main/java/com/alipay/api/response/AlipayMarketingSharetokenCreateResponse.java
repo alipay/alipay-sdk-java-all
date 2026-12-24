@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayMarketingSharetokenCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4258734951411698914L;
+	private static final long serialVersionUID = 5189985232928884525L;
 
 	/** 
 	 * 吱口令失效时间，若为空则表示永久有效

@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 权益账户退款
  *
  * @author auto create
- * @since 1.0, 2026-09-07 15:24:34
+ * @since 1.0, 2026-12-24 16:37:24
  */
 public class AlipayMarketingBenefitaccountAccountRefundModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5761228277131749474L;
+	private static final long serialVersionUID = 3124555775827523241L;
 
 	/**
 	 * 本次操作退款总金额，单位：元

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class EtravelHotelSupplyRecipient extends AlipayObject {
 
-	private static final long serialVersionUID = 1683259567464437979L;
+	private static final long serialVersionUID = 5312665639546723299L;
 
 	/**
 	 * 城市，按照国家邮政规范填写即可。电子发票无需填写。

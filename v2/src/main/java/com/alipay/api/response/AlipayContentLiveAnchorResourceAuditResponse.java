@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayContentLiveAnchorResourceAuditResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5759613668167237286L;
+	private static final long serialVersionUID = 1639248646367321544L;
 
 	/** 
 	 * 用于全链路排查问题的追踪标识

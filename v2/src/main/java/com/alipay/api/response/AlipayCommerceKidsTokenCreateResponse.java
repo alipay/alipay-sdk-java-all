@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceKidsTokenCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8231843234312116693L;
+	private static final long serialVersionUID = 2844375917319422589L;
 
 	/** 
 	 * 过期时间

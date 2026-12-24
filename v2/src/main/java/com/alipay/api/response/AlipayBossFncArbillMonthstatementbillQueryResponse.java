@@ -16,7 +16,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayBossFncArbillMonthstatementbillQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6755192894656527567L;
+	private static final long serialVersionUID = 4364791796693587759L;
 
 	/** 
 	 * 当前页码

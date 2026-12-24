@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AliosOpenAutoInfoQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6335119815352396215L;
+	private static final long serialVersionUID = 7746565554629776145L;
 
 	/** 
 	 * 发动机号

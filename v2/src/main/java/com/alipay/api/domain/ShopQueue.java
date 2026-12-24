@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ShopQueue extends AlipayObject {
 
-	private static final long serialVersionUID = 4764221982719983354L;
+	private static final long serialVersionUID = 6368635426571594486L;
 
 	/**
 	 * 队列最大人数

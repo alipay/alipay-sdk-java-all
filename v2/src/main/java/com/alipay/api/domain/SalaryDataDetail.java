@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SalaryDataDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 1242534313853916961L;
+	private static final long serialVersionUID = 6593418344624657438L;
 
 	/**
 	 * 指标名明细

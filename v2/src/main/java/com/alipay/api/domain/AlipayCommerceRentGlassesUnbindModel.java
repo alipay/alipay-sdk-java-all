@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceRentGlassesUnbindModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5436936729125427185L;
+	private static final long serialVersionUID = 3554652683124676714L;
 
 	/**
 	 * 设备SN，眼镜厂商唯一设备号

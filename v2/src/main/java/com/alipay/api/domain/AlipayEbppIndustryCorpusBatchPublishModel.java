@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayEbppIndustryCorpusBatchPublishModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4548392978649916649L;
+	private static final long serialVersionUID = 1665527146359822493L;
 
 	/**
 	 * 政务智能体id。在政务AI（光华）开放平台配置云端私有化版本智能体后可以获取该参数信息

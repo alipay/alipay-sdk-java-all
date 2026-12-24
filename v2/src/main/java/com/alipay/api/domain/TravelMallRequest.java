@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class TravelMallRequest extends AlipayObject {
 
-	private static final long serialVersionUID = 6421762813561179276L;
+	private static final long serialVersionUID = 2717367197841979946L;
 
 	/**
 	 * 目的地距目标综合体的距离(单位:米)

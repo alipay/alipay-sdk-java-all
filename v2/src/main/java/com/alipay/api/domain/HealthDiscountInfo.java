@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class HealthDiscountInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 3157958141994557781L;
+	private static final long serialVersionUID = 2765326235585472553L;
 
 	/**
 	 * 营销折扣，例如：8，相当于 8 折

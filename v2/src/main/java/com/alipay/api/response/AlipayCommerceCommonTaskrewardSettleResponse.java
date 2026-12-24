@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceCommonTaskrewardSettleResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4174766417714654341L;
+	private static final long serialVersionUID = 3586129935392143156L;
 
 	/** 
 	 * 已发放的激励金额，单位元

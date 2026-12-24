@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayOpenOpenbizmockHexidemoQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6275281766245581657L;
+	private static final long serialVersionUID = 8893242812318195986L;
 
 	/**
 	 * 复杂接口的类型

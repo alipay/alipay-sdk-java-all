@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEcoMycarParkingOvertimecharginginfoSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6545961712282555337L;
+	private static final long serialVersionUID = 4459858744372481878L;
 
 	/**
 	 * 车牌号

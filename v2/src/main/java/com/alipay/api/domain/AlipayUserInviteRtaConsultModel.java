@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayUserInviteRtaConsultModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7683321422982281588L;
+	private static final long serialVersionUID = 6766937147956986785L;
 
 	/**
 	 * 加密类型，空表示不加密

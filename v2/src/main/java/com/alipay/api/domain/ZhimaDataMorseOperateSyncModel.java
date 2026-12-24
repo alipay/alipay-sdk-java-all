@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ZhimaDataMorseOperateSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4695793852994419667L;
+	private static final long serialVersionUID = 8256978161265247761L;
 
 	/**
 	 * 外部商户发送给域内系统的信息

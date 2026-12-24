@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AnswerClarifyCardDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 1142181215296292874L;
+	private static final long serialVersionUID = 1525923399698976789L;
 
 	/**
 	 * 澄清卡片，多轮问答的反问内容。

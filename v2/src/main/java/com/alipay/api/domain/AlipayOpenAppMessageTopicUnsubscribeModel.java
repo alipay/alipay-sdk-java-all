@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOpenAppMessageTopicUnsubscribeModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6378215323339488765L;
+	private static final long serialVersionUID = 3626482831861369715L;
 
 	/**
 	 * 授权令牌。

@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayOpenAppLocalitemCalendarpriceSaveModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6358949115872964726L;
+	private static final long serialVersionUID = 3417492458949168899L;
 
 	/**
 	 * 日历价格列表（商品维度），价格设置的总天数不得大于60天

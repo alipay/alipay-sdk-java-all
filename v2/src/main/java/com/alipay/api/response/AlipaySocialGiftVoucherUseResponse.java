@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipaySocialGiftVoucherUseResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4611455237854758811L;
+	private static final long serialVersionUID = 3494868273683661965L;
 
 	
 

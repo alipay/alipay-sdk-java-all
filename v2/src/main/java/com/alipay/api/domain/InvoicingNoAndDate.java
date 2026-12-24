@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class InvoicingNoAndDate extends AlipayObject {
 
-	private static final long serialVersionUID = 5362354944934677333L;
+	private static final long serialVersionUID = 3343341946113974826L;
 
 	/**
 	 * 发票号

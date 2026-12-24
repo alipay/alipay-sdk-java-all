@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AnttechNftAccountOverseaCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1171393824231692888L;
+	private static final long serialVersionUID = 7392196214334726555L;
 
 	/**
 	 * aldaba链上地址

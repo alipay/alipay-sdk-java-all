@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AntMerchantExpandZftSettlementUnbindResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7464596783162512586L;
+	private static final long serialVersionUID = 4852294776436567558L;
 
 	
 

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AnttechNftAccountOverseaCreateResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4673459382757878245L;
+	private static final long serialVersionUID = 2734863445945888665L;
 
 	/** 
 	 * 鲸探海外账户根据租户映射的开放id

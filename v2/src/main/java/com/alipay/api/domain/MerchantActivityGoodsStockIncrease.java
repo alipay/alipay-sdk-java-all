@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class MerchantActivityGoodsStockIncrease extends AlipayObject {
 
-	private static final long serialVersionUID = 5484415948798258345L;
+	private static final long serialVersionUID = 4559924712296586172L;
 
 	/**
 	 * 活动权益增补库存信息

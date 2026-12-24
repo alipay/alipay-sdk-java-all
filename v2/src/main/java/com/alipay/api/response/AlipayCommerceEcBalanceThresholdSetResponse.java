@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceEcBalanceThresholdSetResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8774362935287643425L;
+	private static final long serialVersionUID = 8299724588597627664L;
 
 	
 

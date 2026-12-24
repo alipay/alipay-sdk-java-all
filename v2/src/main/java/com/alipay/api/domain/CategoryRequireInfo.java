@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CategoryRequireInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6265292725973663783L;
+	private static final long serialVersionUID = 2116649553519624874L;
 
 	/**
 	 * 营业执照页面是否必填

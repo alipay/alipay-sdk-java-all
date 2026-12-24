@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayIserviceItaskOutorderForwardFinishModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7737518592381632372L;
+	private static final long serialVersionUID = 8544659732128567919L;
 
 	/**
 	 * 机构正向工单结果回收对象

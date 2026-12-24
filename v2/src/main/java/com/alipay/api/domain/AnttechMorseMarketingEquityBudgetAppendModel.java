@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AnttechMorseMarketingEquityBudgetAppendModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5653686185199392625L;
+	private static final long serialVersionUID = 2689194512878674462L;
 
 	/**
 	 * 追加金额，单位为分，必须大于0

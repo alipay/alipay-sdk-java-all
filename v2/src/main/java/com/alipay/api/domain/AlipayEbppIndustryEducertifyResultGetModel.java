@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 获取学历认证数据
  *
  * @author auto create
- * @since 1.0, 2026-11-26 10:37:02
+ * @since 1.0, 2026-12-23 10:07:59
  */
 public class AlipayEbppIndustryEducertifyResultGetModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2763915298877648686L;
+	private static final long serialVersionUID = 2554644551274941394L;
 
 	/**
 	 * 业务ID,一般为UUID字符串,与获取certify_token时上传的业务ID保持一致。

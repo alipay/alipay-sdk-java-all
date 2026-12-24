@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class PreAmountInfoResult extends AlipayObject {
 
-	private static final long serialVersionUID = 4383919651186388698L;
+	private static final long serialVersionUID = 8125349746122119232L;
 
 	/**
 	 * 前置费用明细列表

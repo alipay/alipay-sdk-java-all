@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BookOrderVO extends AlipayObject {
 
-	private static final long serialVersionUID = 4769589456911172853L;
+	private static final long serialVersionUID = 6485474893725162178L;
 
 	/**
 	 * 下单时间

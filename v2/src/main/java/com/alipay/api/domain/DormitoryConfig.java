@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DormitoryConfig extends AlipayObject {
 
-	private static final long serialVersionUID = 8398979191429994239L;
+	private static final long serialVersionUID = 7163673124887748592L;
 
 	/**
 	 * 允许重复签到开关，不传默认为关闭重复签到

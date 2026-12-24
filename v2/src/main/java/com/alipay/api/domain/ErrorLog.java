@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ErrorLog extends AlipayObject {
 
-	private static final long serialVersionUID = 6692568959772929812L;
+	private static final long serialVersionUID = 4667555176889561136L;
 
 	/**
 	 * 错误发生时间

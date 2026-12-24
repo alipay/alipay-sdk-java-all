@@ -9,11 +9,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 人民币实时退税
  *
  * @author auto create
- * @since 1.0, 2025-11-19 10:43:59
+ * @since 1.0, 2026-12-23 11:16:42
  */
 public class AlipayOverseasTaxSingleTaxdataSendModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2663664257262994653L;
+	private static final long serialVersionUID = 8246327441973425334L;
 
 	/**
 	 * The Alipay user ID confirmed by the user and sent to the tax refund company in advance.
@@ -65,6 +65,12 @@ Example:KR
 	 */
 	@ApiField("doc_id")
 	private String docId;
+
+	/**
+	 * 扩展参数，例如日本机构的二级退税机构id，汇率信息。
+	 */
+	@ApiField("extend_param")
+	private String extendParam;
 
 	/**
 	 * 实际退税金额，数值，最多两位小数，例如人民币，单位为元 Example:308.50
@@ -239,6 +245,13 @@ Example:01
 	}
 	public void setDocId(String docId) {
 		this.docId = docId;
+	}
+
+	public String getExtendParam() {
+		return this.extendParam;
+	}
+	public void setExtendParam(String extendParam) {
+		this.extendParam = extendParam;
 	}
 
 	public String getFinalRefundAmount() {

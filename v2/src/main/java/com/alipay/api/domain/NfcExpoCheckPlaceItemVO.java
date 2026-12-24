@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class NfcExpoCheckPlaceItemVO extends AlipayObject {
 
-	private static final long serialVersionUID = 2294524995267116443L;
+	private static final long serialVersionUID = 4184918522623767994L;
 
 	/**
 	 * 打卡小程序URL

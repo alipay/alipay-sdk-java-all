@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayMobilePublicAccountDeleteResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8147386398249529556L;
+	private static final long serialVersionUID = 2395847461938154433L;
 
 	/** 
 	 * 结果码

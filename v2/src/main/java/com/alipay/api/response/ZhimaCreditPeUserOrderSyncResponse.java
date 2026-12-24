@@ -8,17 +8,23 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: zhima.credit.pe.user.order.sync response.
  * 
  * @author auto create
- * @since 1.0, 2026-12-15 13:55:20
+ * @since 1.0, 2026-12-23 15:12:58
  */
 public class ZhimaCreditPeUserOrderSyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7177113567292875445L;
+	private static final long serialVersionUID = 1223447762679414421L;
 
 	/** 
 	 * 芝麻信用服务业务订单号
 	 */
 	@ApiField("credit_biz_order_id")
 	private String creditBizOrderId;
+
+	/** 
+	 * 扩展字段
+	 */
+	@ApiField("ext_info")
+	private String extInfo;
 
 	/** 
 	 * 信用服务订单状态.
@@ -52,6 +58,13 @@ COMPLETE：订单已守约
 	}
 	public String getCreditBizOrderId( ) {
 		return this.creditBizOrderId;
+	}
+
+	public void setExtInfo(String extInfo) {
+		this.extInfo = extInfo;
+	}
+	public String getExtInfo( ) {
+		return this.extInfo;
 	}
 
 	public void setOrderStatus(String orderStatus) {

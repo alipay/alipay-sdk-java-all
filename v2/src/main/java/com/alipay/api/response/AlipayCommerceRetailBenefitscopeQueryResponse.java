@@ -14,7 +14,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceRetailBenefitscopeQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2445857151423172156L;
+	private static final long serialVersionUID = 3743697769643763192L;
 
 	/** 
 	 * 活动id

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceEcIndustryinvoiceOilconfigQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6192117184115932121L;
+	private static final long serialVersionUID = 7496972921171288128L;
 
 	/**
 	 * 19位完整成品油税收分类编码；不筛选时不传该字段，不要传空字符串。

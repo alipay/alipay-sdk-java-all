@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class XingheLendassistSrcfgestagelendOutordermappingSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4889392221847681935L;
+	private static final long serialVersionUID = 8759375717123795497L;
 
 	/**
 	 * 政企员工团购分期授信初审的申请单号

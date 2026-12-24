@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class HealthServiceItemConsultFactor extends AlipayObject {
 
-	private static final long serialVersionUID = 7126266137349942728L;
+	private static final long serialVersionUID = 6694145469895182758L;
 
 	/**
 	 * 咨询因子Key

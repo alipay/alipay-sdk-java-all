@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class TemplateEvoucherDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 5162885476131452771L;
+	private static final long serialVersionUID = 7688897279822369656L;
 
 	/**
 	 * 卡券特性，不同类型pass对应的特定属性

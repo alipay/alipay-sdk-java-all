@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayPayAppBainaPrizeQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4372932318383725861L;
+	private static final long serialVersionUID = 7254315928759227949L;
 
 	/** 
 	 * 用户兑奖资格数量

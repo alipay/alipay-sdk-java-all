@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class InteligentDelayInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 2191976595411556777L;
+	private static final long serialVersionUID = 5526162899684285751L;
 
 	/**
 	 * 延迟类型，目前支持以下类型

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class TimeCardInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 5512167599952366762L;
+	private static final long serialVersionUID = 4231672117425344584L;
 
 	/**
 	 * 卡实例ID

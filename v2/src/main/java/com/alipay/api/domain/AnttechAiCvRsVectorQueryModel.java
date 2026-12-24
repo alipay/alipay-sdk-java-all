@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AnttechAiCvRsVectorQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5125192114882824721L;
+	private static final long serialVersionUID = 7667158229871875196L;
 
 	/**
 	 * 项目id

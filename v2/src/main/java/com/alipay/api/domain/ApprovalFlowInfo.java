@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class ApprovalFlowInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 2257528256295518228L;
+	private static final long serialVersionUID = 2114725251756845435L;
 
 	/**
 	 * 审批结果

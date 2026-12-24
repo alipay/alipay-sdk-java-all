@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class ThirdPartyRefundExceptionOrderList extends AlipayObject {
 
-	private static final long serialVersionUID = 3748475485491839294L;
+	private static final long serialVersionUID = 4199536696438395283L;
 
 	/**
 	 * null

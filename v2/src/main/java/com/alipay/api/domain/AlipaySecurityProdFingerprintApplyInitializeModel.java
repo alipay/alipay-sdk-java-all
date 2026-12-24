@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipaySecurityProdFingerprintApplyInitializeModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5547842529541424875L;
+	private static final long serialVersionUID = 5458231425867222684L;
 
 	/**
 	 * IFAA标准中的校验类型，目前1为指纹

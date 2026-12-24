@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ScenicExtInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7385884576977218688L;
+	private static final long serialVersionUID = 1216293964435984672L;
 
 	/**
 	 * key的值

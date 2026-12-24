@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayEcapiprodDrawndnContractGetResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8277324144677171444L;
+	private static final long serialVersionUID = 6156463542588586111L;
 
 	/** 
 	 * 合同的内容文本	String	合同的内容文本，为HTML格式

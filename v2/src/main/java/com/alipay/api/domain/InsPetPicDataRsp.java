@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class InsPetPicDataRsp extends AlipayObject {
 
-	private static final long serialVersionUID = 4616642521558377335L;
+	private static final long serialVersionUID = 2398675253386926249L;
 
 	/**
 	 * 核验通过的文件url

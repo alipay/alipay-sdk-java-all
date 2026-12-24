@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCloudTraasRiskgoBaddebtQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4717229982553126765L;
+	private static final long serialVersionUID = 1543174692412481229L;
 
 	/**
 	 * 可填入活动id唯一值，或其他活动信息

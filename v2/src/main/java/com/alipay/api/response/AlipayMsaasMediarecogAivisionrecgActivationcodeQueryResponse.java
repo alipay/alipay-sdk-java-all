@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayMsaasMediarecogAivisionrecgActivationcodeQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5678996672293651177L;
+	private static final long serialVersionUID = 6521664889217737887L;
 
 	/** 
 	 * 全量激活码 JSON 文件的 AFTS 公网 https 链接

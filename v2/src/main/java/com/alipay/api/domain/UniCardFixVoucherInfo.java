@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class UniCardFixVoucherInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6555998233856481229L;
+	private static final long serialVersionUID = 6637467271435422244L;
 
 	/**
 	 * 券活动id

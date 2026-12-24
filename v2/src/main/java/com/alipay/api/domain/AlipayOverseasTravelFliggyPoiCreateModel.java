@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOverseasTravelFliggyPoiCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4182619584799446859L;
+	private static final long serialVersionUID = 6521272453852642989L;
 
 	/**
 	 * 同步数据版本

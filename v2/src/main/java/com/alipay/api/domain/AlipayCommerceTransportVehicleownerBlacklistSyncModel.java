@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceTransportVehicleownerBlacklistSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8173557549643263226L;
+	private static final long serialVersionUID = 5473669971148564633L;
 
 	/**
 	 * 支付宝生成的签约协议编号

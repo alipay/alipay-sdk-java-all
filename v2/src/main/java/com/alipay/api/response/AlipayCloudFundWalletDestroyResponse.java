@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCloudFundWalletDestroyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6272264835612199684L;
+	private static final long serialVersionUID = 5495887276381472789L;
 
 	/** 
 	 * 单位元，实际退款金额

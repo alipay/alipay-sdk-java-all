@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class FxiaokeCreateCustomerResponse extends AlipayObject {
 
-	private static final long serialVersionUID = 8442826431432958963L;
+	private static final long serialVersionUID = 5555182161423245747L;
 
 	/**
 	 * 客户bid

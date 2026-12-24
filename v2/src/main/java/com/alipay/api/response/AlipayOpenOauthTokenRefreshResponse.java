@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenOauthTokenRefreshResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4888296271814718252L;
+	private static final long serialVersionUID = 7827634917479661584L;
 
 	/** 
 	 * 访问令牌。通过该令牌调用需要授权类接口

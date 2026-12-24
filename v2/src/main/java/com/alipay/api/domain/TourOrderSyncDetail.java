@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class TourOrderSyncDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 8371759945949628978L;
+	private static final long serialVersionUID = 2549877134124445587L;
 
 	/**
 	 * 可核销总数。凭证可核销数量总和

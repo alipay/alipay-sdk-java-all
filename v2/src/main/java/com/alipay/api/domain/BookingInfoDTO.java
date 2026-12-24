@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BookingInfoDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 3558435487659253882L;
+	private static final long serialVersionUID = 2652841415558526237L;
 
 	/**
 	 * 预约入住时间

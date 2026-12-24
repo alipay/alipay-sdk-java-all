@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class OriDestOdItem extends AlipayObject {
 
-	private static final long serialVersionUID = 6374387681746916364L;
+	private static final long serialVersionUID = 6765559931568156613L;
 
 	/**
 	 * 目的geohash

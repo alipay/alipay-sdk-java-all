@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class IntelligentPromoEffect extends AlipayObject {
 
-	private static final long serialVersionUID = 7759227642435485143L;
+	private static final long serialVersionUID = 4192642826483529872L;
 
 	/**
 	 * 平均客单价提升比例

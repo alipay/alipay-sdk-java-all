@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayDataBillTransferaccountbookQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 2237454448655175222L;
+	private static final long serialVersionUID = 4526877694566513282L;
 
 	/**
 	 * 协议号

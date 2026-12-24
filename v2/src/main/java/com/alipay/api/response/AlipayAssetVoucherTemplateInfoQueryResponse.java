@@ -16,7 +16,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayAssetVoucherTemplateInfoQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2431757725729168471L;
+	private static final long serialVersionUID = 7416965749579865518L;
 
 	/** 
 	 * 券模版资产编码

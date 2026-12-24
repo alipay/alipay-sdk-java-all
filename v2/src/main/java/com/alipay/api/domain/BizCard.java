@@ -9,11 +9,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * null
  *
  * @author auto create
- * @since 1.0, 2026-08-19 15:02:52
+ * @since 1.0, 2026-12-24 15:33:27
  */
 public class BizCard extends AlipayObject {
 
-	private static final long serialVersionUID = 4746916348789316137L;
+	private static final long serialVersionUID = 3425199391743568928L;
 
 	/**
 	 * 卡生效日期

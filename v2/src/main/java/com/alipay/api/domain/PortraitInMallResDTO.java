@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PortraitInMallResDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 4146699948983465416L;
+	private static final long serialVersionUID = 7732536182915861151L;
 
 	/**
 	 * 居住人口

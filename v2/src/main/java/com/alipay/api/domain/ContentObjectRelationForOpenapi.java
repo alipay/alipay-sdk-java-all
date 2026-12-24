@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ContentObjectRelationForOpenapi extends AlipayObject {
 
-	private static final long serialVersionUID = 8339589478179533837L;
+	private static final long serialVersionUID = 3492387697246669436L;
 
 	/**
 	 * 对象id,如关联店铺则是shopId

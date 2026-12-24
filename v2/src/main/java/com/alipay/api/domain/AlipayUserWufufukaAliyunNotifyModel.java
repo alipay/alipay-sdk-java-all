@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayUserWufufukaAliyunNotifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7288394237751917323L;
+	private static final long serialVersionUID = 2288111239153664851L;
 
 	/**
 	 * 阿里云配置的活动id,支付宝基于此id进行库存修改

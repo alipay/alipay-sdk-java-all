@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceWithholdrepayorderPaySignResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5138557621178742626L;
+	private static final long serialVersionUID = 8422234395915733371L;
 
 	/** 
 	 * 获取签名后的业务数据

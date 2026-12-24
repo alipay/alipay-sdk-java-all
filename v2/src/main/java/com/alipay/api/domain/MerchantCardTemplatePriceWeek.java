@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class MerchantCardTemplatePriceWeek extends AlipayObject {
 
-	private static final long serialVersionUID = 1428588971822728818L;
+	private static final long serialVersionUID = 3623948484468319125L;
 
 	/**
 	 * 适用的星期列表，1至7分别表示周一至周日。

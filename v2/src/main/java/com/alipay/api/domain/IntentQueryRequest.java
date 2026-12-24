@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class IntentQueryRequest extends AlipayObject {
 
-	private static final long serialVersionUID = 3521111192314833826L;
+	private static final long serialVersionUID = 1522838334341365674L;
 
 	/**
 	 * 用户的请求来自的操作动作来源

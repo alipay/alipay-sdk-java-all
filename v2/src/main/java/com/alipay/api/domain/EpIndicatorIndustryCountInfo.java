@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class EpIndicatorIndustryCountInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 3433958277731251359L;
+	private static final long serialVersionUID = 1335255158957479283L;
 
 	/**
 	 * 数量

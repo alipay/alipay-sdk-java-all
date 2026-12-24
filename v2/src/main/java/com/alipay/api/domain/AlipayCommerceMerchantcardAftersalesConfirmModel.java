@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceMerchantcardAftersalesConfirmModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8385223844927743338L;
+	private static final long serialVersionUID = 8244712692153613486L;
 
 	/**
 	 * 售后单id

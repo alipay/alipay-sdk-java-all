@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayFinanceQuotationQuotetradeopenSymbolattachBatchqueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5543126553548175391L;
+	private static final long serialVersionUID = 6434795947924851145L;
 
 	/**
 	 * null

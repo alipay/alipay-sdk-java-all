@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ResumeAttribute extends AlipayObject {
 
-	private static final long serialVersionUID = 1842333315457975594L;
+	private static final long serialVersionUID = 6759485446144481294L;
 
 	/**
 	 * 数据key

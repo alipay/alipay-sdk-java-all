@@ -10,11 +10,11 @@ import com.alipay.api.internal.mapping.ApiListField;
  * 标签命中查询
  *
  * @author auto create
- * @since 1.0, 2026-12-22 16:23:06
+ * @since 1.0, 2026-12-24 15:33:54
  */
 public class AlipayCommerceTransportPaymentLabelQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1484539428846464654L;
+	private static final long serialVersionUID = 6239613343844535821L;
 
 	/**
 	 * 标签类型枚举(单查)，与 label_types 均为可选，只传label_type时返回单个结果，两者都传时以 label_type 为准走单查，两者都不传默认查有权限的所有标签

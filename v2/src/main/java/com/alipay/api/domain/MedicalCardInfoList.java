@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MedicalCardInfoList extends AlipayObject {
 
-	private static final long serialVersionUID = 5865182694541236956L;
+	private static final long serialVersionUID = 4892356493931882913L;
 
 	/**
 	 * 亲属医保电子凭证卡Id（即ec_auth_code）

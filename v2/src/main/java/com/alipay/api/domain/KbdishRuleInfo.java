@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class KbdishRuleInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7246189246724638263L;
+	private static final long serialVersionUID = 8245262989395821351L;
 
 	/**
 	 * 规则的类型，枚举值如下：

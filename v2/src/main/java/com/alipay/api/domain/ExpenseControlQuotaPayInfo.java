@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ExpenseControlQuotaPayInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7362973678966845749L;
+	private static final long serialVersionUID = 8613896174463218699L;
 
 	/**
 	 * 金额（分）

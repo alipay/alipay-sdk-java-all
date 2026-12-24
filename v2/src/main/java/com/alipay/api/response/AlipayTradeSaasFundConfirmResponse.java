@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayTradeSaasFundConfirmResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1878117384373532724L;
+	private static final long serialVersionUID = 1452622832544691469L;
 
 	/** 
 	 * Fundds已受理的超额部分自动退款金额，单位为元；等额认款时为0.00。

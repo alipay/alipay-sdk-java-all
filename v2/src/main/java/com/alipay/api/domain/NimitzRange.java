@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class NimitzRange extends AlipayObject {
 
-	private static final long serialVersionUID = 3797389544164414415L;
+	private static final long serialVersionUID = 7314975812592347544L;
 
 	/**
 	 * 范围的最大值

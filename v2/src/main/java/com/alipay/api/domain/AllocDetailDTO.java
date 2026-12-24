@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AllocDetailDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 5867197636455328854L;
+	private static final long serialVersionUID = 8865617759185869516L;
 
 	/**
 	 * 合花群ID（与当前请求参数中传入值保持一致）

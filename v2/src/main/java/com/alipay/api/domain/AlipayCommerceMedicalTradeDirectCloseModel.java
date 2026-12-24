@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceMedicalTradeDirectCloseModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8369683547746221469L;
+	private static final long serialVersionUID = 6549959429585646381L;
 
 	/**
 	 * 创单接口传入的外部订单号，trade_no和out_trade_no至少有一个要非空，优先会取trade_no

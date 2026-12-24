@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayInsDataWeatherSyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8599874892938639362L;
+	private static final long serialVersionUID = 6336826639269644748L;
 
 	
 

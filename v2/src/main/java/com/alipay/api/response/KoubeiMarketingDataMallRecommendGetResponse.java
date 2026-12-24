@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class KoubeiMarketingDataMallRecommendGetResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 6211598815387927343L;
+	private static final long serialVersionUID = 5783642621569148126L;
 
 	/** 
 	 * 是否还有更多数据：true-是，false-否

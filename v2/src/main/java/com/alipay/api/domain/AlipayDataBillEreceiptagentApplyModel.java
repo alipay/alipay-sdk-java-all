@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayDataBillEreceiptagentApplyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8489373197827994233L;
+	private static final long serialVersionUID = 3463753363918615792L;
 
 	/**
 	 * ISV与商户签约授权协议号

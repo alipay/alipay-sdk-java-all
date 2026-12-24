@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DatadigitalFincloudGeneralsaasBankcardCheckModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3492525587363314423L;
+	private static final long serialVersionUID = 8114931466943323427L;
 
 	/**
 	 * 需核验的银行卡号

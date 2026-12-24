@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SyncInvoiceLineOpenApiOrder extends AlipayObject {
 
-	private static final long serialVersionUID = 5275379471851165316L;
+	private static final long serialVersionUID = 5644223949345952159L;
 
 	/**
 	 * 含税金额

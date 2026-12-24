@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayPcreditHuabeiAppleVoucherQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3748783547321783877L;
+	private static final long serialVersionUID = 7748332428779196126L;
 
 	/**
 	 * 不同活动传不同活动id，本系统根据活动id过滤苹果活动券

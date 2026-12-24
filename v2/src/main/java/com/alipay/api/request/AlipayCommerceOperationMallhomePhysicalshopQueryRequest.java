@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.commerce.operation.mallhome.physicalshop.query request
  * 
  * @author auto create
- * @since 1.0, 2026-07-27 14:00:37
+ * @since 1.0, 2026-12-24 10:33:49
  */
 public class AlipayCommerceOperationMallhomePhysicalshopQueryRequest implements AlipayRequest<AlipayCommerceOperationMallhomePhysicalshopQueryResponse> {
 

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class InvoiceRefinedOilGasStationInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 8185628633383588832L;
+	private static final long serialVersionUID = 6881452253943897379L;
 
 	/**
 	 * 加油枪号

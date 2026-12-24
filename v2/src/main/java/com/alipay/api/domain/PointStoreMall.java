@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PointStoreMall extends AlipayObject {
 
-	private static final long serialVersionUID = 4775843394157653966L;
+	private static final long serialVersionUID = 2576897778696572657L;
 
 	/**
 	 * PENDING待确认、APPROVED已确认、REJECTED已驳回。

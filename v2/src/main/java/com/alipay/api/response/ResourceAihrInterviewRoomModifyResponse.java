@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class ResourceAihrInterviewRoomModifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4348274226185781472L;
+	private static final long serialVersionUID = 5446464286245549312L;
 
 	/** 
 	 * 面试间ID

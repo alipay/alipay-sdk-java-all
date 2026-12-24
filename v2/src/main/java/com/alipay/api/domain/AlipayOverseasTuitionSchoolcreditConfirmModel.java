@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOverseasTuitionSchoolcreditConfirmModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5358182452321254525L;
+	private static final long serialVersionUID = 7263382162491544357L;
 
 	/**
 	 * 支付内部交易流水号

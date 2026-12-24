@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayIserviceCognitiveOcrTablesQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4514542648126653277L;
+	private static final long serialVersionUID = 5249934473588693826L;
 
 	/** 
 	 * true：识别成功

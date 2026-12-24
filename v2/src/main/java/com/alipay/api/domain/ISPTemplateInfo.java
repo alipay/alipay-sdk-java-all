@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ISPTemplateInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 5465153118917451574L;
+	private static final long serialVersionUID = 3194259895383387143L;
 
 	/**
 	 * 模版有效期结束时间戳

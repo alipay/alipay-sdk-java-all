@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DeliveryCrowdRule extends AlipayObject {
 
-	private static final long serialVersionUID = 1263122455357349667L;
+	private static final long serialVersionUID = 1688468914945889969L;
 
 	/**
 	 * 指定人群ID

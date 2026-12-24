@@ -14,7 +14,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AntfortuneStockPortfolioCheckResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4162479677233653514L;
+	private static final long serialVersionUID = 2666415445826269676L;
 
 	/** 
 	 * 在自选列表的标的

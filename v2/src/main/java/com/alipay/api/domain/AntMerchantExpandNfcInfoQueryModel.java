@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AntMerchantExpandNfcInfoQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4573764728538941836L;
+	private static final long serialVersionUID = 4373435492267672719L;
 
 	/**
 	 * NFC链接URL列表

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayBossFncAntbudgetCancelResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1131227377628818659L;
+	private static final long serialVersionUID = 4177644489557785661L;
 
 	/** 
 	 * 描述具体的错误信息，方便排查问题

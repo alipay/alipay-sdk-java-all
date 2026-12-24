@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOpenSpNordermaterialsapplyMaterialsrecordBindModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3743723497244694593L;
+	private static final long serialVersionUID = 3469383488776251694L;
 
 	/**
 	 * 区县

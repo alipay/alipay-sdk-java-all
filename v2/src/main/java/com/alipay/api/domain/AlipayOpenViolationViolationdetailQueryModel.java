@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOpenViolationViolationdetailQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4283253439171849888L;
+	private static final long serialVersionUID = 3861915233722225877L;
 
 	/**
 	 * 支付宝侧生成的违规记录唯一标识

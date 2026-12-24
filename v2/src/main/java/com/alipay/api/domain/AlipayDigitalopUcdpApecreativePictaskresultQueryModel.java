@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayDigitalopUcdpApecreativePictaskresultQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1737712722246419862L;
+	private static final long serialVersionUID = 5213861325975997339L;
 
 	/**
 	 * ape创意组id

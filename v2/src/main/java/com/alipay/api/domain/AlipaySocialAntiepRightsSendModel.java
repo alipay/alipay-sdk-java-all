@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipaySocialAntiepRightsSendModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4722128141516317363L;
+	private static final long serialVersionUID = 6777925167988312479L;
 
 	/**
 	 * 发放权益时间

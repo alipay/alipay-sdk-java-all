@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayMarketingVoucherTransferdetailQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2714647395162423769L;
+	private static final long serialVersionUID = 6739544454435838945L;
 
 	/** 
 	 * 券交易明细

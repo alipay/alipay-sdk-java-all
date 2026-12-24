@@ -7,11 +7,11 @@ import com.alipay.api.internal.mapping.ApiField;
  * 智能体支付接口
  *
  * @author auto create
- * @since 1.0, 2026-09-03 14:21:19
+ * @since 1.0, 2026-12-24 16:32:20
  */
 public class AlipayTradeAgentPayModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4548991826998973874L;
+	private static final long serialVersionUID = 5799477696252825246L;
 
 	/**
 	 * 联系对应BD进行KYA申请后下发的智能体id
@@ -36,6 +36,12 @@ public class AlipayTradeAgentPayModel extends AlipayObject {
 	 */
 	@ApiField("cashier_scene")
 	private String cashierScene;
+
+	/**
+	 * 回传参数，异步通知原样传回
+	 */
+	@ApiField("passback_params")
+	private String passbackParams;
 
 	/**
 	 * 预下单ID，通过请求alipay.trade.order.prepay接口获取预下单ID
@@ -82,6 +88,13 @@ public class AlipayTradeAgentPayModel extends AlipayObject {
 	}
 	public void setCashierScene(String cashierScene) {
 		this.cashierScene = cashierScene;
+	}
+
+	public String getPassbackParams() {
+		return this.passbackParams;
+	}
+	public void setPassbackParams(String passbackParams) {
+		this.passbackParams = passbackParams;
 	}
 
 	public String getPrepayId() {

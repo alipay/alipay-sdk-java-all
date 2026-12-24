@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class UserIncomeQueryResponse extends AlipayObject {
 
-	private static final long serialVersionUID = 5523135884961367832L;
+	private static final long serialVersionUID = 2643612722283564567L;
 
 	/**
 	 * 收入金额

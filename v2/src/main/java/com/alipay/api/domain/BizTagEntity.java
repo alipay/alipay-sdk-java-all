@@ -12,7 +12,7 @@ extParams	Map<String,String>	扩展参数
  */
 public class BizTagEntity extends AlipayObject {
 
-	private static final long serialVersionUID = 6824847492984484855L;
+	private static final long serialVersionUID = 2634417947785139135L;
 
 	/**
 	 * 标签扩展参数

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class UnitedVoucherDigest extends AlipayObject {
 
-	private static final long serialVersionUID = 7187351714642167315L;
+	private static final long serialVersionUID = 7529118729387949656L;
 
 	/**
 	 * 是否剩余预算

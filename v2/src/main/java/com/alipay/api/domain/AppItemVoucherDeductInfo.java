@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AppItemVoucherDeductInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6679493832997548683L;
+	private static final long serialVersionUID = 8426771382237215938L;
 
 	/**
 	 * 满减券 当promoType=FIX_AMOUNT时不能为空

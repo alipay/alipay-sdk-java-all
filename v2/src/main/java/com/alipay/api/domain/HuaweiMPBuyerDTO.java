@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class HuaweiMPBuyerDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 5715579812321377562L;
+	private static final long serialVersionUID = 5316293769598267253L;
 
 	/**
 	 * 客户ID

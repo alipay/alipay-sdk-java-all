@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RecyclingInvoiceBizTransfer extends AlipayObject {
 
-	private static final long serialVersionUID = 5348194677331149876L;
+	private static final long serialVersionUID = 6422998731565187394L;
 
 	/**
 	 * 支付宝侧的支付流水号，转账成功后返回

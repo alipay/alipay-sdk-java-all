@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MstDataSyncServiceEntity extends AlipayObject {
 
-	private static final long serialVersionUID = 8467214112211782548L;
+	private static final long serialVersionUID = 2767399844368161161L;
 
 	/**
 	 * 业务数据唯一id

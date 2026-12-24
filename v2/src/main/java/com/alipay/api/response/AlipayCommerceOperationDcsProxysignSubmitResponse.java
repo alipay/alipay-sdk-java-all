@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceOperationDcsProxysignSubmitResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4615632546319391965L;
+	private static final long serialVersionUID = 7292263371961342337L;
 
 	
 

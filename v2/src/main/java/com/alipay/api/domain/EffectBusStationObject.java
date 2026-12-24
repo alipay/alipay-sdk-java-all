@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class EffectBusStationObject extends AlipayObject {
 
-	private static final long serialVersionUID = 3265681695972862957L;
+	private static final long serialVersionUID = 7388733452614327347L;
 
 	/**
 	 * 影响类型: 吸引量(rise)或流失量(fail)

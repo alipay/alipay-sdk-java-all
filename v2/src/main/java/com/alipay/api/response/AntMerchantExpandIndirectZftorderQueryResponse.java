@@ -11,11 +11,11 @@ import com.alipay.api.AlipayResponse;
  * ALIPAY API: ant.merchant.expand.indirect.zftorder.query response.
  * 
  * @author auto create
- * @since 1.0, 2025-09-11 14:42:39
+ * @since 1.0, 2026-12-24 16:19:25
  */
 public class AntMerchantExpandIndirectZftorderQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4289854211246142861L;
+	private static final long serialVersionUID = 8864218647528989446L;
 
 	/** 
 	 * 直付通二级商户进件申请单信息

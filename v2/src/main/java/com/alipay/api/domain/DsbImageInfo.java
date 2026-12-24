@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DsbImageInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7828119467864216583L;
+	private static final long serialVersionUID = 6139164656853343423L;
 
 	/**
 	 * 定损图片的afts id

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AntMerchantExpandZftSettlementUnbindModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7877757175219793655L;
+	private static final long serialVersionUID = 1149443624123477694L;
 
 	/**
 	 * 结算支付宝账号（与进件生成的卡编号二选其一）

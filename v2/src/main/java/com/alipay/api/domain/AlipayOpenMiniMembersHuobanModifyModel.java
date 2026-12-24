@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOpenMiniMembersHuobanModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6723553124131369471L;
+	private static final long serialVersionUID = 3446376471415133213L;
 
 	/**
 	 * 域账号

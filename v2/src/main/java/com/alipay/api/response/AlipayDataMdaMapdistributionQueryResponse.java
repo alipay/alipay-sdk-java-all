@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayDataMdaMapdistributionQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5638289774891765518L;
+	private static final long serialVersionUID = 7898788349914138345L;
 
 	/** 
 	 * 中国34个省293个地级市用户数

@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class GuaranteeService extends AlipayObject {
 
-	private static final long serialVersionUID = 8512543447812953158L;
+	private static final long serialVersionUID = 7758745169146269335L;
 
 	/**
 	 * 垫付保障

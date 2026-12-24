@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCloudCloudpromoAichatFileDeleteResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7455834835959991342L;
+	private static final long serialVersionUID = 2229829878987765445L;
 
 	
 

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class DTAgentChatContent extends AlipayObject {
 
-	private static final long serialVersionUID = 5172417267672235559L;
+	private static final long serialVersionUID = 8824797826293456294L;
 
 	/**
 	 * 具体会话内容

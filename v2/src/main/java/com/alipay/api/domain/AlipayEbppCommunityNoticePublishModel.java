@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEbppCommunityNoticePublishModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6287865853227921198L;
+	private static final long serialVersionUID = 2195915792675953127L;
 
 	/**
 	 * 产品类型： OWNER_CARD 电子业主卡

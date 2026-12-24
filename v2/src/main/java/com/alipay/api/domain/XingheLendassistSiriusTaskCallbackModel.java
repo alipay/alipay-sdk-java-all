@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class XingheLendassistSiriusTaskCallbackModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3215745974149598765L;
+	private static final long serialVersionUID = 4677313187595867873L;
 
 	/**
 	 * 申请单号

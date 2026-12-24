@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ClassRateInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 6298379429431331837L;
+	private static final long serialVersionUID = 2518284537145125775L;
 
 	/**
 	 * 汇率等级有两种

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayBusinessOrderScenicTrafficSyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2558544237769411555L;
+	private static final long serialVersionUID = 7552646259858572575L;
 
 	/** 
 	 * 行业侧入住单唯一标识。

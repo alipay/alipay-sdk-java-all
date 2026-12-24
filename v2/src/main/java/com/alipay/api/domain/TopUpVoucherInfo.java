@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class TopUpVoucherInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 5835829695671679222L;
+	private static final long serialVersionUID = 4887398687483943142L;
 
 	/**
 	 * 当前可用面额（元，去尾零）

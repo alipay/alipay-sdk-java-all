@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CateringDeliveryInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 4519493796586643587L;
+	private static final long serialVersionUID = 7181993893751152844L;
 
 	/**
 	 * 骑手位置，单位是米。

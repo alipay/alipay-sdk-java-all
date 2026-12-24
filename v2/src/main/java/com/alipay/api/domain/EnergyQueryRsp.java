@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class EnergyQueryRsp extends AlipayObject {
 
-	private static final long serialVersionUID = 3684431799229126752L;
+	private static final long serialVersionUID = 3649235934756942224L;
 
 	/**
 	 * 失败描述信息

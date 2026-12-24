@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class EcomStoreResult extends AlipayObject {
 
-	private static final long serialVersionUID = 6385833583766725169L;
+	private static final long serialVersionUID = 7359474749361114448L;
 
 	/**
 	 * 近12个月所有店铺销售额总和（万元）

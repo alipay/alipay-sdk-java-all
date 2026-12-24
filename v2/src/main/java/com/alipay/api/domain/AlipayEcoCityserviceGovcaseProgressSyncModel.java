@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEcoCityserviceGovcaseProgressSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5754449425673897668L;
+	private static final long serialVersionUID = 3251685237237934613L;
 
 	/**
 	 * 光华平台服务上架服务编号；不传取机构配置

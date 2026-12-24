@@ -12,7 +12,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.overseas.tax.single.taxdata.send request
  * 
  * @author auto create
- * @since 1.0, 2026-12-22 15:58:10
+ * @since 1.0, 2026-12-23 11:18:04
  */
 public class AlipayOverseasTaxSingleTaxdataSendRequest implements AlipayRequest<AlipayOverseasTaxSingleTaxdataSendResponse> {
 

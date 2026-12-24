@@ -11,7 +11,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.commerce.transport.telephone.reassign.query request
  * 
  * @author auto create
- * @since 1.0, 2026-08-26 11:02:51
+ * @since 1.0, 2026-12-24 15:21:08
  */
 public class AlipayCommerceTransportTelephoneReassignQueryRequest implements AlipayRequest<AlipayCommerceTransportTelephoneReassignQueryResponse> {
 

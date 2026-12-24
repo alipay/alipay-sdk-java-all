@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class OrderTax extends AlipayObject {
 
-	private static final long serialVersionUID = 1153123713361937883L;
+	private static final long serialVersionUID = 4749771337828844841L;
 
 	/**
 	 * 税额（元，两位小数）

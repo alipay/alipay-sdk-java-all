@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceAcommunicationMobileTagSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1154361932515653482L;
+	private static final long serialVersionUID = 7238545157177352559L;
 
 	/**
 	 * 是否绑定了AI

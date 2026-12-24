@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceEducateTuitioncodeMonitorCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6473636154521995316L;
+	private static final long serialVersionUID = 2524887163372614726L;
 
 	/**
 	 * 银行类型(浙江网商：ZJWS)

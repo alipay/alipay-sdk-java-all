@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MerchantBaseEnterOpenModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8369629428497475769L;
+	private static final long serialVersionUID = 2464224337466626143L;
 
 	/**
 	 * 登陆账号

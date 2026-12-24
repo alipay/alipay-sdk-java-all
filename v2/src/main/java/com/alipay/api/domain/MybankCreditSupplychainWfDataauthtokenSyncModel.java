@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class MybankCreditSupplychainWfDataauthtokenSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1466813329755488169L;
+	private static final long serialVersionUID = 1455488721343377189L;
 
 	/**
 	 * 发送时间

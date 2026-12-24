@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PoiRecord extends AlipayObject {
 
-	private static final long serialVersionUID = 4757968685148992326L;
+	private static final long serialVersionUID = 7276399136172958559L;
 
 	/**
 	 * 图片

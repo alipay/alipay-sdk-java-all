@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceTransportEtcApplyorderConsultResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3497431695767144213L;
+	private static final long serialVersionUID = 8839936259984225876L;
 
 	/** 
 	 * 用户有未完成的行程，不能注销，结合consult_result判断

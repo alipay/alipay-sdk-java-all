@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayDataDataserviceYuebaoassetDetailSendResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2817263136557588239L;
+	private static final long serialVersionUID = 3579954938871533676L;
 
 	/** 
 	 * yeb_asset_data_num:本次录入数据条数。

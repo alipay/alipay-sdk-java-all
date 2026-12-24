@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayCommerceTransportIntelligentizeChargescheduleCreateModel extends AlipayObject {
 
-	private static final long serialVersionUID = 6338349727935336155L;
+	private static final long serialVersionUID = 5863433159132937286L;
 
 	/**
 	 * 充电规划模式

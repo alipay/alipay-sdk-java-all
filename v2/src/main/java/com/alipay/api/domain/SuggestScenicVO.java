@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SuggestScenicVO extends AlipayObject {
 
-	private static final long serialVersionUID = 5742439169291574735L;
+	private static final long serialVersionUID = 4841366383638735251L;
 
 	/**
 	 * 观景图

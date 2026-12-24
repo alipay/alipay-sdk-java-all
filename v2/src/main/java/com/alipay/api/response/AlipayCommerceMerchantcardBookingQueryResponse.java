@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceMerchantcardBookingQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2241615213579873879L;
+	private static final long serialVersionUID = 1842323661723675481L;
 
 	/** 
 	 * null

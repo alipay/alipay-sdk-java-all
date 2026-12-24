@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class TaskRightsRuleDynamicAwardConfigDto extends AlipayObject {
 
-	private static final long serialVersionUID = 2529329421935824246L;
+	private static final long serialVersionUID = 1365524143171857723L;
 
 	/**
 	 * 动态配置列表

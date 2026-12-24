@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayOpenPublicGroupCrowdQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 3432915526764284846L;
+	private static final long serialVersionUID = 6361626491653744638L;
 
 	/** 
 	 * 分组圈出的人群数量

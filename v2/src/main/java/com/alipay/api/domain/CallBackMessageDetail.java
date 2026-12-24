@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CallBackMessageDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 8473547738337615451L;
+	private static final long serialVersionUID = 3793525446723155868L;
 
 	/**
 	 * 用户开始接听时间，是一个时间点

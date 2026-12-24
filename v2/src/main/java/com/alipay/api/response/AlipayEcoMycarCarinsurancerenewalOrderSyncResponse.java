@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayEcoMycarCarinsurancerenewalOrderSyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8316498586357867851L;
+	private static final long serialVersionUID = 8239917558864185632L;
 
 	/** 
 	 * 车生活订单号，在首次同步订单时生成并返回

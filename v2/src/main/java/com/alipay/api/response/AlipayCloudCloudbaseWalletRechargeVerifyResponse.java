@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCloudCloudbaseWalletRechargeVerifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4544833385833838287L;
+	private static final long serialVersionUID = 2412771262281627232L;
 
 	/** 
 	 * 欠费冲正后核销操作返回

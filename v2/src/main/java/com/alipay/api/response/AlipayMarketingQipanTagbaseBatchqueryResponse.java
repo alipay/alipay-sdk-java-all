@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayMarketingQipanTagbaseBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 7195277555462276323L;
+	private static final long serialVersionUID = 7687545938123583641L;
 
 	/** 
 	 * 返回全部可用的圈选标签基本信息。

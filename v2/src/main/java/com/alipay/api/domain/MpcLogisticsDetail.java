@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MpcLogisticsDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 1639317979734916367L;
+	private static final long serialVersionUID = 2536472263918461131L;
 
 	/**
 	 * 物流发生时间

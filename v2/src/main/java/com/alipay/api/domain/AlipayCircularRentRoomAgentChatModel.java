@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayCircularRentRoomAgentChatModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5118985527182293214L;
+	private static final long serialVersionUID = 4347452682162577134L;
 
 	/**
 	 * null

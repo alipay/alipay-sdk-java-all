@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BooKAttributesDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 4458793794182558444L;
+	private static final long serialVersionUID = 6356997755882195564L;
 
 	/**
 	 * 投放渠道

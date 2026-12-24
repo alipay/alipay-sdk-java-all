@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CreditRatePartialAuth extends AlipayObject {
 
-	private static final long serialVersionUID = 2219729966282645363L;
+	private static final long serialVersionUID = 6262784512248899919L;
 
 	/**
 	 * 信用等级范围最大值，范围是1-12，是闭区间

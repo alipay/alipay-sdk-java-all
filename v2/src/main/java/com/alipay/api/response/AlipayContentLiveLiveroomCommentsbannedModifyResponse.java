@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayContentLiveLiveroomCommentsbannedModifyResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 8654223644536464743L;
+	private static final long serialVersionUID = 1173488379773823119L;
 
 	/** 
 	 * 日志链路ID

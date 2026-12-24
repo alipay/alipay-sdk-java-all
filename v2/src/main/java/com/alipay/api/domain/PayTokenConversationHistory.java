@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PayTokenConversationHistory extends AlipayObject {
 
-	private static final long serialVersionUID = 3357846775153262188L;
+	private static final long serialVersionUID = 2437849838161972416L;
 
 	/**
 	 * 对话内容

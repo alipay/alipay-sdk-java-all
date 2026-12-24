@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayDataDataserviceNgfeTagSetResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1215141432116626386L;
+	private static final long serialVersionUID = 2713718252524397121L;
 
 	
 

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SaasChannelOrderRefundInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7374123419776913155L;
+	private static final long serialVersionUID = 2894791824822898992L;
 
 	/**
 	 * 供应方生成的退款单号。同一笔退款重试时返回原单号。

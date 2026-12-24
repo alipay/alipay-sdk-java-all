@@ -15,7 +15,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayEbppIndustryTripartitevoiceListQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1222636122196617167L;
+	private static final long serialVersionUID = 2852726165726259772L;
 
 	/** 
 	 * 总条数

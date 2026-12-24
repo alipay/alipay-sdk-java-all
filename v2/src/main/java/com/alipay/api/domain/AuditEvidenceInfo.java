@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AuditEvidenceInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7893792588187629492L;
+	private static final long serialVersionUID = 2164365396188262563L;
 
 	/**
 	 * 文件类型。包括.jpg .png .jpeg .pdf等

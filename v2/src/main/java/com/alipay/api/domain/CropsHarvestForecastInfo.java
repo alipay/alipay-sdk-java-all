@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class CropsHarvestForecastInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7118968418844659561L;
+	private static final long serialVersionUID = 6753232696743915914L;
 
 	/**
 	 * 数据生产日期，YYYYMMDD

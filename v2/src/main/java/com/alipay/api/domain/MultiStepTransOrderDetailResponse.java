@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MultiStepTransOrderDetailResponse extends AlipayObject {
 
-	private static final long serialVersionUID = 8252254925925297488L;
+	private static final long serialVersionUID = 8633662118333452255L;
 
 	/**
 	 * 转账额度 单位：元

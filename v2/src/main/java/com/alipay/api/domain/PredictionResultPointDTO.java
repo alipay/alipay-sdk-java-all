@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class PredictionResultPointDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 2362139671513761219L;
+	private static final long serialVersionUID = 1826778173217888181L;
 
 	/**
 	 * 预测时间，格式yyyy-MM-dd HH:mm

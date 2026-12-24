@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayDataDataserviceAdDataQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 7831955454565373395L;
+	private static final long serialVersionUID = 3471657568697561749L;
 
 	/**
 	 * 汇总数据广告层级类型。枚举值如下：

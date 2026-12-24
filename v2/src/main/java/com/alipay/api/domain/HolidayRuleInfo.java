@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class HolidayRuleInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 1142519377397681716L;
+	private static final long serialVersionUID = 2857948484188733742L;
 
 	/**
 	 * 时间段

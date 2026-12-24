@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class HbMerchantInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 8338919944376594929L;
+	private static final long serialVersionUID = 3482596735877373423L;
 
 	/**
 	 * 描述收单模式，目前取值有 直联/间联/境外

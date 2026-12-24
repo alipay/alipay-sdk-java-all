@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class PointRankingInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 5326777465623949227L;
+	private static final long serialVersionUID = 5513187859915311197L;
 
 	/**
 	 * 当前排名

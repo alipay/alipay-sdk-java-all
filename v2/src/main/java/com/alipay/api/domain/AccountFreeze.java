@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AccountFreeze extends AlipayObject {
 
-	private static final long serialVersionUID = 5898931253424146281L;
+	private static final long serialVersionUID = 5772129495364978125L;
 
 	/**
 	 * 冻结金额

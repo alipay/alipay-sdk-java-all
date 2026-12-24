@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SubsidyMoney extends AlipayObject {
 
-	private static final long serialVersionUID = 8293753621696258366L;
+	private static final long serialVersionUID = 1679577887488678422L;
 
 	/**
 	 * 金额，单位分

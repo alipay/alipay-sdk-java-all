@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class HealthCard extends AlipayObject {
 
-	private static final long serialVersionUID = 3799246243696276862L;
+	private static final long serialVersionUID = 3781991697749758684L;
 
 	/**
 	 * 用户出生日期

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayUserLoginCodeGetModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5443356649648336449L;
+	private static final long serialVersionUID = 2596145729614961915L;
 
 	/**
 	 * 代理的小程序appid，用于生成openId和unionId

@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayDataZbdmLineageQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4364131644552597217L;
+	private static final long serialVersionUID = 7524732422986265773L;
 
 	/**
 	 * 参数名：血缘传播方向

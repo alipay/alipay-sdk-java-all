@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class RepayPlanTermVO extends AlipayObject {
 
-	private static final long serialVersionUID = 4448887623949425166L;
+	private static final long serialVersionUID = 6722974282539312868L;
 
 	/**
 	 * 当期利息

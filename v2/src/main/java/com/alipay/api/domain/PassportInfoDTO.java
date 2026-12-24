@@ -15,7 +15,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class PassportInfoDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 4235847367567649517L;
+	private static final long serialVersionUID = 4713249598858713567L;
 
 	/**
 	 * 账号注册信息

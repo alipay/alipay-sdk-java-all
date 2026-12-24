@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayEcoPrinterStatusQueryModel extends AlipayObject {
 
-	private static final long serialVersionUID = 1143869881566934224L;
+	private static final long serialVersionUID = 3167429536466225774L;
 
 	/**
 	 * 应用ID

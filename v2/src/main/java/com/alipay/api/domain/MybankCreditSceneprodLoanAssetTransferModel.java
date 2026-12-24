@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class MybankCreditSceneprodLoanAssetTransferModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4695835289963499773L;
+	private static final long serialVersionUID = 6571135157196336582L;
 
 	/**
 	 * 接收资产方的网商银行账户, 内标，200开头，不是8888开头的

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayFundUserInstcardGetModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5877997511499641661L;
+	private static final long serialVersionUID = 8356222582852186782L;
 
 	/**
 	 * 根据实际业务，转账场景传以下8大场景其中之一：

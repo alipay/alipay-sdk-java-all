@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class UserAsset extends AlipayObject {
 
-	private static final long serialVersionUID = 2595538932922535158L;
+	private static final long serialVersionUID = 2175794761375775121L;
 
 	/**
 	 * NFT的创作者名称

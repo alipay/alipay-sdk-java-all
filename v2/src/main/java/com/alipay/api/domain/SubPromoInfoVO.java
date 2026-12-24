@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SubPromoInfoVO extends AlipayObject {
 
-	private static final long serialVersionUID = 8215765646148224369L;
+	private static final long serialVersionUID = 6492693821846597474L;
 
 	/**
 	 * 订单消耗的子代币数量

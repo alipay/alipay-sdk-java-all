@@ -11,7 +11,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class CsoMinigameMinigamebaseWechatSessionSyncResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1681573945313891838L;
+	private static final long serialVersionUID = 2135698166819787113L;
 
 	
 

@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class ProtocolPreviewVO extends AlipayObject {
 
-	private static final long serialVersionUID = 3487325542476378828L;
+	private static final long serialVersionUID = 5423173181293569267L;
 
 	/**
 	 * 协议内容

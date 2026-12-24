@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SymbolDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 5788241225159936372L;
+	private static final long serialVersionUID = 7174782244943332334L;
 
 	/**
 	 * 股票code

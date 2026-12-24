@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class GreenCupsDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 1555511787297936874L;
+	private static final long serialVersionUID = 3666413169736895398L;
 
 	/**
 	 * 环保二级类目；字典值: 

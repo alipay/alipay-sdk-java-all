@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class QuoteTagDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 1582365533541415821L;
+	private static final long serialVersionUID = 7828268716944638362L;
 
 	/**
 	 * 拓展信息

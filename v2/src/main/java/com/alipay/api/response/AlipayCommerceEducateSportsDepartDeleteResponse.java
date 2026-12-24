@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceEducateSportsDepartDeleteResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5587748833491736615L;
+	private static final long serialVersionUID = 3822891234171842956L;
 
 	/** 
 	 * 部门主键code，用于定位被删除的部门

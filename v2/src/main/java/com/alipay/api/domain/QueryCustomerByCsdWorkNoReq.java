@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class QueryCustomerByCsdWorkNoReq extends AlipayObject {
 
-	private static final long serialVersionUID = 5558331446651113454L;
+	private static final long serialVersionUID = 3713819225729916679L;
 
 	/**
 	 * csd工号

@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayCommerceMedicalSkuCodeModifyModel extends AlipayObject {
 
-	private static final long serialVersionUID = 4715283687666991546L;
+	private static final long serialVersionUID = 1264197448996369257L;
 
 	/**
 	 * 商家需要修改的旧sku店内码&新sku店内码组合列表

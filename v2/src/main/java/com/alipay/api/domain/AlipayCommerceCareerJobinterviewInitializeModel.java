@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayCommerceCareerJobinterviewInitializeModel extends AlipayObject {
 
-	private static final long serialVersionUID = 3555939584322842444L;
+	private static final long serialVersionUID = 1874264372627581486L;
 
 	/**
 	 * 用于报告上岗位展示。不传则默认展示用户面试过程中授权的身份证ID。枚举：MALE（男）、FEMALE（女）

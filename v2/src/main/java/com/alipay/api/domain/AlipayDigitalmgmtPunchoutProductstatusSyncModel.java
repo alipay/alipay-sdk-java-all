@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayDigitalmgmtPunchoutProductstatusSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5294189497297119272L;
+	private static final long serialVersionUID = 3199446957272682893L;
 
 	/**
 	 * 消息描述

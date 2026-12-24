@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayMerchantItemFileUploadResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5663162896623497131L;
+	private static final long serialVersionUID = 5545433427295711652L;
 
 	/** 
 	 * 文件在商品中心的素材标识（素材ID长期有效）

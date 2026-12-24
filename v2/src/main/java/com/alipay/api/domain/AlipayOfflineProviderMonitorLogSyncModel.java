@@ -14,7 +14,7 @@ import com.alipay.api.internal.mapping.ApiListField;
  */
 public class AlipayOfflineProviderMonitorLogSyncModel extends AlipayObject {
 
-	private static final long serialVersionUID = 8247957371242352442L;
+	private static final long serialVersionUID = 1634782457443211318L;
 
 	/**
 	 * 数据回流日志

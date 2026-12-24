@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class IsvBizOpenOrderFailReason extends AlipayObject {
 
-	private static final long serialVersionUID = 4729257455897378615L;
+	private static final long serialVersionUID = 2178878244857245239L;
 
 	/**
 	 * 错误码

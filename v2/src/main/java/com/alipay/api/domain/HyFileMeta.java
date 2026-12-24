@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class HyFileMeta extends AlipayObject {
 
-	private static final long serialVersionUID = 5625777487397259687L;
+	private static final long serialVersionUID = 1615712632234377725L;
 
 	/**
 	 * 文件url

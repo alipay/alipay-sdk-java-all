@@ -13,7 +13,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SpeakerActivityItem extends AlipayObject {
 
-	private static final long serialVersionUID = 7148149458693513398L;
+	private static final long serialVersionUID = 6469578141539753598L;
 
 	/**
 	 * 设备碰激活时间

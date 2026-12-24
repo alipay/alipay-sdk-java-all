@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class BusStationScheduleDetail extends AlipayObject {
 
-	private static final long serialVersionUID = 1531399976832912727L;
+	private static final long serialVersionUID = 8647237395776922419L;
 
 	/**
 	 * 途径站点

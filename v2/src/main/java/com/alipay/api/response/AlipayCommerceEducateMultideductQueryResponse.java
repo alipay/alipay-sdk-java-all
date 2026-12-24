@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceEducateMultideductQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 2622694462469255267L;
+	private static final long serialVersionUID = 4591392976331348313L;
 
 	/** 
 	 * 支付宝协议支付的协议号。OPEN时返回

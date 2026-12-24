@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class GpsInfo extends AlipayObject {
 
-	private static final long serialVersionUID = 7647943227416432778L;
+	private static final long serialVersionUID = 5646253716775339484L;
 
 	/**
 	 * 纬度

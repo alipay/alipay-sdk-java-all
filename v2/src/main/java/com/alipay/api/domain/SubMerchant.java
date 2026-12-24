@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class SubMerchant extends AlipayObject {
 
-	private static final long serialVersionUID = 5753214141144958178L;
+	private static final long serialVersionUID = 5423213387585958728L;
 
 	/**
 	 * 支付宝二级商户编号。

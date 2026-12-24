@@ -11,7 +11,7 @@ import com.alipay.api.AlipayObject;
  * ALIPAY API: alipay.commerce.transport.ebike.chargestationdetail.query request
  * 
  * @author auto create
- * @since 1.0, 2026-05-29 11:47:49
+ * @since 1.0, 2026-12-24 15:32:32
  */
 public class AlipayCommerceTransportEbikeChargestationdetailQueryRequest implements AlipayRequest<AlipayCommerceTransportEbikeChargestationdetailQueryResponse> {
 

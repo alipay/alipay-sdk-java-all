@@ -13,7 +13,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayIserviceCognitiveInvoicesInferenceQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 4223574841631892994L;
+	private static final long serialVersionUID = 4399354241552291965L;
 
 	/** 
 	 * 算法版本

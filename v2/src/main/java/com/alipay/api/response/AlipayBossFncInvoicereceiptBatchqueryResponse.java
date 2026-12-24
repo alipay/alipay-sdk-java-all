@@ -16,7 +16,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayBossFncInvoicereceiptBatchqueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 1166331954994691196L;
+	private static final long serialVersionUID = 6785334378261261353L;
 
 	/** 
 	 * 返回结果对象：可开票单据

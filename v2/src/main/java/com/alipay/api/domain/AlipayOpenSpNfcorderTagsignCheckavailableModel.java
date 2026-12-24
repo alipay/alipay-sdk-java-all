@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class AlipayOpenSpNfcorderTagsignCheckavailableModel extends AlipayObject {
 
-	private static final long serialVersionUID = 5763473765583498233L;
+	private static final long serialVersionUID = 8521719652937923844L;
 
 	/**
 	 * 通过小程序api获取到的开放物料id

@@ -12,7 +12,7 @@ import com.alipay.api.AlipayResponse;
  */
 public class AlipayCommerceTransportCarbonDataQueryResponse extends AlipayResponse {
 
-	private static final long serialVersionUID = 5874121382829288939L;
+	private static final long serialVersionUID = 4864471551684416783L;
 
 	/** 
 	 * 返回碳积分记录数量

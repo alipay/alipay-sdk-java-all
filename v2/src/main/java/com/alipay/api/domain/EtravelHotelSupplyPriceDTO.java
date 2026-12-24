@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class EtravelHotelSupplyPriceDTO extends AlipayObject {
 
-	private static final long serialVersionUID = 3695627883784589258L;
+	private static final long serialVersionUID = 4124697798526148856L;
 
 	/**
 	 * 金额

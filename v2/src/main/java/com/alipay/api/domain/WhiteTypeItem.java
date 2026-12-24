@@ -11,7 +11,7 @@ import com.alipay.api.internal.mapping.ApiField;
  */
 public class WhiteTypeItem extends AlipayObject {
 
-	private static final long serialVersionUID = 3128697329225666553L;
+	private static final long serialVersionUID = 5113419181464278322L;
 
 	/**
 	 * 白名单类型名称
